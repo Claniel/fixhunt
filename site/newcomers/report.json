@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T16:21:54Z",
+  "generated": "2026-12-20T21:13:04Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -355,7 +355,7 @@
       "stars": 108,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 7,
@@ -376,8 +376,8 @@
       "caveats": [
         "comments were not read (this GitLab shows them only with a token), so claims may be missed"
       ],
-      "open_issues": 28,
-      "scanned_issues": 28,
+      "open_issues": 30,
+      "scanned_issues": 30,
       "issues": [
         {
           "ref": "#842",
@@ -412,6 +412,62 @@
           }
         },
         {
+          "ref": "#885",
+          "number": 885,
+          "title": "On-screen accessibility keyboard no longer appears when focusing the text editor",
+          "url": "https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/885",
+          "labels": [],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#884",
+          "number": 884,
+          "title": "Unexpected Save Changes dialog",
+          "url": "https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/884",
+          "labels": [],
+          "created": "2026-12-18",
+          "updated": "2026-12-20",
+          "comments": 2,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#874",
           "number": 874,
           "title": "Tabs sometimes break monospace-ness",
@@ -420,11 +476,11 @@
           "created": "2026-10-20",
           "updated": "2026-10-20",
           "comments": 0,
-          "score": 49,
+          "score": 45,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "0 comments"
           ],
           "flags": [],
@@ -960,37 +1016,6 @@
           }
         },
         {
-          "ref": "#14114",
-          "number": 14114,
-          "title": "Inkscape 1.5alpha: No way to Save/Export PDF without selecting if to export layers or not",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14114",
-          "labels": [
-            "bug",
-            "regression",
-            "save+export"
-          ],
-          "created": "2026-12-06",
-          "updated": "2026-12-17",
-          "comments": 5,
-          "score": 58,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#13811",
           "number": 13811,
           "title": "Crash in NodeTool::root_handler",
@@ -1023,24 +1048,20 @@
           }
         },
         {
-          "ref": "#11132",
-          "number": 11132,
-          "title": "Select tool does not behave as expected over locked objects in v1.4",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11132",
-          "labels": [
-            "Inkscape",
-            "Tool::Select",
-            "bug",
-            "canvas"
-          ],
-          "created": "2024-10-15",
-          "updated": "2026-12-17",
-          "comments": 10,
-          "score": 58,
+          "ref": "#14171",
+          "number": 14171,
+          "title": "The Universal Stroke path effect behaves like the Fill Between Many",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14171",
+          "labels": [],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 0,
+          "score": 53,
           "reasons": [
-            "labelled bug",
+            "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 weeks"
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1051,6 +1072,64 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14170",
+          "number": 14170,
+          "title": "Gradient tool crashes on double-click on pasted rectangle",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14170",
+          "labels": [],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14169",
+          "number": 14169,
+          "title": "Inkscape regresses on odd files: panic in libglycin",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14169",
+          "labels": [],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
             ]
           }
         },
@@ -1588,36 +1667,6 @@
           }
         },
         {
-          "ref": "#14149",
-          "number": 14149,
-          "title": "Path effect window hiding path effect selection",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14149",
-          "labels": [
-            "UI",
-            "live path effects (LPE)"
-          ],
-          "created": "2026-12-15",
-          "updated": "2026-12-16",
-          "comments": 5,
-          "score": 48,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#13725",
           "number": 13725,
           "title": "Circle becomes ellipse when opening object properties",
@@ -1660,8 +1709,8 @@
             "rendering"
           ],
           "created": "2026-12-07",
-          "updated": "2026-12-18",
-          "comments": 5,
+          "updated": "2026-12-20",
+          "comments": 10,
           "score": 43,
           "reasons": [
             "labelled crash",
@@ -1779,35 +1828,6 @@
           }
         },
         {
-          "ref": "#14085",
-          "number": 14085,
-          "title": "Crash when using inkscape headlessly in a makefile recipe",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14085",
-          "labels": [
-            "building",
-            "needs triaging"
-          ],
-          "created": "2026-11-28",
-          "updated": "2026-12-17",
-          "comments": 4,
-          "score": 35,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14163",
           "number": 14163,
           "title": "Sliders behave inconsistently in Filter Editor",
@@ -1873,7 +1893,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 5,
+        "not a fixable bug": 6,
         "closed off by labels": 2
       }
     },
@@ -1883,7 +1903,7 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5958,
+      "stars": 5959,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-20",
@@ -1943,7 +1963,7 @@
         ]
       },
       "error": null,
-      "open_issues": 1730,
+      "open_issues": 1731,
       "scanned_issues": 40,
       "issues": [
         {
@@ -2995,7 +3015,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1375,
+            "days": 1376,
             "maintainer": false
           },
           "skip": null,
@@ -3424,7 +3444,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1807,
+            "days": 1808,
             "maintainer": false
           },
           "skip": null,
@@ -3495,7 +3515,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3193,
+            "days": 3194,
             "maintainer": false
           },
           "skip": null,
@@ -4938,7 +4958,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2103,
+            "days": 2104,
             "maintainer": false
           },
           "skip": null,
@@ -5052,7 +5072,7 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 699,
+      "open_issues": 701,
       "scanned_issues": 40,
       "issues": [
         {
@@ -5186,34 +5206,6 @@
           }
         },
         {
-          "ref": "KAFKA-21824",
-          "number": 21824,
-          "title": "Classic consumer offset commits look up an unreachable coordinator without backoff",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21824",
-          "labels": [],
-          "created": "2026-12-14",
-          "updated": "2026-12-15",
-          "comments": 2,
-          "score": 60,
-          "reasons": [
-            "filed as a Bug",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "KAFKA-15641",
           "number": 15641,
           "title": "Investigate CompletedFetch handleInitializeErrors for accuracy",
@@ -5273,7 +5265,7 @@
       ],
       "hidden": {
         "claimed": 9,
-        "assigned": 20,
+        "assigned": 21,
         "has patch": 4
       }
     },
@@ -5729,10 +5721,10 @@
       "hard": 3
     },
     "sources": {
-      "gitlab": 54,
+      "gitlab": 55,
       "gitea": 30,
       "bugzilla": 50,
-      "jira": 19,
+      "jira": 18,
       "launchpad": 12
     }
   }

@@ -8,11 +8,11 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 59 | 1 | 34 | 2 |
-| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 58 | 1 | 34 | 2 |
+| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
-| [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 24 | 1 | 16 | 0 |
-| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 1 | 19 | 1 |
+| [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
+| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 18 | 1 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 4 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
@@ -52,9 +52,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 78 | normal? (clear steps to reproduce) | [#6661 BetterView causes chunks to start flickering on bedrock](https://github.com/GeyserMC/Geyser/issues/6661) | issue type is Bug, maintainers marked it Priority: Low, has steps to reproduce, active in the last 2 weeks |
 | 71 | normal? (clear steps to reproduce) | [#7017 [LimboAPI 1.2.0] Geyser Bedrock clients get stuck on “Loading server” when entering Limbo](https://github.com/GeyserMC/Geyser/issues/7017) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 68 | hard? (performance work, needs profiling, protocol or networking internals) | [#6485 Minecart Visual Lag/desync](https://github.com/GeyserMC/Geyser/issues/6485) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 67 | normal? (clear steps to reproduce) | [#6848 Geyser doesn't work on bionic c library](https://github.com/GeyserMC/Geyser/issues/6848) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
 | 66 | normal? (clear steps to reproduce) | [#6923 NetherNet Doesn't Work on FreeBSD](https://github.com/GeyserMC/Geyser/issues/6923) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 64 | normal? (clear steps to reproduce) | [#6903 Bedrock players experience abnormally fast movement speed after changing worlds or reconnecting](https://github.com/GeyserMC/Geyser/issues/6903) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 months |
+| 63 | normal? (clear steps to reproduce) | [#7044 Java player skins appear as Kai on Bedrock 26.71 and fail to update](https://github.com/GeyserMC/Geyser/issues/7044) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7043 Chunks failing to load upon login](https://github.com/GeyserMC/Geyser/issues/7043) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7021 when bedrock players join server some of items on inventory goes invisibility](https://github.com/GeyserMC/Geyser/issues/7021) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7002 Bedrock 26.70: chest window opened in place of another (title change) closes itself about 1 second later](https://github.com/GeyserMC/Geyser/issues/7002) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
@@ -71,17 +71,17 @@ Hidden: 1 is assigned, 1 has an open PR, 1 is not a bug report.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 81 | hard? (concurrency or race condition, clear steps to reproduce) | [#10813 Chat chain breaks when chat thread pool max size = 1](https://github.com/PaperMC/Paper/issues/10813) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, has an error log or stack trace |
+| 78 | normal? (clear steps to reproduce) | [#14603 Chunk/Entity Events skipped when calling Bukkit.unloadWorld()](https://github.com/PaperMC/Paper/issues/14603) | issue type is Bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 weeks |
 | 59 | hard? (clear steps to reproduce, 29 comments, long thread) | [#4241 Wither projectiles traveling through bedrock from the end to spawn](https://github.com/PaperMC/Paper/issues/4241) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 months |
+| 58 | normal? (concurrency or race condition, clear steps to reproduce) | [#14632 Watchdog thread busy-spins while the server is frozen (early-warning `continue` skips the 1 s sleep)](https://github.com/PaperMC/Paper/issues/14632) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#14622 CustomArgumentType's source is not instanceof CommandSourceStack](https://github.com/PaperMC/Paper/issues/14622) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#14603 Chunk/Entity Events skipped when calling Bukkit.unloadWorld()](https://github.com/PaperMC/Paper/issues/14603) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [#14590 Crashing when nearing the world border](https://github.com/PaperMC/Paper/issues/14590) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#14465 Problems with villager zombification](https://github.com/PaperMC/Paper/issues/14465) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 54 | normal? (clear steps to reproduce) | [#14492 mobs doesn`t despawn in lazy chunks](https://github.com/PaperMC/Paper/issues/14492) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (clear steps to reproduce) | [#14470 Odd issue when entities move across a subchunk border](https://github.com/PaperMC/Paper/issues/14470) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#14466 Observer Bug while running server with abit of lags](https://github.com/PaperMC/Paper/issues/14466) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
-| 54 | normal? (clear steps to reproduce) | [#14465 Problems with villager zombification](https://github.com/PaperMC/Paper/issues/14465) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
-| 49 | normal? (clear steps to reproduce) | [#14065 PlayerTeleportEvent#setCancelled(true) does not cancel when spectating entity](https://github.com/PaperMC/Paper/issues/14065) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 
-Hidden: 12 have an open PR, 11 are not bug reports, 5 are closed off by labels.
+Hidden: 12 are not bug reports, 11 have an open PR, 5 are closed off by labels.
 
 ## EssentialsX/Essentials
 
@@ -112,14 +112,14 @@ Hidden: 25 are not bug reports, 2 have an open PR, 1 is claimed, 1 is closed off
 | 74 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#3303 `//history list <player>` yields exception before completion](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3303) | issue type is Bug, maintainers marked it Approved, has steps to reproduce, active in the last 2 months |
 | 73 | normal? (hard to reproduce, clear steps to reproduce) | [#1548 BlockEntities are sometimes not copied correctly](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/1548) | labelled Bug, maintainers marked it Approved, labelled help wanted, has steps to reproduce |
 | 68 | normal? (clear steps to reproduce, open for 3 years) | [#2425 Unexpected error occurred while generating suggestions for input](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/2425) | labelled Bug, has steps to reproduce, has an error log or stack trace, a maintainer confirmed it in a comment |
-| 67 | normal? (clear steps to reproduce) | [#2991 LinBus fails to deserialize BaseItem using BaseItemAdapter](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/2991) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
+| 63 | normal? (clear steps to reproduce) | [#2991 LinBus fails to deserialize BaseItem using BaseItemAdapter](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/2991) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 63 | normal? (clear steps to reproduce) | [#2534 FastAscynWorldEdit "Use Inventory" option does not work as intended](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/2534) | labelled Bug, maintainers marked it Low Priority, has steps to reproduce |
 | 57 | normal? (clear steps to reproduce) | [#3512 I cant create biomes?](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3512) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
 | 53 | normal? (clear steps to reproduce) | [#3760 Seed-based structure spawning causes problem in custom worlds](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3760) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#3612 IndexOutOfBoundsException: Index 4 out of bounds for length 4](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3612) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 51 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#3483 Crash when using a brush](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3483) | filed with a bug template, has steps to reproduce, has an error log or stack trace, 0 comments |
 
-Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
+Hidden: 10 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 
 ## SkinsRestorer/SkinsRestorer
 
@@ -131,7 +131,6 @@ Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 76 | normal? (clear steps to reproduce) | [#2167 [Bug] Error while refreshing skin via ViaBackwards (NoSuchElementException)](https://github.com/SkinsRestorer/SkinsRestorer/issues/2167) | issue type is Bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
-| 71 | normal? (clear steps to reproduce) | [#2182 IllegalArgumentException when providing an invalid skin variant in /skin url](https://github.com/SkinsRestorer/SkinsRestorer/issues/2182) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#2183 Inconsistent MiniMessage formatting in Cloud command exception messages](https://github.com/SkinsRestorer/SkinsRestorer/issues/2183) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | hard? (security sensitive, clear steps to reproduce) | [#2171 Some Exploit](https://github.com/SkinsRestorer/SkinsRestorer/issues/2171) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 63 | normal? (clear steps to reproduce) | [#2139 JPMS split-package conflict with EasyBot mod (org.intellij.lang.annotations) prevents NeoForge server from starting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2139) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
@@ -140,6 +139,7 @@ Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 | 55 | normal? (clear steps to reproduce) | [#2161 Failed to fetch](https://github.com/SkinsRestorer/SkinsRestorer/issues/2161) | issue type is Bug, has steps to reproduce, active in the last 6 months, 1 comment |
 | 55 | normal? (clear steps to reproduce) | [#2157 Skin Doesn't Update When Joining](https://github.com/SkinsRestorer/SkinsRestorer/issues/2157) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#2145 Backend error reporting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2145) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2141 Unable to set a skin when using Authlib-Injector](https://github.com/SkinsRestorer/SkinsRestorer/issues/2141) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
 
 Hidden: 12 are not bug reports, 2 are assigned, 1 has an open PR.
 
@@ -282,7 +282,7 @@ Hidden: 17 are not bug reports, 6 have an open PR, 3 are closed off by labels.
 | 45 | normal? (clear steps to reproduce) | [#4308 MySQL connections are repeatedly closed, causing HikariCP connection timeouts](https://github.com/LuckPerms/LuckPerms/issues/4308) | filed with a bug template, has steps to reproduce, active in the last 6 months, 2 comments |
 | 40 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#4121 Paper says to nag you about PlayerLoginEvent](https://github.com/LuckPerms/LuckPerms/issues/4121) | filed with a bug template, has steps to reproduce, active in the last 6 months |
 
-Hidden: 10 are not bug reports, 3 have an open PR, 1 is assigned.
+Hidden: 11 are not bug reports, 3 have an open PR, 1 is assigned.
 
 ## EngineHub/WorldEdit
 

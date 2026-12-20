@@ -16,9 +16,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 18 | 0 | 0 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 0 |
-| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 31 | 0 |
-| [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 9 | 1 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 6 | 0 |
+| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 30 | 0 |
+| [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
 
@@ -192,11 +192,10 @@ Hidden: 2 are not bug reports, 2 are assigned.
 | 63 | normal? (concurrency or race condition, clear steps to reproduce) | [KAFKA-21841 KafkaOffsetBackingStore exposes mutable partition sets during concurrent offset updates](https://issues.apache.org/jira/browse/KAFKA-21841) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [KAFKA-21840 KafkaOffsetBackingStore future may block indefinitely when remaining timeout reaches zero](https://issues.apache.org/jira/browse/KAFKA-21840) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [KAFKA-21826 TransactionStateManager.updateCacheCallback throws uncaught IllegalStateException on purgatory completion when metadata shifts](https://issues.apache.org/jira/browse/KAFKA-21826) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 60 | normal? (a single bug with no special signs) | [KAFKA-21824 Classic consumer offset commits look up an unreachable coordinator without backoff](https://issues.apache.org/jira/browse/KAFKA-21824) | filed as a Bug, other people hit it too, active in the last 2 weeks, 2 comments |
 | 55 | normal? (open for 3 years) | [KAFKA-15641 Investigate CompletedFetch handleInitializeErrors for accuracy](https://issues.apache.org/jira/browse/KAFKA-15641) | filed as a Bug, active in the last 2 weeks, 0 comments |
 | 55 | normal? (open for 6 years, a crash in one known place) | [KAFKA-10512 JmxTool Can Crash on Unmarshall Error](https://issues.apache.org/jira/browse/KAFKA-10512) | filed as a Bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 20 are assigned, 9 are claimed, 4 have a patch or linked fix.
+Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
 
 ## inkscape/inbox (gitlab.com)
 
@@ -208,14 +207,14 @@ Hidden: 20 are assigned, 9 are claimed, 4 have a patch or linked fix.
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12369 Inkscape crashes after duplicating a element in a window opened from a now closed window](https://gitlab.com/inkscape/inbox/-/work_items/12369) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12346 Odd crash from rescaling ui](https://gitlab.com/inkscape/inbox/-/work_items/12346) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#11858 Constant catchpoint throwing when running Inkscape with GDB](https://gitlab.com/inkscape/inbox/-/work_items/11858) | labelled Debugging, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 58 | normal? (clear steps to reproduce) | [#14114 Inkscape 1.5alpha: No way to Save/Export PDF without selecting if to export layers or not](https://gitlab.com/inkscape/inbox/-/work_items/14114) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [#13811 Crash in NodeTool::root_handler](https://gitlab.com/inkscape/inbox/-/work_items/13811) | labelled crash, has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#11132 Select tool does not behave as expected over locked objects in v1.4](https://gitlab.com/inkscape/inbox/-/work_items/11132) | labelled bug, has steps to reproduce, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#14171 The Universal Stroke path effect behaves like the Fill Between Many](https://gitlab.com/inkscape/inbox/-/work_items/14171) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#14166 Large Canvas size is causing freeze on copy to clipboard](https://gitlab.com/inkscape/inbox/-/work_items/14166) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 5 are not bug reports, 2 are closed off by labels.
+Hidden: 6 are not bug reports, 2 are closed off by labels.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 
@@ -226,15 +225,15 @@ Note: comments were not read (this GitLab shows them only with a token), so clai
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 58 | hard? (performance work, needs profiling, protocol or networking internals) | [#842 Slow startup when opening a previous file on a SMB network that is no longer accessible.](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/842) | filed with a bug template, maintainers marked it Not Reproducible, has steps to reproduce, 3 comments |
-| 49 | normal? (hard to reproduce, clear steps to reproduce) | [#874 Tabs sometimes break monospace-ness](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/874) | filed with a bug template, has steps to reproduce, active in the last 2 months, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#885 On-screen accessibility keyboard no longer appears when focusing the text editor](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/885) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#884 Unexpected Save Changes dialog](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/884) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 45 | normal? (hard to reproduce, clear steps to reproduce) | [#874 Tabs sometimes break monospace-ness](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/874) | filed with a bug template, has steps to reproduce, active in the last 6 months, 0 comments |
 | 45 | easy? (small text, docs or message change, clear steps to reproduce) | [#862 "Invalid byte sequence in conversion input" false positive on valid UTF-16LE file; wrong error message shown, then partial content displayed anyway](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/862) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
 | 43 | normal? (clear steps to reproduce) | [#857 remote files are not highlighted after restoring session](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/857) | filed with a bug template, has steps to reproduce, 0 comments |
 | 43 | normal? (protocol or networking internals, clear steps to reproduce) | [#852 disconnecting from a network-mounted location shows "File has changed on disk" on open files from that location](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/852) | filed with a bug template, has steps to reproduce, 0 comments |
 | 43 | easy (marked 4. Newcomers by the project) | [#821 Switching encoding does nothing](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/821) | filed with a bug template, labelled 4. Help Wanted, has steps to reproduce, quiet for over a year |
 | 43 | easy (marked 4. Newcomers by the project) | [#455 --ignore-session has no effect, including when implied by --standalone](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/455) | filed with a bug template, has steps to reproduce, 0 comments |
 | 40 | easy (marked 4. Newcomers by the project) | [#330 Text Editor is not offering to save file using admin:// when access::can-write is FALSE](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/330) | labelled 1. Bug, labelled 4. Help Wanted, quiet for over a year |
-| 33 | normal? (clear steps to reproduce) | [#840 Compose key doesn't work with Restore Session disabled](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/840) | filed with a bug template, has steps to reproduce, quiet for over a year, 1 comment |
-| 30 | normal? (a single bug with no special signs) | [#652 Issue with long files](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/652) | labelled 1. Crash, maintainers marked it Not Reproducible, waiting on the reporter (2. Needs Information), quiet for over a year |
 
 Hidden: 12 are not bug reports, 2 have an open PR.
 

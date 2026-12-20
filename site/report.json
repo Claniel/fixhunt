@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T16:21:37Z",
+  "generated": "2026-12-20T21:12:45Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -411,8 +411,8 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 74,
-      "scanned_issues": 22,
+      "open_issues": 75,
+      "scanned_issues": 23,
       "issues": [
         {
           "ref": "#4354",
@@ -669,7 +669,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 10,
+        "not a fixable bug": 11,
         "assigned": 1,
         "has open PR": 3
       }
@@ -681,7 +681,7 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1665,
+      "stars": 1667,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -1558,8 +1558,8 @@
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 107,
-        "outside_prs_90d": 59,
+        "merged_prs_90d": 109,
+        "outside_prs_90d": 58,
         "outside_authors": 23,
         "sampled": 100
       },
@@ -1645,7 +1645,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 297,
+      "open_issues": 298,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1792,35 +1792,6 @@
           }
         },
         {
-          "ref": "#6848",
-          "number": 6848,
-          "title": "Geyser doesn't work on bionic c library",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6848",
-          "labels": [],
-          "created": "2026-10-31",
-          "updated": "2026-11-19",
-          "comments": 2,
-          "score": 67,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6923",
           "number": 6923,
           "title": "NetherNet Doesn't Work on FreeBSD",
@@ -1864,6 +1835,34 @@
             "other people hit it too",
             "active in the last 2 months",
             "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7044",
+          "number": 7044,
+          "title": "Java player skins appear as Kai on Bedrock 26.71 and fail to update",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7044",
+          "labels": [],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2137,14 +2136,14 @@
           "url": "https://github.com/GeyserMC/Geyser/issues/6961",
           "labels": [],
           "created": "2026-12-04",
-          "updated": "2026-12-08",
-          "comments": 1,
+          "updated": "2026-12-20",
+          "comments": 2,
           "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3074,7 +3073,7 @@
       "stars": 1016,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 30,
@@ -3720,7 +3719,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 409,
+            "days": 410,
             "maintainer": false
           },
           "skip": null,
@@ -5309,10 +5308,10 @@
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 13,
-        "outside_prs_90d": 2,
-        "outside_authors": 2,
-        "sampled": 13
+        "merged_prs_90d": 15,
+        "outside_prs_90d": 3,
+        "outside_authors": 3,
+        "sampled": 15
       },
       "policy": {
         "label": "agents",
@@ -5333,8 +5332,8 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 99,
-      "scanned_issues": 36,
+      "open_issues": 98,
+      "scanned_issues": 35,
       "issues": [
         {
           "ref": "#2167",
@@ -5351,35 +5350,6 @@
             "has steps to reproduce",
             "has an error log or stack trace",
             "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#2182",
-          "number": 2182,
-          "title": "IllegalArgumentException when providing an invalid skin variant in /skin url",
-          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2182",
-          "labels": [],
-          "created": "2026-12-11",
-          "updated": "2026-12-11",
-          "comments": 1,
-          "score": 71,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
             "active in the last 2 weeks",
             "1 comment"
           ],
@@ -5910,7 +5880,7 @@
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
-            "commit 6e1cac8 mentions it, it may be fixed on a branch already",
+            "commit acde983 mentions it, it may be fixed on a branch already",
             "active in the last 2 months",
             "1 comment"
           ],
@@ -6010,7 +5980,7 @@
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
       "error": null,
       "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-      "stars": 2891,
+      "stars": 2892,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-17",
@@ -6158,10 +6128,10 @@
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 69,
+        "merged_prs_90d": 70,
         "outside_prs_90d": 4,
         "outside_authors": 3,
-        "sampled": 69
+        "sampled": 70
       },
       "policy": {
         "label": "conditions",
@@ -6397,13 +6367,13 @@
       "stars": 816,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-17",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 56,
-        "outside_prs_90d": 24,
-        "outside_authors": 10,
-        "sampled": 56
+        "merged_prs_90d": 61,
+        "outside_prs_90d": 27,
+        "outside_authors": 13,
+        "sampled": 61
       },
       "policy": {
         "label": "none",
@@ -6415,7 +6385,7 @@
           "IntellectualSites/.github/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 100,
+      "open_issues": 99,
       "scanned_issues": 40,
       "issues": [
         {
@@ -6579,12 +6549,12 @@
           "created": "2024-11-12",
           "updated": "2026-10-20",
           "comments": 3,
-          "score": 67,
+          "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "3 comments"
           ],
           "flags": [],
@@ -6876,6 +6846,35 @@
           }
         },
         {
+          "ref": "#3441",
+          "number": 3441,
+          "title": "EVERYTHING IN CHESTS IS GONE",
+          "url": "https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3441",
+          "labels": [
+            "Requires Testing"
+          ],
+          "created": "2026-01-21",
+          "updated": "2026-01-21",
+          "comments": 0,
+          "score": 43,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#3409",
           "number": 3409,
           "title": "Color Bug - Missing argument SET",
@@ -6981,7 +6980,7 @@
         "locked": 2,
         "claimed": 2,
         "not a fixable bug": 8,
-        "has open PR": 11
+        "has open PR": 10
       }
     },
     {
@@ -8049,14 +8048,14 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12911,
+      "stars": 12912,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 172,
-        "outside_prs_90d": 46,
+        "merged_prs_90d": 173,
+        "outside_prs_90d": 45,
         "outside_authors": 32,
         "sampled": 100
       },
@@ -8142,7 +8141,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 466,
+      "open_issues": 467,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8186,6 +8185,38 @@
               "concurrency or race condition",
               "clear steps to reproduce",
               "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#14603",
+          "number": 14603,
+          "title": "Chunk/Entity Events skipped when calling Bukkit.unloadWorld()",
+          "url": "https://github.com/PaperMC/Paper/issues/14603",
+          "labels": [
+            "status: accepted",
+            "version: 26.4"
+          ],
+          "created": "2026-12-14",
+          "updated": "2026-12-20",
+          "comments": 2,
+          "score": 78,
+          "reasons": [
+            "issue type is Bug",
+            "maintainers marked it status: accepted",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8236,6 +8267,39 @@
           }
         },
         {
+          "ref": "#14632",
+          "number": 14632,
+          "title": "Watchdog thread busy-spins while the server is frozen (early-warning `continue` skips the 1 s sleep)",
+          "url": "https://github.com/PaperMC/Paper/issues/14632",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4.1"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-20",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#14622",
           "number": 14622,
           "title": "CustomArgumentType's source is not instanceof CommandSourceStack",
@@ -8246,38 +8310,6 @@
           ],
           "created": "2026-12-18",
           "updated": "2026-12-19",
-          "comments": 2,
-          "score": 58,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14603",
-          "number": 14603,
-          "title": "Chunk/Entity Events skipped when calling Bukkit.unloadWorld()",
-          "url": "https://github.com/PaperMC/Paper/issues/14603",
-          "labels": [
-            "status: needs triage",
-            "version: 26.4"
-          ],
-          "created": "2026-12-14",
-          "updated": "2026-12-16",
           "comments": 2,
           "score": 58,
           "reasons": [
@@ -8329,6 +8361,38 @@
             "reasons": [
               "clear steps to reproduce",
               "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14465",
+          "number": 14465,
+          "title": "Problems with villager zombification",
+          "url": "https://github.com/PaperMC/Paper/issues/14465",
+          "labels": [
+            "status: needs triage",
+            "version: 26.3"
+          ],
+          "created": "2026-11-05",
+          "updated": "2026-12-20",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8429,69 +8493,6 @@
           }
         },
         {
-          "ref": "#14465",
-          "number": 14465,
-          "title": "Problems with villager zombification",
-          "url": "https://github.com/PaperMC/Paper/issues/14465",
-          "labels": [
-            "status: needs triage",
-            "version: 26.3"
-          ],
-          "created": "2026-11-05",
-          "updated": "2026-11-05",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14065",
-          "number": 14065,
-          "title": "PlayerTeleportEvent#setCancelled(true) does not cancel when spectating entity",
-          "url": "https://github.com/PaperMC/Paper/issues/14065",
-          "labels": [
-            "status: needs triage",
-            "version: 26.1.2"
-          ],
-          "created": "2026-07-14",
-          "updated": "2026-10-26",
-          "comments": 5,
-          "score": 49,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#12239",
           "number": 12239,
           "title": "PlayerBucketEmptyEvent event is only called for fluid buckets but not for powder snow bucket",
@@ -8575,9 +8576,9 @@
         }
       ],
       "hidden": {
-        "closed off by labels": 5,
-        "not a fixable bug": 11,
-        "has open PR": 12
+        "not a fixable bug": 12,
+        "has open PR": 11,
+        "closed off by labels": 5
       }
     },
     {
