@@ -77,6 +77,11 @@ fixhunt --preset newcomers --difficulty easy
 fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
 fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
 
+# projects found through people: where the contributors of a project also get pull requests merged
+fixhunt --contributors-of SkinsRestorer/SkinsRestorer --people 15
+# start from every project you contributed to, and only show projects that are fine with AI help
+fixhunt --contributors-of @your-login --skip-policy forbids,disclosure
+
 # other trackers ("scan" is optional)
 fixhunt scan --source gitlab --host gitlab.gnome.org --project GNOME/gnome-calculator
 fixhunt scan --source gitea --project forgejo/forgejo --label "good first issue"
@@ -123,6 +128,9 @@ Example output:
 | `--preset NAME` | Scan a ready made list (`fixhunt --list-presets` shows them) |
 | `--repo OWNER/NAME` | Scan one GitHub repository, repeat it for more |
 | `--search QUERY` | Scan repositories from a GitHub search, `--limit` sets how many |
+| `--contributors-of OWNER/NAME` | Scan the projects where the top contributors of this repository also got pull requests merged in the last year (repeatable). `@LOGIN` starts from the projects that person contributed to. Projects that more of these people lead to come first, `--limit` sets how many. Private repositories are never included |
+| `--people N` | Contributors to follow per repository for `--contributors-of` (default 10, bots are skipped) |
+| `--min-stars N` | Skip projects with fewer stars for `--contributors-of` (default 50) |
 | `--source NAME` | Tracker for `--project`, `--product` and `--jql`: `github`, `gitlab`, `gitea`, `bugzilla`, `jira`, `launchpad` |
 | `--host HOST` | Tracker host, like `gitlab.gnome.org`, `bugs.kde.org` or `issues.apache.org/jira` |
 | `--gitlab-host`, `--gitea-host`, `--bugzilla-host`, `--jira-host` | Shortcuts for `--source` plus `--host` |
