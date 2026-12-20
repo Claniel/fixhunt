@@ -63,11 +63,12 @@ BUG_TITLE = re.compile(
 CLAIM = re.compile(
     r"\b(?:i'?d like to|i would like to|i want to|i'?d love to|can i|could i|may i|let me|"
     r"i'?ll|i will|i'?m going to|i am going to|i'?m gonna)\s+"
-    r"(?:work on|take|tackle|pick up|fix|handle|look into|attempt|give it a (?:go|shot)|"
+    r"(?:work on|take|tackle|pick up|pick (?:this|it|this one|that) up|fix|handle|look into|attempt|give it a (?:go|shot)|"
     r"submit|open|make|send|create|implement)\b|"
     r"\bassign (?:this|it|me)\b|\b(?:i'?m|i am) (?:working on|on it|looking into)\b|"
     r"\bworking on (?:this|it|a fix|a pr|a patch)\b|\bpr (?:coming|incoming|soon)\b|\bi have a fix\b|"
-    r"\bfor (?:picking|taking) (?:this|it) (?:up|on)\b",
+    r"\bfor (?:picking|taking) (?:this|it) (?:up|on)\b|"
+    r"\b(?:mind|okay|ok) if i (?:take|grab|tackle|work on|pick (?:this|it) up|fix)\b",
     re.I,
 )
 WELCOME_TEXT = re.compile(
