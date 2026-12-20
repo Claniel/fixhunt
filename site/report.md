@@ -9,11 +9,11 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
 | [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 59 | 1 | 34 | 2 |
-| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 9 | 2 |
+| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 12 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 24 | 1 | 16 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 1 | 20 | 1 |
-| [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 22 | 0 |
+| [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 4 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 18 | 0 |
@@ -79,9 +79,9 @@ Hidden: 1 is assigned, 1 has an open PR, 1 is not a bug report.
 | 54 | normal? (clear steps to reproduce) | [#14470 Odd issue when entities move across a subchunk border](https://github.com/PaperMC/Paper/issues/14470) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#14466 Observer Bug while running server with abit of lags](https://github.com/PaperMC/Paper/issues/14466) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (clear steps to reproduce) | [#14465 Problems with villager zombification](https://github.com/PaperMC/Paper/issues/14465) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
-| 49 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#12239 PlayerBucketEmptyEvent event is only called for fluid buckets but not for powder snow bucket](https://github.com/PaperMC/Paper/issues/12239) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
+| 49 | normal? (clear steps to reproduce) | [#14065 PlayerTeleportEvent#setCancelled(true) does not cancel when spectating entity](https://github.com/PaperMC/Paper/issues/14065) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 
-Hidden: 13 have an open PR, 11 are not bug reports, 5 are closed off by labels.
+Hidden: 12 have an open PR, 11 are not bug reports, 5 are closed off by labels.
 
 ## EssentialsX/Essentials
 
@@ -138,8 +138,8 @@ Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 | 63 | normal? (clear steps to reproduce) | [#2139 JPMS split-package conflict with EasyBot mod (org.intellij.lang.annotations) prevents NeoForge server from starting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2139) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 63 | normal? (clear steps to reproduce) | [#2117 "You are running and old version of Skinsrestorer" - but there is no newer version](https://github.com/SkinsRestorer/SkinsRestorer/issues/2117) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 61 | normal? (clear steps to reproduce) | [#2104 plugin stuck in offline mode](https://github.com/SkinsRestorer/SkinsRestorer/issues/2104) | issue type is Bug, has steps to reproduce, has an error log or stack trace, 0 comments |
-| 59 | easy? (small text, docs or message change, clear steps to reproduce) | [#2180 Autocomplete reveal all players on the server (even vanished)](https://github.com/SkinsRestorer/SkinsRestorer/issues/2180) | issue type is Bug, has steps to reproduce, active in the last 2 months, 1 comment |
 | 55 | normal? (clear steps to reproduce) | [#2161 Failed to fetch](https://github.com/SkinsRestorer/SkinsRestorer/issues/2161) | issue type is Bug, has steps to reproduce, active in the last 6 months, 1 comment |
+| 55 | normal? (clear steps to reproduce) | [#2157 Skin Doesn't Update When Joining](https://github.com/SkinsRestorer/SkinsRestorer/issues/2157) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
 
 Hidden: 12 are not bug reports, 2 are assigned.
 

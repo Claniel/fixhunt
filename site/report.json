@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T09:47:52Z",
+  "generated": "2026-12-20T13:13:31Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -720,7 +720,7 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1664,
+      "stars": 1665,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -2844,7 +2844,7 @@
       "url": "https://github.com/GeyserMC/Floodgate",
       "error": null,
       "description": "Hybrid mode plugin to allow for connections from Geyser to join online mode servers.",
-      "stars": 709,
+      "stars": 710,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -4444,7 +4444,7 @@
       "stars": 1044,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 158,
@@ -4543,7 +4543,7 @@
         "files_checked": []
       },
       "open_issues": 132,
-      "scanned_issues": 37,
+      "scanned_issues": 36,
       "issues": [
         {
           "ref": "#600",
@@ -5086,35 +5086,6 @@
           }
         },
         {
-          "ref": "#544",
-          "number": 544,
-          "title": "JfrParsingException: IllegalArgumentException \"Negative keys not allowed\" in Dictionary",
-          "url": "https://github.com/lucko/spark/issues/544",
-          "labels": [
-            "bug"
-          ],
-          "created": "2025-12-19",
-          "updated": "2025-12-19",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#406",
           "number": 406,
           "title": "New Profiler has \"No Data\"",
@@ -5375,7 +5346,7 @@
       "stars": 721,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-16",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 13,
@@ -5632,35 +5603,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#2180",
-          "number": 2180,
-          "title": "Autocomplete reveal all players on the server (even vanished)",
-          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2180",
-          "labels": [],
-          "created": "2026-11-17",
-          "updated": "2026-11-17",
-          "comments": 1,
-          "score": 59,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
               "clear steps to reproduce"
             ]
           }
@@ -6022,6 +5964,38 @@
               "a single bug with no special signs"
             ]
           }
+        },
+        {
+          "ref": "#2180",
+          "number": 2180,
+          "title": "Autocomplete reveal all players on the server (even vanished)",
+          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2180",
+          "labels": [],
+          "created": "2026-11-17",
+          "updated": "2026-11-17",
+          "comments": 1,
+          "score": 39,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "commit 6e1cac8 mentions it, it may be fixed on a branch already",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
+              "clear steps to reproduce"
+            ]
+          }
         }
       ],
       "hidden": {
@@ -6103,7 +6077,7 @@
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
       "error": null,
       "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-      "stars": 2890,
+      "stars": 2891,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-17",
@@ -6419,14 +6393,14 @@
           ],
           "created": "2026-12-20",
           "updated": "2026-12-20",
-          "comments": 0,
+          "comments": 1,
           "score": 48,
           "reasons": [
             "filed with a bug template",
             "not triaged yet (Type: Issue (Unconfirmed))",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8142,14 +8116,14 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12910,
+      "stars": 12911,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 170,
-        "outside_prs_90d": 45,
+        "merged_prs_90d": 172,
+        "outside_prs_90d": 46,
         "outside_authors": 32,
         "sampled": 100
       },
@@ -8235,7 +8209,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 467,
+      "open_issues": 466,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8554,6 +8528,37 @@
           }
         },
         {
+          "ref": "#14065",
+          "number": 14065,
+          "title": "PlayerTeleportEvent#setCancelled(true) does not cancel when spectating entity",
+          "url": "https://github.com/PaperMC/Paper/issues/14065",
+          "labels": [
+            "status: needs triage",
+            "version: 26.1.2"
+          ],
+          "created": "2026-07-14",
+          "updated": "2026-10-26",
+          "comments": 5,
+          "score": 49,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#12239",
           "number": 12239,
           "title": "PlayerBucketEmptyEvent event is only called for fluid buckets but not for powder snow bucket",
@@ -8637,9 +8642,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 13,
+        "closed off by labels": 5,
         "not a fixable bug": 11,
-        "closed off by labels": 5
+        "has open PR": 12
       }
     },
     {

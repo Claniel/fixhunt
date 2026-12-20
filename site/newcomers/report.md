@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 projects.
+Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 166 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -17,7 +17,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 18 | 0 | 0 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
 | [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 0 |
-| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 3 | 32 | 0 |
+| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 31 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 9 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
@@ -211,11 +211,11 @@ Hidden: 20 are assigned, 9 are claimed, 4 have a patch or linked fix.
 | 58 | normal? (clear steps to reproduce) | [#14114 Inkscape 1.5alpha: No way to Save/Export PDF without selecting if to export layers or not](https://gitlab.com/inkscape/inbox/-/work_items/14114) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [#13811 Crash in NodeTool::root_handler](https://gitlab.com/inkscape/inbox/-/work_items/13811) | labelled crash, has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#11132 Select tool does not behave as expected over locked objects in v1.4](https://gitlab.com/inkscape/inbox/-/work_items/11132) | labelled bug, has steps to reproduce, active in the last 2 weeks |
-| 58 | easy? (small text, docs or message change, clear steps to reproduce) | [#7567 Unicode Characters: Unable to preview or render  (Noto Color Emoji) characters](https://gitlab.com/inkscape/inbox/-/work_items/7567) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14166 Large Canvas size is causing freeze on copy to clipboard](https://gitlab.com/inkscape/inbox/-/work_items/14166) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 4 are not bug reports, 1 is closed off by labels.
+Hidden: 5 are not bug reports, 2 are closed off by labels.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 
