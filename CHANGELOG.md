@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Projects whose contributing guide says they take no outside pull requests or code contributions at all are now detected. Their issues are hidden by default (shown with `--include-taken`), and the report quotes the line.
+- "Thanks @someone for picking this up" now counts as a claim on the issue.
 - GitHub issues that a commit mentions (for example "Refs #123" on a dev branch) are now marked "maybe fixed". Maintainers often fix a bug on a branch and close the issue only at release, so these were showing up as open work.
 
 ## 0.2.0 (2026-12-20)

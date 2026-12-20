@@ -190,11 +190,40 @@ class Evidence:
         return data
 
 
+# A project that says it takes no code from outside at all. Conditional rules
+# ("no pull requests without an issue") must not match, so the sentence has to
+# end right after the noun.
+CLOSED = [
+    re.compile(
+        r"\b(?:do|does|will|can|are|is)(?: not|n'?t)\s+(?:currently\s+)?(?:accept(?:ing)?|take|taking|merge|merging)\s+"
+        r"(?:any\s+)?(?:external|outside|third[- ]party|community|unsolicited|public)?\s*(?:code\s+)?"
+        r"(?:contributions|pull requests|PRs|patches)"
+        r"(?:\s+(?:or|and)\s+(?:code\s+)?(?:contributions|pull requests|PRs|patches))?"
+        r"(?=\s*(?:[.!;]|\*\*|$|,?\s+(?:at this time|at the moment|right now|currently)\b))",
+        re.I,
+    ),
+    re.compile(r"\b(?:code\s+)?contributions\s+(?:are|is)\s+(?:by|on an?)\s+invitation[- ]only\b", re.I),
+]
+
+
+def closed_to_outside(files: Dict[str, str], urls: Optional[Dict[str, str]] = None) -> Optional[Evidence]:
+    """The first sentence saying the project takes no outside code at all, if any."""
+    urls = urls or {}
+    for path in sorted(files):
+        for number, sentence, _ in _sentences(files[path] or ""):
+            if any(p.search(sentence) for p in CLOSED):
+                url = urls.get(path)
+                line_url = f"{url}#L{number}" if url and ("/blob/" in url or "/src/branch/" in url) else url
+                return Evidence(path, number, _shorten(sentence), "closed", line_url)
+    return None
+
+
 @dataclass
 class Policy:
     label: str
     evidence: List[Evidence] = field(default_factory=list)
     files_checked: List[str] = field(default_factory=list)
+    closed: Optional[Evidence] = None
 
     @property
     def title(self) -> str:
@@ -211,6 +240,7 @@ class Policy:
             "meaning": self.meaning,
             "evidence": [e.to_dict() for e in self.evidence],
             "files_checked": list(self.files_checked),
+            **({"closed": self.closed.to_dict()} if self.closed else {}),
         }
 
 
@@ -396,7 +426,7 @@ def classify(files: Dict[str, str], urls: Optional[Dict[str, str]] = None, curat
             seen.add(key)
             unique.append(e)
     checked = sorted(files) + [e.url for e in curated if e.url not in files]
-    return Policy(label, unique[:10], checked)
+    return Policy(label, unique[:10], checked, closed_to_outside(files, urls))
 
 
 def is_policy_file(name: str) -> bool:

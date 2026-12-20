@@ -33,6 +33,10 @@ HIDDEN_WORDS = {
     "below minimum score": ("scored below the minimum", "scored below the minimum"),
     "archived repository": ("is in an archived repo", "are in an archived repo"),
     "skipped by AI policy filter": ("skipped by your AI policy filter", "skipped by your AI policy filter"),
+    "project takes no outside pull requests": (
+        "is in a project that takes no outside pull requests",
+        "are in a project that takes no outside pull requests",
+    ),
 }
 
 
