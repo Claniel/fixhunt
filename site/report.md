@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the minecraft preset. 239 issues worth a look in 30 projects.
+Generated 2026-12-20 by fixhunt 0.2.0 for the minecraft preset. 237 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -10,9 +10,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 |---|---|---|---|---|---|
 | [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 59 | 1 | 34 | 2 |
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
-| [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 12 | 0 |
+| [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 24 | 1 | 16 | 0 |
-| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 1 | 20 | 1 |
+| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 1 | 19 | 1 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 4 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
@@ -93,14 +93,14 @@ Hidden: 12 have an open PR, 11 are not bug reports, 5 are closed off by labels.
 | 53 | normal? (clear steps to reproduce) | [#6695 /pay creates money when the recipient would go over max-money (Vault economy)](https://github.com/EssentialsX/Essentials/issues/6695) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#6694 Teleport warmup is not cancelled when the player jumps or moves a short distance](https://github.com/EssentialsX/Essentials/issues/6694) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#6693 Command cooldown is applied to /tpr even when the teleport warmup is cancelled](https://github.com/EssentialsX/Essentials/issues/6693) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#6633 EssentialsX does not load on Folia](https://github.com/EssentialsX/Essentials/issues/6633) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6600 /ptime Flickering between server time and ptime](https://github.com/EssentialsX/Essentials/issues/6600) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6594 Whitelist bypass permission note working](https://github.com/EssentialsX/Essentials/issues/6594) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6589 [AntiBuild] Piston incorrectly cancelled on 1.21.11 when pushing chain: movable block → breakable block (moss/melon) → sign](https://github.com/EssentialsX/Essentials/issues/6589) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6584 Broken Formatting (Messages)](https://github.com/EssentialsX/Essentials/issues/6584) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6582 Not able to drink milk buckets](https://github.com/EssentialsX/Essentials/issues/6582) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
+| 48 | normal? (clear steps to reproduce) | [#6524 Essentials DiscordLink 429 request user Timeout](https://github.com/EssentialsX/Essentials/issues/6524) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, 0 comments |
 
-Hidden: 25 are not bug reports, 2 have an open PR, 1 is closed off by labels.
+Hidden: 25 are not bug reports, 2 have an open PR, 1 is claimed, 1 is closed off by labels.
 
 ## IntellectualSites/FastAsyncWorldEdit
 
@@ -132,7 +132,6 @@ Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 |---|---|---|---|
 | 76 | normal? (clear steps to reproduce) | [#2167 [Bug] Error while refreshing skin via ViaBackwards (NoSuchElementException)](https://github.com/SkinsRestorer/SkinsRestorer/issues/2167) | issue type is Bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
 | 71 | normal? (clear steps to reproduce) | [#2182 IllegalArgumentException when providing an invalid skin variant in /skin url](https://github.com/SkinsRestorer/SkinsRestorer/issues/2182) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 63 | normal? (clear steps to reproduce) | [#2184 /skin favourite reports success even when maxFavouriteLength is set to 0](https://github.com/SkinsRestorer/SkinsRestorer/issues/2184) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#2183 Inconsistent MiniMessage formatting in Cloud command exception messages](https://github.com/SkinsRestorer/SkinsRestorer/issues/2183) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | hard? (security sensitive, clear steps to reproduce) | [#2171 Some Exploit](https://github.com/SkinsRestorer/SkinsRestorer/issues/2171) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 63 | normal? (clear steps to reproduce) | [#2139 JPMS split-package conflict with EasyBot mod (org.intellij.lang.annotations) prevents NeoForge server from starting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2139) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
@@ -140,8 +139,9 @@ Hidden: 11 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 | 61 | normal? (clear steps to reproduce) | [#2104 plugin stuck in offline mode](https://github.com/SkinsRestorer/SkinsRestorer/issues/2104) | issue type is Bug, has steps to reproduce, has an error log or stack trace, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#2161 Failed to fetch](https://github.com/SkinsRestorer/SkinsRestorer/issues/2161) | issue type is Bug, has steps to reproduce, active in the last 6 months, 1 comment |
 | 55 | normal? (clear steps to reproduce) | [#2157 Skin Doesn't Update When Joining](https://github.com/SkinsRestorer/SkinsRestorer/issues/2157) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2145 Backend error reporting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2145) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
 
-Hidden: 12 are not bug reports, 2 are assigned.
+Hidden: 12 are not bug reports, 2 are assigned, 1 has an open PR.
 
 ## lucko/spark
 

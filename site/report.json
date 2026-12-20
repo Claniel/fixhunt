@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T15:28:47Z",
+  "generated": "2026-12-20T16:21:37Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -158,46 +158,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6633",
-          "number": 6633,
-          "title": "EssentialsX does not load on Folia",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6633",
-          "labels": [],
-          "created": "2026-10-01",
-          "updated": "2026-10-01",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 6635,
-              "url": "https://github.com/EssentialsX/Essentials/pull/6635",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -419,6 +379,7 @@
       ],
       "hidden": {
         "not a fixable bug": 25,
+        "claimed": 1,
         "has open PR": 2,
         "closed off by labels": 1
       }
@@ -1591,7 +1552,7 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6018,
+      "stars": 6019,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -5435,34 +5396,6 @@
           }
         },
         {
-          "ref": "#2184",
-          "number": 2184,
-          "title": "/skin favourite reports success even when maxFavouriteLength is set to 0",
-          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2184",
-          "labels": [],
-          "created": "2026-12-11",
-          "updated": "2026-12-11",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#2183",
           "number": 2183,
           "title": "Inconsistent MiniMessage formatting in Cloud command exception messages",
@@ -5999,6 +5932,7 @@
       ],
       "hidden": {
         "not a fixable bug": 12,
+        "has open PR": 1,
         "assigned": 2
       }
     },
@@ -7030,7 +6964,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 218,
+            "days": 219,
             "maintainer": false
           },
           "skip": null,
@@ -9292,15 +9226,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 239,
+    "candidates": 237,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 226,
+      "normal": 224,
       "hard": 7
     },
     "sources": {
-      "github": 239
+      "github": 237
     }
   }
 }
