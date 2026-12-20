@@ -118,6 +118,13 @@ class ScoreTest(unittest.TestCase):
         self.assertNotIn("claimed", old["flags"])
         thanked = score_issue(issue(labels=["bug"], comments=[comment("Thanks @someone for picking this up, looking forward to the PR.")]), REPO, NOW)
         self.assertIn("claimed", thanked["flags"])
+        for text in ("Mind if I take this and open a PR?",
+                     "Hi! I'd like to pick this up and open a PR for it if it's still available."):
+            asked = score_issue(issue(labels=["bug"], comments=[comment(text)]), REPO, NOW)
+            self.assertIn("claimed", asked["flags"], text)
+        for text in ("Can someone take a look?", "Would you mind if I share my logs?"):
+            other = score_issue(issue(labels=["bug"], comments=[comment(text)]), REPO, NOW)
+            self.assertNotIn("claimed", other["flags"], text)
         not_claim = score_issue(issue(labels=["bug"], comments=[comment("I can confirm this, let me know if you need logs.")]), REPO, NOW)
         self.assertNotIn("claimed", not_claim["flags"])
         self.assertIn("other people hit it too", not_claim["reasons"])
