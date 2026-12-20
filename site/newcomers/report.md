@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 repositories.
+Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -10,7 +10,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 |---|---|---|---|---|---|
 | [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 39 (all) | 17 | 0 | 0 |
 | [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
-| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 2 |
+| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 22 | 1 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
@@ -20,7 +20,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 3 | 32 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 9 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
-| [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 11 | 1 |
+| [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
 
 ## forgejo/forgejo (codeberg.org)
 
@@ -75,7 +75,7 @@ Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [bug 530148 Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)](https://bugs.kde.org/show_bug.cgi?id=530148) | labelled crash, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [bug 529950 adding annotation resets annotation search in sidebar](https://bugs.kde.org/show_bug.cgi?id=529950) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [bug 529801 Text markup automatically fills the highlighted text into the text box](https://bugs.kde.org/show_bug.cgi?id=529801) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | hard? (security sensitive, clear steps to reproduce) | [bug 520824 Mouse edge warping broken on wayland](https://bugs.kde.org/show_bug.cgi?id=520824) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [bug 520824 Mouse edge warping broken on wayland](https://bugs.kde.org/show_bug.cgi?id=520824) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 
 Hidden: 11 are not bug reports, 4 are assigned, 1 has a patch or linked fix.
 
@@ -272,8 +272,8 @@ Note: comments were not read (this GitLab shows them only with a token), so clai
 |---|---|---|---|
 | 51 | normal? (a single bug with no special signs) | [#272 HSTS preventing branch.repo.user.domain.tld subdomains from being accessed without custom domain](https://codeberg.org/Codeberg/pages-server/issues/272) | labelled bug, active in the last 2 months, 3 comments |
 | 49 | normal? (clear steps to reproduce) | [#559 Conditional requests are ignored: If-None-Match and If-Modified-Since always return 200 with the full body](https://codeberg.org/Codeberg/pages-server/issues/559) | filed with a bug template, has steps to reproduce, active in the last 2 months, 1 comment |
-| 45 | hard? (needs design or discussion first, open for 3 years) | [#203 MIME types work not as expected](https://codeberg.org/Codeberg/pages-server/issues/203) | labelled bug, 0 comments |
-| 43 | normal? (needs design or discussion first, clear steps to reproduce) | [#540 Underscores in URLs based on usernames](https://codeberg.org/Codeberg/pages-server/issues/540) | filed with a bug template, has steps to reproduce, 0 comments |
+| 45 | normal? (open for 3 years) | [#203 MIME types work not as expected](https://codeberg.org/Codeberg/pages-server/issues/203) | labelled bug, 0 comments |
+| 43 | normal? (clear steps to reproduce) | [#540 Underscores in URLs based on usernames](https://codeberg.org/Codeberg/pages-server/issues/540) | filed with a bug template, has steps to reproduce, 0 comments |
 | 40 | normal? (a single bug with no special signs) | [#298 Do not redirect when appending .html to path](https://codeberg.org/Codeberg/pages-server/issues/298) | labelled bug |
 | 35 | normal? (a single bug with no special signs) | [#386 Fix sequence of branches](https://codeberg.org/Codeberg/pages-server/issues/386) | labelled bug, quiet for over a year, 1 comment |
 | 28 | easy? (small text, docs or message change, clear steps to reproduce) | [#509 Pages Documentation Wrong](https://codeberg.org/Codeberg/pages-server/issues/509) | title describes a bug, has steps to reproduce, quiet for over a year, 0 comments |

@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the minecraft preset. 239 issues worth a look in 30 repositories.
+Generated 2026-12-20 by fixhunt 0.2.0 for the minecraft preset. 239 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -10,7 +10,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 |---|---|---|---|---|---|
 | [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 59 | 1 | 34 | 2 |
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 9 | 2 |
-| [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 10 | 2 |
+| [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 12 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 24 | 1 | 16 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 1 | 20 | 1 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 22 | 0 |
@@ -26,7 +26,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 1 |
 | [GeyserMC/Floodgate](#geysermcfloodgate) | AI disclosure required | 1 | 0 | 6 | 0 |
 | [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 1 | 0 |
-| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 2 | 12 | 0 |
+| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 1 | 13 | 0 |
 | [NEZNAMY/TAB](#neznamytab) | No AI policy found | 4 | 0 | 1 | 0 |
 | [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 30 | 0 | 1 | 0 |
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
@@ -90,8 +90,8 @@ Hidden: 13 have an open PR, 11 are not bug reports, 5 are closed off by labels.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 78 | normal? (clear steps to reproduce) | [#6598 EssentialX-antibuild has strong protection for signs](https://github.com/EssentialsX/Essentials/issues/6598) | labelled bug: confirmed, maintainers marked it bug: confirmed, has steps to reproduce, active in the last 2 weeks |
-| 53 | hard? (security sensitive, clear steps to reproduce) | [#6695 /pay creates money when the recipient would go over max-money (Vault economy)](https://github.com/EssentialsX/Essentials/issues/6695) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | hard? (security sensitive, clear steps to reproduce) | [#6694 Teleport warmup is not cancelled when the player jumps or moves a short distance](https://github.com/EssentialsX/Essentials/issues/6694) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#6695 /pay creates money when the recipient would go over max-money (Vault economy)](https://github.com/EssentialsX/Essentials/issues/6695) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#6694 Teleport warmup is not cancelled when the player jumps or moves a short distance](https://github.com/EssentialsX/Essentials/issues/6694) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#6693 Command cooldown is applied to /tpr even when the teleport warmup is cancelled](https://github.com/EssentialsX/Essentials/issues/6693) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#6633 EssentialsX does not load on Folia](https://github.com/EssentialsX/Essentials/issues/6633) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 50 | normal? (clear steps to reproduce) | [#6600 /ptime Flickering between server time and ptime](https://github.com/EssentialsX/Essentials/issues/6600) | labelled bug: unconfirmed, not triaged yet (bug: unconfirmed), has steps to reproduce, active in the last 6 months |
@@ -374,7 +374,7 @@ Hidden: 32 are not bug reports, 1 has an open PR.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 55 | easy? (small text, docs or message change, clear steps to reproduce) | [#503 Kicking 1.12.2 clients due to large RGB chat messages](https://github.com/ViaVersion/ViaBackwards/issues/503) | labelled bug, has steps to reproduce, active in the last 6 months, 2 comments |
+| 55 | normal? (clear steps to reproduce, open for 4 years) | [#503 Kicking 1.12.2 clients due to large RGB chat messages](https://github.com/ViaVersion/ViaBackwards/issues/503) | labelled bug, has steps to reproduce, active in the last 6 months, 2 comments |
 | 53 | normal? (clear steps to reproduce) | [#1199 Dialog Bug](https://github.com/ViaVersion/ViaBackwards/issues/1199) | labelled bug, has steps to reproduce, 1 comment |
 | 48 | normal? (clear steps to reproduce) | [#1306 Tropical fish bucket with bucket_entity_data and full variant components disconnects 1.21.11 clients on 26.1.x](https://github.com/ViaVersion/ViaBackwards/issues/1306) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, has an error log or stack trace |
 | 45 | normal? (clear steps to reproduce, open for 4 years) | [#780 Minecraft crash if hover on item STRUCTURE_BLOCK 1.9](https://github.com/ViaVersion/ViaBackwards/issues/780) | filed with a bug template, has steps to reproduce, active in the last 6 months, 2 comments |

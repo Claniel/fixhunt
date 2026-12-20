@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T09:40:19Z",
+  "generated": "2026-12-20T09:47:52Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -98,10 +98,9 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "security sensitive",
               "clear steps to reproduce"
             ]
           }
@@ -127,10 +126,9 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "security sensitive",
               "clear steps to reproduce"
             ]
           }
@@ -1026,10 +1024,9 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "easy",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "small text, docs or message change",
               "clear steps to reproduce",
               "open for 4 years"
             ]
@@ -5375,7 +5372,7 @@
       "url": "https://github.com/SkinsRestorer/SkinsRestorer",
       "error": null,
       "description": "🎨 The most popular skin plugin for Minecraft",
-      "stars": 720,
+      "stars": 721,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -9294,9 +9291,9 @@
     "candidates": 239,
     "errors": 0,
     "difficulty": {
-      "easy": 7,
-      "normal": 223,
-      "hard": 9
+      "easy": 6,
+      "normal": 226,
+      "hard": 7
     },
     "sources": {
       "github": 239

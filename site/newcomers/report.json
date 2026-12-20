@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T09:40:56Z",
+  "generated": "2026-12-20T09:48:09Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -2676,10 +2676,9 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "needs design or discussion first",
               "open for 3 years"
             ]
           }
@@ -2707,7 +2706,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "needs design or discussion first",
               "clear steps to reproduce"
             ]
           }
@@ -4287,10 +4285,9 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "security sensitive",
               "clear steps to reproduce"
             ]
           }
@@ -5823,8 +5820,8 @@
     "errors": 0,
     "difficulty": {
       "easy": 77,
-      "normal": 86,
-      "hard": 5
+      "normal": 88,
+      "hard": 3
     },
     "sources": {
       "gitlab": 56,

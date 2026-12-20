@@ -77,6 +77,11 @@ class EstimateTest(unittest.TestCase):
         self.assertEqual(result["level"], "hard")
         self.assertTrue(any("closed attempt" in r for r in result["reasons"]))
 
+    def test_body_words_need_to_be_strong(self):
+        body = "For security reasons the compositor blocks this. A rewrite of the input code may help later."
+        self.assertEqual(level("Mouse edge warping broken on Wayland", body=body)["level"], "normal")
+        self.assertEqual(level("Login form problem", body="This is an XSS vulnerability.")["level"], "hard")
+
     def test_body_stack_threads_do_not_make_it_hard(self):
         body = 'Exception in thread "main" java.lang.IllegalStateException\n    at a.B.c(B.java:1)\n'
         self.assertNotEqual(level("Error on startup", body=body)["level"], "hard")

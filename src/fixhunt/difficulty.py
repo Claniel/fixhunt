@@ -34,7 +34,7 @@ MENTORED = re.compile(r"mentor", re.I)
 
 EASY_TITLE = re.compile(
     r"\btypo|spelling|misspel|grammar|wording|\bdocs?\b|documentation|readme|translation|\bl10n\b|\bi18n\b|"
-    r"tab[- ]?complet|auto[- ]?complet|tooltip|(?:error|warning|chat|help|usage|status) (?:message|text)|message text|"
+    r"tab[- ]?complet|auto[- ]?complet|tooltip|(?:error|warning|help|usage|status) (?:message|text)|message text|"
     r"\blabel\b|placeholder|"
     r"\bicon\b|alignment|padding|margin|\bcolou?r\b|capitali[sz]",
     re.I,
@@ -45,20 +45,22 @@ SMALL_SCOPE = re.compile(
     r"\bcosmetic\b|\boff[- ]by[- ]one\b|missing null check|should be renamed",
     re.I,
 )
-# (points, reason, pattern, also read the body)
+# (points, reason, pattern for the title, stricter pattern for the body or None)
 HARD_RULES = (
     (2, "performance work, needs profiling", re.compile(
-        r"\bperformance\b|\bslow(?:ness|down)?\b|\blag(?:s|gy|ging)?\b|memory leak|\bleaks?\b|high cpu|\bcpu usage\b|\bfps\b|\btps\b|\boom\b|out of memory", re.I), False),
+        r"\bperformance\b|\bslow(?:ness|down)?\b|\blag(?:s|gy|ging)?\b|memory leak|\bleaks?\b|high cpu|\bcpu usage\b|\bfps\b|\btps\b|\boom\b|out of memory", re.I), None),
     (2, "concurrency or race condition", re.compile(
-        r"\brace(?: condition)?\b|\bdeadlock|\bthread(?:s|ing)?\b|concurren|\basync\b|\bsynchroni[sz]|\bmutex\b|\batomic", re.I), False),
+        r"\brace(?: condition)?\b|\bdeadlock|\bthread(?:s|ing)?\b|concurren|\basync\b|\bsynchroni[sz]|\bmutex\b|\batomic", re.I), None),
     (3, "security sensitive", re.compile(
-        r"\bsecurity\b|\bvulnerab|\bcve-\d|\bexploit\b|\bxss\b|injection|\bcsrf\b|privilege escalation|sandbox escape", re.I), True),
+        r"\bsecurity\b|\bvulnerab|\bcve-\d|\bexploit\b|\bxss\b|injection|\bcsrf\b|privilege escalation|sandbox escape", re.I),
+     re.compile(r"\bcve-\d{4}|\bvulnerab\w*|\bxss\b|\bcsrf\b|sql injection|remote code execution|privilege escalation|sandbox escape", re.I)),
     (1, "protocol or networking internals", re.compile(
-        r"\bprotocol\b|\bpackets?\b|\bnetty\b|\bsockets?\b|\btcp\b|\budp\b|\btls\b|\bssl\b|handshake|\bdesync|\bnetwork(?:ing)?\b|\bcodec\b|\b(?:en|de)coder\b|encoderexception|decoderexception", re.I), False),
-    (1, "regression, may need bisecting", re.compile(r"\bregress(?:ion|ed)\b", re.I), False),
-    (1, "hard to reproduce", re.compile(r"\bintermittent|\bflaky\b|\bsometimes\b|\brandom(?:ly)?\b|\bocc?asionally\b", re.I), False),
+        r"\bprotocol\b|\bpackets?\b|\bnetty\b|\bsockets?\b|\btcp\b|\budp\b|\btls\b|\bssl\b|handshake|\bdesync|\bnetwork(?:ing)?\b|\bcodec\b|\b(?:en|de)coder\b|encoderexception|decoderexception", re.I), None),
+    (1, "regression, may need bisecting", re.compile(r"\bregress(?:ion|ed)\b", re.I), None),
+    (1, "hard to reproduce", re.compile(r"\bintermittent|\bflaky\b|\bsometimes\b|\brandom(?:ly)?\b|\bocc?asionally\b", re.I), None),
     (2, "needs design or discussion first", re.compile(
-        r"needs? (?:design|discussion|decision|rfc)|\brfc\b|\barchitecture\b|\brefactor|\bredesign\b|\brewrite\b", re.I), True),
+        r"needs? (?:design|discussion|decision|rfc)|\brfc\b|\barchitecture\b|\brefactor|\bredesign\b|\brewrite\b", re.I),
+     re.compile(r"needs? (?:a )?(?:design|discussion|decision)", re.I)),
 )
 CRASH = re.compile(r"\bcrash|\bexception\b|\bnpe\b|nullpointer|\bpanic\b|segfault|\bsigsegv\b|\btraceback\b", re.I)
 
@@ -90,8 +92,8 @@ def assess(issue: dict, now: Optional[datetime] = None) -> dict:
     reasons: List[str] = []
 
     hard_hits = 0
-    for weight, why, pattern, in_body in HARD_RULES:
-        if pattern.search(title) or (in_body and pattern.search(body[:3000])):
+    for weight, why, pattern, body_pattern in HARD_RULES:
+        if pattern.search(title) or (body_pattern and body_pattern.search(body[:3000])):
             points += weight
             hard_hits += 1
             reasons.append(why)
