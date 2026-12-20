@@ -47,7 +47,25 @@ TRACE = "java.lang.NullPointerException: boom\n    at com.example.Plugin.onEnabl
 REPRO = "### Steps to reproduce\n1. Place a chest\n2. Open it\n"
 
 
+def referenced(sha, cross=False):
+    return {"__typename": "ReferencedEvent", "isCrossRepository": cross,
+            "commit": {"abbreviatedOid": sha, "url": f"https://github.com/{REPO}/commit/{sha}",
+                       "committedDate": "2026-12-14T22:46:23Z"}}
+
+
 class ScoreTest(unittest.TestCase):
+    def test_commit_that_mentions_the_issue_means_maybe_fixed(self):
+        clean = score_issue(issue(labels=["bug"], body=REPRO), REPO, NOW)
+        item = score_issue(issue(labels=["bug"], body=REPRO, refs=[referenced("6e1cac8")]), REPO, NOW)
+        self.assertIn("maybe fixed", item["flags"])
+        self.assertIn("commit 6e1cac8 mentions it, it may be fixed on a branch already", item["reasons"])
+        self.assertLess(item["score"], clean["score"])
+
+    def test_commit_from_another_repository_is_ignored(self):
+        item = score_issue(issue(labels=["bug"], body=REPRO, refs=[referenced("abc1234", cross=True)]), REPO, NOW)
+        self.assertNotIn("maybe fixed", item["flags"])
+
+
     def test_good_bug_scores_high_and_explains_why(self):
         item = score_issue(issue(labels=["bug", "confirmed"], body=REPRO + TRACE), REPO, NOW)
         self.assertIsNone(item["skip"])

@@ -153,6 +153,7 @@ def new_issue(**fields) -> dict:
         "comment_count": 0,
         "comments": [],
         "prs": [],
+        "commits": [],
         "notes": [],
     }
     issue.update(fields)
@@ -273,6 +274,11 @@ def score_issue(issue: dict, now: Optional[datetime] = None, claim_days: int = 9
         what = merged_prs[0].get("what") or "PR"
         number = merged_prs[0].get("number")
         add(-15, f"merged {what}{' #' + str(number) if number else ''} mentions it, it may be fixed already")
+        flags.append("maybe fixed")
+    elif issue.get("commits"):
+        commit = issue["commits"][-1]
+        sha = f" {commit['sha']}" if commit.get("sha") else ""
+        add(-20, f"commit{sha} mentions it, it may be fixed on a branch already")
         flags.append("maybe fixed")
 
     # Someone already on it?
