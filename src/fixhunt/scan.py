@@ -41,6 +41,9 @@ def finish(record: dict, items: List[dict], open_count: int, options: dict) -> d
         levels=options.get("difficulty"),
     )
     sort_issues(issues, options.get("sort", "score"))
+    if issues and (record.get("policy") or {}).get("closed") and not options.get("include_taken", False):
+        hidden["project takes no outside pull requests"] = len(issues)
+        issues = []
     record["issues"], record["hidden"] = issues, hidden
     return record
 

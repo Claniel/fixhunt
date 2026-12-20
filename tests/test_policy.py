@@ -1,7 +1,7 @@
 import unittest
 
 import _path  # noqa: F401
-from fixhunt.policy import classify, html_to_text, is_policy_file, mentions_ai, policy_links
+from fixhunt.policy import classify, closed_to_outside, html_to_text, is_policy_file, mentions_ai, policy_links
 
 TOWNY_TEMPLATE = """## Description
 <!-- Describe the change -->
@@ -172,3 +172,32 @@ class PolicyTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ClosedProjectTest(unittest.TestCase):
+    CODEX = """## Contributing
+
+We welcome community contributions through the issue tracker. Bug reports and feature requests help us.
+
+**We do not accept external code contributions or pull requests.**
+
+### Why we do not accept external code contributions
+"""
+
+    def test_project_that_takes_no_outside_code(self):
+        found = closed_to_outside({"docs/contributing.md": self.CODEX})
+        self.assertIsNotNone(found)
+        self.assertEqual(found.line, 5)
+        self.assertEqual(classify({"docs/contributing.md": self.CODEX}).to_dict()["closed"]["line"], 5)
+        for text in ("We don't accept PRs.", "This project is not accepting pull requests at the moment.",
+                     "Code contributions are by invitation only."):
+            self.assertIsNotNone(closed_to_outside({"CONTRIBUTING.md": text}), text)
+
+    def test_conditional_rules_are_not_a_closed_project(self):
+        for text in ("We do not accept pull requests without an approved issue.",
+                     "We don't accept PRs that only fix typos.",
+                     "Please open an issue first, we do not merge pull requests unless they have tests.",
+                     "We gladly accept pull requests."):
+            self.assertIsNone(closed_to_outside({"CONTRIBUTING.md": text}), text)
+        self.assertNotIn("closed", classify({"CONTRIBUTING.md": "We gladly accept pull requests."}).to_dict())
+

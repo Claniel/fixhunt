@@ -258,7 +258,8 @@ Every issue starts at 20 and moves up or down for reasons you can see:
 | Active recently (up to +10), few comments (+5) | A long thread of more than 15 comments (-10) |
 
 Issues with an **open pull request**, a **patch under review**, an **assignee** or a **claim** from the last 90 days
-are hidden by default and counted in the "hidden" line. `--include-taken` shows them with flags. Old claims with no
+are hidden by default and counted in the "hidden" line. So are all issues of a project whose contributing guide says
+it takes **no outside pull requests** at all; the JSON report quotes that line under `policy.closed`. `--include-taken` shows them with flags. Old claims with no
 pull request are shown with a note, so you can ask politely before you start.
 
 ## 🧭 Before you pick an issue

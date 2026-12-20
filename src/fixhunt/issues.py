@@ -66,7 +66,8 @@ CLAIM = re.compile(
     r"(?:work on|take|tackle|pick up|fix|handle|look into|attempt|give it a (?:go|shot)|"
     r"submit|open|make|send|create|implement)\b|"
     r"\bassign (?:this|it|me)\b|\b(?:i'?m|i am) (?:working on|on it|looking into)\b|"
-    r"\bworking on (?:this|it|a fix|a pr|a patch)\b|\bpr (?:coming|incoming|soon)\b|\bi have a fix\b",
+    r"\bworking on (?:this|it|a fix|a pr|a patch)\b|\bpr (?:coming|incoming|soon)\b|\bi have a fix\b|"
+    r"\bfor (?:picking|taking) (?:this|it) (?:up|on)\b",
     re.I,
 )
 WELCOME_TEXT = re.compile(

@@ -266,3 +266,25 @@ class LaunchpadTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ClosedProjectFinishTest(unittest.TestCase):
+    def test_issues_of_a_closed_project_are_hidden(self):
+        from fixhunt.issues import new_issue
+
+        def record(closed):
+            policy = {"label": "none", "evidence": []}
+            if closed:
+                policy["closed"] = {"file": "CONTRIBUTING.md", "line": 3, "text": "We do not accept pull requests.",
+                                    "signal": "closed", "url": None}
+            return {"source": "github", "repo": "owner/closed", "policy": policy}
+
+        items = [new_issue(number=1, title="Crash on start", labels=["bug"], created="2026-12-01T00:00:00Z",
+                           updated="2026-12-15T00:00:00Z", body="### Steps to reproduce\n1. Start it\n")]
+        open_record = finish(record(False), items, 1, OPTIONS)
+        self.assertEqual(len(open_record["issues"]), 1)
+        closed = finish(record(True), items, 1, OPTIONS)
+        self.assertEqual(closed["issues"], [])
+        self.assertEqual(closed["hidden"].get("project takes no outside pull requests"), 1)
+        shown = finish(record(True), items, 1, dict(OPTIONS, include_taken=True))
+        self.assertEqual(len(shown["issues"]), 1)

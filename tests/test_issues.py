@@ -116,6 +116,8 @@ class ScoreTest(unittest.TestCase):
         old = score_issue(issue(labels=["bug"], comments=[comment("Can I take this?", created="2026-01-01T00:00:00Z")]), REPO, NOW)
         self.assertIn("old claim", old["flags"])
         self.assertNotIn("claimed", old["flags"])
+        thanked = score_issue(issue(labels=["bug"], comments=[comment("Thanks @someone for picking this up, looking forward to the PR.")]), REPO, NOW)
+        self.assertIn("claimed", thanked["flags"])
         not_claim = score_issue(issue(labels=["bug"], comments=[comment("I can confirm this, let me know if you need logs.")]), REPO, NOW)
         self.assertNotIn("claimed", not_claim["flags"])
         self.assertIn("other people hit it too", not_claim["reasons"])
