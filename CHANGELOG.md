@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New `--contributors-of OWNER/NAME` finds projects through people: it follows the top contributors of a repository to the other projects where their pull requests were merged in the last year, and scans those. `--contributors-of @login` starts from every project that person contributed to. `--people` and `--min-stars` tune it, private repositories are never included, and the terminal shows who led to each project.
 - Projects whose contributing guide says they take no outside pull requests or code contributions at all are now detected. Their issues are hidden by default (shown with `--include-taken`), and the report quotes the line.
 - "Thanks @someone for picking this up", "Mind if I take this?" and "I'd like to pick this up" now count as a claim on the issue.
 - A reporter who says in the issue itself that they will send the fix ("I have a small fix and can open a PR", "I'd like to work on this") now counts as a claim too.

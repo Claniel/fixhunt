@@ -12,6 +12,7 @@ from . import __version__
 from .difficulty import wanted
 from .github import Client, GitHubError, find_token
 from .http import Http, default_cache_dir
+from .people import find_through_people, is_seed
 from .policy import LABELS, ORDER
 from .presets import PRESETS
 from .report import to_html, to_json, to_markdown, to_terminal, write_site
@@ -26,6 +27,8 @@ EXAMPLES = """examples:
   fixhunt --preset newcomers --difficulty easy
   fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
   fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
+  fixhunt --contributors-of SkinsRestorer/SkinsRestorer --people 15
+  fixhunt --contributors-of @your-login
   fixhunt scan --source gitlab --host gitlab.gnome.org --project GNOME/gnome-calculator
   fixhunt scan --source gitea --project forgejo/forgejo --label "good first issue"
   fixhunt scan --source bugzilla --host bugzilla.mozilla.org --product Firefox --keyword good-first-bug
@@ -50,7 +53,17 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument("--preset", choices=sorted(PRESETS), help="scan a ready made list of projects")
     pick.add_argument("--repo", action="append", default=[], metavar="OWNER/NAME", help="scan this GitHub repository (repeatable)")
     pick.add_argument("--search", metavar="QUERY", help='scan repositories from a GitHub search, like "topic:minecraft-plugin stars:>300"')
-    pick.add_argument("--limit", type=int, default=20, help="how many repositories to take from --search (default 20)")
+    pick.add_argument("--limit", type=int, default=20, help="how many repositories to take from --search or --contributors-of (default 20)")
+    pick.add_argument(
+        "--contributors-of",
+        action="append",
+        default=[],
+        metavar="OWNER/NAME|@LOGIN",
+        help="scan the projects where the contributors of this repository also got pull requests merged in the last "
+        "year (repeatable). @LOGIN starts from the projects that person contributed to",
+    )
+    pick.add_argument("--people", type=int, default=10, help="contributors to follow per repository for --contributors-of (default 10)")
+    pick.add_argument("--min-stars", type=int, default=50, help="skip projects with fewer stars for --contributors-of (default 50)")
     pick.add_argument("--list-presets", action="store_true", help="show the presets and exit")
 
     other = parser.add_argument_group("other trackers")
@@ -161,6 +174,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     for repo in args.repo:
         if not REPO_NAME.match(repo):
             parser.error(f"--repo expects OWNER/NAME, got {repo!r}")
+    for seed in args.contributors_of:
+        if not is_seed(seed):
+            parser.error(f"--contributors-of expects OWNER/NAME or @LOGIN, got {seed!r}")
     try:
         levels = wanted(args.difficulty)
     except ValueError as error:
@@ -181,8 +197,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     if flagged:
         targets += flagged
         sources.append("projects given on the command line")
-    if not (targets or args.search):
-        parser.error("tell me what to scan: --preset, --repo, --search or --source with --project")
+    if not (targets or args.search or args.contributors_of):
+        parser.error("tell me what to scan: --preset, --repo, --search, --contributors-of or --source with --project")
 
     skip = []
     if args.skip_policy:
@@ -192,7 +208,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             parser.error(f"unknown policy label {unknown[0]!r}, use: {', '.join(ORDER)}")
 
     client = None
-    if args.search or any(t["source"] == "github" for t in targets):
+    if args.search or args.contributors_of or any(t["source"] == "github" for t in targets):
         token = find_token(args.token)
         if not token:
             print(
@@ -210,6 +226,26 @@ def main(argv: Optional[List[str]] = None) -> int:
             return 1
         targets += [make_target("github", project=r) for r in found]
         sources.append(f'the search "{args.search}"')
+    if args.contributors_of:
+
+        def say(message: str) -> None:
+            if not args.quiet:
+                print(f"\rLooking at {message[:60]:<60}", end="", file=sys.stderr, flush=True)
+
+        try:
+            found, via = find_through_people(
+                client, args.contributors_of, people=max(1, args.people), limit=args.limit, min_stars=args.min_stars, progress=say
+            )
+        except GitHubError as error:
+            print(f"\nSearch failed: {error}", file=sys.stderr)
+            return 1
+        if not args.quiet:
+            print(f"\rFound {len(found)} projects through their contributors{' ' * 50}", file=sys.stderr)
+            for name in found:
+                people = via[name]
+                print(f"  {name}  via {', '.join(people[:3])}{f' and {len(people) - 3} more' if len(people) > 3 else ''}", file=sys.stderr)
+        targets += [make_target("github", project=r) for r in found]
+        sources.append(f"projects where the contributors of {', '.join(args.contributors_of)} got pull requests merged")
 
     seen = set()
     unique = []
