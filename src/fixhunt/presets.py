@@ -1,9 +1,13 @@
-"""Ready made lists of repositories to scan."""
+"""Ready made lists of projects to scan.
+
+A plain "owner/name" string is a GitHub repository. A dict names a project on
+another tracker, with the same fields as the command line options.
+"""
 
 PRESETS = {
     "minecraft": {
         "title": "Minecraft server plugins and tools",
-        "repos": [
+        "targets": [
             "EssentialsX/Essentials",
             "LuckPerms/LuckPerms",
             "ViaVersion/ViaVersion",
@@ -34,6 +38,31 @@ PRESETS = {
             "PaperMC/Paper",
             "PaperMC/Velocity",
             "mcMMO-Dev/mcMMO",
+        ],
+    },
+    "newcomers": {
+        "title": "Newcomer friendly projects outside GitHub",
+        "days": 730,
+        "targets": [
+            {"source": "gitlab", "host": "gitlab.gnome.org", "project": "GNOME/gnome-calendar", "labels": ["4. Newcomers"]},
+            {"source": "gitlab", "host": "gitlab.gnome.org", "project": "GNOME/gnome-text-editor"},
+            {"source": "gitlab", "host": "gitlab.com", "project": "inkscape/inbox"},
+            {"source": "gitea", "host": "codeberg.org", "project": "forgejo/forgejo", "labels": ["good first issue"]},
+            {"source": "gitea", "host": "codeberg.org", "project": "Codeberg/pages-server"},
+            {"source": "bugzilla", "host": "bugzilla.mozilla.org", "product": "Firefox", "keywords": ["good-first-bug"], "max_issues": 100},
+            {"source": "bugzilla", "host": "bugzilla.mozilla.org", "product": "Core", "keywords": ["good-first-bug"], "max_issues": 100},
+            {"source": "bugzilla", "host": "bugs.kde.org", "name": "KDE junior jobs", "keywords": ["junior-jobs"]},
+            {"source": "bugzilla", "host": "bugs.kde.org", "product": "okular"},
+            {
+                "source": "jira",
+                "host": "issues.apache.org/jira",
+                "name": "Apache newcomer bugs",
+                "jql": "resolution = Unresolved AND issuetype = Bug AND "
+                "labels in (newbie, beginner, beginners, starter, easy, \"newbie++\") ORDER BY updated DESC",
+            },
+            {"source": "jira", "host": "issues.apache.org/jira", "project": "KAFKA"},
+            {"source": "launchpad", "project": "neutron", "labels": ["low-hanging-fruit"]},
+            {"source": "launchpad", "project": "horizon"},
         ],
     },
 }

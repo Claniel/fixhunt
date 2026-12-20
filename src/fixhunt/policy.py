@@ -81,7 +81,7 @@ FORBID = [
         r"\b(?:have|has|did|do|does)\s+not\s+(?:\w+ly\s+)?(?:use|used|relied on|been using)\b",
         r"\b(?:not|never)\s+(?:been\s+|be\s+)?(?:written|generated|created|produced|made|assisted|designed|coded)\s+(?:by|with|using)\b",
         r"\b(?:do not|don't|does not|doesn't|will not|won't|no longer)\s+(?:accept|allow|permit|merge|welcome|take)\b",
-        r"\b(?:must|may|shall)\s+not\s+(?:be\s+)?(?:use|used|submit|submitted|open|opened|contain|include|written|generated|created|made)\b",
+        r"\b(?:must|may|shall)\s+not\s+(?:be\s+)?(?:use|used|submit|submitted|open|opened|contain|include|written|generated|created|made|committed|contributed|merged|included)\b",
         r"\b(?:not|never)\s+(?:be\s+)?(?:accepted|allowed|permitted|welcome|welcomed|merged|tolerated)\b",
         r"\b(?:is|are|be)\s+(?:strictly\s+)?(?:prohibited|forbidden|banned|disallowed)\b",
         r"\b(?:ban|bans|banned|prohibit|prohibits|forbid|forbids)\b",
@@ -94,8 +94,8 @@ FORBID = [
 # A ban has to be about the work itself. "Do not use AI to talk to us" is a
 # rule about conversation, not a ban on AI written code.
 WORK = re.compile(
-    r"\b(?:code|coded|coding|contribut\w*|pull requests?|PRs?|patch(?:es)?|commits?|"
-    r"submissions?|changes|merge requests?|MRs?)\b",
+    r"\b(?:code|coded|coding|contribut\w*|pull requests?|PRs?|patch(?:es)?|commit(?:s|ted)?|"
+    r"submissions?|changes|merge requests?|MRs?|content|(?:any|the|such|these|those|your|their|creative)\s+works?)\b",
     re.I,
 )
 DECLARATION = re.compile(r"\bI (?:declare|confirm|certify)\b[^.]*\b(?:have|has|did) not\b", re.I)
@@ -112,6 +112,12 @@ NOT_A_BAN = re.compile(
 
 # A ban on misuse ("excessive use of misused AI", "don't mainly use AI") is a
 # rule about how to use it, not a ban.
+# "partially or fully" widens a ban instead of narrowing it.
+ANY_AMOUNT = re.compile(
+    r"\b(?:partially or (?:fully|entirely|wholly)|(?:fully|entirely|wholly) or partially|in whole or in part|"
+    r"in part or in whole|in any (?:part|amount|form|way))\b",
+    re.I,
+)
 QUALIFIED = re.compile(
     r"\b(?:excessive\w*|misus\w*|abus\w*|low[- ]effort|unreviewed|untested|unverified|blind(?:ly)?|"
     r"spam\w*|purely|mainly|mostly|primarily|entirely|fully|wholesale|on (?:its|their) own|"
@@ -169,15 +175,19 @@ class Evidence:
     text: str
     signal: str
     url: Optional[str] = None
+    curated: bool = False
 
     def to_dict(self) -> dict:
-        return {
+        data = {
             "file": self.file,
             "line": self.line,
             "text": self.text,
             "signal": self.signal,
             "url": self.url,
         }
+        if self.curated:
+            data["curated"] = True
+        return data
 
 
 @dataclass
@@ -320,7 +330,8 @@ def _signal(sentence: str, ai_context: bool) -> Optional[str]:
         and (WORK.search(sentence) or DECLARATION.search(sentence))
         and any(p.search(sentence) for p in FORBID)
     ):
-        return "conditions" if QUALIFIED.search(sentence) else "forbids"
+        qualified = QUALIFIED.search(ANY_AMOUNT.sub(" ", sentence))
+        return "conditions" if qualified else "forbids"
     if DISCLOSE.search(sentence) and not OPTIONAL.search(sentence):
         return "disclosure"
     if CONDITIONS.search(sentence):
@@ -336,7 +347,7 @@ def scan_text(path: str, text: str, url: Optional[str] = None) -> List[Evidence]
     for number, sentence, ai_context in _sentences(text):
         signal = _signal(sentence, ai_context)
         if signal:
-            line_url = f"{url}#L{number}" if url and "/blob/" in url else url
+            line_url = f"{url}#L{number}" if url and ("/blob/" in url or "/src/branch/" in url) else url
             found.append(Evidence(path, number, _shorten(sentence), signal, line_url))
     return found
 
@@ -346,14 +357,18 @@ def _shorten(text: str, limit: int = 240) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def classify(files: Dict[str, str], urls: Optional[Dict[str, str]] = None) -> Policy:
+def classify(files: Dict[str, str], urls: Optional[Dict[str, str]] = None, curated=()) -> Policy:
     """Classify a project from its policy files.
 
     ``files`` maps a path (or a URL for pages outside GitHub) to its text.
     ``urls`` optionally maps the same keys to a link a person can open.
+    ``curated`` holds project wide policies from :mod:`fixhunt.curated`.
     """
     urls = urls or {}
     evidence: List[Evidence] = []
+    for entry in curated:
+        for quote in entry.quotes:
+            evidence.append(Evidence(f"{entry.project} policy (curated)", 0, quote, entry.label, entry.url, True))
     agent_files: List[str] = []
     for path, text in files.items():
         name = path.rsplit("/", 1)[-1]
@@ -372,7 +387,7 @@ def classify(files: Dict[str, str], urls: Optional[Dict[str, str]] = None) -> Po
 
     rank = {name: i for i, name in enumerate(ORDER)}
     # strongest signal first, and a full sentence before a bare heading
-    evidence.sort(key=lambda e: (rank[e.signal], len(e.text.split()) < 6, e.file, e.line))
+    evidence.sort(key=lambda e: (rank[e.signal], not e.curated, len(e.text.split()) < 6, e.file, e.line))
     unique: List[Evidence] = []
     seen = set()
     for e in evidence:
@@ -380,7 +395,8 @@ def classify(files: Dict[str, str], urls: Optional[Dict[str, str]] = None) -> Po
         if key not in seen:
             seen.add(key)
             unique.append(e)
-    return Policy(label, unique[:10], sorted(files))
+    checked = sorted(files) + [e.url for e in curated if e.url not in files]
+    return Policy(label, unique[:10], checked)
 
 
 def is_policy_file(name: str) -> bool:

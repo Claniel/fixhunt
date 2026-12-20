@@ -1,0 +1,23 @@
+{
+  "project": {"name": "horizon", "title": "OpenStack Dashboard (Horizon)", "summary": "The web dashboard"},
+  "tasks": {"start": 0, "entries": [
+    {"title": "Bug #2076181 in neutron: \"No allocation pool for a subnet gives a poor error\"", "status": "Confirmed",
+     "importance": "Low", "assignee_link": null, "bug_link": "https://api.launchpad.net/devel/bugs/2076181",
+     "web_link": "https://bugs.launchpad.net/neutron/+bug/2076181", "date_created": "2026-07-01T10:00:00.000000+00:00"},
+    {"title": "Bug #2191499 in neutron: \"Add a new option\"", "status": "Triaged",
+     "importance": "Wishlist", "assignee_link": null, "bug_link": "https://api.launchpad.net/devel/bugs/2191499",
+     "web_link": "https://bugs.launchpad.net/neutron/+bug/2191499", "date_created": "2026-12-01T10:00:00.000000+00:00"},
+    {"title": "Bug #2191500 in neutron: \"Ports leak on delete\"", "status": "In Progress",
+     "importance": "High", "assignee_link": "https://api.launchpad.net/devel/~someone", "bug_link": "https://api.launchpad.net/devel/bugs/2191500",
+     "web_link": "https://bugs.launchpad.net/neutron/+bug/2191500", "date_created": "2026-12-01T10:00:00.000000+00:00"}
+  ]},
+  "bugs": {
+    "2076181": {"id": 2076181, "title": "No allocation pool for a subnet gives a poor error", "description": "Traceback (most recent call last):\n  File \"x.py\"",
+                "tags": ["low-hanging-fruit"], "message_count": 3, "date_created": "2026-07-01T10:00:00.000000+00:00",
+                "date_last_updated": "2026-12-01T10:00:00.000000+00:00", "duplicate_of_link": null},
+    "2191499": {"id": 2191499, "title": "Add a new option", "description": "Please add it.", "tags": [], "message_count": 1,
+                "date_created": "2026-12-01T10:00:00.000000+00:00", "date_last_updated": "2026-12-10T10:00:00.000000+00:00", "duplicate_of_link": null},
+    "2191500": {"id": 2191500, "title": "Ports leak on delete", "description": "Memory grows.", "tags": [], "message_count": 2,
+                "date_created": "2026-12-01T10:00:00.000000+00:00", "date_last_updated": "2026-12-12T10:00:00.000000+00:00", "duplicate_of_link": null}
+  }
+}

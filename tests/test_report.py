@@ -40,7 +40,7 @@ class ReportTest(unittest.TestCase):
     def test_markdown_escapes_pipes(self):
         text = to_markdown(REPORT)
         self.assertIn("Crash \\| on <join>", text)
-        self.assertIn("| [owner/plugin](#ownerplugin) | Forbids AI | 3 | 1 |", text)
+        self.assertIn("| [owner/plugin](#ownerplugin) | Forbids AI | 3 | 0 | 1 | 0 |", text)
 
     def test_html_escapes(self):
         page = to_html(REPORT)
@@ -58,6 +58,26 @@ class ReportTest(unittest.TestCase):
             self.assertTrue(write_site(changed, folder))
             self.assertTrue((Path(folder) / "index.html").exists())
             self.assertTrue((Path(folder) / "report.md").exists())
+            # same data, but an older page layout: the page is rebuilt
+            (Path(folder) / "index.html").write_text("<p>old layout</p>", encoding="utf-8")
+            self.assertTrue(write_site(changed, folder))
+            self.assertFalse(write_site(dict(changed, generated="2026-12-22T05:00:00Z", tool="fixhunt 9"), folder))
+
+    def test_difficulty_and_sources_on_the_page(self):
+        report = json.loads(json.dumps(REPORT))
+        report["preset"] = "newcomers"
+        repo = report["repos"][0]
+        repo.update(source="bugzilla", host="bugs.kde.org", stars=None, health=None)
+        repo["issues"][0].update(ref="bug 7", difficulty={"level": "easy", "explicit": False, "reasons": ["typo"]})
+        page = to_html(report)
+        self.assertIn('data-difficulty="easy"', page)
+        self.assertIn('class="lvl easy est"', page)
+        self.assertIn(">easy?<", page)
+        self.assertIn('data-level="hard"', page)
+        self.assertIn('<span class="host">bugs.kde.org</span>', page)
+        self.assertIn('href="../newcomers/" aria-current="page"', page)
+        self.assertIn("bug 7", to_terminal(report, color=False))
+        self.assertIn("| easy? (typo) |", to_markdown(report))
 
 
 if __name__ == "__main__":

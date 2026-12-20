@@ -1,0 +1,42 @@
+{
+  "bugs": {"bugs": [
+    {"id": 2086098, "summary": "The microsurvey's radio buttons are vertically misaligned", "status": "NEW", "keywords": ["good-first-bug"],
+     "whiteboard": "[lang=css] [fidefe]", "assigned_to": "nobody@mozilla.org", "creation_time": "2026-09-01T10:00:00Z",
+     "last_change_time": "2026-11-20T10:00:00Z", "mentors": ["mentor@example.org"], "severity": "S4", "type": "defect",
+     "component": "Messaging System", "product": "Firefox", "see_also": [], "is_open": true},
+    {"id": 2103980, "summary": "Replace @type {object} with a specific type", "status": "ASSIGNED", "keywords": ["good-first-bug"],
+     "whiteboard": "", "assigned_to": "contributor@example.org", "creation_time": "2026-12-10T10:00:00Z",
+     "last_change_time": "2026-12-19T10:00:00Z", "mentors": [], "severity": "--", "type": "task",
+     "component": "General", "product": "Firefox", "see_also": [], "is_open": true},
+    {"id": 2101699, "summary": "The close button label should be renamed", "status": "UNCONFIRMED", "keywords": [],
+     "whiteboard": "", "assigned_to": "nobody@mozilla.org", "creation_time": "2026-12-04T10:00:00Z",
+     "last_change_time": "2026-12-15T10:00:00Z", "mentors": [], "severity": "S3", "type": "defect",
+     "component": "Tabbed Browser", "product": "Firefox", "see_also": ["https://github.com/example/repo/pull/5"], "is_open": true},
+    {"id": 461285, "summary": "Timer widget lost its digit controls", "status": "CONFIRMED", "keywords": ["junior-jobs"],
+     "whiteboard": "", "assigned_to": "plasma-bugs-null@kde.org", "creation_time": "2022-11-01T10:00:00Z",
+     "last_change_time": "2025-01-01T10:00:00Z", "severity": "normal",
+     "component": "Timer", "product": "plasmashell", "is_open": true},
+    {"id": 461286, "summary": "Please add a dark theme", "status": "CONFIRMED", "keywords": [],
+     "whiteboard": "", "assigned_to": "plasma-bugs-null@kde.org", "creation_time": "2022-11-01T10:00:00Z",
+     "last_change_time": "2025-01-01T10:00:00Z", "severity": "wishlist",
+     "component": "Timer", "product": "plasmashell", "is_open": true}
+  ]},
+  "comments": {"comments": {}, "bugs": {
+    "2086098": {"comments": [
+      {"count": 0, "creation_time": "2026-09-01T10:00:00Z", "text": "Steps to reproduce:\n1. Open a new tab\n2. Look at the survey"},
+      {"count": 1, "creation_time": "2026-09-02T10:00:00Z", "text": "Can I work on this?"}
+    ]},
+    "2103980": {"comments": [
+      {"count": 0, "creation_time": "2026-12-10T10:00:00Z", "text": "Filing as a good first bug."}
+    ]},
+    "2101699": {"comments": [
+      {"count": 0, "creation_time": "2026-12-04T10:00:00Z", "text": "The label should say Close tab."},
+      {"count": 1, "creation_time": "2026-12-14T10:00:00Z", "text": "I have a local patch."}
+    ]}
+  }},
+  "attachments": {"bugs": {
+    "2086098": [],
+    "2103980": [{"bug_id": 2103980, "content_type": "text/x-phabricator-request", "is_obsolete": 0, "is_patch": 0}],
+    "2101699": [{"bug_id": 2101699, "content_type": "text/plain", "is_obsolete": 1, "is_patch": 1}]
+  }}
+}

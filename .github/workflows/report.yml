@@ -30,12 +30,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Scan the Minecraft preset
+      - name: Scan the presets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install .
           fixhunt --preset minecraft --site site --quiet
+          fixhunt --preset newcomers --site site/newcomers --quiet
       - name: Commit the report if it changed
         run: |
           git config user.name "github-actions[bot]"

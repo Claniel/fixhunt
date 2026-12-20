@@ -2,7 +2,13 @@ import unittest
 from datetime import datetime, timezone
 
 import _path  # noqa: F401
-from fixhunt.issues import pick, score_issue
+from fixhunt.issues import pick
+from fixhunt.issues import score_issue as score_shared
+from fixhunt.sources.github import to_issue
+
+
+def score_issue(node, repo, now):
+    return score_shared(to_issue(node, repo), now)
 
 NOW = datetime(2026, 12, 20, tzinfo=timezone.utc)
 REPO = "owner/plugin"
@@ -59,6 +65,11 @@ class ScoreTest(unittest.TestCase):
     def test_issue_type_bug(self):
         item = score_issue(issue(title="Something", issue_type="Bug"), REPO, NOW)
         self.assertIn("issue type is Bug", item["reasons"])
+
+    def test_labels_that_only_look_like_bugs(self):
+        for label in ("good-first-bug", "bugzilla", "good first bug"):
+            item = score_issue(issue(title="Add a new command", labels=[label]), REPO, NOW)
+            self.assertEqual(item["skip"], "not a bug report", label)
 
     def test_feature_request_is_skipped(self):
         item = score_issue(issue(title="Add a new command", labels=["enhancement"]), REPO, NOW)

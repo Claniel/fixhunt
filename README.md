@@ -2,13 +2,15 @@
 
 # 🎯 fixhunt
 
-**Find open bugs worth fixing in other people's projects, and see what each project says about AI help.**
+**Find open bugs worth fixing in other people's projects, sorted into easy, normal and hard, and see what each project says about AI help.**
 
-fixhunt reads the open issues of the repositories you pick, scores the bugs that look ready to fix, explains every score,
-and hides the ones somebody already took. It also reads each project's contribution docs and tells you whether the
-maintainers forbid AI tools, want you to disclose them, or welcome them with rules.
+fixhunt reads open issues on GitHub, GitLab, Codeberg (Gitea and Forgejo), Bugzilla, Jira and Launchpad, scores the
+bugs that look ready to fix, explains every score, sorts them by difficulty and hides the ones somebody already took.
+It also reads each project's contribution docs and tells you whether the maintainers forbid AI tools, want you to
+disclose them, or welcome them with rules.
 
-[![Live report](https://img.shields.io/badge/Live_report-Minecraft_plugins-7ee787?style=for-the-badge)](https://claniel.github.io/fixhunt/)
+[![Live report: Minecraft plugins](https://img.shields.io/badge/Live_report-Minecraft_plugins-7ee787?style=for-the-badge)](https://claniel.github.io/fixhunt/)
+[![Live report: newcomer bugs outside GitHub](https://img.shields.io/badge/Live_report-Newcomers_outside_GitHub-58a6ff?style=for-the-badge)](https://claniel.github.io/fixhunt/newcomers/)
 
 [![Tests](https://github.com/Claniel/fixhunt/actions/workflows/test.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/test.yml)
 [![Daily report](https://github.com/Claniel/fixhunt/actions/workflows/report.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/report.yml)
@@ -16,9 +18,9 @@ maintainers forbid AI tools, want you to disclose them, or welcome them with rul
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776ab)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-22a06b)
 
-[**Live report**](https://claniel.github.io/fixhunt/) · [Install](#-install) · [Usage](#-usage) · [AI policy labels](#-ai-policy-labels) · [How issues are scored](#-how-issues-are-scored) · [Etiquette](#-before-you-pick-an-issue)
+[**Live report**](https://claniel.github.io/fixhunt/) · [Install](#-install) · [Usage](#-usage) · [Trackers](#-trackers) · [Difficulty](#-difficulty) · [AI policy](#-ai-policy-labels) · [Scoring](#-how-issues-are-scored) · [Etiquette](#-before-you-pick-an-issue)
 
-<a href="https://claniel.github.io/fixhunt/"><img src="docs/images/report.png" alt="The fixhunt report page: Minecraft plugin bugs with scores, reasons and AI policy badges" width="90%"></a>
+<a href="https://claniel.github.io/fixhunt/newcomers/"><img src="docs/images/report.png" alt="The fixhunt report page: bugs with scores, difficulty tabs, reasons and AI policy badges" width="90%"></a>
 
 </div>
 
@@ -28,23 +30,23 @@ maintainers forbid AI tools, want you to disclose them, or welcome them with rul
 
 Looking for a good first fix by hand is slow. You open a project, scroll through hundreds of issues, open the promising
 ones, find out someone said "I'd like to work on this" last week, or that a pull request is already open, or that the
-project does not want AI assisted contributions at all. Then you do it again for the next project.
+project does not want AI assisted contributions at all. Then you do it again for the next project, on the next tracker.
 
-fixhunt does that reading for you in seconds and shows its work, so you can spend your time on the fix itself.
+fixhunt does that reading for you in seconds and shows its work, so you can spend your time on the fix itself. The
+difficulty tabs tell you where to start and where to go when you want a real challenge.
 
 ## ✨ What it does
 
 | | What | How |
 |---|---|---|
-| 🐛 | **Finds bugs that are ready** | Open issues with bug labels, bug templates or the Bug issue type, recently active and not locked |
+| 🐛 | **Finds bugs that are ready** | Open issues with bug labels, bug templates or a bug type, recently active and not locked |
 | 🧮 | **Scores and explains them** | Confirmed by maintainers, steps to reproduce, a stack trace, few comments: every point comes with a reason |
-| 🙋 | **Skips taken work** | Open pull requests, assignees and fresh "can I take this?" comments are flagged and hidden, and the report says how many |
-| 🤖 | **Reads the AI policy** | CONTRIBUTING, pull request templates, AGENTS.md, CLAUDE.md, Copilot instructions, AI_POLICY.md, the owner's shared `.github` repo and linked contribution pages |
-| 💚 | **Checks the project is alive** | How many pull requests from outside contributors were merged in the last 90 days |
-| 📄 | **Shows it your way** | Terminal table, JSON, Markdown, or a static web page |
-
-It uses the GitHub GraphQL API and batches each repository into a couple of requests, so a scan of 30 projects costs
-about 85 of your 5,000 points per hour and takes under half a minute.
+| 🪜 | **Sorts them by difficulty** | Easy, normal or hard, from the project's own labels when it has them and from an estimate when it does not |
+| 🙋 | **Skips taken work** | Open pull requests, patches under review, assignees and fresh "can I take this?" comments are flagged and hidden, and the report says how many |
+| 🤖 | **Reads the AI policy** | CONTRIBUTING, pull and merge request templates, AGENTS.md, CLAUDE.md, Copilot instructions, AI_POLICY.md, linked contribution pages, and a short list of verified project wide policies |
+| 💚 | **Checks the project is alive** | How many pull or merge requests were merged in the last 90 days, and on GitHub how many came from outside contributors |
+| 🌍 | **Works across trackers** | GitHub, GitLab, Gitea and Forgejo, Bugzilla, Jira and Launchpad, mixed freely in one scan |
+| 📄 | **Shows it your way** | Terminal table, JSON, Markdown, or a static web page with difficulty tabs |
 
 ## 📦 Install
 
@@ -54,8 +56,9 @@ You need Python 3.9 or newer. There are no other dependencies.
 pip install git+https://github.com/Claniel/fixhunt.git
 ```
 
-fixhunt needs a GitHub token to call the API. A classic token with no scopes, or a fine grained token with public
-read access, is enough. It looks in `GITHUB_TOKEN`, then `GH_TOKEN`, then asks the GitHub CLI (`gh auth token`).
+Scanning GitHub needs a token. A classic token with no scopes, or a fine grained token with public read access, is
+enough. fixhunt looks in `GITHUB_TOKEN`, then `GH_TOKEN`, then asks the GitHub CLI (`gh auth token`). The other
+trackers need no account at all.
 
 ```bash
 export GITHUB_TOKEN=ghp_your_token
@@ -67,34 +70,49 @@ export GITHUB_TOKEN=ghp_your_token
 # the 30 Minecraft plugin projects behind the live report
 fixhunt --preset minecraft
 
-# your own list
-fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
+# newcomer friendly projects on GitLab, Codeberg, Bugzilla, Jira and Launchpad, easy bugs only
+fixhunt --preset newcomers --difficulty easy
 
-# whatever a GitHub search finds
+# your own list of GitHub repositories, or whatever a GitHub search finds
+fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
 fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
+
+# other trackers ("scan" is optional)
+fixhunt scan --source gitlab --host gitlab.gnome.org --project GNOME/gnome-calculator
+fixhunt scan --source gitea --project forgejo/forgejo --label "good first issue"
+fixhunt scan --source bugzilla --host bugzilla.mozilla.org --product Firefox --keyword good-first-bug
+fixhunt scan --source bugzilla --host bugs.kde.org --product okular --sort difficulty
+fixhunt scan --source jira --project KAFKA
+fixhunt scan --source launchpad --project nova --label low-hanging-fruit
 
 # only projects that are fine with AI help, as Markdown
 fixhunt --preset minecraft --skip-policy forbids,disclosure --markdown > bugs.md
 
-# everything, including issues somebody already took, as JSON
-fixhunt --preset minecraft --include-taken --json > report.json
-
 # a static site like the live report
-fixhunt --preset minecraft --site public/
+fixhunt --preset newcomers --site public/
 ```
 
 Example output:
 
 ```text
-▸ EngineHub/WorldGuard  ★ 944 · Java
-  AI policy  AI disclosure required  (https://enginehub.org/contributing line 18)
-    “Disclose meaningful AI involvement as part of your pull request description.”
-  Outside PRs merged in 90 days: 12 by 11 people (all merged: 14)
-   68  #2337  Error on player logout on a Happy Ghast
-         labelled type:bug · not triaged yet (status:pending) · has steps to reproduce · a
-         maintainer confirmed it in a comment · active in the last 2 weeks
-         https://github.com/EngineHub/WorldGuard/issues/2337
-  hidden: 15 are not bug reports, 3 have an open PR, 2 are closed off by labels
+▸ forgejo/forgejo  codeberg.org · ★ 6k · Go
+  AI policy  Forbids AI  (CONTRIBUTING.md line 7)
+    “Forgejo does not accept any works (code, documentation, ...) that are partially or fully…”
+  PRs merged in 90 days: 39 by 18 people
+   84  easy    #14742  bug: nil pointer panic in viewPullFiles when the client disconnects on a…
+         labelled bug/confirmed · maintainers marked it bug/confirmed · labelled good first issue ·
+         has steps to reproduce · active in the last 2 months · easy: marked good first issue by
+         the project
+         https://codeberg.org/forgejo/forgejo/issues/14742
+  hidden: 20 are not bug reports, 3 have an open PR
+
+▸ okular  bugs.kde.org
+  AI policy  No AI policy found  (no repository files on this tracker, curated list checked)
+   73  normal? bug 529949  after saving document stamp cannot be moved
+         filed as a bug · status is Confirmed · has steps to reproduce · active in the last 2 weeks
+         · 3 comments · normal: clear steps to reproduce
+         https://bugs.kde.org/show_bug.cgi?id=529949
+  hidden: 11 are not bug reports, 4 are assigned, 1 has a patch or linked fix
 ```
 
 <details>
@@ -103,21 +121,87 @@ Example output:
 | Option | What it does |
 |---|---|
 | `--preset NAME` | Scan a ready made list (`fixhunt --list-presets` shows them) |
-| `--repo OWNER/NAME` | Scan one repository, repeat it for more |
+| `--repo OWNER/NAME` | Scan one GitHub repository, repeat it for more |
 | `--search QUERY` | Scan repositories from a GitHub search, `--limit` sets how many |
-| `--max-issues N` | Recently updated open issues to read per repository (default 40) |
-| `--days N` | Ignore issues with no activity for N days (default 365) |
+| `--source NAME` | Tracker for `--project`, `--product` and `--jql`: `github`, `gitlab`, `gitea`, `bugzilla`, `jira`, `launchpad` |
+| `--host HOST` | Tracker host, like `gitlab.gnome.org`, `bugs.kde.org` or `issues.apache.org/jira` |
+| `--gitlab-host`, `--gitea-host`, `--bugzilla-host`, `--jira-host` | Shortcuts for `--source` plus `--host` |
+| `--project NAME` | `group/name` on GitLab and Gitea, a key like `KAFKA` on Jira, a name like `nova` on Launchpad (repeatable) |
+| `--product`, `--component`, `--keyword` | Bugzilla product, component and keywords such as `good-first-bug` |
+| `--label NAME` | Only issues with this label (a tag on Launchpad), repeatable |
+| `--jql QUERY` | Any Jira search |
+| `--difficulty LEVEL` | Only `easy`, `normal` or `hard` issues, comma separated or repeated |
+| `--sort score\|difficulty\|updated` | Order of the issues in each project (default `score`) |
+| `--max-issues N` | Recently updated open issues to read per project (default 40) |
+| `--days N` | Ignore issues with no activity for N days (default 365, the newcomers preset uses 730) |
 | `--min-score N` | Hide issues that score below N |
-| `--include-taken` | Also list issues with an open PR, a fresh claim or an assignee |
+| `--include-taken` | Also list issues with an open PR or patch, a fresh claim or an assignee |
 | `--all` | Also list issues that do not look like fixable bugs |
 | `--skip-policy LABELS` | Hide issues from projects with these AI policy labels |
-| `--no-follow` | Do not read contribution guides linked outside GitHub |
+| `--no-follow` | Do not read contribution guides linked from a repository |
 | `--claim-days N` | A claim older than N days no longer blocks an issue (default 90) |
 | `--json`, `--markdown`, `--html FILE`, `--site DIR` | Output format (default: a table) |
-| `--top N` | Issues per repository in the table (default 5) |
-| `--jobs N` | Repositories to scan at the same time (default 4) |
+| `--top N` | Issues per project in the table (default 5) |
+| `--jobs N` | Projects to scan at the same time (default 4) |
+| `--no-cache` | Do not reuse answers from other trackers saved in the last 30 minutes |
 
 </details>
+
+## 🌍 Trackers
+
+Every tracker is read through its free public API, and every issue is turned into the same shape, so the scores,
+difficulty and filters work the same everywhere.
+
+| Source | Default host | Other hosts | Taken work it can see |
+|---|---|---|---|
+| `github` | github.com | | Linked and mentioning pull requests, assignees, claims in comments |
+| `gitlab` | gitlab.com | gitlab.gnome.org, gitlab.freedesktop.org, any GitLab | Related merge requests, assignees, claims in comments (with a token) |
+| `gitea` | codeberg.org | Any Gitea or Forgejo instance | Pull requests in the timeline and open pull requests that mention the issue, assignees, claims |
+| `bugzilla` | bugzilla.mozilla.org | bugs.kde.org, any Bugzilla 5 | Patches and Phabricator reviews that are not obsolete, linked merge requests, assignees, claims |
+| `jira` | issues.apache.org/jira | Any public Jira | The `pull-request-available` label, Patch Available, In Progress, assignees, claims |
+| `launchpad` | launchpad.net | | In Progress, assignees, Wishlist means not a bug |
+
+A few things to know:
+
+* GitLab only shows issue comments to signed in users, so without a token fixhunt cannot see claims there and says so
+  in the report. Set `GITLAB_TOKEN` to read them. It is only ever sent to gitlab.com, or to the single host you put in
+  `GITLAB_TOKEN_HOST`.
+* Your GitHub token is only sent to GitHub. Pages outside GitHub are fetched with no credentials at all.
+* E-mail addresses and names that Bugzilla and Jira return are only used to tell whether an issue is assigned. They are
+  never stored, printed or written to a report. On trackers other than GitHub, claims are shown without a name.
+
+### Being a good API citizen
+
+fixhunt sends `User-Agent: fixhunt/<version> (+https://github.com/Claniel/fixhunt)` and nothing about you. It waits
+between calls to the same host, honours `Retry-After` and backs off on errors, and keeps answers from trackers other
+than GitHub in a small cache (`~/.cache/fixhunt`, or `$XDG_CACHE_HOME/fixhunt`) for 30 minutes. It only reads public
+data through the documented APIs and never scrapes pages behind a login. Please keep scans to a reasonable size and
+respect each tracker's terms of use.
+
+## 🪜 Difficulty
+
+Every issue gets a level, with the reasons behind it.
+
+**Set by the project.** Labels, keywords and tags win when they are there: `good first issue`, `good-first-bug`,
+`bitesize`, `newbie`, `beginner`, `starter`, `easy`, `low-hanging-fruit`, `junior-jobs`, GNOME's `4. Newcomers`,
+`E-easy`, `E-medium`, `E-hard`, `difficulty: easy`, `difficulty: medium`, `difficulty: hard` and similar. A mentored
+bug with no other level counts as easy.
+
+**Estimated by fixhunt.** Without such a label the level is an estimate, marked with a `?` in the table and a dashed
+badge on the web page:
+
+| Leans easy | Leans normal | Leans hard |
+|---|---|---|
+| Typos, docs, wording, messages, tooltips, tab completion | A crash in one known place | Regressions, performance, memory leaks |
+| Clear steps to reproduce | A single feature that misbehaves | Concurrency, races, deadlocks, threads |
+| A stack trace that points at one file | | Security issues |
+| Described as a one line or trivial fix | | Protocol and networking internals |
+| | | Needs design or discussion first |
+| | | Long threads, very old issues with closed attempts |
+
+Use `--difficulty easy` (or `normal,hard`) to filter and `--sort difficulty` to put the easy ones first. JSON gives
+`"difficulty": {"level": "easy", "explicit": true, "reasons": [...]}` for every issue, and the web page has Easy,
+Normal and Hard tabs.
 
 ## 🤖 AI policy labels
 
@@ -137,41 +221,71 @@ It tries hard not to cry wolf: "AI" only counts as a whole word in capitals (so 
 match), "mob AI" and other game logic is ignored, a rule about misuse ("excessive use of misused AI") is not read as a
 ban, and a rule about conversation ("do not use AI as a proxy for the conversation") is not read as a ban on code.
 
+### Curated project wide policies
+
+Some projects state their AI policy on a website instead of in each repository, and Bugzilla, Jira and Launchpad have
+no repository files to read at all. fixhunt ships a short list of such policies. Each entry quotes the project's own
+official page, is marked **curated** in every report, and links to its source. `scripts/check_curated.py` downloads
+every page again and checks that each quote is still there.
+
+| Project | Label | Source |
+|---|---|---|
+| Gentoo | Forbids AI | [Council AI policy](https://wiki.gentoo.org/wiki/Project:Council/AI_policy) |
+| NetBSD | Forbids AI | [Commit guidelines](https://www.netbsd.org/developers/commit-guidelines.html) |
+| Zig | Forbids AI | [Code of conduct](https://ziglang.org/code-of-conduct/) |
+| QEMU | AI disclosure required | [Use of AI generated content](https://www.qemu.org/docs/master/devel/llm-usage.html) |
+| Linux kernel | AI disclosure required | [Guidelines for tool generated content](https://docs.kernel.org/process/generated-content.html) |
+| Fedora | AI disclosure required | [AI assisted contributions policy](https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/) |
+| OpenStack (OpenInfra Foundation) | AI disclosure required | [Policy for AI generated content](https://openinfra.org/legal/ai-policy/) |
+| Apache Software Foundation | AI allowed with rules | [Generative tooling guidance](https://www.apache.org/legal/generative-tooling.html) |
+| curl | AI allowed with rules | [Contribute to curl](https://curl.se/dev/contribute.html) |
+| Firefox (Mozilla) | AI allowed with rules | [Firefox AI coding policy](https://source.firefox.dev/docs/contributing/ai-coding.html) |
+
+Policies change. If one of these moved or a project you know is missing, please open an issue with a link to the
+official page.
+
 ## 🧮 How issues are scored
 
 Every issue starts at 20 and moves up or down for reasons you can see:
 
 | Up | Down |
 |---|---|
-| Bug label or Bug issue type (+20), or a bug template (+10) | Waiting on the reporter for more info (-15) |
-| Maintainers marked it confirmed, accepted or approved (+15) | Not triaged yet (-5) |
+| Bug label, bug type or defect (+20), or a bug template (+10) | Waiting on the reporter for more info (-15) |
+| Maintainers marked it confirmed, accepted or triaged (+15, or +10 for a Confirmed status) | Not triaged yet (-5) |
 | Good first issue or help wanted (+10) | A maintainer says it may be fixed or a duplicate (-30) |
 | Steps to reproduce (+8), a stack trace or error log (+8) | A merged PR already mentions it (-15) |
 | A maintainer confirmed it or said a PR is welcome (+10 each) | Quiet for over a year (-10) |
 | Active recently (up to +10), few comments (+5) | A long thread of more than 15 comments (-10) |
 
-Issues with an **open pull request**, an **assignee** or a **claim** from the last 90 days are hidden by default and
-counted in the "hidden" line. `--include-taken` shows them with flags. Old claims with no pull request are shown with a
-note, so you can ask politely before you start.
+Issues with an **open pull request**, a **patch under review**, an **assignee** or a **claim** from the last 90 days
+are hidden by default and counted in the "hidden" line. `--include-taken` shows them with flags. Old claims with no
+pull request are shown with a note, so you can ask politely before you start.
 
 ## 🧭 Before you pick an issue
 
 fixhunt points you at candidates. The rest is on you, and it is what maintainers will judge you by.
 
-1. **Read the whole issue** and every comment. Check the linked pull requests yourself.
+1. **Read the whole issue** and every comment. Check the linked pull requests and patches yourself.
 2. **Reproduce the bug** before you change anything. If you cannot, say so in the issue instead of guessing.
-3. **Follow CONTRIBUTING.md**: branch names, code style, tests, commit messages, which branch to target.
+3. **Follow the contribution guide**: branch names, code style, tests, commit messages, where to send the patch.
 4. **Respect the AI policy.** If the project forbids AI tools, do not use them there. If it asks for disclosure, disclose.
-5. **Test your fix** and write in the pull request how you tested it and why it works.
-6. **Do not spam claims.** Only say you are working on something you will actually finish, and only a few at a time.
+5. **Leave easy bugs for people who want to learn.** Newcomer labels exist to help new contributors join a project.
+   Take one if you mean to stay and learn, not to collect fixes.
+6. **Test your fix** and write in the pull request how you tested it and why it works.
+7. **Do not spam claims.** Only say you are working on something you will actually finish, and only a few at a time.
 
 ## 🌐 Live report
 
-[claniel.github.io/fixhunt](https://claniel.github.io/fixhunt/) shows the latest scan of 30 popular Minecraft server
-plugins and tools. A GitHub Actions workflow refreshes it every day and commits the new
-[`site/report.json`](site/report.json) and [`site/report.md`](site/report.md) only when something changed.
+Two pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
 
-Want another preset? Open an issue or a pull request that adds one to [`src/fixhunt/presets.py`](src/fixhunt/presets.py).
+* [claniel.github.io/fixhunt](https://claniel.github.io/fixhunt/) scans 30 popular Minecraft server plugins and tools
+  on GitHub ([`site/report.json`](site/report.json), [`site/report.md`](site/report.md)).
+* [claniel.github.io/fixhunt/newcomers](https://claniel.github.io/fixhunt/newcomers/) scans newcomer friendly projects
+  on GitLab, Codeberg, Bugzilla, Jira and Launchpad
+  ([`site/newcomers/report.json`](site/newcomers/report.json), [`site/newcomers/report.md`](site/newcomers/report.md)).
+
+Both have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to
+[`src/fixhunt/presets.py`](src/fixhunt/presets.py). Presets can mix trackers.
 
 ## 🛠️ Development
 
@@ -179,10 +293,12 @@ Want another preset? Open an issue or a pull request that adds one to [`src/fixh
 git clone https://github.com/Claniel/fixhunt.git
 cd fixhunt
 python -m unittest discover -s tests -t tests
-PYTHONPATH=src python -m fixhunt --repo owner/name
+PYTHONPATH=src python -m fixhunt scan --source launchpad --project nova
+python scripts/check_curated.py   # checks the curated policy quotes against the live pages
 ```
 
-The unit tests run without a network. Policy tests use real snippets from projects' contribution docs.
+The unit tests run without a network. Each tracker has a parser test built from recorded API answers in
+[`tests/fixtures`](tests/fixtures), and the policy tests use real snippets from projects' contribution docs.
 
 ## 📜 License
 

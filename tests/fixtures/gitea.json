@@ -1,0 +1,60 @@
+{
+  "repo": {
+    "full_name": "forge/example", "html_url": "https://codeberg.example/forge/example", "description": "A forge",
+    "stars_count": 120, "language": "Go", "archived": false, "updated_at": "2026-12-19T10:00:00+01:00",
+    "open_issues_count": 1730, "has_issues": true, "default_branch": "forgejo", "empty": false
+  },
+  "issues": [
+    {
+      "number": 14742, "title": "bug: nil pointer panic in viewPullFiles", "html_url": "https://codeberg.example/forge/example/issues/14742",
+      "body": "panic: runtime error: invalid memory address\n\n### Steps to reproduce\n1. Open a pull request", "labels": [{"name": "bug/confirmed"}, {"name": "good first issue"}],
+      "assignees": null, "comments": 0, "is_locked": false, "pull_request": null,
+      "created_at": "2026-12-01T10:00:00+01:00", "updated_at": "2026-12-15T10:00:00+01:00"
+    },
+    {
+      "number": 14641, "title": "API returns the wrong status code", "html_url": "https://codeberg.example/forge/example/issues/14641",
+      "body": "It returns 500.", "labels": [{"name": "bug/confirmed"}],
+      "assignees": null, "comments": 3, "is_locked": false, "pull_request": null,
+      "created_at": "2026-10-01T10:00:00+02:00", "updated_at": "2026-11-20T10:00:00+01:00"
+    },
+    {
+      "number": 14600, "title": "Show a nicer banner", "html_url": "https://codeberg.example/forge/example/issues/14600",
+      "body": "Idea.", "labels": [{"name": "enhancement"}],
+      "assignees": null, "comments": 0, "is_locked": false, "pull_request": null,
+      "created_at": "2026-10-01T10:00:00+02:00", "updated_at": "2026-11-21T10:00:00+01:00"
+    },
+    {
+      "number": 14599, "title": "A pull request", "html_url": "https://codeberg.example/forge/example/pulls/14599",
+      "body": "", "labels": [], "comments": 0, "is_locked": false, "pull_request": {"merged": false},
+      "created_at": "2026-10-01T10:00:00+02:00", "updated_at": "2026-11-21T10:00:00+01:00"
+    }
+  ],
+  "pulls_open": [
+    {"number": 15001, "state": "open", "title": "Fix the banner", "body": "Closes #14600", "html_url": "https://codeberg.example/forge/example/pulls/15001", "draft": false}
+  ],
+  "timeline": [
+    {"type": "label", "created_at": "2026-10-01T16:13:25+02:00"},
+    null,
+    {"type": "comment", "created_at": "2026-10-21T21:27:17+02:00", "body": "I'll work at this issue.", "user": {"login": "someone"}},
+    {"type": "pull_ref", "created_at": "2026-10-21T22:15:44+02:00", "ref_issue": {"number": 14959, "state": "closed",
+      "repository": {"full_name": "forge/example"},
+      "pull_request": {"merged": true, "draft": false, "html_url": "https://codeberg.example/forge/example/pulls/14959"}}},
+    {"type": "comment", "created_at": "2026-10-24T08:35:50+02:00", "body": "Thanks, merged.", "user": {"login": "maintainer"}}
+  ],
+  "pulls_closed": [
+    {"number": 1, "merged_at": "2026-12-01T10:00:00+01:00", "user": {"id": 1}},
+    {"number": 2, "merged_at": "2026-12-05T10:00:00+01:00", "user": {"id": 2}},
+    {"number": 3, "merged_at": null, "user": {"id": 3}},
+    {"number": 4, "merged_at": "2026-01-05T10:00:00+01:00", "user": {"id": 4}}
+  ],
+  "contents_root": [
+    {"name": "CONTRIBUTING.md", "path": "CONTRIBUTING.md", "type": "file"},
+    {"name": ".forgejo", "path": ".forgejo", "type": "dir"},
+    {"name": "go.mod", "path": "go.mod", "type": "file"}
+  ],
+  "contents_forgejo": [
+    {"name": "pull_request_template.md", "path": ".forgejo/pull_request_template.md", "type": "file"}
+  ],
+  "contributing": "# Contributing\n\n## About the Use of Coding Agents\n\nThis project does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on large language models (LLM).\n",
+  "template": "- [ ] I tested my change.\n"
+}

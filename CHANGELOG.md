@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.0 (2026-12-20)
+
+Bugs outside GitHub, and a difficulty for every issue.
+
+* New trackers behind one issue model: GitLab (gitlab.com and self hosted, like gitlab.gnome.org), Gitea and Forgejo (codeberg.org and others), Bugzilla (bugzilla.mozilla.org, bugs.kde.org and others), Jira (issues.apache.org/jira and others) and Launchpad. Presets can mix them.
+* `fixhunt scan --source ... --host ... --project ...`, with `--product`, `--component`, `--keyword`, `--label`, `--jql` and the `--gitlab-host`, `--gitea-host`, `--bugzilla-host` and `--jira-host` shortcuts. The old form still works.
+* Taken work on every tracker: merge requests, pull requests in timelines, Phabricator patches, `pull-request-available`, Patch Available and In Progress.
+* Every issue is easy, normal or hard. Labels such as good first issue, good-first-bug, bitesize, newbie, low-hanging-fruit, junior-jobs and E-easy win; otherwise the level is estimated and marked with a `?`. New `--difficulty` filter and `--sort difficulty`.
+* The web page has Easy, Normal and Hard tabs, and the table, JSON and Markdown show the level with its reasons.
+* A curated list of project wide AI policies, each quoted from the project's official page and marked "curated" with a link: Gentoo, NetBSD, Zig, QEMU, Linux kernel, Fedora, OpenStack, Apache, curl and Firefox. `scripts/check_curated.py` checks the quotes against the live pages.
+* AI policy files are read from GitLab, Gitea and Forgejo repositories too, including merge request templates.
+* A `newcomers` preset with 14 newcomer friendly projects outside GitHub, and a second live page for it.
+* Polite HTTP for other trackers: a clear User-Agent, a pause between calls to the same host, Retry-After support and a 30 minute cache (`--no-cache` to skip it). No credentials go to hosts other than their own, and no e-mail addresses are stored.
+* Better AI policy reading: "must not be committed" and "partially or fully authored" are read as bans.
+* Labels like `good-first-bug` and `bugzilla` no longer count as bug labels.
+
 ## 0.1.0 (2026-12-20)
 
 First release.
