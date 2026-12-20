@@ -122,6 +122,12 @@ class ScoreTest(unittest.TestCase):
                      "Hi! I'd like to pick this up and open a PR for it if it's still available."):
             asked = score_issue(issue(labels=["bug"], comments=[comment(text)]), REPO, NOW)
             self.assertIn("claimed", asked["flags"], text)
+        for text in ("I have a small fix with tests and can open a PR.",
+                     "Would you prefer the check there? I'd like to work on this."):
+            reporter = score_issue(issue(labels=["bug"], body="Steps to reproduce:\n1. run it\n\n" + text), REPO, NOW)
+            self.assertIn("claimed", reporter["flags"], text)
+        plain = score_issue(issue(labels=["bug"], body="How can I make it work? I will try again tomorrow."), REPO, NOW)
+        self.assertNotIn("claimed", plain["flags"])
         for text in ("Can someone take a look?", "Would you mind if I share my logs?"):
             other = score_issue(issue(labels=["bug"], comments=[comment(text)]), REPO, NOW)
             self.assertNotIn("claimed", other["flags"], text)

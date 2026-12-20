@@ -71,6 +71,17 @@ CLAIM = re.compile(
     r"\b(?:mind|okay|ok) if i (?:take|grab|tackle|work on|pick (?:this|it) up|fix)\b",
     re.I,
 )
+# The reporter saying in the issue itself that they will send the fix. Stricter
+# than CLAIM, because a long bug report says "can I make it work" and similar.
+AUTHOR_CLAIM = re.compile(
+    r"\bi(?:'?d| would) like to (?:work on|fix|take|tackle|submit|open|send) (?:this|it|a fix|a pr|a pull request|a patch)\b|"
+    r"\bi(?:'?d| would)(?: be)? (?:happy|glad|willing) to (?:work on|fix|submit|open|send|make|contribute|raise)\b|"
+    r"\bi(?:'ve| have) (?:got )?a (?:\w+ ){0,2}(?:fix|patch)\b|"
+    r"\bi (?:can|could|will|'ll) (?:open|submit|send|make|raise) a (?:pr|pull request|patch)\b|"
+    r"\bi'?ll (?:open|submit|send|make|raise) a (?:pr|pull request|patch)\b|"
+    r"\b(?:i'?m|i am) (?:working on|preparing) (?:a fix|a pr|a patch|this|it)\b",
+    re.I,
+)
 WELCOME_TEXT = re.compile(
     r"pull requests? (?:are |is )?welcome|\bprs? (?:are )?welcome|"
     r"feel free to (?:open|submit|make|send|create) a (?:pr|pull request)|contributions? (?:are )?welcome|"
@@ -238,6 +249,8 @@ def score_issue(issue: dict, now: Optional[datetime] = None, claim_days: int = 9
     # Comments: claims, confirmations, maintainer replies
     maintainer_confirmed = others_confirmed = maintainer_welcome = maybe_fixed = False
     claim: Optional[dict] = None
+    if AUTHOR_CLAIM.search(body):
+        claim = {"by": issue.get("author"), "days": days_between(issue.get("created"), now), "maintainer": False}
     for c in comments:
         if not c or c.get("bot"):
             continue
