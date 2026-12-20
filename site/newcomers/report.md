@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 166 issues worth a look in 13 projects.
+Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 135 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,9 +8,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 39 (all) | 17 | 0 | 0 |
-| [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
-| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 22 | 1 |
+| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 37 (all) | 17 | 0 | 0 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
@@ -21,6 +19,8 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 9 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
+| [KDE junior jobs](https://bugs.kde.org) | could not scan | | | | |
+| [okular](https://bugs.kde.org) | could not scan | | | | |
 
 ## forgejo/forgejo (codeberg.org)
 
@@ -43,41 +43,6 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 70 | easy (marked good first issue by the project) | [#10961 bug: Issue template validation does not work on dropdowns](https://codeberg.org/forgejo/forgejo/issues/10961) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, 3 comments |
 
 Hidden: 20 are not bug reports, 3 have an open PR.
-
-## KDE junior jobs (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 73 | easy (marked junior-jobs by the project) | [bug 364598 Environment variables are not expanded while debugging the same way as while running](https://bugs.kde.org/show_bug.cgi?id=364598) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
-| 69 | easy (marked junior-jobs by the project) | [bug 526784 Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened](https://bugs.kde.org/show_bug.cgi?id=526784) | labelled regression, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 522959 Applets/widgets can unexpectedly be moved across displays using a global shortcut](https://bugs.kde.org/show_bug.cgi?id=522959) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 505714 Way to delete an environment variable is unclear](https://bugs.kde.org/show_bug.cgi?id=505714) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 65 | easy (marked junior-jobs by the project) | [bug 509066 Flathub screenshot images show background color and a second shadow](https://bugs.kde.org/show_bug.cgi?id=509066) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 65 | easy (marked junior-jobs by the project) | [bug 386103 Frame stack depth hard coded to 20](https://bugs.kde.org/show_bug.cgi?id=386103) | filed as a bug, status is Confirmed, active in the last 2 weeks, 2 comments |
-| 61 | easy (marked junior-jobs by the project) | [bug 482242 Displayed checksum length should be limited](https://bugs.kde.org/show_bug.cgi?id=482242) | filed as a bug, status is Confirmed, active in the last 2 months, 2 comments |
-
-Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
-
-## okular (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 73 | normal? (clear steps to reproduce) | [bug 529949 after saving document stamp cannot be moved](https://bugs.kde.org/show_bug.cgi?id=529949) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
-| 73 | normal? (clear steps to reproduce, open for 8 years) | [bug 398113 Go to page links work erratically](https://bugs.kde.org/show_bug.cgi?id=398113) | filed as a bug, maintainers marked it triaged, has steps to reproduce, active in the last 2 weeks |
-| 59 | normal? (clear steps to reproduce) | [bug 529112 Okular repeatedly reloads unchanged PDF files on NFS4 home directory](https://bugs.kde.org/show_bug.cgi?id=529112) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
-| 58 | normal? (clear steps to reproduce) | [bug 530415 Annotation Toolbar scales badly when put on the sides.](https://bugs.kde.org/show_bug.cgi?id=530415) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 530318 Annotations are super tiny and modifying config font sizes has no effect](https://bugs.kde.org/show_bug.cgi?id=530318) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [bug 530191 PDF viewer - gif animation slow](https://bugs.kde.org/show_bug.cgi?id=530191) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce, a crash in one known place) | [bug 530148 Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)](https://bugs.kde.org/show_bug.cgi?id=530148) | labelled crash, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 529950 adding annotation resets annotation search in sidebar](https://bugs.kde.org/show_bug.cgi?id=529950) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 529801 Text markup automatically fills the highlighted text into the text box](https://bugs.kde.org/show_bug.cgi?id=529801) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 520824 Mouse edge warping broken on wayland](https://bugs.kde.org/show_bug.cgi?id=520824) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-
-Hidden: 11 are not bug reports, 4 are assigned, 1 has a patch or linked fix.
 
 ## Apache newcomer bugs (issues.apache.org/jira)
 

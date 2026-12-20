@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T13:13:31Z",
+  "generated": "2026-12-20T15:28:47Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -1451,13 +1451,13 @@
       "stars": 1333,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-09",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 30,
-        "outside_prs_90d": 27,
-        "outside_authors": 10,
-        "sampled": 30
+        "merged_prs_90d": 32,
+        "outside_prs_90d": 29,
+        "outside_authors": 12,
+        "sampled": 32
       },
       "policy": {
         "label": "agents",
@@ -1477,8 +1477,8 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 8,
-      "scanned_issues": 8,
+      "open_issues": 7,
+      "scanned_issues": 7,
       "issues": [
         {
           "ref": "#3669",
@@ -1581,7 +1581,6 @@
         }
       ],
       "hidden": {
-        "has open PR": 1,
         "not a fixable bug": 4
       }
     },
@@ -1592,7 +1591,7 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6019,
+      "stars": 6018,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -3180,7 +3179,7 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 44,
@@ -7061,13 +7060,13 @@
       "stars": 660,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-15",
+      "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 24,
-        "outside_prs_90d": 2,
-        "outside_authors": 2,
-        "sampled": 24
+        "merged_prs_90d": 25,
+        "outside_prs_90d": 3,
+        "outside_authors": 3,
+        "sampled": 25
       },
       "policy": {
         "label": "none",
@@ -7974,7 +7973,7 @@
         ]
       },
       "open_issues": 139,
-      "scanned_issues": 24,
+      "scanned_issues": 23,
       "issues": [
         {
           "ref": "#2337",
@@ -8105,7 +8104,7 @@
       ],
       "hidden": {
         "has open PR": 3,
-        "closed off by labels": 2,
+        "closed off by labels": 1,
         "not a fixable bug": 15
       }
     },

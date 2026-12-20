@@ -18,7 +18,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 18 | 0 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
-| [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | No AI policy found | 2 | 0 | 21 | 0 |
+| [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | No AI policy found | 3 | 0 | 21 | 0 |
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 10 | 0 | 9 | 1 |
 | [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 8 | 0 |
 | [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
@@ -32,7 +32,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
 | [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 7 | 0 | 1 | 0 |
 | [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
-| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 27 | 0 | 3 | 0 |
+| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 29 | 0 | 3 | 0 |
 | [TownyAdvanced/Towny](#townyadvancedtowny) | Forbids AI | 13 | 0 | 2 | 0 |
 | [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 9 | 0 | 2 | 0 |
 | [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 0 | 0 |
@@ -179,7 +179,7 @@ Hidden: 15 are not bug reports.
 | 48 | normal? (clear steps to reproduce) | [#2267 Wind Charge (Breeze) knockback blocked in global region (global) on 1.21.x](https://github.com/EngineHub/WorldGuard/issues/2267) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, 0 comments |
 | 45 | normal? (clear steps to reproduce) | [#2302 Enderpearl, chorus fruit and (maybe) some other flags doesn't work on CanvasMC (Folia)](https://github.com/EngineHub/WorldGuard/issues/2302) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 6 months |
 
-Hidden: 15 are not bug reports, 3 have an open PR, 2 are closed off by labels.
+Hidden: 15 are not bug reports, 3 have an open PR, 1 is closed off by labels.
 
 ## mcMMO-Dev/mcMMO
 
@@ -471,7 +471,7 @@ Hidden: 5 are not bug reports, 1 has an open PR.
 | 42 | normal? (clear steps to reproduce) | [#3527 Error when loading on Spigot1.8.8](https://github.com/dmulloy2/ProtocolLib/issues/3527) | maybe fixed, labelled bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
 | 34 | normal? (clear steps to reproduce) | [#3590 Fake player NPC: skin overlays (hat/jacket/sleeves/pants) never render on 1.21.11 (ProtocolLib 5.4.1-SNAPSHOT-1257506)](https://github.com/dmulloy2/ProtocolLib/issues/3590) | filed with a bug template, waiting on the reporter (waiting), has steps to reproduce, active in the last 2 months |
 
-Hidden: 4 are not bug reports, 1 has an open PR.
+Hidden: 4 are not bug reports.
 
 ## TownyAdvanced/Towny
 
