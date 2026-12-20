@@ -4,6 +4,7 @@
 
 - Projects whose contributing guide says they take no outside pull requests or code contributions at all are now detected. Their issues are hidden by default (shown with `--include-taken`), and the report quotes the line.
 - "Thanks @someone for picking this up", "Mind if I take this?" and "I'd like to pick this up" now count as a claim on the issue.
+- A reporter who says in the issue itself that they will send the fix ("I have a small fix and can open a PR", "I'd like to work on this") now counts as a claim too.
 - GitHub issues that a commit mentions (for example "Refs #123" on a dev branch) are now marked "maybe fixed". Maintainers often fix a bug on a branch and close the issue only at release, so these were showing up as open work.
 
 ## 0.2.0 (2026-12-20)
