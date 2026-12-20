@@ -29,9 +29,13 @@ fragment issueFields on Issue {
   closedByPullRequestsReferences(first: 5, includeClosedPrs: true) {
     nodes { __typename number url state isDraft author { login } repository { nameWithOwner } }
   }
-  timelineItems(last: 25, itemTypes: [CROSS_REFERENCED_EVENT, CONNECTED_EVENT]) {
+  timelineItems(last: 25, itemTypes: [CROSS_REFERENCED_EVENT, CONNECTED_EVENT, REFERENCED_EVENT]) {
     nodes {
       __typename
+      ... on ReferencedEvent {
+        isCrossRepository
+        commit { abbreviatedOid url committedDate }
+      }
       ... on CrossReferencedEvent {
         source { __typename ... on PullRequest { number url state isDraft author { login } repository { nameWithOwner } } }
       }
@@ -224,6 +228,19 @@ def _linked_prs(issue: dict, repo: str) -> List[dict]:
     return list(prs.values())
 
 
+def _commits(issue: dict) -> List[dict]:
+    """Commits in this repository whose message mentions the issue, on any branch."""
+    commits: Dict[str, dict] = {}
+    for event in (issue.get("timelineItems") or {}).get("nodes") or []:
+        if not event or event.get("__typename") != "ReferencedEvent" or event.get("isCrossRepository"):
+            continue
+        commit = event.get("commit") or {}
+        if commit.get("url"):
+            commits.setdefault(commit["url"], {"sha": commit.get("abbreviatedOid"), "url": commit["url"],
+                                               "date": commit.get("committedDate")})
+    return list(commits.values())
+
+
 def to_issue(node: dict, repo: str) -> dict:
     """Turn a GraphQL issue node into the shared issue shape."""
     issue_type = ((node.get("issueType") or {}).get("name") or "").lower()
@@ -260,6 +277,7 @@ def to_issue(node: dict, repo: str) -> dict:
         comment_count=(node.get("comments") or {}).get("totalCount", len(comments)),
         comments=comments,
         prs=prs,
+        commits=_commits(node),
     )
 
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- GitHub issues that a commit mentions (for example "Refs #123" on a dev branch) are now marked "maybe fixed". Maintainers often fix a bug on a branch and close the issue only at release, so these were showing up as open work.
+
 ## 0.2.0 (2026-12-20)
 
 Bugs outside GitHub, and a difficulty for every issue.

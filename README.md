@@ -253,7 +253,7 @@ Every issue starts at 20 and moves up or down for reasons you can see:
 | Bug label, bug type or defect (+20), or a bug template (+10) | Waiting on the reporter for more info (-15) |
 | Maintainers marked it confirmed, accepted or triaged (+15, or +10 for a Confirmed status) | Not triaged yet (-5) |
 | Good first issue or help wanted (+10) | A maintainer says it may be fixed or a duplicate (-30) |
-| Steps to reproduce (+8), a stack trace or error log (+8) | A merged PR already mentions it (-15) |
+| Steps to reproduce (+8), a stack trace or error log (+8) | A merged PR already mentions it (-15), or only a commit does (-20) |
 | A maintainer confirmed it or said a PR is welcome (+10 each) | Quiet for over a year (-10) |
 | Active recently (up to +10), few comments (+5) | A long thread of more than 15 comments (-10) |
 
