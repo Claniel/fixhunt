@@ -80,8 +80,18 @@ PAGES: Dict[str, Page] = {
         "Bugs in the projects that five long time maintainers lead to through the people they follow. Every "
         "project says who led there.",
     ),
+    "bounties": Page(
+        "bounties/",
+        "Bounties",
+        "Paid bounties on GitHub issues, with scams filtered out | fixhunt",
+        "Open GitHub issues that pay when you fix them, from Algora, Opire, BountyHub, IssueHunt and other bounty "
+        "platforms, checked against scam and junk rules, with each project's AI policy. Updated every day.",
+        "Paid bounties on GitHub issues",
+        "Open issues that pay when you fix them, from bounty platforms that hold or track the money. Every bounty "
+        "is checked against scam and junk rules, and the ones that fail are hidden.",
+    ),
 }
-NAV: List[str] = ["minecraft", "newcomers", "popular", "people"]
+NAV: List[str] = ["minecraft", "newcomers", "popular", "people", "bounties"]
 
 GENERIC = Page(
     "",

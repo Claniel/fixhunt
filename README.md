@@ -2,17 +2,20 @@
 
 # 🎯 fixhunt
 
-**Find open bugs worth fixing in other people's projects, sorted into easy, normal and hard, and see what each project says about AI help.**
+**Find open bugs worth fixing in other people's projects, sorted into easy, normal and hard, see what each project says about AI help, and find paid GitHub bounties with the scams filtered out.**
 
-fixhunt reads open issues on GitHub, GitLab, Codeberg (Gitea and Forgejo), Bugzilla, Jira and Launchpad, scores the
-bugs that look ready to fix, explains every score, sorts them by difficulty and hides the ones somebody already took.
-It also reads each project's contribution docs and tells you whether the maintainers forbid AI tools, want you to
-disclose them, or welcome them with rules.
+fixhunt is a good first issue finder for open source. It reads open issues on GitHub, GitLab, Codeberg (Gitea and
+Forgejo), Bugzilla, Jira and Launchpad, scores the bugs that look ready to fix, explains every score, sorts them by
+difficulty and hides the ones somebody already took. It also reads each project's contribution docs and tells you
+whether the maintainers forbid AI tools, want you to disclose them, or welcome them with rules. And it finds GitHub
+issues with a paid bounty from Algora, Opire, BountyHub, IssueHunt and other platforms, and hides the ones that look
+like scams or junk.
 
 [![Live report: Minecraft plugins](https://img.shields.io/badge/Live_report-Minecraft_plugins-7ee787?style=for-the-badge)](https://claniel.github.io/fixhunt/)
 [![Live report: newcomer bugs outside GitHub](https://img.shields.io/badge/Live_report-Newcomers_outside_GitHub-58a6ff?style=for-the-badge)](https://claniel.github.io/fixhunt/newcomers/)
 [![Live report: popular projects asking for help](https://img.shields.io/badge/Live_report-Popular_projects_asking_for_help-d2a8ff?style=for-the-badge)](https://claniel.github.io/fixhunt/popular/)
 [![Live report: projects found through people](https://img.shields.io/badge/Live_report-Found_through_people-ffa657?style=for-the-badge)](https://claniel.github.io/fixhunt/people/)
+[![Live report: paid bounties on GitHub](https://img.shields.io/badge/Live_report-Paid_bounties_on_GitHub-f2c14e?style=for-the-badge)](https://claniel.github.io/fixhunt/bounties/)
 
 [![Tests](https://github.com/Claniel/fixhunt/actions/workflows/test.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/test.yml)
 [![Daily report](https://github.com/Claniel/fixhunt/actions/workflows/report.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/report.yml)
@@ -20,7 +23,7 @@ disclose them, or welcome them with rules.
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776ab)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-22a06b)
 
-[**Live report**](https://claniel.github.io/fixhunt/) · [Install](#-install) · [Usage](#-usage) · [Trackers](#-trackers) · [Difficulty](#-difficulty) · [AI policy](#-ai-policy-labels) · [Scoring](#-how-issues-are-scored) · [Etiquette](#-before-you-pick-an-issue)
+[**Live report**](https://claniel.github.io/fixhunt/) · [Install](#-install) · [Usage](#-usage) · [Trackers](#-trackers) · [Difficulty](#-difficulty) · [AI policy](#-ai-policy-labels) · [Bounties](#-paid-bounties) · [Scoring](#-how-issues-are-scored) · [Etiquette](#-before-you-pick-an-issue) · [FAQ](#-faq)
 
 <a href="https://claniel.github.io/fixhunt/newcomers/"><img src="docs/images/report.png" alt="The fixhunt report page: a search box, difficulty, AI policy and tracker filters, and bugs with scores, reasons and AI policy badges" width="90%"></a>
 
@@ -48,6 +51,7 @@ difficulty tabs tell you where to start and where to go when you want a real cha
 | 🤖 | **Reads the AI policy** | CONTRIBUTING, pull and merge request templates, AGENTS.md, CLAUDE.md, Copilot instructions, AI_POLICY.md, linked contribution pages, and a short list of verified project wide policies |
 | 💚 | **Checks the project is alive** | How many pull or merge requests were merged in the last 90 days, and on GitHub how many came from outside contributors |
 | 🧭 | **Finds projects through people** | Where the contributors of a project also get pull requests merged, or a walk over who follows whom that says who led to each project |
+| 💰 | **Finds paid bounties** | GitHub issues with a bounty on Algora, Opire, BountyHub, IssueHunt, Boss, Gitpay or Open Collective, each checked against scam and junk rules that say why it passed or was hidden |
 | 🌍 | **Works across trackers** | GitHub, GitLab, Gitea and Forgejo, Bugzilla, Jira and Launchpad, mixed freely in one scan |
 | 📄 | **Shows it your way** | Terminal table, JSON, Markdown, or a static web page with difficulty tabs |
 
@@ -111,6 +115,11 @@ fixhunt --preset minecraft --skip-policy forbids,disclosure --markdown > bugs.md
 
 # a static site like the live report
 fixhunt --preset newcomers --site public/
+
+# paid bounties on GitHub issues, scams and junk hidden
+fixhunt --bounties
+fixhunt --bounties --min-amount 100 --difficulty easy,normal --platform algora,opire
+fixhunt --bounties --skip-policy forbids --json > bounties.json
 ```
 
 Example output:
@@ -168,6 +177,9 @@ Markdown and web reports keep those lists under every project.
 | `--with-followers` | Also walk the people who follow them. Followers are noisier, so this is off by default and they count for less |
 | `--with-stars`, `--no-stars` | Also take the 20 projects each person starred last, or leave them out even when a preset takes them. A star counts half as much as a contribution. Off by default, on in the `people` preset |
 | `--min-stars N` | Skip projects with fewer stars for `--contributors-of` and `--following-of` (default 50) |
+| `--bounties` | Find open GitHub issues with a paid bounty instead of bugs in a list of projects, same as `--preset bounties`. See [Paid bounties](#-paid-bounties) |
+| `--min-amount DOLLARS` | For `--bounties`, hide bounties worth less |
+| `--platform NAME` | For `--bounties`, only these platforms: `algora`, `opire`, `bountyhub`, `issuehunt`, `boss`, `gitpay`, `opencollective` (repeatable or comma separated) |
 | `--source NAME` | Tracker for `--project`, `--product` and `--jql`: `github`, `gitlab`, `gitea`, `bugzilla`, `jira`, `launchpad` |
 | `--host HOST` | Tracker host, like `gitlab.gnome.org`, `bugs.kde.org` or `issues.apache.org/jira` |
 | `--gitlab-host`, `--gitea-host`, `--bugzilla-host`, `--jira-host` | Shortcuts for `--source` plus `--host` |
@@ -307,6 +319,74 @@ are hidden by default and counted in the "hidden" line. So are all issues of a p
 it takes **no outside pull requests** at all; the JSON report quotes that line under `policy.closed`. `--include-taken` shows them with flags. Old claims with no
 pull request are shown with a note, so you can ask politely before you start.
 
+## 💰 Paid bounties
+
+`fixhunt --bounties` (and the [bounties page](https://claniel.github.io/fixhunt/bounties/)) searches GitHub for open
+issues that pay when you fix them. It only reads public GitHub data: it never claims, comments on or attempts a
+bounty, and it never asks you for anything. Each bounty shows its amount, the platform, when it was posted, how many
+people said they are trying it, the open pull requests linked to it, its difficulty, the project's AI policy, and a
+trust verdict with the reasons for it.
+
+### Where the bounties come from
+
+| Platform | How fixhunt sees it | Status |
+|---|---|---|
+| [Algora](https://algora.io) | The `algora-pbc` bot's bounty comment, the `💎 Bounty` label and `$` amount labels, `/attempt` comments and the bot's attempt table | Pays when the fix is merged |
+| [Opire](https://opire.dev) | The `opirebot` comments ("created a $20.00 reward"), rewards from several people are added up, `/try` comments | Pays when the fix is merged |
+| [BountyHub](https://www.bountyhub.dev) | The `bountyhub-bot` comments, the latest total wins | Money paid in up front |
+| [IssueHunt](https://oss.issuehunt.io) | The `issuehunt-oss` bot's funding comments, cancelled funding is taken off | Money paid in up front, little new activity |
+| [Boss](https://www.boss.dev) | The `boss-bounty` bot's total | Pays when the issue is closed |
+| [Gitpay](https://gitpay.me) | A `gitpay.me` task linked in the issue or a comment | Money paid in up front, check the amount on Gitpay |
+| [Open Collective](https://opencollective.com) | A maintainer links the project's collective on an issue labelled as a bounty | Paid from the project's public budget |
+| Bountysource | Its badge or bot | **Unpaid**: it stopped paying people in 2023 and its site is gone |
+| Polar | Its issue funding badge | **Unpaid**: Polar removed issue funding |
+
+Amounts in euros and pounds keep their currency.
+
+### What gets a bounty hidden
+
+A bounty is hidden when it breaks any of these rules. The hidden ones are still in the JSON report and at the bottom of
+the page, each with its reasons and the biggest promises first, so you can check the call.
+
+| Rule | Hidden when |
+|---|---|
+| `no-platform` | The money is only promised in the issue text, and no bounty platform holds or tracks it |
+| `unpaid-platform` | The platform no longer pays (Bountysource, Polar) |
+| `paid-out` | It was already paid out (a `💰 Rewarded` label or the platform says so) |
+| `ended` | It looks over: the Algora bounty comment and label are gone, or every IssueHunt backer cancelled |
+| `young-repo` | The repository is younger than 90 days |
+| `few-stars` | The repository has fewer than 20 stars |
+| `few-contributors` | Fewer than 3 people ever contributed to the repository |
+| `young-owner` | The account that owns the repository is younger than 180 days |
+| `bounty-farm` | The repository is named for bounties and is younger than a year or has under 100 stars |
+| `ai-only` | A label says the bounty is for AI agents only |
+| `off-platform` | It asks you to talk on Telegram, WhatsApp, a Discord DM or similar instead of on the issue |
+| `wallet` | It asks for a wallet address, a seed phrase or a private key |
+| `fee` | It asks you to pay a registration, verification or unlock fee, or a deposit to get paid |
+| `run-unknown` | It asks you to download and run a file from outside the repository, or to pipe a download into a shell |
+| `crypto` | It pays in crypto tokens or an airdrop |
+| `archived`, `locked` | The repository is archived or the issue is locked |
+| `amount` | The amount is zero, $5,000 or more in a repository with under 500 stars, or $1,000 or more for an issue labelled as easy |
+
+The rules about scams read only what the issue author, the person who posted the bounty and the maintainers wrote,
+and they skip code blocks and quoted replies. A stranger warning "do not DM anyone on Telegram" does not get a real
+bounty hidden.
+
+Some things never hide a bounty, but are shown on it as a warning: 10 or more people saying they are trying it, open
+pull requests linked to it, claims, a bounty older than two years, an amount that is only on the platform's site, a
+reward under $20, and a bounty posted by someone outside the project that only pays if the maintainers merge the fix.
+
+The page lists the bounties nobody is close to first (no open pull request and fewer than 10 attempts), then the
+biggest. You can also sort by amount, date or the fewest attempts.
+
+### Before you take a bounty
+
+* Read the whole issue, every comment and the bounty's page on the platform. Check who is already working on it.
+* A bounty pays only when the maintainers accept the fix. On anything big, ask them first how they want it done.
+* Follow the platform's own steps to claim it, from your own account. Never pay anything to get paid.
+* Respect the project's AI policy, and the platform's rules about AI written work.
+* Do not post `/attempt` on many bounties at once. Maintainers notice, and it buries the people who are really working.
+
 ## 🧭 Before you pick an issue
 
 fixhunt points you at candidates. The rest is on you, and it is what maintainers will judge you by.
@@ -322,7 +402,7 @@ fixhunt points you at candidates. The rest is on you, and it is what maintainers
 
 ## 🌐 Live report
 
-Four pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
+Five pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
 
 * [claniel.github.io/fixhunt](https://claniel.github.io/fixhunt/) scans 30 popular Minecraft server plugins and tools
   on GitHub ([`site/report.json`](site/report.json), [`site/report.md`](site/report.md)).
@@ -338,8 +418,12 @@ Four pages, refreshed every day by a GitHub Actions workflow that commits only w
   looks at 40 of the people they follow and scans the 20 projects that most of those people work on or starred, each
   with who led there
   ([`site/people/report.json`](site/people/report.json), [`site/people/report.md`](site/people/report.md)).
+* [claniel.github.io/fixhunt/bounties](https://claniel.github.io/fixhunt/bounties/) lists open GitHub issues with a paid
+  bounty that passed the [scam and junk rules](#what-gets-a-bounty-hidden), with a button that shows the hidden ones and
+  why ([`site/bounties/report.json`](site/bounties/report.json), [`site/bounties/report.md`](site/bounties/report.md)).
 
-Every page has a search box and filters for difficulty, language, AI policy and tracker. The filters are kept in the
+Every page has a search box and filters for difficulty, language, AI policy and tracker (on the bounties page:
+platform, smallest amount and order). The filters are kept in the
 link, so you can share a filtered view, and the page works on a phone, with a light and a dark theme that follows your
 system unless you pick one. The pages load nothing from other sites: no trackers, no CDN, and the font
 ([Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), SIL Open Font License) is
@@ -366,6 +450,31 @@ theme. The `Web pages` workflow runs it in the official Playwright container on 
 
 The unit tests run without a network. Each tracker has a parser test built from recorded API answers in
 [`tests/fixtures`](tests/fixtures), and the policy tests use real snippets from projects' contribution docs.
+
+## ❓ FAQ
+
+**Is fixhunt free?** Yes. It is MIT licensed, has no dependencies and needs no account except a GitHub token with no
+scopes for GitHub. The live report is free to read and has no ads or trackers.
+
+**How is it different from other good first issue finders?** Many of them list the issues that carry a `good first issue` label.
+fixhunt reads the whole issue, scores it with reasons, hides taken work, sorts by difficulty even when the project set
+no label, works on six kinds of trackers, reads the AI policy, and checks paid bounties for scams.
+
+**Does it claim bounties or comment for me?** No. fixhunt only reads. It never posts, claims, attempts or comments on
+anything, on any tracker.
+
+**How does it know a bounty is real?** It trusts a bounty only when a bounty platform's bot recorded it, or a maintainer
+linked the project's Open Collective, and the project passes the rules above. Even then it cannot see the platform's
+bank account: read the bounty's page and the issue before you start.
+
+**My bounty is hidden. Why?** The JSON report and the bottom of the bounties page list the reasons for every hidden
+bounty. Most often the repository is new or small, or the bounty is only promised in the issue text. Posting it through
+a bounty platform fixes the last one.
+
+**Can I use AI to fix these bugs?** Only where the project allows it. Every project carries its AI policy label with the
+quoted lines it came from. Read them, and the platform's rules for bounties.
+
+**How often does the live report change?** Every day at about 05:17 UTC.
 
 ## 📜 License
 

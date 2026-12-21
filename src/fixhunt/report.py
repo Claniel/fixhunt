@@ -9,7 +9,7 @@ import sys
 import textwrap
 from typing import Dict, List, Optional
 
-from . import web
+from . import bounty_report, web
 from .difficulty import LEVELS
 from .policy import LABELS, ORDER
 
@@ -137,6 +137,8 @@ def policy_source(policy: dict) -> str:
 
 
 def to_terminal(report: dict, top: int = 5, color: Optional[bool] = None, width: int = 100) -> str:
+    if report.get("kind") == "bounties":
+        return bounty_report.to_terminal(report, color=color)
     if color is None:
         color = sys.stdout.isatty() and not os.environ.get("NO_COLOR")
 
@@ -222,6 +224,8 @@ def _md(text: str) -> str:
 
 
 def to_markdown(report: dict, top: int = 10) -> str:
+    if report.get("kind") == "bounties":
+        return bounty_report.to_markdown(report)
     out = [
         "# fixhunt report",
         "",
@@ -406,6 +410,8 @@ def to_html(
     ``in_site`` says whether the page sits in the multi page site, so the
     navigation can use relative links.
     """
+    if report.get("kind") == "bounties":
+        return bounty_report.to_html(report, root=root, in_site=in_site, with_font=with_font, title=title)
     preset = report.get("preset")
     page = web.page_for(preset) or web.GENERIC
     if root is None:
@@ -511,8 +517,10 @@ def write_site(report: dict, folder: str) -> bool:
     Returns False and leaves the files alone when nothing but the date changed,
     so a daily job only commits real changes.
     """
-    os.makedirs(folder, exist_ok=True)
     root, in_site = site_position(report, folder)
+    if report.get("kind") == "bounties":
+        return bounty_report.write_site(report, folder, root, in_site)
+    os.makedirs(folder, exist_ok=True)
     web.write_assets(os.path.normpath(os.path.join(folder, root)))
 
     def page(data: dict) -> str:

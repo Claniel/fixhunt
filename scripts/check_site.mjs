@@ -97,6 +97,36 @@ async function filters(page, where, isBounties) {
     await page.waitForTimeout(450);
     if ((await page.textContent("[data-n]")).trim() !== before.trim()) fail(where, "picking All does not bring every bug back");
   }
+  if (isBounties && (await page.$('select[name="amount"]'))) {
+    const shownCards = () => page.$$eval(".bounty", (els) => els.filter((e) => e.offsetParent !== null).map((e) => parseFloat(e.dataset.amount)));
+    await page.selectOption('select[name="amount"]', "100");
+    await page.waitForTimeout(450);
+    const amounts = await shownCards();
+    if (amounts.some((a) => a < 100)) fail(where, "bounties under $100 still show after picking $100 or more");
+    const settled = await page.waitForFunction(() => {
+      const shown = [...document.querySelectorAll(".bounty")].filter((e) => e.offsetParent !== null).length;
+      return String(shown) === document.querySelector("[data-n]").textContent.trim().replace(/,/g, "");
+    }, null, { timeout: 3000 }).then(() => true, () => false);
+    if (!settled) fail(where, "the count does not match the visible bounties");
+    if (!/amount=100/.test(page.url())) fail(where, "the URL does not keep the amount");
+    await page.selectOption('select[name="amount"]', "0");
+    await page.selectOption('select[name="sort"]', "amount");
+    await page.waitForTimeout(300);
+    const sorted = await shownCards();
+    if (sorted.some((a, i) => i && a > sorted[i - 1])) fail(where, "sorting by amount does not put the biggest first");
+    await page.selectOption('select[name="sort"]', "best");
+    if (easy) {
+      await page.click('label:has(input[name="difficulty"][value="easy"])');
+      await page.waitForTimeout(450);
+      const wrong = await page.$$eval(".bounty", (els) => els.filter((e) => e.offsetParent !== null && e.dataset.difficulty !== "easy").length);
+      if (wrong) fail(where, `${wrong} bounties that are not easy show after picking Easy`);
+      await page.click('label:has(input[name="difficulty"][value="all"])');
+      await page.waitForTimeout(300);
+    }
+    const back = await page.waitForFunction((n) => document.querySelector("[data-n]").textContent.trim() === n, before.trim(), { timeout: 3000 })
+      .then(() => true, () => false);
+    if (!back) fail(where, "clearing the bounty filters does not bring every bounty back");
+  }
   const word = await page.evaluate(() => {
     const t = document.querySelector(".card h2, .card h3");
     return t ? t.textContent.split("/").pop().trim().split(/\s+/)[0].toLowerCase() : "";
@@ -146,6 +176,9 @@ for (const [name, engine] of Object.entries(engines)) {
     if (isBounties) {
       const more = await page.$("[data-load-hidden]");
       if (more) {
+        // cards far down the page are laid out as they come into view, so scroll first and let them settle
+        await more.scrollIntoViewIfNeeded();
+        await page.waitForTimeout(500);
         await more.click();
         await page.waitForSelector("#hidden-results .card, #hidden-results .note", { timeout: 8000 }).catch(() => fail(where, "hidden bounties never load"));
         if (shots && name === "chromium") await shot(page, path.join(shots, `${name}-bounties-hidden.png`));
@@ -163,6 +196,8 @@ for (const [name, engine] of Object.entries(engines)) {
       });
       if (moving > 0.01) fail(where, `cards still animate with reduced motion (${moving}s)`);
       if (isBounties && await page.$("[data-load-hidden]")) {
+        await (await page.$("[data-load-hidden]")).scrollIntoViewIfNeeded();
+        await page.waitForTimeout(500);
         await page.click("[data-load-hidden]");
         await page.waitForTimeout(800);
       }

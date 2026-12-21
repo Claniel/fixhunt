@@ -7,6 +7,9 @@ A preset can also have a "search": a GitHub repository search run once per
 language, where {language} is the language and {since} is the date
 "pushed_days" ago. "limit" is how many repositories each search takes.
 
+Or "bounties": True, a search for paid bounties on GitHub issues instead of a
+list of projects (see bounties.py).
+
 Or a "following" walk, like --following-of: "seeds" are the people to start
 from, and "depth", "max_people", "limit", "min_stars", "with_followers" and
 "with_stars" work like the command line options (which win when given).
@@ -96,5 +99,11 @@ PRESETS = {
             "min_stars": 200,
             "with_stars": True,
         },
+    },
+    "bounties": {
+        "title": "Paid bounties on GitHub issues, with scams filtered out",
+        "targets": [],
+        # Not a list of projects: searches GitHub for issues with a bounty (see bounties.py).
+        "bounties": True,
     },
 }

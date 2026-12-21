@@ -45,6 +45,9 @@ jobs:
           fixhunt --preset popular --site site/popular --quiet
           wait "$newcomers"
           wait "$people"
+          # paid bounties on GitHub issues, checked for scams; if it fails (say the
+          # API limit ran out) the other pages still go out and yesterday's stays
+          fixhunt --preset bounties --site site/bounties --quiet || echo "::warning::the bounty scan failed"
       - name: Commit the report if it changed
         run: |
           git config user.name "github-actions[bot]"

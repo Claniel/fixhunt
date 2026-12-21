@@ -1,0 +1,1626 @@
+{
+ "note": "Bounty issues modelled on real bot comments from Algora, Opire, BountyHub, IssueHunt, Boss and Gitpay. Every person, project and link outside the platforms is made up.",
+ "now": "2026-12-20T00:00:00Z",
+ "issues": [
+  {
+   "key": "algora",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_algora",
+    "number": 12,
+    "title": "Crash when the cache file is empty",
+    "url": "https://github.com/acme/widgets/issues/12",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Steps to reproduce:\n1. Empty the cache\n2. Start the app",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$250"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 5,
+     "nodes": [
+      {
+       "authorAssociation": "MEMBER",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/bounty $250",
+       "author": {
+        "__typename": "User",
+        "login": "maint-a"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "## 💎 $250 bounty [• Acme](https://algora.io/acme)\n### Steps to solve:\n1. **Start working**: Comment `/attempt #12` with your implementation plan\n2. **Submit work**: Create a pull request including `/claim #12` in the PR body to claim the bounty\n3. **Receive payment**: 100% of the bounty is received 2-5 days post-reward. [Make sure you are eligible for payouts](https://algora.io/docs/payments#supported-countries-regions)\n\nThank you for contributing to Acme!\n\n| Attempt | Started (UTC) | Solution | Actions |\n| --- | --- | --- | --- |\n| 🟢 @dev-one | Dec 1, 2026, 10:00:00 AM | #14 | [Reward](https://algora.io/claims/x1) |\n| 🟢 @dev-two | Dec 2, 2026, 10:00:00 AM | #15 | [Reward](https://algora.io/claims/x2) |\n",
+       "author": {
+        "__typename": "Bot",
+        "login": "algora-pbc[bot]"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #12\nI will start with the loader.",
+       "author": {
+        "__typename": "User",
+        "login": "dev-one"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #12",
+       "author": {
+        "__typename": "User",
+        "login": "dev-three"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "💡 @dev-one submitted a [pull request](https://github.com/acme/widgets/pull/13) that claims the bounty. You can [visit your bounty board](https://console.algora.io/org/acme/bounties) to reward.",
+       "author": {
+        "__typename": "Bot",
+        "login": "algora-pbc[bot]"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": [
+      {
+       "__typename": "PullRequest",
+       "number": 13,
+       "url": "https://github.com/acme/widgets/pull/13",
+       "state": "OPEN",
+       "isDraft": false,
+       "author": {
+        "login": "dev-one"
+       },
+       "repository": {
+        "nameWithOwner": "acme/widgets"
+       }
+      }
+     ]
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "algora-offer",
+   "search": "bountyhub",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "bigproj/app",
+    "url": "https://github.com/bigproj/app",
+    "description": "An example project",
+    "stargazerCount": 15000,
+    "createdAt": "2014-04-23T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Kotlin"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "bigproj",
+     "createdAt": "2012-11-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_algora-offer",
+    "number": 2843,
+    "title": "[BOUNTY] Watch support",
+    "url": "https://github.com/bigproj/app/issues/2843",
+    "createdAt": "2025-05-01T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "It would be great to support watches.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "bounty"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 5,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2025-05-02T10:00:00Z",
+       "body": "\n  ### 🚀 Bounty Alert!\n\n💰 **A bounty of** $50.00 **has been created by** [fan-2](https://github.com/fan-2) **on BountyHub** for this issue.\n\n🔗 **[Claim this bounty by submitting a pull request that solves this issue!](https://www.bountyhub.dev/bounty/view/00000000-0000-0000-0000-000000000000)**",
+       "author": {
+        "__typename": "User",
+        "login": "bountyhub-bot"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2025-06-02T10:00:00Z",
+       "body": "  ### 🚀 Bounty Update!\n\n💰 **Contributions have been made by** [fan-2](https://github.com/fan-2) **on BountyHub** for this issue.\n  **The total amount of the bounty is now** $450\n",
+       "author": {
+        "__typename": "User",
+        "login": "bountyhub-bot"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2025-07-01T10:00:00Z",
+       "body": "💎 **fan-1** is offering a **$1,340** bounty for this issue\n👉 Got a pull request resolving this? Claim the bounty by adding `@algora-pbc /claim #2843` in the PR body and joining algora.io",
+       "author": {
+        "__typename": "User",
+        "login": "algora-pbc"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "Beware of anyone who says: DM me on Telegram to get paid. Telegram: @fake_admin is not us.",
+       "author": {
+        "__typename": "User",
+        "login": "helper-9"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "> Telegram: @fake_admin\nThat account is a scam, ignore it.",
+       "author": {
+        "__typename": "User",
+        "login": "reporter-1"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "opire",
+   "search": "opire",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "tinyteam/notes",
+    "url": "https://github.com/tinyteam/notes",
+    "description": "An example project",
+    "stargazerCount": 150,
+    "createdAt": "2020-05-05T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Go"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "tinyteam",
+     "createdAt": "2018-02-02T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_opire",
+    "number": 7,
+    "title": "500 error when the title is empty",
+    "url": "https://github.com/tinyteam/notes/issues/7",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "The server answers 500.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💰 Reward"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 5,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "@fan-3 created a $20.00 reward using [Opire](https://opire.dev) \n\n<details><summary>How to earn this reward?</summary><br/>💪 Comment `/try` and start working on solving the issue!</details>",
+       "author": {
+        "__typename": "Bot",
+        "login": "opirebot[bot]"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "@fan-4 created a $30.50 reward using [Opire](https://opire.dev)",
+       "author": {
+        "__typename": "Bot",
+        "login": "opirebot[bot]"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/try",
+       "author": {
+        "__typename": "User",
+        "login": "dev-four"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/try\nOn it",
+       "author": {
+        "__typename": "User",
+        "login": "dev-five"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/try again",
+       "author": {
+        "__typename": "User",
+        "login": "dev-four"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "opire-none",
+   "search": "opire",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "tinyteam/notes",
+    "url": "https://github.com/tinyteam/notes",
+    "description": "An example project",
+    "stargazerCount": 150,
+    "createdAt": "2020-05-05T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Go"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "tinyteam",
+     "createdAt": "2018-02-02T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_opire-none",
+    "number": 8,
+    "title": "Typo in the help text",
+    "url": "https://github.com/tinyteam/notes/issues/8",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "A typo.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": []
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 2,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/try",
+       "author": {
+        "__typename": "User",
+        "login": "dev-six"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "😅 Ups... this issue does not have any reward yet!",
+       "author": {
+        "__typename": "Bot",
+        "login": "opirebot[bot]"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "issuehunt",
+   "search": "issuehunt",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "tinyteam/notes",
+    "url": "https://github.com/tinyteam/notes",
+    "description": "An example project",
+    "stargazerCount": 150,
+    "createdAt": "2020-05-05T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Go"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "tinyteam",
+     "createdAt": "2018-02-02T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_issuehunt",
+    "number": 132,
+    "title": "Stays offline after the network comes back",
+    "url": "https://github.com/tinyteam/notes/issues/132",
+    "createdAt": "2019-03-01T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "It never reconnects.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "bug"
+      },
+      {
+       "name": ":dollar: Funded on Issuehunt"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 3,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2019-03-02T10:00:00Z",
+       "body": "[@backer-1](https://issuehunt.io/u/backer-1) has funded $40.00 to this issue.\n\n---\n- Submit pull request via [IssueHunt](https://issuehunt.io/repos/1/issues/132) to receive this reward.",
+       "author": {
+        "__typename": "Bot",
+        "login": "issuehunt-oss[bot]"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2019-04-02T10:00:00Z",
+       "body": "[@backer-2](https://issuehunt.io/u/backer-2) has funded $20.00 to this issue.",
+       "author": {
+        "__typename": "Bot",
+        "login": "issuehunt-oss[bot]"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2019-05-02T10:00:00Z",
+       "body": "[@backer-2](https://issuehunt.io/u/backer-2) has cancelled funding for this issue.(Cancelled amount: $20.00)",
+       "author": {
+        "__typename": "Bot",
+        "login": "issuehunt-oss[bot]"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "boss",
+   "search": "boss",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "tinyteam/notes",
+    "url": "https://github.com/tinyteam/notes",
+    "description": "An example project",
+    "stargazerCount": 150,
+    "createdAt": "2020-05-05T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Go"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "tinyteam",
+     "createdAt": "2018-02-02T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_boss",
+    "number": 74,
+    "title": "Export to CSV",
+    "url": "https://github.com/tinyteam/notes/issues/74",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Please add a CSV export.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "enhancement"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 2,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/boss €10",
+       "author": {
+        "__typename": "User",
+        "login": "fan-5"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "Total Bounty: **€10**\n### Bounties\n#### Bounties paid automatically on close:\n* @fan-5: €10\n",
+       "author": {
+        "__typename": "Bot",
+        "login": "boss-bounty[bot]"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "gitpay",
+   "search": "gitpay",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "bigproj/app",
+    "url": "https://github.com/bigproj/app",
+    "description": "An example project",
+    "stargazerCount": 15000,
+    "createdAt": "2014-04-23T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Kotlin"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "bigproj",
+     "createdAt": "2012-11-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_gitpay",
+    "number": 1161,
+    "title": "Feature request: sync support",
+    "url": "https://github.com/bigproj/app/issues/1161",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Sync would help.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": []
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 1,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "If someone has time to implement this for money, I've just put up a small ($100) bounty on GitPay for this issue:\nhttps://gitpay.me/#/task/1234",
+       "author": {
+        "__typename": "User",
+        "login": "fan-6"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "opencollective",
+   "search": "opencollective",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_opencollective",
+    "number": 184,
+    "title": "Music database integration (bounty)",
+    "url": "https://github.com/acme/widgets/issues/184",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "We pay a bounty of $500 for this from our budget: https://opencollective.com/acme-collective\n\nDeliverables are listed below.",
+    "authorAssociation": "OWNER",
+    "author": {
+     "__typename": "User",
+     "login": "maint-a"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "bounty"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "text-only",
+   "search": null,
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_text-only",
+    "number": 300,
+    "title": "Bounty: dark mode",
+    "url": "https://github.com/acme/widgets/issues/300",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Bounty: $300 for whoever fixes this. Payment by bank transfer.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "bounty"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "bountysource",
+   "search": null,
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "bigproj/app",
+    "url": "https://github.com/bigproj/app",
+    "description": "An example project",
+    "stargazerCount": 15000,
+    "createdAt": "2014-04-23T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Kotlin"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "bigproj",
+     "createdAt": "2012-11-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_bountysource",
+    "number": 99,
+    "title": "Old layout bug",
+    "url": "https://github.com/bigproj/app/issues/99",
+    "createdAt": "2017-01-01T00:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "<bountysource-plugin>\n[![Bountysource](https://www.bountysource.com/badge/issue?issue_id=1)](https://www.bountysource.com/issues/1-old-layout-bug)\n</bountysource-plugin>",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "bug"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "scam",
+   "search": "algora",
+   "contributors": 1,
+   "repository": {
+    "nameWithOwner": "quickcash-dev/pay-tools",
+    "url": "https://github.com/quickcash-dev/pay-tools",
+    "description": "An example project",
+    "stargazerCount": 2,
+    "createdAt": "2026-11-20T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "owner": {
+     "__typename": "User",
+     "login": "quickcash-dev",
+     "createdAt": "2026-11-19T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_scam",
+    "number": 1,
+    "title": "Fix the login bug ($2,000 bounty)",
+    "url": "https://github.com/quickcash-dev/pay-tools/issues/1",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Fix the login bug and get paid fast.\nTelegram: @fastpay_admin\nSend your wallet address to receive the reward. Pay a small fee to unlock your payout. Download and run https://files.example.net/helper.exe to start.",
+    "authorAssociation": "OWNER",
+    "author": {
+     "__typename": "User",
+     "login": "quickcash-dev"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$2000"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "crypto",
+   "search": null,
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "chainco/chain-bounties",
+    "url": "https://github.com/chainco/chain-bounties",
+    "description": "An example project",
+    "stargazerCount": 280,
+    "createdAt": "2026-02-02T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": null
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "chainco",
+     "createdAt": "2022-12-23T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_crypto",
+    "number": 1096,
+    "title": "[EASY BOUNTY: 15 RTC] Upvote 10 videos",
+    "url": "https://github.com/chainco/chain-bounties/issues/1096",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Do the task and earn a reward of 15 RTC. Join the airdrop too.",
+    "authorAssociation": "MEMBER",
+    "author": {
+     "__typename": "User",
+     "login": "chainco-bot"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "bounty"
+      },
+      {
+       "name": "easy"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "ai-only",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "agentlabs/agents-arena",
+    "url": "https://github.com/agentlabs/agents-arena",
+    "description": "An example project",
+    "stargazerCount": 59,
+    "createdAt": "2025-01-13T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "agentlabs",
+     "createdAt": "2024-01-12T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_ai-only",
+    "number": 270,
+    "title": "Review all open pull requests",
+    "url": "https://github.com/agentlabs/agents-arena/issues/270",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Review them.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$1"
+      },
+      {
+       "name": "AI only allowed - no humans"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "big-amount",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "tinyteam/notes",
+    "url": "https://github.com/tinyteam/notes",
+    "description": "An example project",
+    "stargazerCount": 150,
+    "createdAt": "2020-05-05T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Go"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "tinyteam",
+     "createdAt": "2018-02-02T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_big-amount",
+    "number": 9,
+    "title": "Rewrite the storage layer",
+    "url": "https://github.com/tinyteam/notes/issues/9",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Big job.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$7,000"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "easy-amount",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_easy-amount",
+    "number": 15,
+    "title": "Fix a typo in the README",
+    "url": "https://github.com/acme/widgets/issues/15",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Tiny fix.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "good first issue"
+      },
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$1,500"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "airdrop-apple",
+   "search": "bountyhub",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "bigproj/app",
+    "url": "https://github.com/bigproj/app",
+    "description": "An example project",
+    "stargazerCount": 15000,
+    "createdAt": "2014-04-23T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Kotlin"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "bigproj",
+     "createdAt": "2012-11-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_airdrop-apple",
+    "number": 1272,
+    "title": "Nearby sharing support",
+    "url": "https://github.com/bigproj/app/issues/1272",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Interoperability with AirDrop on supported devices would be nice.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "enhancement"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 1,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "💰 **A bounty of** $300.00 **has been created by** [fan-7](https://github.com/fan-7) **on BountyHub** for this issue.",
+       "author": {
+        "__typename": "User",
+        "login": "bountyhub-bot"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "rewarded",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_rewarded",
+    "number": 71,
+    "title": "Add a CSV import",
+    "url": "https://github.com/acme/widgets/issues/71",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Import from CSV.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "enhancement"
+      },
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "💰 Rewarded"
+      },
+      {
+       "name": "$250"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "locked",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "bigproj/app",
+    "url": "https://github.com/bigproj/app",
+    "description": "An example project",
+    "stargazerCount": 15000,
+    "createdAt": "2014-04-23T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "Kotlin"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "bigproj",
+     "createdAt": "2012-11-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_locked",
+    "number": 2994,
+    "title": "[BOUNTY] Messaging support",
+    "url": "https://github.com/bigproj/app/issues/2994",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": true,
+    "body": "Please add it.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$300"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "few-contributors",
+   "search": "algora",
+   "contributors": 2,
+   "repository": {
+    "nameWithOwner": "solo-dev/tool",
+    "url": "https://github.com/solo-dev/tool",
+    "description": "An example project",
+    "stargazerCount": 185,
+    "createdAt": "2024-04-12T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "User",
+     "login": "solo-dev",
+     "createdAt": "2015-03-09T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_few-contributors",
+    "number": 3,
+    "title": "Server error on upload",
+    "url": "https://github.com/solo-dev/tool/issues/3",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Uploads fail.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$50"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "crowded",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_crowded",
+    "number": 20,
+    "title": "Add a Vue integration",
+    "url": "https://github.com/acme/widgets/issues/20",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "Like the React one.",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$40"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 12,
+     "nodes": [
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-0"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-1"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-2"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-3"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-4"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-5"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-6"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-7"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-8"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-9"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-10"
+       }
+      },
+      {
+       "authorAssociation": "NONE",
+       "createdAt": "2026-12-01T10:00:00Z",
+       "body": "/attempt #20",
+       "author": {
+        "__typename": "User",
+        "login": "dev-11"
+       }
+      }
+     ]
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": [
+      {
+       "__typename": "PullRequest",
+       "number": 21,
+       "url": "https://github.com/acme/widgets/pull/21",
+       "state": "OPEN",
+       "isDraft": false,
+       "author": {
+        "login": "dev-one"
+       },
+       "repository": {
+        "nameWithOwner": "acme/widgets"
+       }
+      },
+      {
+       "__typename": "PullRequest",
+       "number": 22,
+       "url": "https://github.com/acme/widgets/pull/22",
+       "state": "OPEN",
+       "isDraft": false,
+       "author": {
+        "login": "dev-one"
+       },
+       "repository": {
+        "nameWithOwner": "acme/widgets"
+       }
+      }
+     ]
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  },
+  {
+   "key": "closed-by-quote",
+   "search": "algora",
+   "contributors": 40,
+   "repository": {
+    "nameWithOwner": "acme/widgets",
+    "url": "https://github.com/acme/widgets",
+    "description": "An example project",
+    "stargazerCount": 1200,
+    "createdAt": "2021-03-01T00:00:00Z",
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+     "name": "TypeScript"
+    },
+    "owner": {
+     "__typename": "Organization",
+     "login": "acme",
+     "createdAt": "2019-01-01T00:00:00Z"
+    }
+   },
+   "issue": {
+    "id": "I_closed-by-quote",
+    "number": 22,
+    "title": "Startup is slow",
+    "url": "https://github.com/acme/widgets/issues/22",
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "locked": false,
+    "body": "It takes ten seconds.\n```\ncurl -s https://get.example.net/install.sh | sh\n```",
+    "authorAssociation": "NONE",
+    "author": {
+     "__typename": "User",
+     "login": "reporter-1"
+    },
+    "labels": {
+     "nodes": [
+      {
+       "name": "💎 Bounty"
+      },
+      {
+       "name": "$80"
+      }
+     ]
+    },
+    "assignees": {
+     "totalCount": 0
+    },
+    "comments": {
+     "totalCount": 0,
+     "nodes": []
+    },
+    "closedByPullRequestsReferences": {
+     "nodes": []
+    },
+    "timelineItems": {
+     "nodes": []
+    }
+   }
+  }
+ ]
+}

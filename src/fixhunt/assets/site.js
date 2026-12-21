@@ -32,6 +32,14 @@
     });
   }
 
+  /* On a narrow screen the page list scrolls: show the current page ------ */
+  var pagesNav = document.querySelector(".pages");
+  var current = pagesNav && pagesNav.querySelector('[aria-current="page"]');
+  if (current && pagesNav.scrollWidth > pagesNav.clientWidth) {
+    var left = current.getBoundingClientRect().left - pagesNav.getBoundingClientRect().left + pagesNav.scrollLeft;
+    pagesNav.scrollLeft = left - (pagesNav.clientWidth - current.offsetWidth) / 2;
+  }
+
   /* On a phone the how-to starts folded, so the list is close ---------- */
   var how = document.querySelector("details.how");
   if (how && window.matchMedia("(max-width: 560px)").matches) how.open = false;
@@ -312,7 +320,7 @@
 
   function hiddenCard(item) {
     var card = document.createElement("article");
-    card.className = "card bounty hidden-bounty enter";
+    card.className = "card hidden-bounty enter";
     var head = document.createElement("div");
     head.className = "card-head";
     var h = document.createElement("h3");
@@ -321,7 +329,7 @@
     a.rel = "nofollow noopener ugc";
     h.appendChild(a);
     head.appendChild(h);
-    head.appendChild(text("span", item.amount_text || "amount unknown", "amount"));
+    head.appendChild(text("span", item.amount_text || "amount not stated", item.amount == null ? "amount none" : "amount"));
     card.appendChild(head);
     var facts = [item.repo, item.platform_name, item.posted ? "posted " + item.posted : ""].filter(Boolean).join(", ");
     card.appendChild(text("p", facts, "meta"));

@@ -5,6 +5,7 @@ from __future__ import annotations
 import http.client
 import json
 import os
+import re
 import shutil
 import subprocess
 import threading
@@ -48,7 +49,7 @@ class Client:
         self.remaining: Optional[int] = None
         self.reset_at: Optional[str] = None
 
-    def _request(self, url: str, payload: Optional[dict] = None) -> Any:
+    def _request(self, url: str, payload: Optional[dict] = None, with_headers: bool = False) -> Any:
         data = json.dumps(payload).encode() if payload is not None else None
         headers = {
             "Authorization": f"Bearer {self.token}",
@@ -63,7 +64,9 @@ class Client:
             request = urllib.request.Request(url, data=data, headers=headers, method="POST" if data else "GET")
             try:
                 with urllib.request.urlopen(request, timeout=self.timeout) as response:
-                    return json.load(response)
+                    raw = response.read()
+                    body = json.loads(raw) if raw.strip() else None
+                    return (body, response.headers) if with_headers else body
             except urllib.error.HTTPError as error:
                 body = error.read().decode("utf-8", "replace")
                 last = f"HTTP {error.code}: {body[:200]}"
@@ -101,6 +104,14 @@ class Client:
 
     def rest(self, path: str) -> Any:
         return self._request(path if path.startswith("http") else f"{API}{path}")
+
+    def count(self, path: str) -> int:
+        """How long a REST list is: ask for one item per page and read the number of the last page."""
+        body, headers = self._request(path if path.startswith("http") else f"{API}{path}", with_headers=True)
+        last = re.search(r'[?&]page=(\d+)[^>]*>;\s*rel="last"', headers.get("Link") or "")
+        if last:
+            return int(last.group(1))
+        return len(body) if isinstance(body, list) else 0
 
 
 def fetch_page(url: str, timeout: int = 15, limit: int = 600_000) -> Optional[str]:

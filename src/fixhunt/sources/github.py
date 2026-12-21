@@ -76,6 +76,26 @@ query($owner: String!, $name: String!, $issues: Int!, $prs: String!) {
 }
 """
 
+POLICY_QUERY = """
+query($owner: String!, $name: String!) {
+  rateLimit { cost remaining resetAt }
+  repository(owner: $owner, name: $name) {
+    nameWithOwner
+    defaultBranchRef { name }
+    root: object(expression: "HEAD:") { %(tree)s }
+    dotgithub: object(expression: "HEAD:.github") { %(tree)s }
+    docs: object(expression: "HEAD:docs") { %(tree)s }
+    templates: object(expression: "HEAD:.github/PULL_REQUEST_TEMPLATE") { %(tree)s }
+    templates2: object(expression: "HEAD:.github/pull_request_template") { %(tree)s }
+  }
+  community: repository(owner: $owner, name: ".github") {
+    root: object(expression: "HEAD:") { %(tree)s }
+    dotgithub: object(expression: "HEAD:.github") { %(tree)s }
+    docs: object(expression: "HEAD:docs") { %(tree)s }
+  }
+}
+""" % {"tree": TREE}
+
 SEARCH_QUERY = """
 query($q: String!, $n: Int!) {
   rateLimit { cost remaining resetAt }
@@ -281,6 +301,42 @@ def to_issue(node: dict, repo: str) -> dict:
     )
 
 
+def _policy(client: Client, repo: str, branch: str, node: dict, community: Optional[dict], follow_links: bool) -> dict:
+    """Read the policy files a repository has and classify what they say about AI."""
+    owner, _, name = repo.partition("/")
+    picked = _pick_files(node, community)
+    try:
+        texts = _read_files(client, owner, name, picked)
+    except GitHubError:
+        texts = {}
+    urls = {}
+    for path in texts:
+        if path.startswith(f"{owner}/.github/"):
+            urls[path] = f"https://github.com/{owner}/.github/blob/HEAD/{path.split('/.github/', 1)[1]}"
+        else:
+            urls[path] = f"https://github.com/{repo}/blob/{branch}/{path}"
+    for path in picked["own"]:
+        texts.setdefault(path, "")
+        urls.setdefault(path, f"https://github.com/{repo}/blob/{branch}/{path}")
+    if follow_links:
+        for url, page in _follow_links(texts, repo).items():
+            texts[url] = page
+            urls[url] = url
+    return classify({k: v or "" for k, v in texts.items()}, urls, curated.find("github", "github.com", repo)).to_dict()
+
+
+def repo_policy(client: Client, repo: str, follow_links: bool = True) -> dict:
+    """The AI policy of one GitHub repository, without reading its issues."""
+    owner, _, name = repo.partition("/")
+    data, errors = client.graphql(POLICY_QUERY, {"owner": owner, "name": name})
+    node = data.get("repository")
+    if not node:
+        message = next((e.get("message") for e in errors if (e.get("path") or [""])[0] == "repository"), None)
+        raise GitHubError(message or "repository not found")
+    branch = (node.get("defaultBranchRef") or {}).get("name") or "HEAD"
+    return _policy(client, node.get("nameWithOwner") or repo, branch, node, data.get("community"), follow_links)
+
+
 def fetch(client: Client, repo: str, options: dict) -> Tuple[dict, List[dict], int]:
     """Return (record, issues in the shared shape, open issue count)."""
     owner, _, name = repo.partition("/")
@@ -345,28 +401,7 @@ def fetch(client: Client, repo: str, options: dict) -> Tuple[dict, List[dict], i
         "sampled": len(nodes),
     }
 
-    # AI policy
-    picked = _pick_files(node, (data or {}).get("community"))
-    try:
-        texts = _read_files(client, owner, name, picked)
-    except GitHubError:
-        texts = {}
-    urls = {}
-    for path in texts:
-        if path.startswith(f"{owner}/.github/"):
-            urls[path] = f"https://github.com/{owner}/.github/blob/HEAD/{path.split('/.github/', 1)[1]}"
-        else:
-            urls[path] = f"https://github.com/{repo}/blob/{branch}/{path}"
-    for path in picked["own"]:
-        texts.setdefault(path, "")
-        urls.setdefault(path, f"https://github.com/{repo}/blob/{branch}/{path}")
-    if options.get("follow_links", True):
-        for url, page in _follow_links(texts, repo).items():
-            texts[url] = page
-            urls[url] = url
-    record["policy"] = classify(
-        {k: v or "" for k, v in texts.items()}, urls, curated.find("github", "github.com", repo)
-    ).to_dict()
+    record["policy"] = _policy(client, repo, branch, node, (data or {}).get("community"), options.get("follow_links", True))
 
     issues = node.get("issues") or {}
     items = [to_issue(n, repo) for n in issues.get("nodes") or [] if n]
