@@ -82,7 +82,7 @@ FORBID = [
         r"\b(?:not|never)\s+(?:been\s+|be\s+)?(?:written|generated|created|produced|made|assisted|designed|coded)\s+(?:by|with|using)\b",
         r"\b(?:do not|don't|does not|doesn't|will not|won't|no longer)\s+(?:accept|allow|permit|merge|welcome|take)\b",
         r"\b(?:must|may|shall)\s+not\s+(?:be\s+)?(?:use|used|submit|submitted|open|opened|contain|include|written|generated|created|made|committed|contributed|merged|included)\b",
-        r"\b(?:not|never)\s+(?:be\s+)?(?:accepted|allowed|permitted|welcome|welcomed|merged|tolerated)\b",
+        r"\b(?:not|never)\s+(?:be\s+)?(?:accepted|allowed|permitted|authori[sz]ed|welcome|welcomed|merged|tolerated)\b",
         r"\b(?:is|are|be)\s+(?:strictly\s+)?(?:prohibited|forbidden|banned|disallowed)\b",
         r"\b(?:ban|bans|banned|prohibit|prohibits|forbid|forbids)\b",
         r"\bwill\s+be\s+(?:closed|rejected|banned|blocked)\b",
@@ -250,9 +250,14 @@ def mentions_ai(text: str) -> bool:
     return bool(AI_UPPER.search(cleaned) or AI_WORDS.search(cleaned))
 
 
+# Bold or italic words: "do **not** accept" reads as "do not accept".
+EMPHASIS = re.compile(r"(\*\*|__|\*)(?=\S)(.+?)(?<=\S)\1")
+
+
 def _clean(line: str) -> str:
     line = re.sub(r"<!--|-->", " ", line)
     line = BULLET.sub("", line, count=1)
+    line = EMPHASIS.sub(r"\2", line)
     return line.strip().strip("*_").strip()
 
 

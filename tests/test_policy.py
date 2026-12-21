@@ -89,6 +89,10 @@ class PolicyTest(unittest.TestCase):
             "content, and must not be committed.",
             "We do not accept any works that are partially or fully authored by coding agents based on large "
             "language models (LLM).",
+            "We do **not** accept AI-generated pull requests.",
+            "AI generated contributions are __not__ *allowed*.",
+            "Automated agents and autonomous AI systems are not authorized to modify, analyze, or generate "
+            "contributions for this repository.",
         ):
             self.assertEqual(classify({"CONTRIBUTING.md": text}).label, "forbids", text)
 
