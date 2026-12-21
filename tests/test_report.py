@@ -76,6 +76,12 @@ class ReportTest(unittest.TestCase):
         self.assertIn('data-level="hard"', page)
         self.assertIn('<span class="host">bugs.kde.org</span>', page)
         self.assertIn('href="../newcomers/" aria-current="page"', page)
+        self.assertIn('href="../popular/"', page)
+        report["preset"] = "popular"
+        page = to_html(report)
+        self.assertIn('href="../popular/" aria-current="page"', page)
+        self.assertIn('href="../newcomers/"', page)
+        self.assertIn("bugs in popular projects that ask for help", page)
         self.assertIn("bug 7", to_terminal(report, color=False))
         self.assertIn("| easy? (typo) |", to_markdown(report))
 

@@ -6,6 +6,7 @@ import argparse
 import os
 import re
 import sys
+from datetime import date, timedelta
 from typing import List, Optional
 
 from . import __version__
@@ -161,6 +162,15 @@ def preset_targets(name: str) -> List[dict]:
     return [make_target("github", project=e) if isinstance(e, str) else make_target(**e) for e in PRESETS[name]["targets"]]
 
 
+def preset_searches(name: str, today: Optional[date] = None) -> List[str]:
+    """The GitHub searches of a preset, one per language, with the date filled in."""
+    spec = PRESETS[name].get("search")
+    if not spec:
+        return []
+    since = ((today or date.today()) - timedelta(days=spec.get("pushed_days", 14))).isoformat()
+    return [spec["query"].format(language=language, since=since) for language in spec["languages"]]
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     if argv[:1] == ["scan"]:
@@ -170,10 +180,14 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     if args.list_presets:
         for name, preset in sorted(PRESETS.items()):
-            print(f"{name}: {preset['title']} ({len(preset['targets'])} projects)")
+            searches = preset_searches(name)
+            size = f"{len(searches)} searches" if searches else f"{len(preset['targets'])} projects"
+            print(f"{name}: {preset['title']} ({size})")
             for target in preset_targets(name):
                 where = "" if target["source"] == "github" else f"  ({target['source']} on {target['host']})"
                 print(f"  {name_of(target)}{where}")
+            for query in searches:
+                print(f"  search: {query}")
         return 0
 
     for repo in args.repo:
@@ -202,7 +216,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     if flagged:
         targets += flagged
         sources.append("projects given on the command line")
-    if not (targets or args.search or args.contributors_of):
+    searches = [(q, PRESETS[args.preset]["search"].get("limit", args.limit)) for q in preset_searches(args.preset)] if args.preset else []
+    searches += [(q, args.limit) for q in args.search or []]
+    if not (targets or searches or args.contributors_of):
         parser.error("tell me what to scan: --preset, --repo, --search, --contributors-of or --source with --project")
 
     skip = []
@@ -213,7 +229,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             parser.error(f"unknown policy label {unknown[0]!r}, use: {', '.join(ORDER)}")
 
     client = None
-    if args.search or args.contributors_of or any(t["source"] == "github" for t in targets):
+    if searches or args.contributors_of or any(t["source"] == "github" for t in targets):
         token = find_token(args.token)
         if not token:
             print(
@@ -223,14 +239,15 @@ def main(argv: Optional[List[str]] = None) -> int:
             )
             return 2
         client = Client(token)
-    for query in args.search or []:
+    for query, limit in searches:
         try:
-            found = search_repos(client, query, args.limit)
+            found = search_repos(client, query, limit)
         except GitHubError as error:
             print(f"Search failed: {error}", file=sys.stderr)
             return 1
         targets += [make_target("github", project=r) for r in found]
-        sources.append(f'the search "{query}"')
+        if query in (args.search or []):
+            sources.append(f'the search "{query}"')
     if args.contributors_of:
 
         def say(message: str) -> None:

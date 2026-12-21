@@ -2,6 +2,10 @@
 
 A plain "owner/name" string is a GitHub repository. A dict names a project on
 another tracker, with the same fields as the command line options.
+
+A preset can also have a "search": a GitHub repository search run once per
+language, where {language} is the language and {since} is the date
+"pushed_days" ago. "limit" is how many repositories each search takes.
 """
 
 PRESETS = {
@@ -64,5 +68,15 @@ PRESETS = {
             {"source": "launchpad", "project": "neutron", "labels": ["low-hanging-fruit"]},
             {"source": "launchpad", "project": "horizon"},
         ],
+    },
+    "popular": {
+        "title": "Popular projects that ask for help",
+        "targets": [],
+        "search": {
+            "query": "language:{language} stars:>3000 help-wanted-issues:>2 pushed:>{since} archived:false",
+            "languages": ["Python", "TypeScript", "JavaScript", "Go", "Rust", "Java", "Kotlin", "C++", "C#", "PHP"],
+            "pushed_days": 14,
+            "limit": 8,
+        },
     },
 }

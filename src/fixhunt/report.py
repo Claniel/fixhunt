@@ -65,8 +65,17 @@ PAGES = {
         "Open bugs from newcomer friendly projects on GitLab, Codeberg, Bugzilla, Jira and Launchpad, "
         "scored, sorted by difficulty and explained, with each project's AI policy.",
     ),
+    "popular": (
+        "fixhunt: bugs in popular projects that ask for help",
+        "Open bugs in well known projects whose maintainers label issues as help wanted, across ten languages, "
+        "scored, sorted by difficulty and explained, with what each project says about using AI tools.",
+    ),
 }
-NAV = (("minecraft", "Minecraft plugins", ""), ("newcomers", "Newcomer bugs outside GitHub", "newcomers/"))
+NAV = (
+    ("minecraft", "Minecraft plugins", ""),
+    ("newcomers", "Newcomer bugs outside GitHub", "newcomers/"),
+    ("popular", "Popular projects asking for help", "popular/"),
+)
 
 
 def ref(issue: dict) -> str:
@@ -444,7 +453,7 @@ def _repo_block(r: dict, top: Optional[int]) -> str:
 def _nav(preset: Optional[str]) -> str:
     if preset not in dict((p, 1) for p, _, _ in NAV):
         return ""
-    base = "../" if preset == "newcomers" else ""
+    base = "../" if dict((p, path) for p, _, path in NAV)[preset] else ""
     links = []
     for name, text, path in NAV:
         current = ' aria-current="page"' if name == preset else ""

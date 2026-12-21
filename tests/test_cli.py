@@ -57,9 +57,37 @@ class CliTest(unittest.TestCase):
         with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
             cli.main(["--repo", "a/b", "--difficulty", "medium"])
 
+class PopularPresetTest(unittest.TestCase):
+    def test_one_search_per_language_with_a_recent_date(self):
+        queries = cli.preset_searches("popular", today=cli.date(2026, 12, 21))
+        self.assertEqual(len(queries), 10)
+        self.assertIn("language:C# stars:>3000 help-wanted-issues:>2 pushed:>2026-12-07 archived:false", queries)
+        self.assertEqual(cli.preset_searches("minecraft"), [])
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_the_preset_runs_its_searches_and_keeps_its_name(self):
+        seen = []
+
+        def fake_search(client, query, limit):
+            seen.append((query.split()[0], limit))
+            return ["x/" + query.split()[0].split(":")[1]]
+
+        def fake_scan(context, targets, options, progress):
+            return {"preset": options["preset"], "count": len(targets)}
+
+        saved = cli.find_token, cli.Client, cli.search_repos, cli.scan, cli.to_json
+        cli.find_token, cli.Client = (lambda token: "token"), (lambda token: object())
+        cli.search_repos, cli.scan = fake_search, fake_scan
+        cli.to_json = lambda report: f"{report['preset']} {report['count']}"
+        try:
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                code = cli.main(["--preset", "popular", "--json", "--no-cache", "--quiet"])
+        finally:
+            cli.find_token, cli.Client, cli.search_repos, cli.scan, cli.to_json = saved
+        self.assertEqual(code, 0)
+        self.assertEqual(seen[0], ("language:Python", 8))
+        self.assertEqual(len(seen), 10)
+        self.assertEqual(out.getvalue(), "popular 10")
 
 
 class SearchTest(unittest.TestCase):
@@ -87,3 +115,7 @@ class SearchTest(unittest.TestCase):
         self.assertEqual(queries, ["language:go", "language:rust"])
         self.assertEqual(scanned, ["a/go", "a/both", "a/rust"])
         self.assertEqual(out.getvalue(), 'the search "language:go" and the search "language:rust"')
+
+
+if __name__ == "__main__":
+    unittest.main()
