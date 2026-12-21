@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T19:42:26Z",
+  "generated": "2026-12-21T20:41:19Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -1960,34 +1960,6 @@
           }
         },
         {
-          "ref": "#7002",
-          "number": 7002,
-          "title": "Bedrock 26.70: chest window opened in place of another (title change) closes itself about 1 second later",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7002",
-          "labels": [],
-          "created": "2026-12-14",
-          "updated": "2026-12-14",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#7001",
           "number": 7001,
           "title": "Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim",
@@ -2415,34 +2387,6 @@
           }
         },
         {
-          "ref": "#6858",
-          "number": 6858,
-          "title": "GUI Closes on Menu Transfer... sometimes.",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6858",
-          "labels": [],
-          "created": "2026-11-01",
-          "updated": "2026-11-25",
-          "comments": 10,
-          "score": 54,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "hard to reproduce",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6954",
           "number": 6954,
           "title": "Bedrock players freeze and chunks don't load after switching backend (Velocity), likely regression from #6892",
@@ -2818,8 +2762,8 @@
         }
       ],
       "hidden": {
+        "has open PR": 3,
         "assigned": 1,
-        "has open PR": 1,
         "not a fixable bug": 1
       }
     },
@@ -9273,15 +9217,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 238,
+    "candidates": 236,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 225,
+      "normal": 223,
       "hard": 7
     },
     "sources": {
-      "github": 238
+      "github": 236
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T19:42:53Z",
+  "generated": "2026-12-21T20:41:46Z",
   "source": "the popular preset",
   "preset": "popular",
   "settings": {
@@ -20,7 +20,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "error": null,
       "description": ":books: Freely available programming books",
-      "stars": 404088,
+      "stars": 404092,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -56,7 +56,7 @@
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "error": null,
       "description": "Curated list of project-based tutorials",
-      "stars": 291952,
+      "stars": 291954,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -457,7 +457,7 @@
       "url": "https://github.com/langchain-ai/langchain",
       "error": null,
       "description": "The agent engineering platform.",
-      "stars": 151036,
+      "stars": 151037,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -565,13 +565,13 @@
       "url": "https://github.com/vllm-project/vllm",
       "error": null,
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stars": 99278,
+      "stars": 99282,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 6451,
+        "merged_prs_90d": 6453,
         "outside_prs_90d": 61,
         "outside_authors": 44,
         "sampled": 100
@@ -664,92 +664,6 @@
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#76485",
-          "number": 76485,
-          "title": "[Bug]: NIXL applies CPU-backend NUMA affinity to out-of-tree accelerators",
-          "url": "https://github.com/vllm-project/vllm/issues/76485",
-          "labels": [
-            "bug",
-            "kv-connector"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "#76519",
-          "number": 76519,
-          "title": "[Bug]: sparse_nccl weight updates silently corrupt MoE expert weights with the default Hopper MoE backend (FlashInfer CuTe-DSL); the repacked-backend refusal only runs with use_load_plan",
-          "url": "https://github.com/vllm-project/vllm/issues/76519",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76425",
-          "number": 76425,
-          "title": "[Bug] compute_token_to_req_indices: empty (numel=0) tensor launches the kernel past its allocation — illegal memory access",
-          "url": "https://github.com/vllm-project/vllm/issues/76425",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#76325",
           "number": 76325,
           "title": "[Bug] apply_top_k_top_p_triton silently reads wrong per-row k/p values for non-contiguous k/p tensors (strides ignored)",
@@ -807,9 +721,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 24,
-        "claimed": 5,
-        "not a fixable bug": 6
+        "has open PR": 27,
+        "not a fixable bug": 7,
+        "claimed": 4
       }
     },
     {
@@ -819,7 +733,7 @@
       "url": "https://github.com/bytedance/deer-flow",
       "error": null,
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": 86680,
+      "stars": 86683,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -931,7 +845,7 @@
       "url": "https://github.com/scikit-learn/scikit-learn",
       "error": null,
       "description": "scikit-learn: machine learning in Python",
-      "stars": 68634,
+      "stars": 68635,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1408,7 +1322,7 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "error": null,
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 460449,
+      "stars": 460447,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1771,15 +1685,15 @@
       "url": "https://github.com/stablyai/orca",
       "error": null,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 201775,
+      "stars": 201812,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 24471,
-        "outside_prs_90d": 53,
-        "outside_authors": 16,
+        "merged_prs_90d": 24492,
+        "outside_prs_90d": 52,
+        "outside_authors": 18,
         "sampled": 100
       },
       "policy": {
@@ -1829,7 +1743,7 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 8788,
+      "open_issues": 8778,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1930,20 +1844,21 @@
           }
         },
         {
-          "ref": "#76435",
-          "number": 76435,
-          "title": "[Bug]: Native Claude chat: background subagents' results never reach the lead, and finished subagents aren't visible",
-          "url": "https://github.com/stablyai/orca/issues/76435",
+          "ref": "#71731",
+          "number": 71731,
+          "title": "[Bug]: Agent Session History drops a long Claude session from results after the index refreshes",
+          "url": "https://github.com/stablyai/orca/issues/71731",
           "labels": [],
-          "created": "2026-12-21",
+          "created": "2026-12-17",
           "updated": "2026-12-21",
-          "comments": 3,
-          "score": 48,
+          "comments": 2,
+          "score": 53,
           "reasons": [
             "title describes a bug",
             "has steps to reproduce",
+            "other people hit it too",
             "active in the last 2 weeks",
-            "3 comments"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1958,19 +1873,20 @@
           }
         },
         {
-          "ref": "#76467",
-          "number": 76467,
-          "title": "[Bug]: Server + one mirroring desktop still double-push the same alert when the desktop copy comes after the host's 5 s burst slot",
-          "url": "https://github.com/stablyai/orca/issues/76467",
+          "ref": "#76492",
+          "number": 76492,
+          "title": "[Bug]: Claude model list stays stale after the CLI starts offering new models (Opus 5.6 / Sonnet 5.6 missing)",
+          "url": "https://github.com/stablyai/orca/issues/76492",
           "labels": [
-            "os:macos"
+            "os:Windows"
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
-          "score": 40,
+          "score": 48,
           "reasons": [
             "title describes a bug",
+            "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
           ],
@@ -1982,7 +1898,37 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "a single bug with no special signs"
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76488",
+          "number": 76488,
+          "title": "[Bug]: Screen recording prompt (\"bypass private window picker\") returns after every update because Orca Agents.app moves to a new terminal-host path",
+          "url": "https://github.com/stablyai/orca/issues/76488",
+          "labels": [
+            "os:macos"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -2012,38 +1958,11 @@
               "a single bug with no special signs"
             ]
           }
-        },
-        {
-          "ref": "#76393",
-          "number": 76393,
-          "title": "[Bug]: Claude native chat stops syncing live events until the relay is restarted",
-          "url": "https://github.com/stablyai/orca/issues/76393",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 40,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
         }
       ],
       "hidden": {
-        "has open PR": 8,
-        "not a fixable bug": 24,
+        "not a fixable bug": 23,
+        "has open PR": 9,
         "assigned": 1
       }
     },
@@ -2054,7 +1973,7 @@
       "url": "https://github.com/microsoft/vscode",
       "error": null,
       "description": "Visual Studio Code",
-      "stars": 194623,
+      "stars": 194625,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2150,9 +2069,38 @@
           "https://github.com/microsoft/vscode/wiki/How-to-Contribute#pull-requests"
         ]
       },
-      "open_issues": 17351,
+      "open_issues": 17353,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#354506",
+          "number": 354506,
+          "title": "Agent sessions: copilot-runtime spawns a new set of stdio MCP servers per turn/sub-agent and never terminates the previous ones (process and memory leak)",
+          "url": "https://github.com/microsoft/vscode/issues/354506",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling",
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#354489",
           "number": 354489,
@@ -2184,10 +2132,10 @@
         }
       ],
       "hidden": {
-        "assigned": 16,
-        "not a fixable bug": 19,
-        "closed off by labels": 1,
-        "has open PR": 3
+        "assigned": 17,
+        "has open PR": 4,
+        "not a fixable bug": 16,
+        "closed off by labels": 1
       }
     },
     {
@@ -2197,7 +2145,7 @@
       "url": "https://github.com/excalidraw/excalidraw",
       "error": null,
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "stars": 137785,
+      "stars": 137788,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2272,7 +2220,7 @@
       "url": "https://github.com/nexu-io/open-design",
       "error": null,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 113017,
+      "stars": 113020,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2457,38 +2405,10 @@
               "a single bug with no special signs"
             ]
           }
-        },
-        {
-          "ref": "#10055",
-          "number": 10055,
-          "title": "[Bug]: Claude Code shows as \"not authenticated\" when auth comes from ~/.zshrc exports (GUI launch does not inherit shell env)",
-          "url": "https://github.com/nexu-io/open-design/issues/10055",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
         }
       ],
       "hidden": {
-        "has open PR": 9,
+        "has open PR": 10,
         "closed off by labels": 22,
         "not a fixable bug": 5
       }
@@ -2500,13 +2420,13 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "error": null,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 111507,
+      "stars": 111517,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 4885,
+        "merged_prs_90d": 4886,
         "outside_prs_90d": 11,
         "outside_authors": 4,
         "sampled": 100
@@ -2909,15 +2829,15 @@
       "url": "https://github.com/google-gemini/gemini-cli",
       "error": null,
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "stars": 110162,
+      "stars": 110163,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 265,
+        "merged_prs_90d": 266,
         "outside_prs_90d": 78,
-        "outside_authors": 15,
+        "outside_authors": 16,
         "sampled": 100
       },
       "policy": {
@@ -3003,7 +2923,7 @@
           "docs/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 545,
+      "open_issues": 543,
       "scanned_issues": 40,
       "issues": [
         {
@@ -3292,7 +3212,7 @@
       "url": "https://github.com/ant-design/ant-design",
       "error": null,
       "description": "An enterprise-class UI design language and React UI library",
-      "stars": 100687,
+      "stars": 100688,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -3845,37 +3765,9 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 638,
+      "open_issues": 637,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#68442",
-          "number": 68442,
-          "title": "cli: --config-file does not escape spaces or quotes in ConfigReader::GetNodeOptions(), breaking values with spaces and mis-tokenizing quotes",
-          "url": "https://github.com/nodejs/node/issues/68442",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#67964",
           "number": 67964,
@@ -4264,7 +4156,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 13,
+        "has open PR": 14,
         "not a fixable bug": 9,
         "closed off by labels": 7,
         "claimed": 1
@@ -4277,7 +4169,7 @@
       "url": "https://github.com/tt-a1i/archify",
       "error": null,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 112992,
+      "stars": 113002,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4585,7 +4477,7 @@
       "url": "https://github.com/louislam/uptime-kuma",
       "error": null,
       "description": "A fancy self-hosted monitoring tool",
-      "stars": 95775,
+      "stars": 95776,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4683,6 +4575,38 @@
       "open_issues": 753,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#8078",
+          "number": 8078,
+          "title": "[2.5.8] Status page renders blank (white screen) — incidentClass crashes on undefined.incident.style",
+          "url": "https://github.com/louislam/uptime-kuma/issues/8078",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-10-29",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 71,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "crash with a stack trace to start from"
+            ]
+          }
+        },
         {
           "ref": "#8400",
           "number": 8400,
@@ -4881,7 +4805,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 23,
+        "not a fixable bug": 22,
         "has open PR": 7,
         "closed off by labels": 3,
         "claimed": 2
@@ -4894,13 +4818,13 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "error": null,
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89870,
+      "stars": 89880,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3655,
+        "merged_prs_90d": 3657,
         "outside_prs_90d": 48,
         "outside_authors": 21,
         "sampled": 100
@@ -6029,7 +5953,7 @@
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "error": null,
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "stars": 69911,
+      "stars": 69914,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -6578,7 +6502,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1700,
+        "merged_prs_90d": 1706,
         "outside_prs_90d": 5,
         "outside_authors": 2,
         "sampled": 100
@@ -6645,9 +6569,73 @@
           "webpack/.github/.github/pull_request_template.md"
         ]
       },
-      "open_issues": 43,
-      "scanned_issues": 36,
+      "open_issues": 45,
+      "scanned_issues": 38,
       "issues": [
+        {
+          "ref": "#24343",
+          "number": 24343,
+          "title": "5.114 JS minifier turns an if/else into a ternary with a block: `t?{r=5800e=5}:r=5800` (invalid JS)",
+          "url": "https://github.com/webpack/webpack/issues/24343",
+          "labels": [
+            "area: optimization",
+            "regression"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 71,
+          "reasons": [
+            "labelled regression",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#24342",
+          "number": 24342,
+          "title": "5.114: JS minifier drops the values of an inlined object literal passed to an inlined call (SyntaxError in hugerte 1.0.15's theme)",
+          "url": "https://github.com/webpack/webpack/issues/24342",
+          "labels": [
+            "area: optimization",
+            "regression"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 71,
+          "reasons": [
+            "labelled regression",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#23271",
           "number": 23271,
@@ -7185,7 +7173,7 @@
       "url": "https://github.com/golang/go",
       "error": null,
       "description": "The Go programming language",
-      "stars": 138408,
+      "stars": 138409,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7427,43 +7415,10 @@
               "53 comments, much history to read"
             ]
           }
-        },
-        {
-          "ref": "#83709",
-          "number": 83709,
-          "title": "cmd/objdump: VZEROUPPER is decoded as four bytes, garbling the next instruction",
-          "url": "https://github.com/golang/go/issues/83709",
-          "labels": [
-            "NeedsFix",
-            "release-blocker",
-            "compiler/runtime"
-          ],
-          "created": "2026-12-04",
-          "updated": "2026-12-21",
-          "comments": 4,
-          "score": 20,
-          "reasons": [
-            "issue type is Bug",
-            "a maintainer comment says it may be fixed or a duplicate",
-            "active in the last 2 weeks"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 33
+        "not a fixable bug": 34
       }
     },
     {
@@ -7473,7 +7428,7 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "error": null,
       "description": "Production-Grade Container Scheduling and Management",
-      "stars": 127852,
+      "stars": 127854,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7881,9 +7836,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 10,
-        "not a fixable bug": 16,
-        "claimed": 4,
+        "not a fixable bug": 15,
+        "has open PR": 12,
+        "claimed": 3,
         "closed off by labels": 1,
         "assigned": 2
       }
@@ -7895,7 +7850,7 @@
       "url": "https://github.com/caddyserver/caddy",
       "error": null,
       "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-      "stars": 80314,
+      "stars": 80315,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8043,7 +7998,7 @@
       "url": "https://github.com/grafana/grafana",
       "error": null,
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-      "stars": 78648,
+      "stars": 78647,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8450,8 +8405,8 @@
         }
       ],
       "hidden": {
-        "claimed": 6,
-        "has open PR": 6,
+        "claimed": 5,
+        "has open PR": 7,
         "not a fixable bug": 18,
         "closed off by labels": 3
       }
@@ -8884,7 +8839,7 @@
       "url": "https://github.com/prometheus/prometheus",
       "error": null,
       "description": "The Prometheus monitoring system and time series database.",
-      "stars": 68480,
+      "stars": 68483,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8973,7 +8928,7 @@
       "url": "https://github.com/rclone/rclone",
       "error": null,
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61835,
+      "stars": 61836,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -9163,7 +9118,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "error": null,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 59755,
+      "stars": 59756,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -9382,7 +9337,7 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "error": null,
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 136754,
+      "stars": 136760,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -10008,7 +9963,7 @@
       "url": "https://github.com/tauri-apps/tauri",
       "error": null,
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "stars": 113936,
+      "stars": 113938,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -10735,7 +10690,7 @@
       "url": "https://github.com/denoland/deno",
       "error": null,
       "description": "A modern runtime for JavaScript and TypeScript.",
-      "stars": 109146,
+      "stars": 109148,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -10978,7 +10933,7 @@
       "url": "https://github.com/astral-sh/uv",
       "error": null,
       "description": "An extremely fast Python package and project manager, written in Rust.",
-      "stars": 93585,
+      "stars": 93587,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -11344,8 +11299,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 27,
         "assigned": 2,
+        "not a fixable bug": 27,
         "has open PR": 4,
         "closed off by labels": 1
       }
@@ -11357,7 +11312,7 @@
       "url": "https://github.com/rtk-ai/rtk",
       "error": null,
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90615,
+      "stars": 90622,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-18",
@@ -11588,7 +11543,7 @@
       "url": "https://github.com/alacritty/alacritty",
       "error": null,
       "description": "A cross-platform, OpenGL terminal emulator.",
-      "stars": 66569,
+      "stars": 66570,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-20",
@@ -11856,7 +11811,7 @@
       "url": "https://github.com/sharkdp/bat",
       "error": null,
       "description": "A cat(1) clone with wings.",
-      "stars": 61918,
+      "stars": 61920,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -11876,12 +11831,12 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 332,
+      "open_issues": 333,
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "not a fixable bug": 27,
-        "has open PR": 11,
+        "not a fixable bug": 28,
+        "has open PR": 10,
         "closed off by labels": 2
       }
     },
@@ -11892,7 +11847,7 @@
       "url": "https://github.com/meilisearch/meilisearch",
       "error": null,
       "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-      "stars": 60277,
+      "stars": 60274,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -12680,13 +12635,13 @@
       "url": "https://github.com/elastic/elasticsearch",
       "error": null,
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "stars": 79631,
+      "stars": 79630,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 7482,
+        "merged_prs_90d": 7486,
         "outside_prs_90d": 29,
         "outside_authors": 16,
         "sampled": 100
@@ -12777,80 +12732,67 @@
           "https://www.elastic.co/contributor-agreement/"
         ]
       },
-      "open_issues": 5036,
+      "open_issues": 5038,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#171231",
-          "number": 171231,
-          "title": "ES|QL: STATS BY x = f(x), y = x fails with \"optimized incorrectly due to missing references\"",
-          "url": "https://github.com/elastic/elasticsearch/issues/171231",
+          "ref": "#171364",
+          "number": 171364,
+          "title": "[CI] MixedClusterClientYamlTestSuiteIT test {yaml=synonyms/90_synonyms_reloading_for_synset/Reload analyzers for specific synonym set} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171364",
           "labels": [
-            ">bug",
-            "Team:Analytics",
-            ":Analytics/ES|QL"
+            ":Search Relevance/Analysis",
+            ">test-failure",
+            "needs:risk",
+            "Team:Search Relevance"
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 3,
-          "score": 50,
+          "comments": 2,
+          "score": 66,
           "reasons": [
-            "labelled >bug",
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
             "a maintainer confirmed it in a comment",
-            "merged PR #171218 mentions it, it may be fixed already",
             "active in the last 2 weeks",
-            "3 comments"
+            "2 comments"
           ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [
-            {
-              "number": 171218,
-              "url": "https://github.com/elastic/elasticsearch/pull/171218",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
+          "flags": [],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "a single bug with no special signs"
+              "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#171247",
-          "number": 171247,
-          "title": "[CI] SearchWithRandomIOExceptionsIT testRandomDirectoryIOExceptions failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171247",
+          "ref": "#171366",
+          "number": 171366,
+          "title": "[CI] ParallelHashAggregationOperatorTests testBytesRefPromotionClosesOriginBeforeWorkersConsume failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171366",
           "labels": [
-            ":Search/Search DO NOT USE",
             ">test-failure",
-            "needs:triage",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
             "needs:risk"
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 2,
-          "score": 38,
+          "comments": 1,
+          "score": 56,
           "reasons": [
             "title describes a bug",
             "has steps to reproduce",
-            "a maintainer confirmed it in a comment",
-            "commit ce34730 mentions it, it may be fixed on a branch already",
+            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "2 comments"
+            "1 comment"
           ],
-          "flags": [
-            "maybe fixed"
-          ],
+          "flags": [],
           "pull_requests": [],
           "claim": null,
           "skip": null,
@@ -12898,13 +12840,56 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#97819",
+          "number": 97819,
+          "title": "Indexing pressure does not account for ingest pipelines which increase the size of documents",
+          "url": "https://github.com/elastic/elasticsearch/issues/97819",
+          "labels": [
+            ">bug",
+            ":Distributed/Ingest Node",
+            "Team:Distributed"
+          ],
+          "created": "2023-07-19",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 35,
+          "reasons": [
+            "labelled >bug",
+            "merged PR #148493 mentions it, it may be fixed already",
+            "active in the last 2 weeks"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 148493,
+              "url": "https://github.com/elastic/elasticsearch/pull/148493",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 3 years"
+            ]
+          }
         }
       ],
       "hidden": {
-        "has open PR": 18,
-        "not a fixable bug": 13,
+        "has open PR": 19,
+        "not a fixable bug": 14,
         "claimed": 1,
-        "assigned": 5
+        "assigned": 2
       }
     },
     {
@@ -12914,7 +12899,7 @@
       "url": "https://github.com/termux/termux-app",
       "error": null,
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stars": 67592,
+      "stars": 67596,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -13509,7 +13494,7 @@
       "url": "https://github.com/dbeaver/dbeaver",
       "error": null,
       "description": "Free universal database tool and SQL client",
-      "stars": 52778,
+      "stars": 52775,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -13729,7 +13714,7 @@
       "url": "https://github.com/apache/dubbo",
       "error": null,
       "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
-      "stars": 41569,
+      "stars": 41568,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -14630,8 +14615,8 @@
         }
       ],
       "hidden": {
-        "claimed": 1,
         "not a fixable bug": 15,
+        "claimed": 1,
         "closed off by labels": 1,
         "has open PR": 5,
         "assigned": 1
@@ -14644,13 +14629,13 @@
       "url": "https://github.com/keycloak/keycloak",
       "error": null,
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "stars": 38484,
+      "stars": 38486,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1355,
+        "merged_prs_90d": 1358,
         "outside_prs_90d": 68,
         "outside_authors": 23,
         "sampled": 100
@@ -14739,7 +14724,7 @@
           "docs/pull_request_template.md"
         ]
       },
-      "open_issues": 3091,
+      "open_issues": 3089,
       "scanned_issues": 40,
       "issues": [
         {
@@ -14913,8 +14898,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 12,
-        "claimed": 2,
+        "not a fixable bug": 11,
+        "claimed": 3,
         "has open PR": 20,
         "assigned": 1
       }
@@ -15291,7 +15276,7 @@
       "url": "https://github.com/pppscn/SmsForwarder",
       "error": null,
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
-      "stars": 29731,
+      "stars": 29732,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-21",
@@ -15385,7 +15370,7 @@
       "url": "https://github.com/open-ani/animeko",
       "error": null,
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stars": 22726,
+      "stars": 22727,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-13",
@@ -15810,7 +15795,7 @@
       "url": "https://github.com/android/nowinandroid",
       "error": null,
       "description": "A fully functional Android app built entirely with Kotlin and Jetpack Compose",
-      "stars": 22223,
+      "stars": 22222,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-21",
@@ -17978,7 +17963,7 @@
       "url": "https://github.com/ankidroid/Anki-Android",
       "error": null,
       "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
-      "stars": 12519,
+      "stars": 12520,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-21",
@@ -18428,7 +18413,7 @@
           "pull_requests": [],
           "claim": {
             "by": "haddo-livefront",
-            "days": 447,
+            "days": 448,
             "maintainer": false
           },
           "skip": null,
@@ -18520,14 +18505,14 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "error": null,
       "description": "LLM inference in C/C++",
-      "stars": 140103,
+      "stars": 140106,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2471,
-        "outside_prs_90d": 67,
+        "merged_prs_90d": 2473,
+        "outside_prs_90d": 66,
         "outside_authors": 34,
         "sampled": 100
       },
@@ -18607,9 +18592,40 @@
           "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
         ]
       },
-      "open_issues": 887,
+      "open_issues": 889,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#35452",
+          "number": 35452,
+          "title": "Misc. bug: Muse Glimmer 1.5 + draft-dflash2 (--split-mode tensor) crashes at ~10K prefill with ggml_new_object OOM and regresses acceptance on master (50283ac)",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35452",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling",
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
         {
           "ref": "#35438",
           "number": 35438,
@@ -18855,7 +18871,7 @@
           ],
           "created": "2026-11-01",
           "updated": "2026-12-21",
-          "comments": 6,
+          "comments": 7,
           "score": 58,
           "reasons": [
             "labelled bug-unconfirmed",
@@ -18894,6 +18910,34 @@
               "hard to reproduce",
               "clear steps to reproduce",
               "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#35456",
+          "number": 35456,
+          "title": "llama-server keep-alive timeout closes idle connections, breaking pooled HTTP clients",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35456",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -19009,34 +19053,6 @@
             "reasons": [
               "clear steps to reproduce",
               "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#35418",
-          "number": 35418,
-          "title": "[Bug] ggml_arange with step == 0 silently builds a tensor with ne[0] = INT64_MIN (ceilf(inf) -> int64 UB); only stop > start is checked",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35418",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -19222,7 +19238,7 @@
           ],
           "created": "2026-09-11",
           "updated": "2026-12-21",
-          "comments": 10,
+          "comments": 11,
           "score": 40,
           "reasons": [
             "labelled bug",
@@ -19284,9 +19300,8 @@
       ],
       "hidden": {
         "not a fixable bug": 8,
-        "has open PR": 9,
-        "claimed": 1,
-        "closed off by labels": 2
+        "has open PR": 10,
+        "claimed": 1
       }
     },
     {
@@ -19302,9 +19317,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 879,
+        "merged_prs_90d": 880,
         "outside_prs_90d": 78,
-        "outside_authors": 11,
+        "outside_authors": 10,
         "sampled": 100
       },
       "policy": {
@@ -19931,7 +19946,7 @@
       "url": "https://github.com/microsoft/terminal",
       "error": null,
       "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-      "stars": 105709,
+      "stars": 105710,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
@@ -20024,7 +20039,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 1704,
+      "open_issues": 1703,
       "scanned_issues": 40,
       "issues": [
         {
@@ -20268,38 +20283,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#21090",
-          "number": 21090,
-          "title": "Intermittent system-wide freeze with NVIDIA GPU timeout (0x141 / nvlddmkm.sys)",
-          "url": "https://github.com/microsoft/terminal/issues/21090",
-          "labels": [
-            "Issue-Bug",
-            "Needs-Triage"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "labelled Issue-Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "hard to reproduce",
               "clear steps to reproduce"
             ]
           }
@@ -20669,13 +20652,12 @@
           ],
           "created": "2026-12-19",
           "updated": "2026-12-21",
-          "comments": 3,
-          "score": 45,
+          "comments": 4,
+          "score": 40,
           "reasons": [
             "title describes a bug",
             "other people hit it too",
-            "active in the last 2 weeks",
-            "3 comments"
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -20800,7 +20782,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 11,
+        "not a fixable bug": 12,
         "locked": 1,
         "has open PR": 5,
         "claimed": 1,
@@ -20814,7 +20796,7 @@
       "url": "https://github.com/tesseract-ocr/tesseract",
       "error": null,
       "description": "Tesseract Open Source OCR Engine (main repository)",
-      "stars": 78023,
+      "stars": 78025,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
@@ -21584,7 +21566,7 @@
       "stars": 77574,
       "language": "C++",
       "archived": false,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 5,
@@ -21610,39 +21592,9 @@
           "docs/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 1015,
+      "open_issues": 1014,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#9657",
-          "number": 9657,
-          "title": "imgui_impl_android multi-context crosstalk in the same process",
-          "url": "https://github.com/ocornut/imgui/issues/9657",
-          "labels": [
-            "backends"
-          ],
-          "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 2,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#9630",
           "number": 9630,
@@ -21850,7 +21802,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 33
+        "not a fixable bug": 34
       }
     },
     {
@@ -21866,7 +21818,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 933,
+        "merged_prs_90d": 938,
         "outside_prs_90d": 0,
         "outside_authors": 0,
         "sampled": 100
@@ -22455,14 +22407,14 @@
       "url": "https://github.com/ClickHouse/ClickHouse",
       "error": null,
       "description": "ClickHouse® is a real-time analytics database management system",
-      "stars": 51647,
+      "stars": 51649,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 13832,
-        "outside_prs_90d": 60,
+        "merged_prs_90d": 13855,
+        "outside_prs_90d": 57,
         "outside_authors": 6,
         "sampled": 100
       },
@@ -22551,7 +22503,7 @@
           "docs/AGENTS.md"
         ]
       },
-      "open_issues": 8454,
+      "open_issues": 8459,
       "scanned_issues": 40,
       "issues": [
         {
@@ -22559,7 +22511,9 @@
           "number": 145055,
           "title": "CPU workload scheduler: background merges hang forever in CPULeaseAllocation::renew with all slots in flight and the CPU idle (cpu_slot_preemption = 1)",
           "url": "https://github.com/ClickHouse/ClickHouse/issues/145055",
-          "labels": [],
+          "labels": [
+            "comp-scheduler"
+          ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
@@ -22578,35 +22532,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#145046",
-          "number": 145046,
-          "title": "PostgreSQL protocol: `DEALLOCATE ALL` does not deallocate prepared statements",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/145046",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals",
               "clear steps to reproduce"
             ]
           }
@@ -22706,37 +22631,6 @@
           }
         },
         {
-          "ref": "#145003",
-          "number": 145003,
-          "title": "Error when converting an array of strings to an array of numbers using the `accurateCastOrDefault` function",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/145003",
-          "labels": [
-            "comp-regular-function",
-            "unexpected behaviour"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#144945",
           "number": 144945,
           "title": "max_execution_time is not observed while a vector similarity index is loaded into the cache (loader and waiting queries)",
@@ -22800,8 +22694,9 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 11,
-        "has open PR": 19,
+        "not a fixable bug": 13,
+        "assigned": 1,
+        "has open PR": 18,
         "closed off by labels": 2
       }
     },
@@ -22818,7 +22713,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 225,
+        "merged_prs_90d": 226,
         "outside_prs_90d": 7,
         "outside_authors": 1,
         "sampled": 100
@@ -23785,7 +23680,7 @@
       "url": "https://github.com/dotnet/aspnetcore",
       "error": null,
       "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
-      "stars": 38584,
+      "stars": 38583,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-21",
@@ -24048,7 +23943,7 @@
       "url": "https://github.com/icsharpcode/ILSpy",
       "error": null,
       "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
-      "stars": 27374,
+      "stars": 27375,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-20",
@@ -24339,7 +24234,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 587,
+        "merged_prs_90d": 588,
         "outside_prs_90d": 14,
         "outside_authors": 10,
         "sampled": 100
@@ -24781,8 +24676,8 @@
         }
       ],
       "hidden": {
-        "assigned": 5,
         "not a fixable bug": 16,
+        "assigned": 5,
         "has open PR": 8
       }
     },
@@ -24793,7 +24688,7 @@
       "url": "https://github.com/dotnet/runtime",
       "error": null,
       "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
-      "stars": 18522,
+      "stars": 18521,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-21",
@@ -24943,39 +24838,6 @@
           }
         },
         {
-          "ref": "#139688",
-          "number": 139688,
-          "title": "Process-wide deadlock between EventListener.Dispose and EventSource creation during parallel execution",
-          "url": "https://github.com/dotnet/runtime/issues/139688",
-          "labels": [
-            "area-System.Diagnostics.Tracing",
-            "untriaged"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (untriaged)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "concurrency or race condition",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#138301",
           "number": 138301,
           "title": "Test failure: NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected",
@@ -25057,36 +24919,33 @@
           }
         },
         {
-          "ref": "#96798",
-          "number": 96798,
-          "title": "Error while retrieving client Settings for PipelineArtifact. HttpRequestException: nodename nor servname provided, or not known (vsblobprodcus3.vsblob.visualstudio.com:443)",
-          "url": "https://github.com/dotnet/runtime/issues/96798",
+          "ref": "#138096",
+          "number": 138096,
+          "title": "[Test Failure] NoClientCert_DefaultValue_ResumeSucceeds fails to resume TLS 1.3",
+          "url": "https://github.com/dotnet/runtime/issues/138096",
           "labels": [
-            "arch-arm64",
-            "os-macos",
-            "area-Infrastructure",
-            "runtime-coreclr",
+            "area-System.Net.Security",
+            "blocking-clean-ci",
             "Known Build Error"
           ],
-          "created": "2024-01-10",
+          "created": "2026-11-22",
           "updated": "2026-12-21",
-          "comments": 2,
-          "score": 46,
+          "comments": 1,
+          "score": 48,
           "reasons": [
-            "filed with a bug template",
+            "issue type is Bug",
             "has steps to reproduce",
-            "has an error log or stack trace",
-            "merged PR #135671 mentions it, it may be fixed already",
+            "merged PR #138078 mentions it, it may be fixed already",
             "active in the last 2 weeks",
-            "2 comments"
+            "1 comment"
           ],
           "flags": [
             "maybe fixed"
           ],
           "pull_requests": [
             {
-              "number": 135671,
-              "url": "https://github.com/dotnet/runtime/pull/135671",
+              "number": 138078,
+              "url": "https://github.com/dotnet/runtime/pull/138078",
               "state": "MERGED",
               "draft": false,
               "same_repo": true,
@@ -25100,6 +24959,7 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "protocol or networking internals",
               "clear steps to reproduce"
             ]
           }
@@ -25149,162 +25009,33 @@
           }
         },
         {
-          "ref": "#136560",
-          "number": 136560,
-          "title": "Test failure: System.Net.Security.Tests.TlsSessionTests.ServerSession_ExternalValidation_ConcurrentSessionsPreserveOwnCertificateChain",
-          "url": "https://github.com/dotnet/runtime/issues/136560",
-          "labels": [
-            "area-System.Net.Security",
-            "blocking-clean-ci-optional",
-            "Known Build Error"
-          ],
-          "created": "2026-10-28",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 40,
-          "reasons": [
-            "issue type is Bug",
-            "merged PR #132425 mentions it, it may be fixed already",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [
-            {
-              "number": 132425,
-              "url": "https://github.com/dotnet/runtime/pull/132425",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "concurrency or race condition",
-              "security sensitive"
-            ]
-          }
-        },
-        {
-          "ref": "#135628",
-          "number": 135628,
-          "title": "Test failure: System.Net.Security.Tests.TlsSessionTests.ClientSession_ExternalCertificateValidation_AcceptWithDefaultValidation_FailsOnUntrustedCert fails with \"Assert.NotNull() Failure: Value is null\"",
-          "url": "https://github.com/dotnet/runtime/issues/135628",
-          "labels": [
-            "area-System.Net.Security",
-            "blocking-clean-ci",
-            "Known Build Error"
-          ],
-          "created": "2026-10-12",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 40,
-          "reasons": [
-            "issue type is Bug",
-            "merged PR #138443 mentions it, it may be fixed already",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [
-            {
-              "number": 138443,
-              "url": "https://github.com/dotnet/runtime/pull/138443",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "security sensitive"
-            ]
-          }
-        },
-        {
-          "ref": "#133446",
-          "number": 133446,
-          "title": "WebSocketTests.ReceiveAsync_WhenDisposedInParallel_DoesNotGetStuck fails with unexpected exception",
-          "url": "https://github.com/dotnet/runtime/issues/133446",
-          "labels": [
-            "area-System.Net.Sockets",
-            "blocking-clean-ci",
-            "Known Build Error"
-          ],
-          "created": "2026-09-08",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 40,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#133098",
-          "number": 133098,
-          "title": "[ci-scan] Hang: System.Net.Http.Functional.Tests.HttpClientHandlerTest_BasicAuth.RefreshesPreAuthCredentialsOnChange",
-          "url": "https://github.com/dotnet/runtime/issues/133098",
+          "ref": "#137887",
+          "number": 137887,
+          "title": "Test failure: System.Net.Http.Functional.Tests.PlatformHandler_HttpClientHandler_ServerCertificates_Http2_Test.UseCallback_BadCertificate_ExpectedPolicyErrors",
+          "url": "https://github.com/dotnet/runtime/issues/137887",
           "labels": [
             "area-System.Net.Http",
             "test-bug",
             "blocking-clean-ci",
             "Known Build Error"
           ],
-          "created": "2026-09-02",
+          "created": "2026-11-19",
           "updated": "2026-12-21",
-          "comments": 2,
+          "comments": 1,
           "score": 40,
           "reasons": [
             "labelled test-bug",
-            "merged PR #133854 mentions it, it may be fixed already",
+            "merged PR #137930 mentions it, it may be fixed already",
             "active in the last 2 weeks",
-            "2 comments"
+            "1 comment"
           ],
           "flags": [
             "maybe fixed"
           ],
           "pull_requests": [
             {
-              "number": 133854,
-              "url": "https://github.com/dotnet/runtime/pull/133854",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 134414,
-              "url": "https://github.com/dotnet/runtime/pull/134414",
+              "number": 137930,
+              "url": "https://github.com/dotnet/runtime/pull/137930",
               "state": "MERGED",
               "draft": false,
               "same_repo": true,
@@ -25323,28 +25054,158 @@
           }
         },
         {
-          "ref": "#135664",
-          "number": 135664,
-          "title": "Test failure: ConnectAsync_CancellationRequestedAfterConnect_ThrowsOperationCanceledException: SocketException in the loopback server's AcceptAsync",
-          "url": "https://github.com/dotnet/runtime/issues/135664",
+          "ref": "#134884",
+          "number": 134884,
+          "title": "Test failure: ServerDisconnectDuringSetup_PropagatesMeaningfulException",
+          "url": "https://github.com/dotnet/runtime/issues/134884",
           "labels": [
-            "area-System.Net.Sockets",
+            "area-System.Net.Http",
             "blocking-clean-ci",
-            "untriaged",
             "Known Build Error"
           ],
-          "created": "2026-10-13",
+          "created": "2026-09-29",
           "updated": "2026-12-21",
           "comments": 2,
-          "score": 35,
+          "score": 40,
           "reasons": [
             "title describes a bug",
-            "not triaged yet (untriaged)",
             "active in the last 2 weeks",
             "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#133435",
+          "number": 133435,
+          "title": "[macOS 26] dotnet dev-certs fails to save HTTPS developer certificate in Helix",
+          "url": "https://github.com/dotnet/runtime/issues/133435",
+          "labels": [
+            "area-System.Security",
+            "Known Build Error"
+          ],
+          "created": "2026-09-08",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 38,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "merged PR #133386 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 133386,
+              "url": "https://github.com/dotnet/runtime/pull/133386",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 133385,
+              "url": "https://github.com/dotnet/runtime/pull/133385",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 133364,
+              "url": "https://github.com/dotnet/runtime/pull/133364",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 133391,
+              "url": "https://github.com/dotnet/runtime/pull/133391",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 133388,
+              "url": "https://github.com/dotnet/runtime/pull/133388",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#118906",
+          "number": 118906,
+          "title": "8.0: Http2_IncorrectServerPreface_RequestFailsWithAppropriateHttpProtocolException failed",
+          "url": "https://github.com/dotnet/runtime/issues/118906",
+          "labels": [
+            "area-System.Net.Http",
+            "test-bug",
+            "Known Build Error"
+          ],
+          "created": "2025-08-19",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 35,
+          "reasons": [
+            "labelled test-bug",
+            "merged PR #117878 mentions it, it may be fixed already",
+            "active in the last 2 weeks"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 117878,
+              "url": "https://github.com/dotnet/runtime/pull/117878",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 119103,
+              "url": "https://github.com/dotnet/runtime/pull/119103",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -25410,58 +25271,6 @@
           }
         },
         {
-          "ref": "#112093",
-          "number": 112093,
-          "title": "[linux_x64_minifullaot/llvmfullaot, 10.0] class loader exception type assertion fails",
-          "url": "https://github.com/dotnet/runtime/issues/112093",
-          "labels": [
-            "area-Codegen-AOT-mono",
-            "Known Build Error"
-          ],
-          "created": "2025-02-03",
-          "updated": "2026-12-21",
-          "comments": 4,
-          "score": 28,
-          "reasons": [
-            "title describes a bug",
-            "has an error log or stack trace",
-            "merged PR #123377 mentions it, it may be fixed already",
-            "active in the last 2 weeks"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [
-            {
-              "number": 123377,
-              "url": "https://github.com/dotnet/runtime/pull/123377",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 124050,
-              "url": "https://github.com/dotnet/runtime/pull/124050",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "crash with a stack trace to start from"
-            ]
-          }
-        },
-        {
           "ref": "#113060",
           "number": 113060,
           "title": "[Mono][10.0] Runtime test \"test76531\" fails in the LLVM (and mini) Full AOT configuration on linux-x64",
@@ -25516,9 +25325,9 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 19,
-        "has open PR": 6,
-        "assigned": 1
+        "assigned": 4,
+        "not a fixable bug": 22,
+        "has open PR": 3
       }
     },
     {
@@ -25528,7 +25337,7 @@
       "url": "https://github.com/Flow-Launcher/Flow.Launcher",
       "error": null,
       "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
-      "stars": 16394,
+      "stars": 16396,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-19",
@@ -25577,38 +25386,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4845",
-          "number": 4845,
-          "title": "BUG: pressing hotkey to open flow launcher crashes it",
-          "url": "https://github.com/Flow-Launcher/Flow.Launcher/issues/4845",
-          "labels": [
-            "bug"
-          ],
-          "created": "2026-12-16",
-          "updated": "2026-12-16",
-          "comments": 0,
-          "score": 71,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "crash with a stack trace to start from"
             ]
           }
         },
@@ -25956,8 +25733,8 @@
         }
       ],
       "hidden": {
+        "has open PR": 9,
         "not a fixable bug": 16,
-        "has open PR": 8,
         "closed off by labels": 2,
         "claimed": 2
       }
@@ -26314,13 +26091,13 @@
       "url": "https://github.com/dotnet/efcore",
       "error": null,
       "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
-      "stars": 14830,
+      "stars": 14829,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 585,
+        "merged_prs_90d": 586,
         "outside_prs_90d": 47,
         "outside_authors": 20,
         "sampled": 100
@@ -26344,7 +26121,7 @@
           ".github/copilot-instructions.md"
         ]
       },
-      "open_issues": 2264,
+      "open_issues": 2263,
       "scanned_issues": 40,
       "issues": [
         {
@@ -26522,9 +26299,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 15,
+        "has open PR": 14,
         "assigned": 3,
-        "not a fixable bug": 16,
+        "not a fixable bug": 17,
         "claimed": 1
       }
     },
@@ -26775,7 +26552,7 @@
           "nextcloud/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 1932,
+      "open_issues": 1933,
       "scanned_issues": 40,
       "issues": [
         {
@@ -26941,7 +26718,7 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 66,
           "reasons": [
             "labelled bug",
@@ -26949,7 +26726,7 @@
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -27035,42 +26812,6 @@
           }
         },
         {
-          "ref": "#68394",
-          "number": 68394,
-          "title": "[Bug]: Unified Search Dark Mode CSS Missing Media Query",
-          "url": "https://github.com/nextcloud/server/issues/68394",
-          "labels": [
-            "bug",
-            "0. Needs triage",
-            "feature: theming",
-            "feature: search",
-            "35-feedback"
-          ],
-          "created": "2026-12-16",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "not triaged yet (0. Needs triage)",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#68367",
           "number": 68367,
           "title": "[Bug]: Welcome email: \"Set your password\" is not rendered as a button in Outlook for Windows and reads like a label of \"Install Client\"",
@@ -27123,14 +26864,14 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 58,
           "reasons": [
             "labelled bug",
             "not triaged yet (0. Needs triage)",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -27247,6 +26988,34 @@
           }
         },
         {
+          "ref": "#68580",
+          "number": 68580,
+          "title": "Restoring a version of a file that ONLYOFFICE (or any app other than Text/Collabora) has locked answers HTTP 500: uncaught ManuallyLockedException",
+          "url": "https://github.com/nextcloud/server/issues/68580",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#68554",
           "number": 68554,
           "title": "Server-side encryption with per-user keys: WOPI saves lose or corrupt the previous file version (richdocuments and office)",
@@ -27261,13 +27030,13 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 50,
           "reasons": [
             "labelled bug",
             "not triaged yet (0. Needs triage)",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -27477,14 +27246,14 @@
       "url": "https://github.com/monicahq/monica",
       "error": null,
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
-      "stars": 26126,
+      "stars": 26125,
       "language": "PHP",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 275,
-        "outside_prs_90d": 48,
+        "merged_prs_90d": 277,
+        "outside_prs_90d": 46,
         "outside_authors": 10,
         "sampled": 100
       },
@@ -28346,8 +28115,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 334,
-        "outside_prs_90d": 42,
+        "merged_prs_90d": 335,
+        "outside_prs_90d": 43,
         "outside_authors": 19,
         "sampled": 100
       },
@@ -28653,15 +28422,15 @@
   ],
   "totals": {
     "repos": 79,
-    "candidates": 586,
+    "candidates": 578,
     "errors": 0,
     "difficulty": {
       "easy": 16,
-      "normal": 518,
-      "hard": 52
+      "normal": 512,
+      "hard": 50
     },
     "sources": {
-      "github": 586
+      "github": 578
     }
   }
 }

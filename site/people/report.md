@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the people preset. 117 issues worth a look in 20 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the people preset. 119 issues worth a look in 20 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,24 +8,24 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [llvm/llvm-project](#llvmllvm-project) | Mentions AI | 72 | 0 | 6 | 0 |
-| [python/cpython](#pythoncpython) | Has agent instructions | 76 | 0 | 9 | 1 |
+| [llvm/llvm-project](#llvmllvm-project) | Mentions AI | 73 | 0 | 7 | 0 |
+| [python/cpython](#pythoncpython) | Has agent instructions | 76 | 0 | 10 | 1 |
 | [mattpocock/skills](#mattpocockskills) | AI allowed with rules | 0 | 0 | 6 | 1 |
-| [oxc-project/oxc](#oxc-projectoxc) | AI disclosure required | 83 | 0 | 2 | 0 |
+| [oxc-project/oxc](#oxc-projectoxc) | AI disclosure required | 80 | 0 | 2 | 0 |
 | [earendil-works/pi](#earendil-workspi) | AI allowed with rules | 71 | 0 | 10 | 0 |
-| [octanejs/octane](#octanejsoctane) | AI allowed with rules | 72 | 0 | 3 | 0 |
-| [pingdotgg/t3code](#pingdotggt3code) | Has agent instructions | 69 | 0 | 5 | 1 |
+| [octanejs/octane](#octanejsoctane) | AI allowed with rules | 73 | 0 | 3 | 0 |
+| [pingdotgg/t3code](#pingdotggt3code) | Has agent instructions | 65 | 0 | 5 | 0 |
 | [pierrecomputer/pierre](#pierrecomputerpierre) | AI disclosure required | 15 | 0 | 3 | 0 |
-| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 67 | 1 | 19 | 0 |
+| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 66 | 1 | 20 | 0 |
 | [honojs/hono](#honojshono) | AI allowed with rules | 0 | 1 | 17 | 2 |
 | [TanStack/query](#tanstackquery) | AI allowed with rules | 8 | 0 | 3 | 0 |
 | [ghostty-org/ghostty](#ghostty-orgghostty) | AI disclosure required | 35 | 1 | 5 | 1 |
-| [nodejs/node](#nodejsnode) | Forbids AI | 56 | 0 | 5 | 5 |
+| [curl/curl](#curlcurl) | AI allowed with rules | 3 | 0 | 1 | 0 |
+| [nodejs/node](#nodejsnode) | Forbids AI | 56 | 0 | 4 | 5 |
 | [simonw/files-to-prompt](#simonwfiles-to-prompt) | No AI policy found | 0 | 0 | 1 | 0 |
 | [DefinitelyTyped/DefinitelyTyped](#definitelytypeddefinitelytyped) | Has agent instructions | 87 | 0 | 8 | 0 |
 | [AtsushiSakai/PythonRobotics](#atsushisakaipythonrobotics) | No AI policy found | 2 | 0 | 1 | 0 |
 | [microsoft/TypeScript](#microsofttypescript) | AI disclosure required | 18 | 0 | 0 | 0 |
-| [curl/curl](#curlcurl) | AI allowed with rules | 3 | 0 | 0 | 0 |
 | [kody-hq/kody](#kody-hqkody) | Has agent instructions | 0 | 0 | 0 | 0 |
 | [nodejs/nodejs.org](#nodejsnodejsorg) | No AI policy found | 19 | 0 | 0 | 0 |
 
@@ -40,6 +40,7 @@ Found through @joyeecheung.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 78 | normal? (clear steps to reproduce) | [#255027 [ScalarEvolution] Proving a loop-header PHI comparison wrongly assumes an in-loop guard held on prior iterations](https://github.com/llvm/llvm-project/issues/255027) | labelled regression:17, maintainers marked it confirmed, has steps to reproduce, active in the last 2 weeks |
 | 78 | normal? (clear steps to reproduce) | [#254946 [clang] Assertion `!Current->LocalDecls.contains(D) && "Instantiated local in inner and outer scopes"' failed.](https://github.com/llvm/llvm-project/issues/254946) | labelled crash, maintainers marked it confirmed, has steps to reproduce, active in the last 2 weeks |
 | 70 | normal? (a single bug with no special signs) | [#254979 [LoopVectorize] Predicated load dereferenceability check ignores pointer wrap-around on intermediate iterations, speculating out-of-bounds loads](https://github.com/llvm/llvm-project/issues/254979) | labelled regression:20, maintainers marked it confirmed, active in the last 2 weeks, 0 comments |
 | 55 | normal? (a crash in one known place) | [#254964 [clang] Stack overflow in TypePrinter when a diagnostic prints a deeply nested type (crash on valid and invalid code)](https://github.com/llvm/llvm-project/issues/254964) | labelled crash, active in the last 2 weeks, 1 comment |
@@ -47,7 +48,7 @@ Found through @joyeecheung.
 | 45 | normal? (a single bug with no special signs) | [#254918 [Clang][C++11] Out-of-line conversion operator template definition rejected when dependent enable_if expression is parenthesized](https://github.com/llvm/llvm-project/issues/254918) | filed with a bug template, active in the last 2 weeks, 2 comments |
 | 45 | normal? (a single bug with no special signs) | [#254762 [Flang] Missing diagnostics for nonconstant CHARACTER lengths in statement functions](https://github.com/llvm/llvm-project/issues/254762) | filed with a bug template, active in the last 2 weeks, 2 comments |
 
-Hidden: 19 are not bug reports, 8 have an open PR, 3 are assigned, 2 are closed off by labels, 2 are claimed.
+Hidden: 18 are not bug reports, 8 have an open PR, 3 are assigned, 2 are closed off by labels, 2 are claimed.
 
 ## python/cpython
 
@@ -64,14 +65,14 @@ Found through @sobolevn.
 | 63 | normal? (clear steps to reproduce) | [#164119 tkinter Canvas stays blank on macOS 27 (Tk 9.0.5 / aqua) until window is resized](https://github.com/python/cpython/issues/164119) | labelled type-bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 55 | normal? (a single bug with no special signs) | [#164204 `super(type, None).attr` raises different exceptions before and after LOAD_SUPER_ATTR specialization](https://github.com/python/cpython/issues/164204) | labelled type-bug, active in the last 2 weeks, 0 comments |
 | 55 | hard? (protocol or networking internals, 1 earlier attempt(s) were closed) | [#164144 asyncio selector transport can miss a queued TCP reply after a write error](https://github.com/python/cpython/issues/164144) | labelled type-bug, other people hit it too, active in the last 2 weeks |
+| 55 | normal? (open for 8 years) | [#77639 pdb.run() does not trace destructors of __main__](https://github.com/python/cpython/issues/77639) | labelled type-bug, active in the last 2 weeks, 2 comments |
 | 53 | normal? (1 earlier attempt(s) were closed) | [#118416 etree: Defining the default namespace prefix (`""`) with register_namespace has issues](https://github.com/python/cpython/issues/118416) | maybe fixed, labelled type-bug, has an error log or stack trace, a maintainer confirmed it in a comment, merged PR #163847 mentions it, it may be fixed already |
 | 50 | normal? (a single bug with no special signs) | [#163208 Free-threaded `OrderedDict` iterator: `odictiter_nextkey()` frees `di->di_odict` inside its own critical section -> UAF write in `Py_END_CRITICAL_SECTION()`](https://github.com/python/cpython/issues/163208) | labelled type-bug, not triaged yet (pending), other people hit it too, active in the last 2 weeks |
 | 50 | normal? (1 earlier attempt(s) were closed) | [#162732 shutil.make_archive() silently creates an incomplete ZIP when it cannot list a source directory](https://github.com/python/cpython/issues/162732) | labelled type-bug, active in the last 2 weeks |
 | 50 | normal? (a single bug with no special signs) | [#149697 JIT shim object drops GNU property notes (CET/BTI/PAC) from output binaries](https://github.com/python/cpython/issues/149697) | labelled type-bug, active in the last 2 weeks |
 | 48 | normal? (crash with a stack trace to start from) | [#164175 zipfile: corrupt compressed member data raises the decompressor's exception instead of BadZipFile](https://github.com/python/cpython/issues/164175) | title describes a bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
-| 5 | normal? (open for 14 years) | [#58993 Pdb debugs itself after ^C and a breakpoint is set anywhere](https://github.com/python/cpython/issues/58993) | maybe fixed, labelled type-bug, a maintainer comment says it may be fixed or a duplicate, merged PR #164190 mentions it, it may be fixed already, active in the last 2 weeks |
 
-Hidden: 16 are not bug reports, 13 have an open PR, 1 is claimed.
+Hidden: 15 are not bug reports, 13 have an open PR, 1 is claimed.
 
 ## mattpocock/skills
 
@@ -114,7 +115,7 @@ Found through @Brooooooklyn, starred by @dtolnay, @segunadebayo.
 | 63 | normal? (a single bug with no special signs) | [#31847 react-compiler: A method called on an optional chain in a function passed to a hook is read during render as a cache key](https://github.com/oxc-project/oxc/issues/31847) | issue type is Bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
 | 60 | normal? (a single bug with no special signs) | [#25543 linter: `no-unnecessary-type-assertion` flags inline cast for generic function parameter](https://github.com/oxc-project/oxc/issues/25543) | issue type is Bug, other people hit it too, active in the last 2 weeks, 2 comments |
 
-Hidden: 26 are not bug reports, 11 have an open PR, 1 is claimed.
+Hidden: 26 are not bug reports, 12 have an open PR.
 
 ## earendil-works/pi
 
@@ -174,14 +175,13 @@ Starred by @Brooooooklyn, @kdy1, @nikomatsakis.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 63 | normal? (concurrency or race condition, clear steps to reproduce) | [#62374 [Bug]: Find in Thread counts a typeset formula but highlights the next plain-text occurrence instead](https://github.com/pingdotgg/t3code/issues/62374) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#62363 [Bug]: Copy as Markdown inserts backticks and asterisks into values split across adjacent spans](https://github.com/pingdotgg/t3code/issues/62363) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (concurrency or race condition, clear steps to reproduce) | [#62432 [Bug]:  Copy submenu closes while moving diagonally to Thread ID](https://github.com/pingdotgg/t3code/issues/62432) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#62308 [Bug]: CLAUDE_CODE_ENTRYPOINT=t3-code makes Claude Code skip its `auto` 400K compact window, so 1M threads compact near 968K](https://github.com/pingdotgg/t3code/issues/62308) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 48 | normal? (clear steps to reproduce) | [#62177 [Bug]: macOS 0.1.17: renderer grows by itself and the Mac swaps to 40-47 GB on 16 GB RAM, multi-minute event-loop stalls since the update](https://github.com/pingdotgg/t3code/issues/62177) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 48 | hard? (performance work, needs profiling, concurrency or race condition) | [#62075 [Bug]: Linux desktop nightly backend OOM-crashes at the fixed ~4 GB heap; driven by node count of long-running threads (150k nodes in one thread), and NODE_OPTIONS can't raise the limit](https://github.com/pingdotgg/t3code/issues/62075) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 38 | normal? (concurrency or race condition, clear steps to reproduce) | [#60594 An older queued item blocks automatic inter-thread steering from unrelated senders](https://github.com/pingdotgg/t3code/issues/60594) | maybe fixed, filed with a bug template, has steps to reproduce, merged PR #61455 mentions it, it may be fixed already, active in the last 2 weeks |
 | 33 | normal? (clear steps to reproduce, 4 earlier attempt(s) were closed) | [#39790 [Bug]: Editing and resending a message shows a context handoff from a model to itself](https://github.com/pingdotgg/t3code/issues/39790) | maybe fixed, filed with a bug template, has steps to reproduce, merged PR #49762 mentions it, it may be fixed already, active in the last 2 weeks |
 
-Hidden: 33 have an open PR, 1 is not a bug report.
+Hidden: 34 have an open PR, 1 is not a bug report.
 
 ## pierrecomputer/pierre
 
@@ -217,6 +217,7 @@ Found through @ggerganov.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [#35452 Misc. bug: Muse Glimmer 1.5 + draft-dflash2 (--split-mode tensor) crashes at ~10K prefill with ggml_new_object OOM and regresses acceptance on master (50283ac)](https://github.com/ggml-org/llama.cpp/issues/35452) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35438 Misc. bug: GPU is staying in high power state while idling (audio models)](https://github.com/ggml-org/llama.cpp/issues/35438) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35402 Eval bug: Muse-Glimmer-1.5-30B + draft-dflash2 on CUDA (Windows): "unparsed peg-native output" server error and unexpected server exits](https://github.com/ggml-org/llama.cpp/issues/35402) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35391 Eval bug: GGUF conversion ignores sentence-transformers `max_seq_length`; all-MiniLM-L6-v2 embeds 512 tokens instead of 256](https://github.com/ggml-org/llama.cpp/issues/35391) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
@@ -225,10 +226,9 @@ Found through @ggerganov.
 | 58 | normal? (clear steps to reproduce) | [#34687 Misc. bug: CUDA PAD_REFLECT_1D aborts when ne[2] or ne[3] exceeds 65535](https://github.com/ggml-org/llama.cpp/issues/34687) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#33871 Eval bug: CUDA illegal memory access on ~20K token prefill with Qwen4-35B-A3B (qwen4exp) when -fa on, OK with -fa off](https://github.com/ggml-org/llama.cpp/issues/33871) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
 | 58 | normal? (hard to reproduce, clear steps to reproduce) | [#31509 Eval bug: vulkan: random all-NaN logits on Radeon 680M, gone with integer dot product disabled](https://github.com/ggml-org/llama.cpp/issues/31509) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
-| 53 | normal? (clear steps to reproduce) | [#35409 Misc. bug: /v1/systemone aborts (GGML_ASSERT n_tokens_shared == 0) with an image and several questions on a non-causal decision model](https://github.com/ggml-org/llama.cpp/issues/35409) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | easy? (small text, docs or message change, clear steps to reproduce) | [#35393 Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder "x"), never without the drafter](https://github.com/ggml-org/llama.cpp/issues/35393) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#35456 llama-server keep-alive timeout closes idle connections, breaking pooled HTTP clients](https://github.com/ggml-org/llama.cpp/issues/35456) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 9 have an open PR, 8 are not bug reports, 2 are closed off by labels, 1 is claimed.
+Hidden: 10 have an open PR, 8 are not bug reports, 1 is claimed.
 
 ## honojs/hono
 
@@ -298,6 +298,24 @@ Found through @mitchellh, starred by @codediodeio, @davecheney.
 
 Hidden: 17 are not bug reports, 13 have an open PR, 2 are claimed, 1 is assigned.
 
+## curl/curl
+
+Found through @bagder.
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> We can accept code written with the help of AI into the project, but the code must still follow coding standards, be written clearly, be documented, feature test cases and adhere to all the normal requirements we have.  
+> from [curl policy (curated)](https://curl.se/dev/contribute.html)
+
+> If you asked an AI tool to find problems in curl, you must make sure to reveal this fact in your report.  
+> from [curl policy (curated)](https://curl.se/dev/contribute.html)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 53 | normal? (clear steps to reproduce) | [#24608 CONNECT tunnel opened with a custom Proxy-Authorization header is reused by transfers without proxy credentials](https://github.com/curl/curl/issues/24608) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+
+Hidden: 18 are not bug reports, 3 have an open PR.
+
 ## nodejs/node
 
 Found through @joyeecheung, @ljharb, @robpalme.
@@ -309,7 +327,6 @@ Found through @joyeecheung, @ljharb, @robpalme.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 53 | normal? (clear steps to reproduce) | [#68442 cli: --config-file does not escape spaces or quotes in ConfigReader::GetNodeOptions(), breaking values with spaces and mis-tokenizing quotes](https://github.com/nodejs/node/issues/68442) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 50 | normal? (1 earlier attempt(s) were closed) | [#67964 async_hooks: a promiseResolve hook that calls a native binding turns a caught ESM evaluation error into a fatal exit](https://github.com/nodejs/node/issues/67964) | filed with a bug template, other people hit it too, active in the last 2 weeks, 1 comment |
 | 50 | hard? (concurrency or race condition) | [#67467 SIGILL on a valid instruction in Wasm code called from a worker thread (v26.6.0, macOS arm64)](https://github.com/nodejs/node/issues/67467) | filed with a bug template, other people hit it too, active in the last 2 weeks, 1 comment |
 | 46 | hard? (clear steps to reproduce, 19 comments, long thread) | [#50871 Subdomains on localhost return ENOTFOUND on some OS.](https://github.com/nodejs/node/issues/50871) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
@@ -320,7 +337,7 @@ Found through @joyeecheung, @ljharb, @robpalme.
 | 45 | hard? (security sensitive, hard to reproduce) | [#66845 Intermittent crash on out/doc/llms.txt target on RISC-V](https://github.com/nodejs/node/issues/66845) | title describes a bug, other people hit it too, active in the last 2 weeks, 2 comments |
 | 40 | hard? (39 comments, much history to read, a crash in one known place) | [#64538 RISC-V: "Illegal instruction" crash when vector instructions detected by V8](https://github.com/nodejs/node/issues/64538) | filed with a bug template, a maintainer confirmed it in a comment, active in the last 2 weeks, 39 comments, long thread |
 
-Hidden: 13 have an open PR, 9 are not bug reports, 7 are closed off by labels, 1 is claimed.
+Hidden: 14 have an open PR, 9 are not bug reports, 7 are closed off by labels, 1 is claimed.
 
 ## simonw/files-to-prompt
 
@@ -379,23 +396,7 @@ Found through @andrewbranch.
 
 No open bug looks ready to pick up.
 
-Hidden: 18 are not bug reports, 9 have an open PR, 7 are in a project that takes no outside pull requests, 5 are assigned, 1 is closed off by labels.
-
-## curl/curl
-
-Found through @bagder.
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> We can accept code written with the help of AI into the project, but the code must still follow coding standards, be written clearly, be documented, feature test cases and adhere to all the normal requirements we have.  
-> from [curl policy (curated)](https://curl.se/dev/contribute.html)
-
-> If you asked an AI tool to find problems in curl, you must make sure to reveal this fact in your report.  
-> from [curl policy (curated)](https://curl.se/dev/contribute.html)
-
-No open bug looks ready to pick up.
-
-Hidden: 17 are not bug reports, 3 have an open PR.
+Hidden: 18 are not bug reports, 10 have an open PR, 7 are in a project that takes no outside pull requests, 4 are assigned, 1 is closed off by labels.
 
 ## kody-hq/kody
 

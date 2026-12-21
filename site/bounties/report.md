@@ -93,16 +93,28 @@
 
 ## Hidden (276)
 
-Most common reasons: 148 too few stars, 145 no bounty platform, 58 a bounty farm, 54 a new owner account, 41 for AI agents only, 27 over, 18 an odd amount, 17 paid in crypto tokens.
+Most common reasons: 148 too few stars, 145 no bounty platform, 58 a bounty farm, 54 a new owner account, 41 for AI agents only, 28 an odd amount, 27 over, 17 paid in crypto tokens.
 
 | Bounty | Platform | Why it is hidden |
 | --- | --- | --- |
 | javelin-anticheat/py-workedtask#2 [Feature] Implement Basic Anti-Cheat Protection | Algora | The repository has only 1 star. $10,000 is far more than a project of this size pays for one issue. |
 | microg/GmsCore#2994 [BOUNTY] RCS Support [14999$] | BountyHub | The issue is locked. |
+| ClankerNation/OpenAgents#56 [ Bounty $8k ] [ SDK ] Fix session token in localStorage with no expiry check —  | Algora | The repository has only 16 stars. It is only for AI agents. $8,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#17 [ Bounty $7k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding | Algora | The repository has only 16 stars. It is only for AI agents. $7,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#57 [ Bounty $7k ] [ Solidity ] Fix no max supply cap and missing access control on  | Algora | The repository has only 16 stars. It is only for AI agents. $7,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#69 [ Bounty $7k ] [ Solidity ] Fix first-depositor inflation attack in AMMPool — ha | Algora | The repository has only 16 stars. It is only for AI agents. $7,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#88 [ Bounty $7k ] [ Solidity ] Fix TWAP oracle window too short and same-block mani | Algora | The repository has only 16 stars. It is only for AI agents. $7,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#103 [ Bounty $6k ] [ Solidity ] Fix unchecked return value on ERC20 transfer in Task | Algora | The repository has only 16 stars. It is only for AI agents. $6,000 is far more than a project of this size pays for one issue. |
+| ClankerNation/OpenAgents#90 [ Bounty $4k ] [ API ] Fix payment endpoint has race condition on double-claim — | Algora | The repository has only 16 stars. It is only for AI agents. $4,000 for an issue marked as easy is out of proportion. |
+| ClankerNation/OpenAgents#129 [ Bounty $4k ] [ Solidity ] Fix Timelock queued transactions can be executed aft | Algora | The repository has only 16 stars. It is only for AI agents. $4,000 for an issue marked as easy is out of proportion. |
+| ClankerNation/OpenAgents#159 [ Bounty $4k ] [ Solidity ] Fix CompoundVault compound function doesn't validate | Algora | The repository has only 16 stars. It is only for AI agents. $4,000 for an issue marked as easy is out of proportion. |
+| aLexzzz430/Cognitive-OS#5 [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture pr | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. The repository has only 3 stars. |
+| ClankerNation/OpenAgents#51 [ Bounty $3k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding | Algora | The repository has only 16 stars. It is only for AI agents. $3,000 for an issue marked as easy is out of proportion. |
 | digitopia376-sketch/bounty-board#38 [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. The repository is only 5 days old. The repository has only 0 stars. The account that owns the repository is only 4 months old. The repository exists to hand out bounties, it is not a project people use. |
 | tenstorrent/tt-metal#65437 [Bounty $2,000] Restore OpenVLA execution and action correctness | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. |
 | SCIBASE-AI/SCIBASE.AI#16 AI-Powered Research Assistant Suite | Algora | The repository has only 0 stars. |
 | kistek/boss-demo#3 Demo GitHub Issue with Bounty | Boss | The repository has only 4 stars. |
+| PsymoNiko/mediamtx-dashboard#4 Default credentials does not work on Docker | Algora | It looks over: the Algora bounty comment and label are gone, so it was most likely paid or withdrawn. |
 | SCIBASE-AI/SCIBASE.AI#18 Scientific Bounty System | Algora | The repository has only 0 stars. |
 | Sifchain/sifnode#503 [sifnode] $1000 bounty for implementing Azure AKS support for sifnode | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. |
 | Sifchain/sifnode#524 [sifnode] $1000 bounty for implementing Google Cloud support for sifnode #503 | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. |
@@ -115,17 +127,5 @@ Most common reasons: 148 too few stars, 145 no bounty platform, 58 a bounty farm
 | UnsafeLabs/Bounty-Hunters#802 [ FastAPI ] Implement standardized pagination with offset and cursor support | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
 | UnsafeLabs/Bounty-Hunters#912 [ Crypto ] Fix tx.origin phishing vulnerability in GovernanceToken delegation | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
 | UnsafeLabs/Bounty-Hunters#835 [ T3 Code ] Add multi-session management with device tracking and revocation | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
-| UnsafeLabs/Bounty-Hunters#918 [ Crypto ] Fix first-depositor price manipulation in LiquidityPool | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
-| UnsafeLabs/Bounty-Hunters#914 [ Crypto ] Fix phantom reward accrual after period expiry in YieldVault | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
-| SCIBASE-AI/SCIBASE.AI#15 Community & User Reputation System | Algora | The repository has only 0 stars. |
-| bountysource/core#1594 Alternatives to Bountysource | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. |
-| HHS/simpler-grants-gov#8011 Create general use PaginatedTable component | no platform | The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid. |
-| kendraio/kendraio-app#169 Kendraio Player Audiotarky integration (bounty) | Open Collective | It asks you to talk on Telegram, WhatsApp, a Discord DM or similar, away from the issue. |
-| SCIBASE-AI/SCIBASE.AI#10 Project Repository & Version Control | Algora | The repository has only 0 stars. |
-| SCIBASE-AI/SCIBASE.AI#11 User & Project Management | Algora | The repository has only 0 stars. |
-| SCIBASE-AI/SCIBASE.AI#20 Revenue Infrastructure | Algora | The repository has only 0 stars. |
-| UnsafeLabs/Bounty-Hunters#829 [ T3 Code ] Implement automatic token refresh in ACP client with Effect retry | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
-| SCIBASE-AI/SCIBASE.AI#17 Scientific Knowledge Graph Integration | Algora | The repository has only 0 stars. |
-| UnsafeLabs/Bounty-Hunters#845 [ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpres | Algora | The repository exists to hand out bounties, it is not a project people use. It is only for AI agents. |
 
 246 more are in report.json.

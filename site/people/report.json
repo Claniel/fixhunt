@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T19:44:23Z",
+  "generated": "2026-12-21T20:43:20Z",
   "source": "the people preset",
   "preset": "people",
   "settings": {
@@ -113,37 +113,9 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 638,
+      "open_issues": 637,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#68442",
-          "number": 68442,
-          "title": "cli: --config-file does not escape spaces or quotes in ConfigReader::GetNodeOptions(), breaking values with spaces and mis-tokenizing quotes",
-          "url": "https://github.com/nodejs/node/issues/68442",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#67964",
           "number": 67964,
@@ -532,7 +504,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 13,
+        "has open PR": 14,
         "not a fixable bug": 9,
         "closed off by labels": 7,
         "claimed": 1
@@ -597,7 +569,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3147,
+        "merged_prs_90d": 3148,
         "outside_prs_90d": 0,
         "outside_authors": 0,
         "sampled": 100
@@ -639,7 +611,7 @@
       "url": "https://github.com/ghostty-org/ghostty",
       "error": null,
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "stars": 65364,
+      "stars": 65365,
       "language": "Zig",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1010,14 +982,14 @@
       "url": "https://github.com/oxc-project/oxc",
       "error": null,
       "description": "⚓ A collection of high-performance JavaScript tools.",
-      "stars": 23955,
+      "stars": 23956,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3177,
-        "outside_prs_90d": 83,
+        "merged_prs_90d": 3181,
+        "outside_prs_90d": 80,
         "outside_authors": 2,
         "sampled": 100
       },
@@ -1104,7 +1076,7 @@
           "https://oxc.rs/docs/contribute/introduction.html"
         ]
       },
-      "open_issues": 740,
+      "open_issues": 737,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1177,9 +1149,8 @@
         }
       ],
       "hidden": {
-        "claimed": 1,
-        "not a fixable bug": 26,
-        "has open PR": 11
+        "has open PR": 12,
+        "not a fixable bug": 26
       },
       "via": [
         "Brooooooklyn"
@@ -1196,7 +1167,7 @@
       "url": "https://github.com/earendil-works/pi",
       "error": null,
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 128036,
+      "stars": 128051,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1667,7 +1638,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 198,
+        "merged_prs_90d": 199,
         "outside_prs_90d": 15,
         "outside_authors": 12,
         "sampled": 100
@@ -1942,8 +1913,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2009,
-        "outside_prs_90d": 72,
+        "merged_prs_90d": 2011,
+        "outside_prs_90d": 73,
         "outside_authors": 8,
         "sampled": 100
       },
@@ -2156,8 +2127,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 27,
-        "not a fixable bug": 10
+        "not a fixable bug": 10,
+        "has open PR": 27
       },
       "via": [
         "trueadm"
@@ -2173,15 +2144,15 @@
       "url": "https://github.com/pingdotgg/t3code",
       "error": null,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 107551,
+      "stars": 107597,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 18471,
-        "outside_prs_90d": 69,
-        "outside_authors": 16,
+        "merged_prs_90d": 18484,
+        "outside_prs_90d": 65,
+        "outside_authors": 17,
         "sampled": 100
       },
       "policy": {
@@ -2246,14 +2217,14 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 2095,
+      "open_issues": 2096,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#62374",
-          "number": 62374,
-          "title": "[Bug]: Find in Thread counts a typeset formula but highlights the next plain-text occurrence instead",
-          "url": "https://github.com/pingdotgg/t3code/issues/62374",
+          "ref": "#62432",
+          "number": 62432,
+          "title": "[Bug]:  Copy submenu closes while moving diagonally to Thread ID",
+          "url": "https://github.com/pingdotgg/t3code/issues/62432",
           "labels": [
             "bug",
             "needs-triage"
@@ -2277,37 +2248,6 @@
             "explicit": false,
             "reasons": [
               "concurrency or race condition",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#62363",
-          "number": 62363,
-          "title": "[Bug]: Copy as Markdown inserts backticks and asterisks into values split across adjacent spans",
-          "url": "https://github.com/pingdotgg/t3code/issues/62363",
-          "labels": [
-            "bug",
-            "needs-triage"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
               "clear steps to reproduce"
             ]
           }
@@ -2370,33 +2310,46 @@
           }
         },
         {
-          "ref": "#62075",
-          "number": 62075,
-          "title": "[Bug]: Linux desktop nightly backend OOM-crashes at the fixed ~4 GB heap; driven by node count of long-running threads (150k nodes in one thread), and NODE_OPTIONS can't raise the limit",
-          "url": "https://github.com/pingdotgg/t3code/issues/62075",
-          "labels": [],
-          "created": "2026-12-21",
+          "ref": "#60594",
+          "number": 60594,
+          "title": "An older queued item blocks automatic inter-thread steering from unrelated senders",
+          "url": "https://github.com/pingdotgg/t3code/issues/60594",
+          "labels": [
+            "via-triage"
+          ],
+          "created": "2026-12-19",
           "updated": "2026-12-21",
           "comments": 2,
-          "score": 48,
+          "score": 38,
           "reasons": [
-            "title describes a bug",
+            "filed with a bug template",
             "has steps to reproduce",
+            "merged PR #61455 mentions it, it may be fixed already",
             "active in the last 2 weeks",
             "2 comments"
           ],
-          "flags": [],
-          "pull_requests": [],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 61455,
+              "url": "https://github.com/pingdotgg/t3code/pull/61455",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "performance work, needs profiling",
               "concurrency or race condition",
-              "clear steps to reproduce",
-              "a crash in one known place"
+              "clear steps to reproduce"
             ]
           }
         },
@@ -2488,7 +2441,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 33,
+        "has open PR": 34,
         "not a fixable bug": 1
       },
       "starred_by": [
@@ -2504,7 +2457,7 @@
       "url": "https://github.com/mattpocock/skills",
       "error": null,
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 354535,
+      "stars": 354557,
       "language": "Shell",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2835,14 +2788,14 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "error": null,
       "description": "LLM inference in C/C++",
-      "stars": 140103,
+      "stars": 140106,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2471,
-        "outside_prs_90d": 67,
+        "merged_prs_90d": 2473,
+        "outside_prs_90d": 66,
         "outside_authors": 34,
         "sampled": 100
       },
@@ -2922,9 +2875,40 @@
           "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
         ]
       },
-      "open_issues": 887,
+      "open_issues": 889,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#35452",
+          "number": 35452,
+          "title": "Misc. bug: Muse Glimmer 1.5 + draft-dflash2 (--split-mode tensor) crashes at ~10K prefill with ggml_new_object OOM and regresses acceptance on master (50283ac)",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35452",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling",
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
         {
           "ref": "#35438",
           "number": 35438,
@@ -3170,7 +3154,7 @@
           ],
           "created": "2026-11-01",
           "updated": "2026-12-21",
-          "comments": 6,
+          "comments": 7,
           "score": 58,
           "reasons": [
             "labelled bug-unconfirmed",
@@ -3209,6 +3193,34 @@
               "hard to reproduce",
               "clear steps to reproduce",
               "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#35456",
+          "number": 35456,
+          "title": "llama-server keep-alive timeout closes idle connections, breaking pooled HTTP clients",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35456",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -3324,34 +3336,6 @@
             "reasons": [
               "clear steps to reproduce",
               "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#35418",
-          "number": 35418,
-          "title": "[Bug] ggml_arange with step == 0 silently builds a tensor with ne[0] = INT64_MIN (ceilf(inf) -> int64 UB); only stop > start is checked",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35418",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -3537,7 +3521,7 @@
           ],
           "created": "2026-09-11",
           "updated": "2026-12-21",
-          "comments": 10,
+          "comments": 11,
           "score": 40,
           "reasons": [
             "labelled bug",
@@ -3599,9 +3583,8 @@
       ],
       "hidden": {
         "not a fixable bug": 8,
-        "has open PR": 9,
-        "claimed": 1,
-        "closed off by labels": 2
+        "has open PR": 10,
+        "claimed": 1
       },
       "via": [
         "ggerganov"
@@ -3614,7 +3597,7 @@
       "url": "https://github.com/microsoft/TypeScript",
       "error": null,
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 112123,
+      "stars": 112122,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -3718,8 +3701,8 @@
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "has open PR": 9,
-        "assigned": 5,
+        "has open PR": 10,
+        "assigned": 4,
         "closed off by labels": 1,
         "not a fixable bug": 18,
         "project takes no outside pull requests": 7
@@ -3735,13 +3718,13 @@
       "url": "https://github.com/python/cpython",
       "error": null,
       "description": "The Python programming language",
-      "stars": 76902,
+      "stars": 76903,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3791,
+        "merged_prs_90d": 3798,
         "outside_prs_90d": 76,
         "outside_authors": 10,
         "sampled": 100
@@ -3793,7 +3776,7 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 6690,
+      "open_issues": 6686,
       "scanned_issues": 40,
       "issues": [
         {
@@ -3935,6 +3918,38 @@
             "reasons": [
               "protocol or networking internals",
               "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#77639",
+          "number": 77639,
+          "title": "pdb.run() does not trace destructors of __main__",
+          "url": "https://github.com/python/cpython/issues/77639",
+          "labels": [
+            "type-bug",
+            "stdlib",
+            "3.8 (EOL)",
+            "3.7 (EOL)"
+          ],
+          "created": "2018-05-10",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "labelled type-bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 8 years"
             ]
           }
         },
@@ -4204,7 +4219,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 16,
+        "not a fixable bug": 15,
         "has open PR": 13,
         "claimed": 1
       },
@@ -4502,7 +4517,7 @@
       "url": "https://github.com/TanStack/query",
       "error": null,
       "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
-      "stars": 50784,
+      "stars": 50785,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4756,7 +4771,7 @@
       "url": "https://github.com/curl/curl",
       "error": null,
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "stars": 43875,
+      "stars": 43877,
       "language": "C",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4809,11 +4824,40 @@
           "https://curl.se/dev/contribute.html"
         ]
       },
-      "open_issues": 20,
-      "scanned_issues": 20,
-      "issues": [],
+      "open_issues": 22,
+      "scanned_issues": 22,
+      "issues": [
+        {
+          "ref": "#24608",
+          "number": 24608,
+          "title": "CONNECT tunnel opened with a custom Proxy-Authorization header is reused by transfers without proxy credentials",
+          "url": "https://github.com/curl/curl/issues/24608",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        }
+      ],
       "hidden": {
-        "not a fixable bug": 17,
+        "not a fixable bug": 18,
         "has open PR": 3
       },
       "via": [
@@ -4833,8 +4877,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 17845,
-        "outside_prs_90d": 72,
+        "merged_prs_90d": 17859,
+        "outside_prs_90d": 73,
         "outside_authors": 39,
         "sampled": 100
       },
@@ -4856,9 +4900,43 @@
           "https://llvm.org/docs/Contributing.html"
         ]
       },
-      "open_issues": 31683,
+      "open_issues": 31679,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#255027",
+          "number": 255027,
+          "title": "[ScalarEvolution] Proving a loop-header PHI comparison wrongly assumes an in-loop guard held on prior iterations",
+          "url": "https://github.com/llvm/llvm-project/issues/255027",
+          "labels": [
+            "miscompilation",
+            "llvm:SCEV",
+            "confirmed",
+            "regression:17"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 78,
+          "reasons": [
+            "labelled regression:17",
+            "maintainers marked it confirmed",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#254946",
           "number": 254946,
@@ -5047,9 +5125,9 @@
         }
       ],
       "hidden": {
-        "closed off by labels": 2,
+        "not a fixable bug": 18,
         "has open PR": 8,
-        "not a fixable bug": 19,
+        "closed off by labels": 2,
         "assigned": 3,
         "claimed": 2
       },
@@ -5064,7 +5142,7 @@
       "url": "https://github.com/honojs/hono",
       "error": null,
       "description": "Web framework built on Web Standards",
-      "stars": 33510,
+      "stars": 33511,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -5784,15 +5862,15 @@
   ],
   "totals": {
     "repos": 20,
-    "candidates": 117,
+    "candidates": 119,
     "errors": 0,
     "difficulty": {
       "easy": 3,
-      "normal": 103,
-      "hard": 11
+      "normal": 106,
+      "hard": 10
     },
     "sources": {
-      "github": 117
+      "github": 119
     }
   }
 }

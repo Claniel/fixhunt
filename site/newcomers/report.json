@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T19:42:47Z",
+  "generated": "2026-12-21T20:41:41Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -1947,7 +1947,7 @@
         "what": "PRs",
         "merged_prs_90d": 35,
         "outside_prs_90d": null,
-        "authors": 15,
+        "authors": 16,
         "sampled": 50
       },
       "policy": {

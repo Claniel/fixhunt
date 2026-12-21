@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 238 issues worth a look in 30 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 236 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,7 +8,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 34 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 32 | 2 |
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
@@ -57,9 +57,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 63 | normal? (clear steps to reproduce) | [#7044 Java player skins appear as Kai on Bedrock 26.71 and fail to update](https://github.com/GeyserMC/Geyser/issues/7044) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7043 Chunks failing to load upon login](https://github.com/GeyserMC/Geyser/issues/7043) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7021 when bedrock players join server some of items on inventory goes invisibility](https://github.com/GeyserMC/Geyser/issues/7021) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#7002 Bedrock 26.70: chest window opened in place of another (title change) closes itself about 1 second later](https://github.com/GeyserMC/Geyser/issues/7002) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#7001 Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim](https://github.com/GeyserMC/Geyser/issues/7001) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 1 is assigned, 1 has an open PR, 1 is not a bug report.
+Hidden: 3 have an open PR, 1 is assigned, 1 is not a bug report.
 
 ## PaperMC/Paper
 

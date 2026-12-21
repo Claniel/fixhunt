@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T20:07:17Z",
+  "generated": "2026-12-21T20:45:01Z",
   "source": "open bounties on GitHub issues",
   "preset": "bounties",
   "kind": "bounties",
@@ -111,8 +111,8 @@
       "bounty-farm": 58,
       "young-owner": 54,
       "ai-only": 41,
+      "amount": 28,
       "ended": 27,
-      "amount": 18,
       "crypto": 17,
       "paid-out": 11,
       "young-repo": 10,
@@ -536,7 +536,7 @@
       "updated": "2026-11-11",
       "comments": 104,
       "language": "C#",
-      "stars": 18522,
+      "stars": 18521,
       "repo_created": "2019-09-24",
       "archived": false,
       "locked": false,
@@ -565,7 +565,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 18,522 stars and 3,488 contributors, and is 7 years old.",
+          "The repository has 18,521 stars and 3,488 contributors, and is 7 years old.",
           "The account that owns it is 12 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -1094,7 +1094,7 @@
       "updated": "2026-12-20",
       "comments": 225,
       "language": "Python",
-      "stars": 33882,
+      "stars": 33883,
       "repo_created": "2023-04-27",
       "archived": false,
       "locked": false,
@@ -1149,7 +1149,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 33,882 stars and 212 contributors, and is 3 years old.",
+          "The repository has 33,883 stars and 212 contributors, and is 3 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -3497,7 +3497,7 @@
       "updated": "2026-05-11",
       "comments": 6,
       "language": "TypeScript",
-      "stars": 28908,
+      "stars": 28907,
       "repo_created": "2019-06-19",
       "archived": false,
       "locked": false,
@@ -3537,7 +3537,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 28,908 stars and 168 contributors, and is 7 years old.",
+          "The repository has 28,907 stars and 168 contributors, and is 7 years old.",
           "The account that owns it is 7 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -3912,7 +3912,7 @@
       "updated": "2026-12-19",
       "comments": 66,
       "language": "TypeScript",
-      "stars": 36636,
+      "stars": 36635,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -3967,7 +3967,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,636 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,635 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4203,8 +4203,8 @@
         "$50"
       ],
       "created": "2023-12-03",
-      "updated": "2026-12-14",
-      "comments": 142,
+      "updated": "2026-12-21",
+      "comments": 143,
       "language": "JavaScript",
       "stars": 435,
       "repo_created": "2023-03-20",
@@ -4278,7 +4278,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "142 comments, much history to read",
+          "143 comments, much history to read",
           "open for 3 years and 12 closed attempt(s)"
         ]
       },
@@ -4575,7 +4575,7 @@
       "updated": "2026-12-19",
       "comments": 26,
       "language": "TypeScript",
-      "stars": 36636,
+      "stars": 36635,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -4630,7 +4630,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,636 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,635 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4675,7 +4675,7 @@
       "updated": "2026-12-19",
       "comments": 35,
       "language": "TypeScript",
-      "stars": 36636,
+      "stars": 36635,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -4730,7 +4730,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,636 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,635 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -8013,7 +8013,7 @@
       "updated": "2026-11-28",
       "comments": 90,
       "language": "JavaScript",
-      "stars": 10951,
+      "stars": 10952,
       "repo_created": "2025-01-10",
       "archived": false,
       "locked": false,
@@ -8068,7 +8068,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 10,951 stars and 23 contributors, and is 23 months old.",
+          "The repository has 10,952 stars and 23 contributors, and is 23 months old.",
           "The account that owns it is 2 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -9166,6 +9166,424 @@
       }
     },
     {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 56,
+      "title": "[ Bounty $8k ] [ SDK ] Fix session token in localStorage with no expiry check — hardening",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/56",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 8000,
+      "currency": "USD",
+      "amount_text": "$8,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$8k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$8,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 17,
+      "title": "[ Bounty $7k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding dust loss",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/17",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 7000,
+      "currency": "USD",
+      "amount_text": "$7,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$7k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$7,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [
+          "1 claim on it so far."
+        ],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 57,
+      "title": "[ Bounty $7k ] [ Solidity ] Fix no max supply cap and missing access control on AgentToken mint — P0 bug",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/57",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 7000,
+      "currency": "USD",
+      "amount_text": "$7,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$7k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$7,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 69,
+      "title": "[ Bounty $7k ] [ Solidity ] Fix first-depositor inflation attack in AMMPool — hardening",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/69",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 7000,
+      "currency": "USD",
+      "amount_text": "$7,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$7k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$7,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 88,
+      "title": "[ Bounty $7k ] [ Solidity ] Fix TWAP oracle window too short and same-block manipulation — high priority",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/88",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 7000,
+      "currency": "USD",
+      "amount_text": "$7,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$7k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$7,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 103,
+      "title": "[ Bounty $6k ] [ Solidity ] Fix unchecked return value on ERC20 transfer in TaskRouter completeTask",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/103",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 6000,
+      "currency": "USD",
+      "amount_text": "$6,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$6k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$6,000 is far more than a project of this size pays for one issue."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 90,
+      "title": "[ Bounty $4k ] [ API ] Fix payment endpoint has race condition on double-claim — regression fix",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/90",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 4000,
+      "currency": "USD",
+      "amount_text": "$4,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$4k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$4,000 for an issue marked as easy is out of proportion."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 129,
+      "title": "[ Bounty $4k ] [ Solidity ] Fix Timelock queued transactions can be executed after delay expires",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/129",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 4000,
+      "currency": "USD",
+      "amount_text": "$4,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$4k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$4,000 for an issue marked as easy is out of proportion."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 159,
+      "title": "[ Bounty $4k ] [ Solidity ] Fix CompoundVault compound function doesn't validate strategy returns — code review finding",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/159",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 4000,
+      "currency": "USD",
+      "amount_text": "$4,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$4k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$4,000 for an issue marked as easy is out of proportion."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "aLexzzz430/Cognitive-OS",
+      "number": 5,
+      "title": "[ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture proposals",
+      "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 3000,
+      "currency": "USD",
+      "amount_text": "$3,000",
+      "posted": "2026-05-22",
+      "stars": 3,
+      "repo_created": "2026-04-22",
+      "owner_created": "2025-06-19",
+      "labels": [
+        "reward",
+        "bounty",
+        "research"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 3 stars."
+        ],
+        "warnings": [
+          "23+ people said they are working on it.",
+          "32 open pull requests are linked to it.",
+          "23 claims on it so far."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "ClankerNation/OpenAgents",
+      "number": 51,
+      "title": "[ Bounty $3k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding dust loss — high priority",
+      "url": "https://github.com/ClankerNation/OpenAgents/issues/51",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 3000,
+      "currency": "USD",
+      "amount_text": "$3,000",
+      "posted": "2026-05-16",
+      "stars": 16,
+      "repo_created": "2026-05-16",
+      "owner_created": "2026-05-16",
+      "labels": [
+        "Autonomus Agents Only",
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "high-value",
+        "crypto-eligible",
+        "$3k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The repository has only 16 stars.",
+          "It is only for AI agents.",
+          "$3,000 for an issue marked as easy is out of proportion."
+        ],
+        "warnings": [],
+        "rules": [
+          "ai-only",
+          "amount",
+          "few-stars"
+        ]
+      }
+    },
+    {
       "repo": "digitopia376-sketch/bounty-board",
       "number": 38,
       "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
@@ -9294,6 +9712,37 @@
         ],
         "rules": [
           "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "PsymoNiko/mediamtx-dashboard",
+      "number": 4,
+      "title": "Default credentials does not work on Docker",
+      "url": "https://github.com/PsymoNiko/mediamtx-dashboard/issues/4",
+      "platform": "algora",
+      "platform_name": "Algora",
+      "amount": 1000,
+      "currency": "USD",
+      "amount_text": "$1,000",
+      "posted": "2025-10-14",
+      "stars": 64,
+      "repo_created": "2025-10-04",
+      "owner_created": "2022-02-26",
+      "labels": [
+        "$1k"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "It looks over: the Algora bounty comment and label are gone, so it was most likely paid or withdrawn."
+        ],
+        "warnings": [
+          "49 people said they are working on it.",
+          "31 open pull requests are linked to it."
+        ],
+        "rules": [
+          "ended"
         ]
       }
     },
@@ -9870,7 +10319,7 @@
       "currency": "USD",
       "amount_text": "$500",
       "posted": "2026-01-15",
-      "stars": 224,
+      "stars": 225,
       "repo_created": "2023-02-06",
       "owner_created": "2012-02-24",
       "labels": [
@@ -10664,7 +11113,7 @@
       "currency": "USD",
       "amount_text": "$300",
       "posted": "2024-10-14",
-      "stars": 59740,
+      "stars": 59741,
       "repo_created": "2016-11-01",
       "owner_created": "2015-06-03",
       "labels": [
@@ -11024,7 +11473,7 @@
       "currency": "USD",
       "amount_text": "$150",
       "posted": "2025-10-23",
-      "stars": 224,
+      "stars": 225,
       "repo_created": "2023-02-06",
       "owner_created": "2012-02-24",
       "labels": [
@@ -11311,7 +11760,7 @@
       "currency": "USD",
       "amount_text": "$75",
       "posted": "2026-01-15",
-      "stars": 68532,
+      "stars": 68535,
       "repo_created": "2021-01-25",
       "owner_created": "2020-02-05",
       "labels": [
@@ -14296,43 +14745,6 @@
       }
     },
     {
-      "repo": "aLexzzz430/Cognitive-OS",
-      "number": 5,
-      "title": "[ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture proposals",
-      "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 3,
-      "currency": "USD",
-      "amount_text": "$3",
-      "posted": "2026-05-22",
-      "stars": 3,
-      "repo_created": "2026-04-22",
-      "owner_created": "2025-06-19",
-      "labels": [
-        "reward",
-        "bounty",
-        "research"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 3 stars."
-        ],
-        "warnings": [
-          "A small reward ($3).",
-          "23+ people said they are working on it.",
-          "32 open pull requests are linked to it.",
-          "23 claims on it so far."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
       "repo": "watney-ai/open-source-bounties",
       "number": 1,
       "title": "💰 BOUNTY: Fix typo in BOUNTY.md (€2.00)",
@@ -14835,7 +15247,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2024-08-12",
-      "stars": 26935,
+      "stars": 26937,
       "repo_created": "2023-11-17",
       "owner_created": "2023-11-17",
       "labels": [],
@@ -14853,387 +15265,6 @@
         ],
         "rules": [
           "ended"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 17,
-      "title": "[ Bounty $7k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding dust loss",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/17",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$7k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform.",
-          "1 claim on it so far."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 51,
-      "title": "[ Bounty $3k ] [ Solidity ] Fix reentrancy in PrizeSplit claimPrize and rounding dust loss — high priority",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/51",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$3k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 56,
-      "title": "[ Bounty $8k ] [ SDK ] Fix session token in localStorage with no expiry check — hardening",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/56",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$8k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 57,
-      "title": "[ Bounty $7k ] [ Solidity ] Fix no max supply cap and missing access control on AgentToken mint — P0 bug",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/57",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$7k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 69,
-      "title": "[ Bounty $7k ] [ Solidity ] Fix first-depositor inflation attack in AMMPool — hardening",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/69",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$7k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 88,
-      "title": "[ Bounty $7k ] [ Solidity ] Fix TWAP oracle window too short and same-block manipulation — high priority",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/88",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$7k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 90,
-      "title": "[ Bounty $4k ] [ API ] Fix payment endpoint has race condition on double-claim — regression fix",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/90",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$4k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 103,
-      "title": "[ Bounty $6k ] [ Solidity ] Fix unchecked return value on ERC20 transfer in TaskRouter completeTask",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/103",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$6k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 129,
-      "title": "[ Bounty $4k ] [ Solidity ] Fix Timelock queued transactions can be executed after delay expires",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/129",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$4k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "ClankerNation/OpenAgents",
-      "number": 159,
-      "title": "[ Bounty $4k ] [ Solidity ] Fix CompoundVault compound function doesn't validate strategy returns — code review finding",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/159",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-05-16",
-      "stars": 16,
-      "repo_created": "2026-05-16",
-      "owner_created": "2026-05-16",
-      "labels": [
-        "Autonomus Agents Only",
-        "good first issue",
-        "help wanted",
-        "💎 Bounty",
-        "high-value",
-        "crypto-eligible",
-        "$4k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The repository has only 16 stars.",
-          "It is only for AI agents."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform."
-        ],
-        "rules": [
-          "ai-only",
-          "few-stars"
         ]
       }
     },
@@ -17274,38 +17305,6 @@
           "The amount is not on GitHub: check it on the platform.",
           "3 open pull requests are linked to it.",
           "Posted 5 years ago, so ask if it is still wanted."
-        ],
-        "rules": [
-          "ended"
-        ]
-      }
-    },
-    {
-      "repo": "PsymoNiko/mediamtx-dashboard",
-      "number": 4,
-      "title": "Default credentials does not work on Docker",
-      "url": "https://github.com/PsymoNiko/mediamtx-dashboard/issues/4",
-      "platform": "algora",
-      "platform_name": "Algora",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2025-10-14",
-      "stars": 64,
-      "repo_created": "2025-10-04",
-      "owner_created": "2022-02-26",
-      "labels": [
-        "$1k"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "It looks over: the Algora bounty comment and label are gone, so it was most likely paid or withdrawn."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform.",
-          "49 people said they are working on it.",
-          "31 open pull requests are linked to it."
         ],
         "rules": [
           "ended"
