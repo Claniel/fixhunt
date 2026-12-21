@@ -52,7 +52,12 @@ def build_parser() -> argparse.ArgumentParser:
     pick = parser.add_argument_group("what to scan")
     pick.add_argument("--preset", choices=sorted(PRESETS), help="scan a ready made list of projects")
     pick.add_argument("--repo", action="append", default=[], metavar="OWNER/NAME", help="scan this GitHub repository (repeatable)")
-    pick.add_argument("--search", metavar="QUERY", help='scan repositories from a GitHub search, like "topic:minecraft-plugin stars:>300"')
+    pick.add_argument(
+        "--search",
+        metavar="QUERY",
+        action="append",
+        help='scan repositories from a GitHub search, like "topic:minecraft-plugin stars:>300" (repeat it to combine searches)',
+    )
     pick.add_argument("--limit", type=int, default=20, help="how many repositories to take from --search or --contributors-of (default 20)")
     pick.add_argument(
         "--contributors-of",
@@ -218,14 +223,14 @@ def main(argv: Optional[List[str]] = None) -> int:
             )
             return 2
         client = Client(token)
-    if args.search:
+    for query in args.search or []:
         try:
-            found = search_repos(client, args.search, args.limit)
+            found = search_repos(client, query, args.limit)
         except GitHubError as error:
             print(f"Search failed: {error}", file=sys.stderr)
             return 1
         targets += [make_target("github", project=r) for r in found]
-        sources.append(f'the search "{args.search}"')
+        sources.append(f'the search "{query}"')
     if args.contributors_of:
 
         def say(message: str) -> None:

@@ -127,7 +127,7 @@ Example output:
 |---|---|
 | `--preset NAME` | Scan a ready made list (`fixhunt --list-presets` shows them) |
 | `--repo OWNER/NAME` | Scan one GitHub repository, repeat it for more |
-| `--search QUERY` | Scan repositories from a GitHub search, `--limit` sets how many |
+| `--search QUERY` | Scan repositories from a GitHub search, `--limit` sets how many per search. Repeat it to combine searches |
 | `--contributors-of OWNER/NAME` | Scan the projects where the top contributors of this repository also got pull requests merged in the last year (repeatable). `@LOGIN` starts from the projects that person contributed to. Projects that more of these people lead to come first, `--limit` sets how many. Private repositories are never included |
 | `--people N` | Contributors to follow per repository for `--contributors-of` (default 10, bots are skipped) |
 | `--min-stars N` | Skip projects with fewer stars for `--contributors-of` (default 50) |
