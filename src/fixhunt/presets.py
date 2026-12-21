@@ -6,6 +6,10 @@ another tracker, with the same fields as the command line options.
 A preset can also have a "search": a GitHub repository search run once per
 language, where {language} is the language and {since} is the date
 "pushed_days" ago. "limit" is how many repositories each search takes.
+
+Or a "following" walk, like --following-of: "seeds" are the people to start
+from, and "depth", "max_people", "limit", "min_stars" and "with_followers"
+work like the command line options (which win when given).
 """
 
 PRESETS = {
@@ -77,6 +81,19 @@ PRESETS = {
             "languages": ["Python", "TypeScript", "JavaScript", "Go", "Rust", "Java", "Kotlin", "C++", "C#", "PHP"],
             "pushed_days": 14,
             "limit": 8,
+        },
+    },
+    "people": {
+        "title": "Projects found through who follows whom",
+        "targets": [],
+        # Long time maintainers in five ecosystems who follow hundreds of other developers:
+        # Node.js and Fastify, CPython and Pillow, Rust, Go and Vim, Vite and Vue.
+        "following": {
+            "seeds": ["@mcollina", "@hugovk", "@steveklabnik", "@mattn", "@antfu"],
+            "depth": 2,
+            "max_people": 40,
+            "limit": 20,
+            "min_stars": 200,
         },
     },
 }

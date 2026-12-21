@@ -58,6 +58,14 @@ def sort_issues(issues: List[dict], how: str = "score") -> None:
 
 
 def scan_one(ctx: Context, target: dict, options: dict) -> dict:
+    record = _scan_one(ctx, target, options)
+    if target.get("via"):
+        # the people who led to this project, for --contributors-of and --following-of
+        record["via"] = list(target["via"])
+    return record
+
+
+def _scan_one(ctx: Context, target: dict, options: dict) -> dict:
     if target.get("max_issues"):
         options = dict(options, max_issues=max(5, min(int(target["max_issues"]), 100)))
     try:

@@ -1,9 +1,11 @@
-"""Find projects through people: the contributors of one project and where else their pull requests get merged."""
+"""Find projects through people: the contributors of one project and where else their pull requests get merged,
+or a walk over who follows whom."""
 
 from __future__ import annotations
 
 import re
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from typing import Callable, Dict, Iterable, List, Optional, Set, Tuple
 
@@ -12,18 +14,39 @@ from .github import Client, GitHubError
 LOGIN = re.compile(r"^@?([A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38})$")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 
+REPO_FIELDS = "nameWithOwner stargazerCount isArchived isFork isPrivate hasIssuesEnabled owner { login }"
+
 MERGED_PRS_QUERY = """
 query($q: String!, $n: Int!) {
   rateLimit { cost remaining resetAt }
   search(query: $q, type: ISSUE, first: $n) {
-    nodes {
-      ... on PullRequest {
-        repository { nameWithOwner stargazerCount isArchived isFork isPrivate hasIssuesEnabled owner { login } }
-      }
-    }
+    nodes { ... on PullRequest { repository { %s } } }
   }
 }
-"""
+""" % REPO_FIELDS
+
+# One call per person: who they follow (and who follows them), their own most starred
+# public repositories, and the projects of other people where their pull requests were merged.
+PERSON_QUERY = """
+query($login: String!, $q: String!, $expand: Boolean!, $followers: Boolean!, $collect: Boolean!, $repos: Int!, $n: Int!) {
+  rateLimit { cost remaining resetAt }
+  user(login: $login) {
+    login
+    following(first: 100) @include(if: $expand) { nodes { login followers { totalCount } } }
+    followers(first: 100) @include(if: $followers) { nodes { login followers { totalCount } } }
+    repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: $repos,
+                 orderBy: {field: STARGAZERS, direction: DESC}) @include(if: $collect) {
+      nodes { %s }
+    }
+  }
+  search(query: $q, type: ISSUE, first: $n) @include(if: $collect) {
+    nodes { ... on PullRequest { repository { %s } } }
+  }
+}
+""" % (REPO_FIELDS, REPO_FIELDS)
+
+# Accounts that are bots even though GitHub lists them as users.
+BOT_LOGIN = re.compile(r"(\[bot\]|[-_]bot|[-_]robot)$", re.IGNORECASE)
 
 
 def is_seed(value: str) -> bool:
@@ -32,8 +55,7 @@ def is_seed(value: str) -> bool:
 
 
 def is_bot(user: dict) -> bool:
-    login = (user.get("login") or "").lower()
-    return user.get("type") == "Bot" or login.endswith("[bot]")
+    return user.get("type") == "Bot" or bool(BOT_LOGIN.search(user.get("login") or ""))
 
 
 def contributors(client: Client, repo: str, people: int) -> List[str]:
@@ -47,18 +69,27 @@ def contributors(client: Client, repo: str, people: int) -> List[str]:
     return found
 
 
-def merged_repos(client: Client, login: str, since: str, per_person: int = 50) -> List[dict]:
-    """Repositories of other people where this person had a pull request merged since the date."""
-    query = f"is:pr is:merged author:{login} -user:{login} merged:>={since} archived:false"
-    data, errors = client.graphql(MERGED_PRS_QUERY, {"q": query, "n": per_person})
-    if errors and not data.get("search"):
-        raise GitHubError(errors[0].get("message", "search failed"))
+def merged_query(login: str, since: str) -> str:
+    """Search for the pull requests of this person merged into other people's projects since the date."""
+    return f"is:pr is:merged author:{login} -user:{login} merged:>={since} archived:false"
+
+
+def repos_of_search(search: Optional[dict]) -> List[dict]:
+    """The repositories of the pull requests in a search answer, each once."""
     repos: Dict[str, dict] = {}
-    for node in (data.get("search") or {}).get("nodes") or []:
+    for node in (search or {}).get("nodes") or []:
         repo = (node or {}).get("repository")
         if repo and repo.get("nameWithOwner"):
             repos.setdefault(repo["nameWithOwner"], repo)
     return list(repos.values())
+
+
+def merged_repos(client: Client, login: str, since: str, per_person: int = 50) -> List[dict]:
+    """Repositories of other people where this person had a pull request merged since the date."""
+    data, errors = client.graphql(MERGED_PRS_QUERY, {"q": merged_query(login, since), "n": per_person})
+    if errors and not data.get("search"):
+        raise GitHubError(errors[0].get("message", "search failed"))
+    return repos_of_search(data.get("search"))
 
 
 def usable(repo: dict, min_stars: int) -> bool:
@@ -134,3 +165,176 @@ def find_through_people(
 
     ranked = sorted(via, key=lambda name: (-len(via[name]), -stars[name], name.lower()))[: max(1, limit)]
     return ranked, {name: sorted(via[name], key=str.lower) for name in ranked}
+
+
+def person(
+    client: Client,
+    login: str,
+    since: str,
+    expand: bool = True,
+    followers: bool = False,
+    collect: bool = True,
+    own_repos: int = 10,
+    per_person: int = 50,
+) -> Optional[dict]:
+    """Who this person follows, and the projects they own or got pull requests merged into.
+
+    Returns None for organizations, bots and accounts that do not exist.
+    """
+    variables = {
+        "login": login,
+        "q": merged_query(login, since),
+        "expand": expand,
+        "followers": followers,
+        "collect": collect,
+        "repos": max(1, min(own_repos, 100)),
+        "n": max(1, min(per_person, 100)),
+    }
+    data, errors = client.graphql(PERSON_QUERY, variables)
+    user = data.get("user")
+    if not user:
+        if errors and not any(e.get("type") == "NOT_FOUND" for e in errors):
+            raise GitHubError(errors[0].get("message", "lookup failed"))
+        return None
+
+    def logins(key: str) -> List[Tuple[str, int]]:
+        """(login, how many people follow them) for everyone in the list."""
+        nodes = (user.get(key) or {}).get("nodes") or []
+        return [(n["login"], ((n.get("followers") or {}).get("totalCount") or 0)) for n in nodes if n and n.get("login")]
+
+    return {
+        "login": user.get("login") or login,
+        "following": logins("following"),
+        "followers": logins("followers"),
+        "own": [r for r in ((user.get("repositories") or {}).get("nodes") or []) if r and r.get("nameWithOwner")],
+        "merged": repos_of_search(data.get("search")),
+    }
+
+
+def find_through_following(
+    client: Client,
+    seeds: Iterable[str],
+    depth: int = 2,
+    max_people: int = 60,
+    with_followers: bool = False,
+    limit: int = 20,
+    min_stars: int = 50,
+    days: int = 365,
+    jobs: int = 4,
+    reserve: int = 100,
+    now: Optional[datetime] = None,
+    progress: Optional[Callable[[str], None]] = None,
+) -> Tuple[List[str], Dict[str, List[str]], dict]:
+    """Projects of the people the seeds follow, breadth first, up to `depth` steps away.
+
+    A seed is @login. Nobody is looked at twice, and `max_people` caps how many people are
+    looked at (the seeds do not count). In each step the people that more of the previous
+    step follow go first, then the people with more followers. With `with_followers` the
+    people who follow them are walked too, but count for less than the ones they follow.
+    Bots, organizations and accounts that do not exist are skipped.
+
+    Every person brings their own most starred public projects and the projects where their
+    pull requests were merged in the last `days`. Projects are ranked by how many different
+    people lead to them, then by stars, and each one is listed once. The seeds are where the
+    walk starts, so their own projects are never suggested. Private projects never are.
+
+    Returns the project names, the people who lead to each one, and a summary of the walk.
+    """
+    since = ((now or datetime.now(timezone.utc)) - timedelta(days=days)).strftime("%Y-%m-%d")
+    say = progress or (lambda _message: None)
+    level: List[str] = []
+    not_people: List[str] = []
+    for seed in seeds:
+        match = LOGIN.match(seed.strip())
+        login = match.group(1) if match else seed.strip()
+        if not match or BOT_LOGIN.search(login):
+            not_people.append(login)
+        elif login.lower() not in {s.lower() for s in level}:
+            level.append(login)
+    seeds_low = {s.lower() for s in level}
+    seen: Set[str] = set(seeds_low)
+
+    via: Dict[str, Set[str]] = defaultdict(set)
+    names: Dict[str, str] = {}
+    stars: Dict[str, int] = {}
+    visited: List[str] = []
+    failed: List[str] = []
+    last_error = ""
+    tried = looked = order = 0
+    stopped = ""
+    jobs = max(1, jobs)
+
+    def look(login: str, expand: bool, collect: bool) -> Tuple[str, Optional[dict], str]:
+        try:
+            found = person(client, login, since, expand=expand, followers=with_followers and expand, collect=collect)
+            return login, found, ""
+        except GitHubError as error:
+            return login, None, str(error) or "lookup failed"
+
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        for step in range(max(0, depth) + 1):
+            expand, collect = step < depth, step > 0
+            if collect:
+                level = level[: max(0, max_people - looked)]
+            if not level:
+                break
+            # who the people of this step lead to: [weight, their followers, place in its list, which list, login]
+            ahead: Dict[str, list] = {}
+            for at in range(0, len(level), jobs):
+                if client_low(client, reserve):
+                    stopped = "the GitHub API has few points left"
+                    break
+                batch = level[at : at + jobs]
+                say(f"the projects of {', '.join(batch)}" if collect else f"who {', '.join(batch)} follow")
+                for login, found, error in pool.map(lambda login: look(login, expand, collect), batch):
+                    tried += 1
+                    looked += int(collect)
+                    order += 1
+                    if error:
+                        failed.append(login)
+                        last_error = error
+                        continue
+                    if found is None:
+                        not_people.append(login)
+                        continue
+                    if collect:
+                        visited.append(found["login"])
+                        for repo in found["own"] + found["merged"]:
+                            name = repo["nameWithOwner"]
+                            owner = ((repo.get("owner") or {}).get("login") or name.split("/")[0]).lower()
+                            if owner in seeds_low or not usable(repo, min_stars):
+                                continue
+                            key = name.lower()
+                            names.setdefault(key, name)
+                            via[key].add(found["login"])
+                            stars[key] = repo.get("stargazerCount") or 0
+                    # following is the strong signal, followers only add a little
+                    for weight, logins in ((2, found["following"]), (1, found["followers"])):
+                        for place, (other, fans) in enumerate(logins):
+                            low = other.lower()
+                            if low in seen or BOT_LOGIN.search(other):
+                                continue
+                            entry = ahead.setdefault(low, [0, fans, place, order, other])
+                            entry[0] += weight
+            if stopped:
+                break
+            level = [entry[4] for entry in sorted(ahead.values(), key=lambda e: (-e[0], -e[1], e[2], e[3]))]
+            seen.update(login.lower() for login in level)
+
+    if tried and len(failed) == tried:
+        raise GitHubError(last_error)
+    ranked = sorted(via, key=lambda key: (-len(via[key]), -stars[key], key))[: max(1, limit)]
+    summary = {
+        "people": visited,
+        "projects": len(via),
+        "not_people": not_people,
+        "failed": failed,
+        "stopped": stopped,
+    }
+    return [names[key] for key in ranked], {names[key]: sorted(via[key], key=str.lower) for key in ranked}, summary
+
+
+def client_low(client: Client, reserve: int) -> bool:
+    """True when the GitHub API has fewer points left than we keep for the scan itself."""
+    remaining = getattr(client, "remaining", None)
+    return remaining is not None and remaining < reserve

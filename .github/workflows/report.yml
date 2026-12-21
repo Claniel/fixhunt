@@ -36,8 +36,15 @@ jobs:
         run: |
           pip install .
           fixhunt --preset minecraft --site site --quiet
-          fixhunt --preset newcomers --site site/newcomers --quiet
+          # newcomers mostly waits on other trackers, so it and the people walk
+          # run next to popular instead of after it
+          fixhunt --preset newcomers --site site/newcomers --quiet &
+          newcomers=$!
+          fixhunt --preset people --site site/people --quiet &
+          people=$!
           fixhunt --preset popular --site site/popular --quiet
+          wait "$newcomers"
+          wait "$people"
       - name: Commit the report if it changed
         run: |
           git config user.name "github-actions[bot]"

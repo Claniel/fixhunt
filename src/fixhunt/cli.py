@@ -13,7 +13,7 @@ from . import __version__
 from .difficulty import wanted
 from .github import Client, GitHubError, find_token
 from .http import Http, default_cache_dir
-from .people import find_through_people, is_seed
+from .people import LOGIN, find_through_following, find_through_people, is_seed
 from .policy import LABELS, ORDER
 from .presets import PRESETS
 from .report import to_html, to_json, to_markdown, to_terminal, write_site
@@ -30,6 +30,7 @@ EXAMPLES = """examples:
   fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
   fixhunt --contributors-of SkinsRestorer/SkinsRestorer --people 15
   fixhunt --contributors-of @your-login
+  fixhunt --following-of @your-login --max-people 30
   fixhunt scan --source gitlab --host gitlab.gnome.org --project GNOME/gnome-calculator
   fixhunt scan --source gitea --project forgejo/forgejo --label "good first issue"
   fixhunt scan --source bugzilla --host bugzilla.mozilla.org --product Firefox --keyword good-first-bug
@@ -59,7 +60,9 @@ def build_parser() -> argparse.ArgumentParser:
         action="append",
         help='scan repositories from a GitHub search, like "topic:minecraft-plugin stars:>300" (repeat it to combine searches)',
     )
-    pick.add_argument("--limit", type=int, default=20, help="how many repositories to take from --search or --contributors-of (default 20)")
+    pick.add_argument(
+        "--limit", type=int, default=None, help="how many repositories to take from --search, --contributors-of or --following-of (default 20)"
+    )
     pick.add_argument(
         "--contributors-of",
         action="append",
@@ -69,7 +72,20 @@ def build_parser() -> argparse.ArgumentParser:
         "year (repeatable). @LOGIN starts from the projects that person contributed to",
     )
     pick.add_argument("--people", type=int, default=10, help="contributors to follow per repository for --contributors-of (default 10)")
-    pick.add_argument("--min-stars", type=int, default=50, help="skip projects with fewer stars for --contributors-of (default 50)")
+    pick.add_argument(
+        "--following-of",
+        action="append",
+        default=[],
+        metavar="@LOGIN",
+        help="scan the projects of the people this person follows, and of the people they follow (repeatable). "
+        "Each person counts once and each project is listed once",
+    )
+    pick.add_argument("--with-followers", action="store_true", help="for --following-of, also walk the people who follow them (noisier)")
+    pick.add_argument("--depth", type=int, default=None, help="how many steps --following-of walks from each seed (default 2)")
+    pick.add_argument("--max-people", type=int, default=None, help="most people --following-of looks at, seeds not counted (default 60)")
+    pick.add_argument(
+        "--min-stars", type=int, default=None, help="skip projects with fewer stars for --contributors-of and --following-of (default 50)"
+    )
     pick.add_argument("--list-presets", action="store_true", help="show the presets and exit")
 
     other = parser.add_argument_group("other trackers")
@@ -162,6 +178,21 @@ def preset_targets(name: str) -> List[dict]:
     return [make_target("github", project=e) if isinstance(e, str) else make_target(**e) for e in PRESETS[name]["targets"]]
 
 
+def preset_following(name: str) -> dict:
+    """The walk over who follows whom of a preset, if it has one."""
+    return dict(PRESETS[name].get("following") or {})
+
+
+def following_text(seeds: List[str], depth: int, with_followers: bool) -> str:
+    who = ", ".join("@" + LOGIN.match(s).group(1) for s in seeds)
+    text = f"the projects of the people {who} follow{'s' if len(seeds) == 1 else ''}"
+    if with_followers:
+        text += " or who follow them"
+    if depth > 1:
+        text += f", up to {depth} steps away"
+    return text
+
+
 def preset_searches(name: str, today: Optional[date] = None) -> List[str]:
     """The GitHub searches of a preset, one per language, with the date filled in."""
     spec = PRESETS[name].get("search")
@@ -181,13 +212,19 @@ def main(argv: Optional[List[str]] = None) -> int:
     if args.list_presets:
         for name, preset in sorted(PRESETS.items()):
             searches = preset_searches(name)
-            size = f"{len(searches)} searches" if searches else f"{len(preset['targets'])} projects"
+            walk = preset_following(name)
+            if walk:
+                size = f"up to {walk.get('limit', 20)} projects through people"
+            else:
+                size = f"{len(searches)} searches" if searches else f"{len(preset['targets'])} projects"
             print(f"{name}: {preset['title']} ({size})")
             for target in preset_targets(name):
                 where = "" if target["source"] == "github" else f"  ({target['source']} on {target['host']})"
                 print(f"  {name_of(target)}{where}")
             for query in searches:
                 print(f"  search: {query}")
+            if walk:
+                print(f"  following: {following_text(walk['seeds'], walk.get('depth', 2), walk.get('with_followers', False))}")
         return 0
 
     for repo in args.repo:
@@ -196,6 +233,13 @@ def main(argv: Optional[List[str]] = None) -> int:
     for seed in args.contributors_of:
         if not is_seed(seed):
             parser.error(f"--contributors-of expects OWNER/NAME or @LOGIN, got {seed!r}")
+    for seed in args.following_of:
+        if not LOGIN.match(seed):
+            parser.error(f"--following-of expects @LOGIN, got {seed!r}")
+    for flag in ("limit", "depth", "max_people", "min_stars"):
+        value = getattr(args, flag)
+        if value is not None and value < (0 if flag == "min_stars" else 1):
+            parser.error(f"--{flag.replace('_', '-')} must be at least {0 if flag == 'min_stars' else 1}")
     try:
         levels = wanted(args.difficulty)
     except ValueError as error:
@@ -216,10 +260,19 @@ def main(argv: Optional[List[str]] = None) -> int:
     if flagged:
         targets += flagged
         sources.append("projects given on the command line")
-    searches = [(q, PRESETS[args.preset]["search"].get("limit", args.limit)) for q in preset_searches(args.preset)] if args.preset else []
-    searches += [(q, args.limit) for q in args.search or []]
-    if not (targets or searches or args.contributors_of):
-        parser.error("tell me what to scan: --preset, --repo, --search, --contributors-of or --source with --project")
+    limit = args.limit if args.limit is not None else 20
+    searches = [(q, PRESETS[args.preset]["search"].get("limit", limit)) for q in preset_searches(args.preset)] if args.preset else []
+    searches += [(q, limit) for q in args.search or []]
+    walk = preset_following(args.preset) if args.preset else {}
+    following = list(walk.get("seeds") or []) + args.following_of
+
+    def pick(flag: str, default: int) -> int:
+        """A value given on the command line wins over the preset, which wins over the default."""
+        value = getattr(args, flag)
+        return value if value is not None else walk.get(flag, default)
+
+    if not (targets or searches or args.contributors_of or following):
+        parser.error("tell me what to scan: --preset, --repo, --search, --contributors-of, --following-of or --source with --project")
 
     skip = []
     if args.skip_policy:
@@ -229,7 +282,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             parser.error(f"unknown policy label {unknown[0]!r}, use: {', '.join(ORDER)}")
 
     client = None
-    if searches or args.contributors_of or any(t["source"] == "github" for t in targets):
+    if searches or args.contributors_of or following or any(t["source"] == "github" for t in targets):
         token = find_token(args.token)
         if not token:
             print(
@@ -248,34 +301,75 @@ def main(argv: Optional[List[str]] = None) -> int:
         targets += [make_target("github", project=r) for r in found]
         if query in (args.search or []):
             sources.append(f'the search "{query}"')
+
+    def say(message: str) -> None:
+        if not args.quiet:
+            print(f"\rLooking at {message[:60]:<60}", end="", file=sys.stderr, flush=True)
+
+    def show(found: List[str], via: dict, what: str) -> None:
+        if args.quiet:
+            return
+        print(f"\r{what}{' ' * 50}", file=sys.stderr)
+        for name in found:
+            people = via[name]
+            print(f"  {name}  via {', '.join(people[:3])}{f' and {len(people) - 3} more' if len(people) > 3 else ''}", file=sys.stderr)
+
     if args.contributors_of:
-
-        def say(message: str) -> None:
-            if not args.quiet:
-                print(f"\rLooking at {message[:60]:<60}", end="", file=sys.stderr, flush=True)
-
         try:
             found, via = find_through_people(
-                client, args.contributors_of, people=max(1, args.people), limit=args.limit, min_stars=args.min_stars, progress=say
+                client, args.contributors_of, people=max(1, args.people), limit=limit,
+                min_stars=args.min_stars if args.min_stars is not None else 50, progress=say,
             )
         except GitHubError as error:
             print(f"\nSearch failed: {error}", file=sys.stderr)
             return 1
-        if not args.quiet:
-            print(f"\rFound {len(found)} projects through their contributors{' ' * 50}", file=sys.stderr)
-            for name in found:
-                people = via[name]
-                print(f"  {name}  via {', '.join(people[:3])}{f' and {len(people) - 3} more' if len(people) > 3 else ''}", file=sys.stderr)
-        targets += [make_target("github", project=r) for r in found]
+        show(found, via, f"Found {len(found)} projects through their contributors")
+        targets += [make_target("github", project=r, via=via[r]) for r in found]
         sources.append(f"projects where the contributors of {', '.join(args.contributors_of)} got pull requests merged")
+    if following:
+        depth = pick("depth", 2)
+        with_followers = args.with_followers or bool(walk.get("with_followers"))
+        try:
+            found, via, summary = find_through_following(
+                client,
+                following,
+                depth=depth,
+                max_people=pick("max_people", 60),
+                with_followers=with_followers,
+                limit=pick("limit", 20),
+                min_stars=pick("min_stars", 50),
+                jobs=args.jobs,
+                progress=say,
+            )
+        except GitHubError as error:
+            print(f"\nSearch failed: {error}", file=sys.stderr)
+            return 1
+        show(
+            found, via,
+            f"Found {len(found)} of {summary['projects']} projects through {len(summary['people'])} people",
+        )
+        if not args.quiet:
+            if summary["not_people"]:
+                print(f"  skipped, not a person: {', '.join(summary['not_people'][:5])}", file=sys.stderr)
+            if summary["failed"]:
+                print(f"  could not look up {len(summary['failed'])} people", file=sys.stderr)
+            if summary["stopped"]:
+                print(f"  stopped early: {summary['stopped']}", file=sys.stderr)
+        targets += [make_target("github", project=r, via=via[r]) for r in found]
+        if args.following_of:
+            sources.append(following_text(following, depth, with_followers))
 
-    seen = set()
+    seen = {}
     unique = []
     for target in targets:
-        key = repr(sorted((k, str(v).lower()) for k, v in target.items()))
+        key = repr(sorted((k, str(v).lower()) for k, v in target.items() if k != "via"))
         if key not in seen:
-            seen.add(key)
+            seen[key] = target
             unique.append(target)
+        elif target.get("via"):
+            # the same project found in two ways: keep everyone who led to it
+            first = seen[key]
+            first["via"] = sorted(set(first.get("via") or []) | set(target["via"]), key=str.lower)
     if not unique:
         print("Nothing to scan.", file=sys.stderr)
         return 1

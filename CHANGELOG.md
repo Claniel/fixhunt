@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- New `--following-of @login` finds projects by walking who follows whom, breadth first: the people a person follows, then the people they follow (`--depth`, default 2). Nobody is looked at twice, no project is listed twice, and `--max-people` (default 60) caps the walk. Every person brings their own most starred public projects and the projects where their pull requests were merged in the last year, and projects that more people lead to come first. `--with-followers` also walks the people who follow them. Bots, organizations and private repositories are skipped, and one GraphQL call per person keeps it cheap.
+- Projects found through people (`--contributors-of` and `--following-of`) now say who led to them in the terminal, JSON, Markdown and web reports.
+- A `people` preset and a fourth live page that walks from five well known maintainers every day. The daily job runs the newcomers and people pages next to the popular one, so it stays quick.
+- Logins that end in `-bot` or `_bot` now count as bots too.
 - The `--!>` form of an HTML comment end is now left out of policy quotes too, like `-->`.
 - A `popular` preset and a third live page: every day it searches GitHub for well known projects (3000+ stars) in ten languages that were pushed to in the last two weeks and have help wanted issues, and scans the top eight of each. Presets can now hold a GitHub search with `{language}` and `{since}` in it, and `--list-presets` shows the searches.
 - New `--contributors-of OWNER/NAME` finds projects through people: it follows the top contributors of a repository to the other projects where their pull requests were merged in the last year, and scans those. `--contributors-of @login` starts from every project that person contributed to. `--people` and `--min-stars` tune it, private repositories are never included, and the terminal shows who led to each project.
