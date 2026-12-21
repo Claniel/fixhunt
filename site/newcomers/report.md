@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 167 issues worth a look in 13 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -16,7 +16,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 20 | 0 | 0 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 6 | 0 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 0 |
 | [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 30 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
@@ -192,10 +192,11 @@ Hidden: 2 are not bug reports, 2 are assigned.
 | 63 | normal? (concurrency or race condition, clear steps to reproduce) | [KAFKA-21841 KafkaOffsetBackingStore exposes mutable partition sets during concurrent offset updates](https://issues.apache.org/jira/browse/KAFKA-21841) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [KAFKA-21840 KafkaOffsetBackingStore future may block indefinitely when remaining timeout reaches zero](https://issues.apache.org/jira/browse/KAFKA-21840) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [KAFKA-21826 TransactionStateManager.updateCacheCallback throws uncaught IllegalStateException on purgatory completion when metadata shifts](https://issues.apache.org/jira/browse/KAFKA-21826) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 55 | normal? (open for 3 years) | [KAFKA-15641 Investigate CompletedFetch handleInitializeErrors for accuracy](https://issues.apache.org/jira/browse/KAFKA-15641) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [KAFKA-21825 Deduplicate WriteTxnMarkersRequest entries per producerId and guard stale or disconnected marker completion](https://issues.apache.org/jira/browse/KAFKA-21825) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (a single bug with no special signs) | [KAFKA-17521 bootstrap-controller option buggy behavior](https://issues.apache.org/jira/browse/KAFKA-17521) | filed as a Bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
 | 55 | normal? (open for 6 years, a crash in one known place) | [KAFKA-10512 JmxTool Can Crash on Unmarshall Error](https://issues.apache.org/jira/browse/KAFKA-10512) | filed as a Bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
+Hidden: 22 are assigned, 8 are claimed, 3 have a patch or linked fix.
 
 ## inkscape/inbox (gitlab.com)
 
@@ -203,18 +204,18 @@ Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14164 DVD Cover template silently crashes Inkscape on open.](https://gitlab.com/inkscape/inbox/-/work_items/14164) | labelled crash, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12369 Inkscape crashes after duplicating a element in a window opened from a now closed window](https://gitlab.com/inkscape/inbox/-/work_items/12369) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12346 Odd crash from rescaling ui](https://gitlab.com/inkscape/inbox/-/work_items/12346) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#11858 Constant catchpoint throwing when running Inkscape with GDB](https://gitlab.com/inkscape/inbox/-/work_items/11858) | labelled Debugging, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#14175 Feature Request: Allow a preference to enable/disable symbol scaling when document units/scaling don't match the symbol libary file units/scaling](https://gitlab.com/inkscape/inbox/-/work_items/14175) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14174 Document properties tab not visible after changing number of screens](https://gitlab.com/inkscape/inbox/-/work_items/14174) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14173 Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5](https://gitlab.com/inkscape/inbox/-/work_items/14173) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#14171 The Universal Stroke path effect behaves like the Fill Between Many](https://gitlab.com/inkscape/inbox/-/work_items/14171) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 6 are not bug reports, 2 are closed off by labels.
+Hidden: 7 are not bug reports, 1 is closed off by labels.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 

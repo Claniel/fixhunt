@@ -8,14 +8,14 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 58 | 1 | 34 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 34 | 2 |
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 14 | 0 | 5 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
-| [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 18 | 0 |
+| [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 10 | 2 | 18 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 17 | 1 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
 | [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | No AI policy found | 3 | 0 | 21 | 0 |
@@ -128,7 +128,7 @@ Hidden: 10 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 71 | normal? (clear steps to reproduce) | [#600 If you cancel a temp spark it throw an error](https://github.com/lucko/spark/issues/600) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 67 | normal? (clear steps to reproduce) | [#595 I cant use /spark open on flamepaper 1.8.8](https://github.com/lucko/spark/issues/595) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
+| 63 | normal? (clear steps to reproduce) | [#595 I cant use /spark open on flamepaper 1.8.8](https://github.com/lucko/spark/issues/595) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 63 | normal? (needs design or discussion first, clear steps to reproduce) | [#580 Spark profiler no longer works on Sponge API-18+ after Sponge SPI refactors](https://github.com/lucko/spark/issues/580) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 61 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#560 [spark] Exception occurred whilst executing a spark command java.lang.IllegalStateException: Could not find VMThread bridge. Unsupported JVM?](https://github.com/lucko/spark/issues/560) | labelled bug, has steps to reproduce, has an error log or stack trace, 0 comments |
 | 59 | normal? (clear steps to reproduce) | [#601 [Fabric 26.3] Game freeze after quitting to menu](https://github.com/lucko/spark/issues/601) | labelled bug, has steps to reproduce, active in the last 2 months, 1 comment |

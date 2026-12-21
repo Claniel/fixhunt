@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T13:34:30Z",
+  "generated": "2026-12-21T19:42:26Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -20,16 +20,16 @@
       "url": "https://github.com/EssentialsX/Essentials",
       "error": null,
       "description": "The modern Essentials suite for Spigot and Paper.",
-      "stars": 2322,
+      "stars": 2321,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 18,
+        "merged_prs_90d": 21,
         "outside_prs_90d": 12,
         "outside_authors": 9,
-        "sampled": 18
+        "sampled": 21
       },
       "policy": {
         "label": "none",
@@ -709,7 +709,7 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1668,
+      "stars": 1669,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -1579,15 +1579,15 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6020,
+      "stars": 6021,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 112,
-        "outside_prs_90d": 58,
-        "outside_authors": 22,
+        "merged_prs_90d": 117,
+        "outside_prs_90d": 53,
+        "outside_authors": 21,
         "sampled": 100
       },
       "policy": {
@@ -3166,7 +3166,7 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 44,
@@ -3746,7 +3746,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 410,
+            "days": 411,
             "maintainer": false
           },
           "skip": null,
@@ -3799,13 +3799,13 @@
       "stars": 904,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 10,
-        "outside_prs_90d": 9,
+        "merged_prs_90d": 11,
+        "outside_prs_90d": 10,
         "outside_authors": 5,
-        "sampled": 10
+        "sampled": 11
       },
       "policy": {
         "label": "none",
@@ -4430,7 +4430,7 @@
       "stars": 1044,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 158,
@@ -4573,12 +4573,12 @@
           "created": "2026-10-21",
           "updated": "2026-10-21",
           "comments": 0,
-          "score": 67,
+          "score": 63,
           "reasons": [
             "labelled bug",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "0 comments"
           ],
           "flags": [],
@@ -6960,7 +6960,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 219,
+            "days": 220,
             "maintainer": false
           },
           "skip": null,
@@ -7667,7 +7667,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3562,
+      "stars": 3561,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -8094,7 +8094,7 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12912,
+      "stars": 12911,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -9142,7 +9142,7 @@
       "url": "https://github.com/mcMMO-Dev/mcMMO",
       "error": null,
       "description": "The RPG Lover's Mod!",
-      "stars": 1120,
+      "stars": 1121,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-09",

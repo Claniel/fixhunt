@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T13:56:01Z",
+  "generated": "2026-12-21T19:42:47Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -352,7 +352,7 @@
       "repo": "GNOME/gnome-text-editor",
       "url": "https://gitlab.gnome.org/GNOME/gnome-text-editor",
       "description": "A simple text editor",
-      "stars": 108,
+      "stars": 107,
       "language": null,
       "archived": false,
       "pushed": "2026-12-20",
@@ -887,6 +887,73 @@
       "scanned_issues": 40,
       "issues": [
         {
+          "ref": "#14170",
+          "number": 14170,
+          "title": "Gradient tool crashes on double-click on pasted rectangle",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14170",
+          "labels": [
+            "Clipboard",
+            "Tool::Gradients",
+            "crash",
+            "gradients",
+            "needs triaging"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled crash",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14169",
+          "number": 14169,
+          "title": "Inkscape regresses on odd files: panic in libglycin",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14169",
+          "labels": [
+            "crash",
+            "needs triaging"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-21",
+          "comments": 3,
+          "score": 63,
+          "reasons": [
+            "labelled crash",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
           "ref": "#14164",
           "number": 14164,
           "title": "DVD Cover template silently crashes Inkscape on open.",
@@ -952,40 +1019,6 @@
           }
         },
         {
-          "ref": "#12346",
-          "number": 12346,
-          "title": "Odd crash from rescaling ui",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12346",
-          "labels": [
-            "Dialog::Preferences",
-            "UI",
-            "crash",
-            "needs triaging"
-          ],
-          "created": "2025-06-07",
-          "updated": "2026-12-18",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "labelled crash",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#11858",
           "number": 11858,
           "title": "Constant catchpoint throwing when running Inkscape with GDB",
@@ -1016,11 +1049,43 @@
           }
         },
         {
+          "ref": "#14175",
+          "number": 14175,
+          "title": "Feature Request: Allow a preference to enable/disable symbol scaling when document units/scaling don't match the symbol libary file units/scaling",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14175",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#14174",
           "number": 14174,
           "title": "Document properties tab not visible after changing number of screens",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14174",
-          "labels": [],
+          "labels": [
+            "Dialog::Document Properties",
+            "OS::Windows",
+            "needs triaging"
+          ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
@@ -1048,7 +1113,11 @@
           "number": 14173,
           "title": "Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14173",
-          "labels": [],
+          "labels": [
+            "PDF",
+            "needs triaging",
+            "save+export"
+          ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 1,
@@ -1073,99 +1142,18 @@
           }
         },
         {
-          "ref": "#14171",
-          "number": 14171,
-          "title": "The Universal Stroke path effect behaves like the Fill Between Many",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14171",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14170",
-          "number": 14170,
-          "title": "Gradient tool crashes on double-click on pasted rectangle",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14170",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#14169",
-          "number": 14169,
-          "title": "Inkscape regresses on odd files: panic in libglycin",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14169",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14168",
           "number": 14168,
           "title": "Elements moved to a layer should inherit its style",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14168",
-          "labels": [],
+          "labels": [
+            "Clipboard",
+            "Layers",
+            "UX",
+            "needs triaging"
+          ],
           "created": "2026-12-20",
-          "updated": "2026-12-20",
+          "updated": "2026-12-21",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1191,9 +1179,14 @@
           "number": 14167,
           "title": "Zoom with Stylus is backwards",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14167",
-          "labels": [],
+          "labels": [
+            "Input::tablet",
+            "Tool::Zoom",
+            "UX",
+            "needs triaging"
+          ],
           "created": "2026-12-19",
-          "updated": "2026-12-19",
+          "updated": "2026-12-21",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1219,9 +1212,15 @@
           "number": 14166,
           "title": "Large Canvas size is causing freeze on copy to clipboard",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14166",
-          "labels": [],
+          "labels": [
+            "Clipboard",
+            "canvas",
+            "copy/paste",
+            "needs triaging",
+            "performance"
+          ],
           "created": "2026-12-19",
-          "updated": "2026-12-19",
+          "updated": "2026-12-21",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1307,38 +1306,6 @@
           }
         },
         {
-          "ref": "#14158",
-          "number": 14158,
-          "title": "Typst Formula extension overlaps all glyphs when inserting equations in Inkscape 1.4.3",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14158",
-          "labels": [
-            "extensions",
-            "needs triaging",
-            "text"
-          ],
-          "created": "2026-12-17",
-          "updated": "2026-12-17",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#14156",
           "number": 14156,
           "title": "Emojis are rasterized rather than vector",
@@ -1366,39 +1333,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14077",
-          "number": 14077,
-          "title": "Printing problem in Snap when printing to network printer",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14077",
-          "labels": [
-            "needs triaging",
-            "packaging::snap",
-            "printing"
-          ],
-          "created": "2026-11-29",
-          "updated": "2026-12-18",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals",
               "clear steps to reproduce"
             ]
           }
@@ -1438,16 +1372,48 @@
           }
         },
         {
-          "ref": "#12569",
-          "number": 12569,
-          "title": "Scrolling in Preferences may accidentaly change the value of sliders",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12569",
+          "ref": "#13169",
+          "number": 13169,
+          "title": "Possible bug in EXPORT feature",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13169",
           "labels": [
-            "Dialog::Preferences",
+            "Dialog::Export",
+            "needs triaging",
+            "save+export"
+          ],
+          "created": "2026-01-23",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12417",
+          "number": 12417,
+          "title": "Shift+Enter to close path works inconsistently",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12417",
+          "labels": [
+            "Tool::Bezier",
             "needs triaging"
           ],
-          "created": "2025-08-13",
-          "updated": "2026-12-18",
+          "created": "2025-06-24",
+          "updated": "2026-12-21",
           "comments": 2,
           "score": 53,
           "reasons": [
@@ -1455,6 +1421,39 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12406",
+          "number": 12406,
+          "title": "Exporting shifts position of Measure Path LPE",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12406",
+          "labels": [
+            "Tool::Measurements",
+            "live path effects (LPE)",
+            "needs triaging",
+            "save+export"
+          ],
+          "created": "2025-06-04",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1486,6 +1485,78 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12311",
+          "number": 12311,
+          "title": "Exporting optimized SVGs makes embedded image paths absolute",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12311",
+          "labels": [
+            "needs triaging",
+            "save+export"
+          ],
+          "created": "2025-06-02",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 7248,
+              "url": "https://gitlab.com/inkscape/inkscape/-/merge_requests/7248",
+              "state": "OPEN",
+              "draft": false,
+              "same_repo": false,
+              "what": "MR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#11999",
+          "number": 11999,
+          "title": "EMF file containing Bahnschrift Semibold Semicondensed fonts is rendered incorrectly",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11999",
+          "labels": [
+            "needs triaging",
+            "open+import",
+            "rendering"
+          ],
+          "created": "2025-04-01",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1624,6 +1695,40 @@
           }
         },
         {
+          "ref": "#14171",
+          "number": 14171,
+          "title": "The Universal Stroke path effect behaves like the Fill Between Many",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14171",
+          "labels": [
+            "crash",
+            "live path effects (LPE)",
+            "needs info",
+            "needs triaging"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "labelled crash",
+            "waiting on the reporter (needs info)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#14160",
           "number": 14160,
           "title": "Crash when trying to save a PDF (with some non-printable Unicode glyph)",
@@ -1692,37 +1797,6 @@
           }
         },
         {
-          "ref": "#13725",
-          "number": 13725,
-          "title": "Circle becomes ellipse when opening object properties",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13725",
-          "labels": [
-            "Dialog::Object properties",
-            "Tool::Ellipses",
-            "needs testing"
-          ],
-          "created": "2026-07-22",
-          "updated": "2026-12-17",
-          "comments": 6,
-          "score": 48,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#14118",
           "number": 14118,
           "title": "1.5-dev: Crash and rendering issues with the Text and Font dialog",
@@ -1753,38 +1827,6 @@
             "reasons": [
               "clear steps to reproduce",
               "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#13857",
-          "number": 13857,
-          "title": "Converting nodes to smooth doesn't make the nodes smooth until the bezier handles are moved",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13857",
-          "labels": [
-            "Tool::Node",
-            "bug",
-            "needs reproducibility"
-          ],
-          "created": "2026-09-19",
-          "updated": "2026-12-17",
-          "comments": 6,
-          "score": 43,
-          "reasons": [
-            "labelled bug",
-            "waiting on the reporter (needs reproducibility)",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -1887,8 +1929,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 6,
-        "closed off by labels": 2
+        "not a fixable bug": 7,
+        "closed off by labels": 1
       }
     },
     {
@@ -1897,7 +1939,7 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5963,
+      "stars": 5962,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1905,7 +1947,7 @@
         "what": "PRs",
         "merged_prs_90d": 35,
         "outside_prs_90d": null,
-        "authors": 16,
+        "authors": 15,
         "sampled": 50
       },
       "policy": {
@@ -3009,7 +3051,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1376,
+            "days": 1377,
             "maintainer": false
           },
           "skip": null,
@@ -3501,7 +3543,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1808,
+            "days": 1809,
             "maintainer": false
           },
           "skip": null,
@@ -3572,7 +3614,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3194,
+            "days": 3195,
             "maintainer": false
           },
           "skip": null,
@@ -3722,7 +3764,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2759,
+            "days": 2760,
             "maintainer": false
           },
           "skip": null,
@@ -5269,19 +5311,18 @@
           }
         },
         {
-          "ref": "KAFKA-15641",
-          "number": 15641,
-          "title": "Investigate CompletedFetch handleInitializeErrors for accuracy",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-15641",
-          "labels": [
-            "fetcher"
-          ],
-          "created": "2023-10-19",
-          "updated": "2026-12-15",
+          "ref": "KAFKA-21825",
+          "number": 21825,
+          "title": "Deduplicate WriteTxnMarkersRequest entries per producerId and guard stale or disconnected marker completion",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21825",
+          "labels": [],
+          "created": "2026-12-14",
+          "updated": "2026-12-21",
           "comments": 0,
-          "score": 55,
+          "score": 63,
           "reasons": [
             "filed as a Bug",
+            "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
           ],
@@ -5293,7 +5334,35 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "open for 3 years"
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-17521",
+          "number": 17521,
+          "title": "bootstrap-controller option buggy behavior",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-17521",
+          "labels": [],
+          "created": "2024-09-11",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
             ]
           }
         },
@@ -5327,9 +5396,9 @@
         }
       ],
       "hidden": {
-        "assigned": 21,
-        "claimed": 9,
-        "has patch": 4
+        "assigned": 22,
+        "claimed": 8,
+        "has patch": 3
       }
     },
     {
@@ -5777,18 +5846,18 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 167,
+    "candidates": 168,
     "errors": 0,
     "difficulty": {
       "easy": 78,
-      "normal": 86,
+      "normal": 87,
       "hard": 3
     },
     "sources": {
       "gitlab": 55,
       "gitea": 30,
       "bugzilla": 52,
-      "jira": 18,
+      "jira": 19,
       "launchpad": 12
     }
   }
