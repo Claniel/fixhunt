@@ -117,13 +117,22 @@ def health_text(health: Optional[dict]) -> str:
     return f"{what} merged in 90 days: {merged}{more} by {_plural(health.get('authors') or 0, 'person', 'people')}"
 
 
-def via_text(r: dict, shown: int = 3) -> str:
-    """Who led to a project found through people."""
-    people = r.get("via") or []
-    if not people:
-        return ""
+def _people(people: List[str], shown: int, link: bool = False) -> str:
+    def name(login: str) -> str:
+        return f'<a href="https://github.com/{_e(login)}">@{_e(login)}</a>' if link else "@" + login
+
     more = f" and {len(people) - shown} more" if len(people) > shown else ""
-    return f"Found through {', '.join('@' + p for p in people[:shown])}{more}"
+    return ", ".join(name(p) for p in people[:shown]) + more
+
+
+def via_text(r: dict, shown: int = 3, link: bool = False) -> str:
+    """Who led to a project found through people: who worked on it, and who starred it."""
+    parts = []
+    if r.get("via"):
+        parts.append(f"Found through {_people(r['via'], shown, link)}")
+    if r.get("starred_by"):
+        parts.append(f"{'starred' if parts else 'Starred'} by {_people(r['starred_by'], shown, link)}")
+    return ", ".join(parts)
 
 
 def stars(n: Optional[int]) -> str:
@@ -191,7 +200,7 @@ def to_terminal(report: dict, top: int = 5, color: Optional[bool] = None, width:
         health = health_text(repo.get("health"))
         if health:
             lines.append(f"  {health}")
-        if repo.get("via"):
+        if repo.get("via") or repo.get("starred_by"):
             lines.append(paint(f"  {via_text(repo)}", "2"))
         issues = repo.get("issues") or []
         for issue in issues[:top]:
@@ -274,7 +283,7 @@ def to_markdown(report: dict, top: int = 10) -> str:
         policy = r.get("policy") or {}
         label = policy.get("label", "none")
         out += ["", f"## {_title(r)}", ""]
-        if r.get("via"):
+        if r.get("via") or r.get("starred_by"):
             out += [_md(via_text(r, shown=10)) + ".", ""]
         out += [f"**AI policy: {LABELS[label][0].lower()}.** {LABELS[label][1]}", ""]
         for e in [e for e in policy.get("evidence") or [] if e["signal"] == label][:2]:
@@ -427,11 +436,8 @@ def _repo_block(r: dict, top: Optional[int]) -> str:
         parts.append(f'<div class="desc">{_e(r["description"])}</div>')
     facts = [health_text(r.get("health")), f"{r.get('open_issues', 0)} open issues"]
     parts.append(f'<div class="meta">{_e(" · ".join(f for f in facts if f))}</div>')
-    if r.get("via"):
-        people = r["via"]
-        links = ", ".join(f'<a href="https://github.com/{_e(p)}">@{_e(p)}</a>' for p in people[:5])
-        more = f" and {len(people) - 5} more" if len(people) > 5 else ""
-        parts.append(f'<div class="meta via">Found through {links}{_e(more)}</div>')
+    if r.get("via") or r.get("starred_by"):
+        parts.append(f'<div class="meta via">{via_text(r, shown=5, link=True)}</div>')
     evidence = policy.get("evidence") or []
     if evidence:
         quotes = []

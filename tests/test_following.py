@@ -63,6 +63,8 @@ class FakeClient:
         if variables["collect"]:
             user["repositories"] = {"nodes": entry.get("own", [])}
             data["search"] = {"nodes": [{"repository": r} for r in entry.get("merged", [])]}
+        if variables["starred"]:
+            user["starredRepositories"] = {"nodes": entry.get("starred", [])[: variables["stars"]]}
         return data, []
 
 
@@ -187,6 +189,70 @@ class FollowingTest(unittest.TestCase):
             walk(FakeClient(self.people, broken=True))
 
 
+class StarsTest(unittest.TestCase):
+    def setUp(self):
+        self.people = {
+            "seed": {"follows": ["alice", "bob", "carol"], "starred": [repo("seed/fav", 9000)]},
+            "alice": {"fans": 30, "own": [repo("alice/lib", 800)], "starred": [repo("popular/thing", 90000), repo("big/shared", 9000)]},
+            "bob": {
+                "fans": 20,
+                "merged": [repo("big/shared", 9000)],
+                "starred": [
+                    repo("big/shared", 9000),  # he also worked on it: counts once, as work
+                    repo("popular/thing", 90000),
+                    repo("lonely/star", 50000),
+                    repo("seed/mine", 9000),
+                    repo("secret/starred", 99999, isPrivate=True),
+                    repo("old/starred", 9999, isArchived=True),
+                    repo("fork/starred", 9999, isFork=True),
+                    repo("noissues/starred", 9999, hasIssuesEnabled=False),
+                    repo("tiny/starred", 3),
+                ],
+            },
+            "carol": {"fans": 10, "own": [repo("carol/tool", 60)], "starred": [repo("popular/thing", 90000), repo("POPULAR/thing", 90000)]},
+        }
+
+    def test_off_by_default(self):
+        client = FakeClient(self.people)
+        found, _, summary = walk(client, limit=100)
+
+        self.assertFalse(any(v["starred"] for v in client.variables))
+        self.assertEqual(found, ["big/shared", "alice/lib", "carol/tool"])
+        self.assertEqual(summary["starred_by"], {})
+
+    def test_stars_count_half_as_much_as_work(self):
+        client = FakeClient(self.people)
+        found, via, summary = walk(client, limit=100, with_stars=True)
+
+        # popular/thing: three stars (3) beat one contribution (2) and tie with big/shared (one contribution
+        # and one star), where the contribution wins. lonely/star: one star (1) never beats a contribution,
+        # however many stars it has on GitHub
+        self.assertEqual(found, ["big/shared", "popular/thing", "alice/lib", "carol/tool", "lonely/star"])
+        self.assertEqual(via["popular/thing"], [])
+        self.assertEqual(via["big/shared"], ["bob"])
+        self.assertEqual(summary["starred_by"], {"big/shared": ["alice"], "popular/thing": ["alice", "bob", "carol"], "lonely/star": ["bob"]})
+        self.assertEqual(summary["projects"], 5)
+
+    def test_starred_projects_follow_the_same_rules(self):
+        client = FakeClient(self.people)
+        found, _, summary = walk(client, limit=100, with_stars=True)
+
+        for name in ("seed/fav", "seed/mine", "secret/starred", "old/starred", "fork/starred", "noissues/starred", "tiny/starred"):
+            self.assertNotIn(name, found)
+            self.assertNotIn(name, summary["starred_by"])
+        self.assertEqual(len(found), len({name.lower() for name in found}))
+        # the seed only shows the way, its stars are never asked for
+        self.assertFalse(client.variables[0]["starred"])
+        self.assertTrue(all(v["starred"] for v in client.variables[1:]))
+        self.assertEqual(client.variables[1]["stars"], 20)
+
+    def test_a_contributor_who_also_starred_counts_once(self):
+        _, via, summary = walk(FakeClient(self.people), limit=100, with_stars=True)
+
+        self.assertNotIn("bob", summary["starred_by"]["big/shared"])
+        self.assertIn("bob", via["big/shared"])
+
+
 class FollowingCliTest(unittest.TestCase):
     def run_cli(self, argv, walk_result):
         seen = {}
@@ -238,6 +304,7 @@ class FollowingCliTest(unittest.TestCase):
         )
         self.assertEqual(code, 1)  # nothing found, nothing to scan
         self.assertEqual(seen["options"]["max_people"], 40)
+        self.assertTrue(seen["options"]["with_stars"])
         self.assertTrue(all(s.startswith("@") for s in seen["seeds"]))
 
         result = (["x/y"], {"x/y": ["alice"]}, {"people": ["alice"], "projects": 1, "not_people": [], "failed": [], "stopped": ""})
@@ -245,6 +312,32 @@ class FollowingCliTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(seen["options"]["max_people"], 5)
         self.assertEqual(out, "people|the people preset")
+
+    def test_stars_on_and_off(self):
+        empty = ([], {}, {"people": [], "projects": 0, "not_people": [], "failed": [], "stopped": ""})
+        for argv, wanted in (
+            (["--following-of", "@a"], False),
+            (["--following-of", "@a", "--with-stars"], True),
+            (["--preset", "people", "--no-stars"], False),
+        ):
+            with self.subTest(argv=argv):
+                _, _, seen = self.run_cli(argv, empty)
+                self.assertIs(seen["options"]["with_stars"], wanted)
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            cli.main(["--following-of", "@a", "--with-stars", "--no-stars"])
+
+    def test_who_starred_reaches_the_targets(self):
+        result = (["big/shared", "popular/thing"], {"big/shared": ["alice"], "popular/thing": []},
+                  {"people": ["alice", "bob"], "projects": 2, "starred_by": {"big/shared": ["bob"], "popular/thing": ["alice", "bob"]},
+                   "not_people": [], "failed": [], "stopped": ""})
+        code, out, seen = self.run_cli(["--following-of", "@seed", "--with-stars", "--repo", "popular/thing"], result)
+
+        self.assertEqual(code, 0)
+        self.assertEqual(
+            [(t["project"], t.get("via"), t.get("starred_by")) for t in seen["targets"]],
+            [("popular/thing", None, ["alice", "bob"]), ("big/shared", ["alice"], ["bob"])],
+        )
+        self.assertTrue(out.endswith("and the projects they starred"))
 
     def test_bad_seeds_and_values(self):
         for argv in (["--following-of", "owner/name"], ["--following-of", "@bad name"], ["--following-of", "@a", "--depth", "0"]):
@@ -254,8 +347,28 @@ class FollowingCliTest(unittest.TestCase):
 
 class ViaInReportTest(unittest.TestCase):
     def test_scan_keeps_who_led_to_a_project(self):
-        record = scan_one(Context(None, None), make_target("github", project="a/b", via=["alice"]), {})
+        record = scan_one(Context(None, None), make_target("github", project="a/b", via=["alice"], starred_by=["bob"]), {})
         self.assertEqual(record["via"], ["alice"])
+        self.assertEqual(record["starred_by"], ["bob"])
+
+    def test_who_starred_it(self):
+        report = {
+            "tool": "fixhunt 0.2.0", "generated": "2026-12-21T05:00:00Z", "source": "a test", "preset": "people",
+            "totals": {"repos": 2, "candidates": 0, "errors": 0},
+            "repos": [
+                {"repo": "big/shared", "url": "https://github.com/big/shared", "issues": [], "hidden": {}, "policy": {"label": "none"},
+                 "via": ["alice"], "starred_by": ["bob", "carol"]},
+                {"repo": "popular/thing", "url": "https://github.com/popular/thing", "issues": [], "hidden": {},
+                 "policy": {"label": "none"}, "starred_by": ["dave"]},
+            ],
+        }
+        text = to_terminal(report, color=False)
+        self.assertIn("Found through @alice, starred by @bob, @carol", text)
+        self.assertIn("Starred by @dave", text)
+        self.assertIn("Starred by @dave.", to_markdown(report))
+        page = to_html(report)
+        self.assertIn('Found through <a href="https://github.com/alice">@alice</a>, starred by <a href="https://github.com/bob">@bob</a>', page)
+        self.assertIn('<div class="meta via">Starred by <a href="https://github.com/dave">@dave</a></div>', page)
 
     def test_every_format_names_the_people(self):
         report = {

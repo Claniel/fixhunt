@@ -40,6 +40,9 @@ EXAMPLES = """examples:
   fixhunt --preset minecraft --skip-policy forbids,disclosure --markdown > bugs.md
 """
 
+# who led to a project found through people: they never make two targets different
+PEOPLE_FIELDS = ("via", "starred_by")
+
 HOST_FLAGS = {"gitlab_host": "gitlab", "gitea_host": "gitea", "bugzilla_host": "bugzilla", "jira_host": "jira"}
 
 
@@ -81,6 +84,12 @@ def build_parser() -> argparse.ArgumentParser:
         "Each person counts once and each project is listed once",
     )
     pick.add_argument("--with-followers", action="store_true", help="for --following-of, also walk the people who follow them (noisier)")
+    stars = pick.add_mutually_exclusive_group()
+    stars.add_argument(
+        "--with-stars", dest="with_stars", action="store_const", const=True, default=None,
+        help="for --following-of, also take the projects each person starred last (they count half as much)",
+    )
+    stars.add_argument("--no-stars", dest="with_stars", action="store_const", const=False, help="leave starred projects out, even for a preset")
     pick.add_argument("--depth", type=int, default=None, help="how many steps --following-of walks from each seed (default 2)")
     pick.add_argument("--max-people", type=int, default=None, help="most people --following-of looks at, seeds not counted (default 60)")
     pick.add_argument(
@@ -183,13 +192,15 @@ def preset_following(name: str) -> dict:
     return dict(PRESETS[name].get("following") or {})
 
 
-def following_text(seeds: List[str], depth: int, with_followers: bool) -> str:
+def following_text(seeds: List[str], depth: int, with_followers: bool, with_stars: bool = False) -> str:
     who = ", ".join("@" + LOGIN.match(s).group(1) for s in seeds)
     text = f"the projects of the people {who} follow{'s' if len(seeds) == 1 else ''}"
     if with_followers:
         text += " or who follow them"
     if depth > 1:
         text += f", up to {depth} steps away"
+    if with_stars:
+        text += ", and the projects they starred"
     return text
 
 
@@ -224,7 +235,8 @@ def main(argv: Optional[List[str]] = None) -> int:
             for query in searches:
                 print(f"  search: {query}")
             if walk:
-                print(f"  following: {following_text(walk['seeds'], walk.get('depth', 2), walk.get('with_followers', False))}")
+                text = following_text(walk["seeds"], walk.get("depth", 2), walk.get("with_followers", False), walk.get("with_stars", False))
+                print(f"  following: {text}")
         return 0
 
     for repo in args.repo:
@@ -306,13 +318,18 @@ def main(argv: Optional[List[str]] = None) -> int:
         if not args.quiet:
             print(f"\rLooking at {message[:60]:<60}", end="", file=sys.stderr, flush=True)
 
-    def show(found: List[str], via: dict, what: str) -> None:
+    def names(people: List[str]) -> str:
+        return ", ".join(people[:3]) + (f" and {len(people) - 3} more" if len(people) > 3 else "")
+
+    def show(found: List[str], via: dict, what: str, starred: Optional[dict] = None) -> None:
         if args.quiet:
             return
         print(f"\r{what}{' ' * 50}", file=sys.stderr)
         for name in found:
-            people = via[name]
-            print(f"  {name}  via {', '.join(people[:3])}{f' and {len(people) - 3} more' if len(people) > 3 else ''}", file=sys.stderr)
+            why = [f"via {names(via[name])}"] if via.get(name) else []
+            if (starred or {}).get(name):
+                why.append(f"starred by {names(starred[name])}")
+            print(f"  {name}  {', '.join(why)}", file=sys.stderr)
 
     if args.contributors_of:
         try:
@@ -329,6 +346,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     if following:
         depth = pick("depth", 2)
         with_followers = args.with_followers or bool(walk.get("with_followers"))
+        with_stars = bool(pick("with_stars", False))
         try:
             found, via, summary = find_through_following(
                 client,
@@ -336,6 +354,7 @@ def main(argv: Optional[List[str]] = None) -> int:
                 depth=depth,
                 max_people=pick("max_people", 60),
                 with_followers=with_followers,
+                with_stars=with_stars,
                 limit=pick("limit", 20),
                 min_stars=pick("min_stars", 50),
                 jobs=args.jobs,
@@ -344,10 +363,8 @@ def main(argv: Optional[List[str]] = None) -> int:
         except GitHubError as error:
             print(f"\nSearch failed: {error}", file=sys.stderr)
             return 1
-        show(
-            found, via,
-            f"Found {len(found)} of {summary['projects']} projects through {len(summary['people'])} people",
-        )
+        starred = summary.get("starred_by") or {}
+        show(found, via, f"Found {len(found)} of {summary['projects']} projects through {len(summary['people'])} people", starred)
         if not args.quiet:
             if summary["not_people"]:
                 print(f"  skipped, not a person: {', '.join(summary['not_people'][:5])}", file=sys.stderr)
@@ -355,21 +372,25 @@ def main(argv: Optional[List[str]] = None) -> int:
                 print(f"  could not look up {len(summary['failed'])} people", file=sys.stderr)
             if summary["stopped"]:
                 print(f"  stopped early: {summary['stopped']}", file=sys.stderr)
-        targets += [make_target("github", project=r, via=via[r]) for r in found]
+        targets += [make_target("github", project=r, via=via[r], starred_by=starred.get(r)) for r in found]
         if args.following_of:
-            sources.append(following_text(following, depth, with_followers))
+            sources.append(following_text(following, depth, with_followers, with_stars))
 
     seen = {}
     unique = []
     for target in targets:
-        key = repr(sorted((k, str(v).lower()) for k, v in target.items() if k != "via"))
+        key = repr(sorted((k, str(v).lower()) for k, v in target.items() if k not in PEOPLE_FIELDS))
         if key not in seen:
             seen[key] = target
             unique.append(target)
-        elif target.get("via"):
-            # the same project found in two ways: keep everyone who led to it
-            first = seen[key]
-            first["via"] = sorted(set(first.get("via") or []) | set(target["via"]), key=str.lower)
+            continue
+        # the same project found in two ways: keep everyone who led to it
+        first = seen[key]
+        for field in PEOPLE_FIELDS:
+            if target.get(field):
+                first[field] = sorted(set(first.get(field) or []) | set(target[field]), key=str.lower)
+        if first.get("via") and first.get("starred_by"):
+            first["starred_by"] = [p for p in first["starred_by"] if p not in first["via"]]
     if not unique:
         print("Nothing to scan.", file=sys.stderr)
         return 1
