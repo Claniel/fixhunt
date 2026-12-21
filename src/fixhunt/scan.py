@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from http.client import HTTPException
 from typing import Callable, Dict, List, Optional
 
 from . import __version__
@@ -71,7 +72,8 @@ def _scan_one(ctx: Context, target: dict, options: dict) -> dict:
         options = dict(options, max_issues=max(5, min(int(target["max_issues"]), 100)))
     try:
         record, items, open_count = fetch(ctx, target, options)
-    except (SourceError, GitHubError, RuntimeError, ValueError, KeyError, TypeError) as error:
+    except (SourceError, GitHubError, HTTPException, OSError, RuntimeError, ValueError, KeyError, TypeError) as error:
+        # one project that cannot be read never stops the whole report
         return error_record(target, str(error) or type(error).__name__)
     if record.get("error"):
         record.setdefault("issues", [])

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import shutil
@@ -81,8 +82,9 @@ class Client:
                     time.sleep(min(wait, 120))
                     continue
                 raise GitHubError(last) from None
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
-                last = str(error)
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as error:
+                # HTTPException covers an answer cut off half way (IncompleteRead): ask again
+                last = str(error) or type(error).__name__
                 time.sleep(3 * (attempt + 1))
         raise GitHubError(f"GitHub kept failing: {last}")
 
@@ -114,7 +116,7 @@ def fetch_page(url: str, timeout: int = 15, limit: int = 600_000) -> Optional[st
             raw = response.read(limit)
             charset = response.headers.get_content_charset() or "utf-8"
             return raw.decode(charset, "replace")
-    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError, OSError):
+    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError, OSError, http.client.HTTPException):
         return None
 
 
