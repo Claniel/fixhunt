@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T11:18:04Z",
+  "generated": "2026-12-21T11:34:45Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -1903,7 +1903,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 36,
+        "merged_prs_90d": 35,
         "outside_prs_90d": null,
         "authors": 18,
         "sampled": 50
@@ -5294,39 +5294,12 @@
               "a crash in one known place"
             ]
           }
-        },
-        {
-          "ref": "KAFKA-21699",
-          "number": 21699,
-          "title": "Streams group: after a coordinator load, the re-derived intermediate assignment can leave an active task unassigned for the rest of the epoch",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21699",
-          "labels": [],
-          "created": "2026-11-30",
-          "updated": "",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed as a Bug",
-            "has steps to reproduce",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
         }
       ],
       "hidden": {
         "assigned": 21,
         "claimed": 9,
-        "has patch": 3
+        "has patch": 4
       }
     },
     {
@@ -5774,18 +5747,18 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 167,
+    "candidates": 166,
     "errors": 0,
     "difficulty": {
       "easy": 77,
-      "normal": 87,
+      "normal": 86,
       "hard": 3
     },
     "sources": {
       "gitlab": 55,
       "gitea": 30,
       "bugzilla": 51,
-      "jira": 19,
+      "jira": 18,
       "launchpad": 12
     }
   }

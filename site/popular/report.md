@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 554 issues worth a look in 79 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 551 issues worth a look in 79 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -25,19 +25,19 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [google-gemini/gemini-cli](#google-geminigemini-cli) | AI disclosure required | 78 | 0 | 7 | 0 |
 | [tauri-apps/tauri](#tauri-appstauri) | AI allowed with rules | 41 | 0 | 12 | 0 |
 | [meilisearch/meilisearch](#meilisearchmeilisearch) | Forbids AI | 45 | 0 | 19 | 1 |
-| [rustdesk/rustdesk](#rustdeskrustdesk) | AI allowed with rules | 31 | 1 | 12 | 1 |
-| [dotnet/efcore](#dotnetefcore) | Has agent instructions | 47 | 0 | 6 | 0 |
+| [rustdesk/rustdesk](#rustdeskrustdesk) | AI allowed with rules | 31 | 1 | 13 | 1 |
+| [dotnet/efcore](#dotnetefcore) | Has agent instructions | 47 | 0 | 4 | 0 |
 | [files-community/Files](#files-communityfiles) | Has agent instructions | 7 | 2 | 25 | 0 |
 | [astral-sh/uv](#astral-shuv) | Forbids AI | 7 | 0 | 4 | 1 |
 | [duplicati/duplicati](#duplicatiduplicati) | No AI policy found | 83 | 1 | 9 | 1 |
-| [chartjs/Chart.js](#chartjschartjs) | No AI policy found | 11 | 2 | 3 | 0 |
-| [career-ops-hq/career-ops](#career-ops-hqcareer-ops) | Forbids AI | 54 | 0 | 3 | 0 |
+| [chartjs/Chart.js](#chartjschartjs) | No AI policy found | 12 | 2 | 3 | 0 |
+| [career-ops-hq/career-ops](#career-ops-hqcareer-ops) | Forbids AI | 54 | 0 | 2 | 0 |
 | [danielmiessler/SecLists](#danielmiesslerseclists) | Forbids AI | 2 | 0 | 2 | 0 |
 | [Kotlin/kotlinx.coroutines](#kotlinkotlinxcoroutines) | Forbids AI | 24 | 0 | 11 | 4 |
 | [louislam/uptime-kuma](#louislamuptime-kuma) | Forbids AI | 25 | 0 | 4 | 2 |
 | [moby/moby](#mobymoby) | Forbids AI | 50 | 0 | 5 | 2 |
 | [tt-a1i/archify](#tt-a1iarchify) | Forbids AI | 3 | 0 | 4 | 0 |
-| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 31 | 0 | 4 | 0 |
+| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 30 | 0 | 4 | 0 |
 | [grafana/grafana](#grafanagrafana) | AI allowed with rules | 87 | 0 | 0 | 1 |
 | [icsharpcode/ILSpy](#icsharpcodeilspy) | AI allowed with rules | 4 | 0 | 3 | 3 |
 | [ant-design/ant-design](#ant-designant-design) | Has agent instructions | 48 | 1 | 7 | 0 |
@@ -47,10 +47,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [apache/dubbo](#apachedubbo) | AI allowed with rules | 83 | 0 | 2 | 0 |
 | [dotnet/roslyn](#dotnetroslyn) | AI allowed with rules | 14 | 1 | 7 | 2 |
 | [meta/fresco](#metafresco) | No AI policy found | 1 | 1 | 2 | 0 |
-| [stablyai/orca](#stablyaiorca) | AI disclosure required | 95 | 0 | 3 | 0 |
+| [stablyai/orca](#stablyaiorca) | AI disclosure required | 94 | 0 | 3 | 1 |
 | [ggml-org/whisper.cpp](#ggml-orgwhispercpp) | Forbids AI | 40 | 0 | 5 | 1 |
-| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 30 | 0 | 1 | 0 |
-| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 66 | 1 | 10 | 1 |
+| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 66 | 1 | 9 | 1 |
 | [nexu-io/open-design](#nexu-ioopen-design) | AI allowed with rules | 48 | 0 | 3 | 0 |
 | [rtk-ai/rtk](#rtk-airtk) | AI allowed with rules | 51 | 0 | 2 | 0 |
 | [webpack/webpack](#webpackwebpack) | Has agent instructions | 6 | 0 | 7 | 2 |
@@ -80,6 +79,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [freeCodeCamp/freeCodeCamp](#freecodecampfreecodecamp) | AI allowed with rules | 55 | 0 | 5 | 0 |
 | [alibaba/arthas](#alibabaarthas) | Has agent instructions | 10 | 0 | 1 | 0 |
 | [bytedance/deer-flow](#bytedancedeer-flow) | AI disclosure required | 73 | 0 | 0 | 0 |
+| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 30 | 0 | 0 | 0 |
 | [keycloak/keycloak](#keycloakkeycloak) | AI disclosure required | 67 | 0 | 0 | 0 |
 | [microsoft/vscode](#microsoftvscode) | AI disclosure required | 41 | 0 | 0 | 0 |
 | [excalidraw/excalidraw](#excalidrawexcalidraw) | AI allowed with rules | 8 | 0 | 0 | 0 |
@@ -467,6 +467,7 @@ Hidden: 15 are not bug reports, 5 have an open PR.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce) | [#17746 Permissions panel "Configure" button does nothing on macOS 27.3](https://github.com/rustdesk/rustdesk/issues/17746) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 63 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#17756 macOS: Shift + mouse wheel does not scroll horizontally (1.5.5)](https://github.com/rustdesk/rustdesk/issues/17756) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 63 | normal? (concurrency or race condition, clear steps to reproduce) | [#17716 Windows 11 → macOS: Firefox Copy Image loses image data during clipboard synchronization](https://github.com/rustdesk/rustdesk/issues/17716) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (hard to reproduce, clear steps to reproduce) | [#17701 [Linux Wayland][DRM] Intermittent black screen and stuck reconnects from Windows](https://github.com/rustdesk/rustdesk/issues/17701) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 63 | normal? (clear steps to reproduce) | [#17649 Frequent remote desktop disconnections when interacting with an active SSH terminal on Ubuntu 25.04 — RustDesk 1.5.5 (X11 and Wayland)](https://github.com/rustdesk/rustdesk/issues/17649) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
@@ -475,9 +476,8 @@ Hidden: 15 are not bug reports, 5 have an open PR.
 | 59 | easy? (small text, docs or message change, clear steps to reproduce) | [#17338 Windows -> Terminal (beta) - Color](https://github.com/rustdesk/rustdesk/issues/17338) | labelled bug, has steps to reproduce, active in the last 2 months, 2 comments |
 | 59 | normal? (clear steps to reproduce) | [#16643 [iPadOS 1.5.0] Magic Mouse 2 single clicks register as double clicks when controlling Windows](https://github.com/rustdesk/rustdesk/issues/16643) | labelled bug, has steps to reproduce, active in the last 2 months, 3 comments |
 | 54 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#16953 Android to macOS: on-screen Ctrl+Left/Right fails to switch Spaces](https://github.com/rustdesk/rustdesk/issues/16953) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
-| 53 | normal? (clear steps to reproduce) | [#17582 Windows 11 service install: incoming clipboard is applied but never reaches the desktop clipboard](https://github.com/rustdesk/rustdesk/issues/17582) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 
-Hidden: 18 have an open PR, 4 are claimed, 2 are not bug reports, 1 is closed off by labels, 1 is assigned.
+Hidden: 17 have an open PR, 4 are claimed, 2 are not bug reports, 1 is closed off by labels, 1 is assigned.
 
 ## dotnet/efcore
 
@@ -488,14 +488,12 @@ Hidden: 18 have an open PR, 4 are claimed, 2 are not bug reports, 1 is closed of
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 68 | normal? (regression, may need bisecting) | [#40074 GroupBy: an aggregate over a collection navigation before an aggregate over a reference navigation fails to translate (regression in 11.0)](https://github.com/dotnet/efcore/issues/40074) | issue type is Bug, has an error log or stack trace, other people hit it too, active in the last 2 weeks |
 | 68 | normal? (clear steps to reproduce) | [#40030 Projected GroupBy aggregate gives wrong results or invalid SQL when a later subquery reads it](https://github.com/dotnet/efcore/issues/40030) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 60 | normal? (a single bug with no special signs) | [#40079 JSON complex collection keeps the items of its initializer when loaded](https://github.com/dotnet/efcore/issues/40079) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
-| 60 | normal? (regression, may need bisecting) | [#40075 SQLite: SaveChanges reports success but the row is lost when INSERT ... RETURNING cannot commit in rollback-journal mode (regression from 10.0)](https://github.com/dotnet/efcore/issues/40075) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
 | 60 | normal? (a single bug with no special signs) | [#40049 Precompiled queries: comparing two enum values with `>` fails with "The binary operator GreaterThan is not defined"](https://github.com/dotnet/efcore/issues/40049) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
 | 60 | normal? (a single bug with no special signs) | [#40032 A constant or outer-row value projected on the nullable side of LeftJoin/RightJoin is returned for unmatched rows](https://github.com/dotnet/efcore/issues/40032) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
 
-Hidden: 16 are not bug reports, 14 have an open PR, 3 are assigned, 1 is claimed.
+Hidden: 17 are not bug reports, 14 have an open PR, 4 are assigned, 1 is claimed.
 
 ## files-community/Files
 
@@ -550,7 +548,7 @@ Hidden: 28 are not bug reports, 4 have an open PR, 2 are assigned, 1 is closed o
 |---|---|---|---|
 | 66 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#8295 Duplicati crashes on startup with .NET time-zone enumeration stack overflow on Nobara 44](https://github.com/duplicati/duplicati/issues/8295) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#8456 "Show update" button does not show the updated changelog](https://github.com/duplicati/duplicati/issues/8456) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (performance work, needs profiling, clear steps to reproduce) | [#8372 Excessive memory usage / OOM kills and Web UI freeze on ~1.1M file backups and restores](https://github.com/duplicati/duplicati/issues/8372) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 63 | normal? (performance work, needs profiling, clear steps to reproduce) | [#8372 Excessive memory usage / OOM kills and Web UI freeze on ~1.1M file backups and restores](https://github.com/duplicati/duplicati/issues/8372) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 58 | normal? (clear steps to reproduce, open for 10 years) | [#2049 Duplicati stops in the middle of backup](https://github.com/duplicati/duplicati/issues/2049) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#5830 Extremely slow HDD write on a large file](https://github.com/duplicati/duplicati/issues/5830) | labelled bug, has steps to reproduce, active in the last 2 months |
 | 53 | normal? (clear steps to reproduce) | [#8436 2.4.2.1 beta: the test after a backup reports an unchanged file as Modified in two older dlist files](https://github.com/duplicati/duplicati/issues/8436) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
@@ -585,10 +583,9 @@ Hidden: 19 have an open PR, 15 are not bug reports, 1 is claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 63 | normal? (clear steps to reproduce) | [#9641 verify-cv-facts: an inflated count passes when the counted noun is outside the metric lexicon (33 vs 25 plugins, exit 0)](https://github.com/career-ops-hq/career-ops/issues/9641) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#9543 Web UI: Dark Reader causes hydration errors on every page load](https://github.com/career-ops-hq/career-ops/issues/9543) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 63 | normal? (clear steps to reproduce) | [#9497 Implement comprehensive job search with availability verification and employer-first ranking](https://github.com/career-ops-hq/career-ops/issues/9497) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 
-Hidden: 27 are not bug reports, 10 have an open PR.
+Hidden: 27 are not bug reports, 11 have an open PR.
 
 ## danielmiessler/SecLists
 
@@ -867,10 +864,11 @@ Hidden: 12 are not bug reports, 2 have an open PR, 1 is claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 60 | normal? (1 earlier attempt(s) were closed) | [#76107 [Bug]: Couldn't open chat: The chat tab did not appear after it was revealed" shown although the chat opens (v1.4.316, Windows)](https://github.com/stablyai/orca/issues/76107) | labelled bug, other people hit it too, active in the last 2 weeks, 2 comments |
+| 55 | hard? (performance work, needs profiling) | [#76186 [Bug]: High Codex CPU usage and SSH failure inside Orca on Windows](https://github.com/stablyai/orca/issues/76186) | labelled bug, active in the last 2 weeks, 0 comments |
 | 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#76169 [Bug]: Untagged replies in a followed Slack group DM thread do not wake the bot](https://github.com/stablyai/orca/issues/76169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#76125 [Bug] Live terminal tabs close silently after a repository root rename with a symlink left at the original path](https://github.com/stablyai/orca/issues/76125) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76177 [Bug]: Windows bot group and Home Chats go blank, then bot registrations disappear after restart](https://github.com/stablyai/orca/issues/76177) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 18 are not bug reports, 16 have an open PR, 3 are assigned.
+Hidden: 19 are not bug reports, 17 have an open PR.
 
 ## ggml-org/whisper.cpp
 
@@ -889,22 +887,6 @@ Hidden: 18 are not bug reports, 16 have an open PR, 3 are assigned.
 | 30 | normal? (22 comments, long thread) | [#3935 Adreno GPU support broken after commit `896718e`](https://github.com/ggml-org/whisper.cpp/issues/3935) | title describes a bug, other people hit it too, active in the last 2 weeks, 22 comments, long thread |
 
 Hidden: 23 are not bug reports, 8 are closed off by labels, 3 have an open PR.
-
-## dbeaver/dbeaver
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> AI tools disclosure: if AI tools were used to generate code, mention it in the PR description.  
-> from [AGENTS.md line 130](https://github.com/dbeaver/dbeaver/blob/devel/AGENTS.md#L130)
-
-> If your commit is mostly AI-generated (90%+), please include Assisted by: {toolname} in your commit message.  
-> from [https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code line 164](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 58 | normal? (clear steps to reproduce, open for 4 years) | [#17588 MSSQL query with CTE and MERGE dropped semicolon from query](https://github.com/dbeaver/dbeaver/issues/17588) | issue type is Bug, has steps to reproduce, active in the last 2 weeks |
-
-Hidden: 21 are closed off by labels, 8 are not bug reports, 4 are assigned, 4 have an open PR, 2 are claimed.
 
 ## ggml-org/llama.cpp
 
@@ -926,10 +908,10 @@ Hidden: 21 are closed off by labels, 8 are not bug reports, 4 are assigned, 4 ha
 | 58 | normal? (regression, may need bisecting, clear steps to reproduce) | [#34755 [Bug] llama-server crashes with stack overflow (0xc00000fd) on first request when model layers are offloaded to system RAM (regression between b13043 and b13265)](https://github.com/ggml-org/llama.cpp/issues/34755) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#33871 Eval bug: CUDA illegal memory access on ~20K token prefill with Qwen4-35B-A3B (qwen4exp) when -fa on, OK with -fa off](https://github.com/ggml-org/llama.cpp/issues/33871) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
 | 58 | hard? (performance work, needs profiling, regression, may need bisecting) | [#33251 Misc. bug: Performance regression: Vulkan benchmark slowdown between b12359 and b12774](https://github.com/ggml-org/llama.cpp/issues/33251) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#35398 RVV Q8_0/Q8_1 quantization uses dynamic frm instead of round-half-away-from-zero](https://github.com/ggml-org/llama.cpp/issues/35398) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | easy? (small text, docs or message change, clear steps to reproduce) | [#35393 Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder "x"), never without the drafter](https://github.com/ggml-org/llama.cpp/issues/35393) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 43 | normal? (clear steps to reproduce) | [#31495 Misc. bug: --spec-type draft-mtp cuts HIP prefill throughput by ~80% (Vulkan unaffected)](https://github.com/ggml-org/llama.cpp/issues/31495) | title describes a bug, has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 11 are closed off by labels, 9 have an open PR, 8 are not bug reports.
+Hidden: 11 are closed off by labels, 10 have an open PR, 8 are not bug reports.
 
 ## nexu-io/open-design
 
@@ -1438,6 +1420,20 @@ No open bug looks ready to pick up.
 
 Hidden: 21 are closed off by labels, 12 are not bug reports, 7 have an open PR.
 
+## dbeaver/dbeaver
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> AI tools disclosure: if AI tools were used to generate code, mention it in the PR description.  
+> from [AGENTS.md line 130](https://github.com/dbeaver/dbeaver/blob/devel/AGENTS.md#L130)
+
+> If your commit is mostly AI-generated (90%+), please include Assisted by: {toolname} in your commit message.  
+> from [https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code line 164](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code)
+
+No open bug looks ready to pick up.
+
+Hidden: 20 are closed off by labels, 10 are not bug reports, 5 have an open PR, 4 are assigned, 1 is claimed.
+
 ## keycloak/keycloak
 
 **AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
@@ -1472,7 +1468,7 @@ Hidden: 17 are assigned, 15 are not bug reports, 8 have an open PR.
 
 No open bug looks ready to pick up.
 
-Hidden: 22 are not bug reports, 18 have an open PR.
+Hidden: 21 are not bug reports, 18 have an open PR, 1 is claimed.
 
 ## langchain-ai/langchain
 

@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 167 issues worth a look in 13 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 166 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,7 +8,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 36 (all) | 17 | 0 | 0 |
+| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 35 (all) | 17 | 0 | 0 |
 | [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
 | [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 1 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
@@ -16,7 +16,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 19 | 0 | 0 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 0 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 6 | 0 |
 | [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 30 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
@@ -194,9 +194,8 @@ Hidden: 2 are not bug reports, 2 are assigned.
 | 63 | normal? (clear steps to reproduce) | [KAFKA-21826 TransactionStateManager.updateCacheCallback throws uncaught IllegalStateException on purgatory completion when metadata shifts](https://issues.apache.org/jira/browse/KAFKA-21826) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 55 | normal? (open for 3 years) | [KAFKA-15641 Investigate CompletedFetch handleInitializeErrors for accuracy](https://issues.apache.org/jira/browse/KAFKA-15641) | filed as a Bug, active in the last 2 weeks, 0 comments |
 | 55 | normal? (open for 6 years, a crash in one known place) | [KAFKA-10512 JmxTool Can Crash on Unmarshall Error](https://issues.apache.org/jira/browse/KAFKA-10512) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [KAFKA-21699 Streams group: after a coordinator load, the re-derived intermediate assignment can leave an active task unassigned for the rest of the epoch](https://issues.apache.org/jira/browse/KAFKA-21699) | filed as a Bug, has steps to reproduce, 0 comments |
 
-Hidden: 21 are assigned, 9 are claimed, 3 have a patch or linked fix.
+Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
 
 ## inkscape/inbox (gitlab.com)
 
