@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T11:17:42Z",
+  "generated": "2026-12-21T13:00:00Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -23,7 +23,7 @@
       "stars": 2322,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 18,
@@ -1585,8 +1585,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 111,
-        "outside_prs_90d": 57,
+        "merged_prs_90d": 112,
+        "outside_prs_90d": 58,
         "outside_authors": 22,
         "sampled": 100
       },
@@ -7812,13 +7812,13 @@
       "stars": 944,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 14,
-        "outside_prs_90d": 12,
-        "outside_authors": 11,
-        "sampled": 14
+        "merged_prs_90d": 16,
+        "outside_prs_90d": 14,
+        "outside_authors": 13,
+        "sampled": 16
       },
       "policy": {
         "label": "disclosure",
@@ -7902,7 +7902,7 @@
           "https://enginehub.org/contributing"
         ]
       },
-      "open_issues": 139,
+      "open_issues": 138,
       "scanned_issues": 23,
       "issues": [
         {

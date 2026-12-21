@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 551 issues worth a look in 79 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 574 issues worth a look in 79 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -15,55 +15,59 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [kubernetes/kubernetes](#kuberneteskubernetes) | AI disclosure required | 44 | 0 | 3 | 1 |
 | [termux/termux-app](#termuxtermux-app) | No AI policy found | 5 | 0 | 15 | 2 |
 | [libre-tube/LibreTube](#libre-tubelibretube) | Forbids AI | 46 | 0 | 24 | 0 |
-| [nextcloud/server](#nextcloudserver) | Forbids AI | 21 | 1 | 21 | 0 |
+| [nextcloud/server](#nextcloudserver) | Forbids AI | 21 | 1 | 20 | 0 |
 | [TeamNewPipe/NewPipe](#teamnewpipenewpipe) | Forbids AI | 37 | 0 | 14 | 2 |
-| [vllm-project/vllm](#vllm-projectvllm) | AI disclosure required | 57 | 0 | 1 | 1 |
+| [vllm-project/vllm](#vllm-projectvllm) | AI disclosure required | 59 | 0 | 3 | 0 |
 | [open-ani/animeko](#open-anianimeko) | AI allowed with rules | 17 | 0 | 13 | 0 |
 | [coil-kt/coil](#coil-ktcoil) | Has agent instructions | 7 | 3 | 7 | 0 |
 | [bilawalsidhu/gods-eye-view](#bilawalsidhugods-eye-view) | Mentions AI | 4 | 0 | 9 | 0 |
 | [Flow-Launcher/Flow.Launcher](#flow-launcherflowlauncher) | No AI policy found | 30 | 0 | 12 | 0 |
 | [google-gemini/gemini-cli](#google-geminigemini-cli) | AI disclosure required | 78 | 0 | 7 | 0 |
-| [tauri-apps/tauri](#tauri-appstauri) | AI allowed with rules | 41 | 0 | 12 | 0 |
+| [tauri-apps/tauri](#tauri-appstauri) | AI allowed with rules | 43 | 0 | 12 | 0 |
 | [meilisearch/meilisearch](#meilisearchmeilisearch) | Forbids AI | 45 | 0 | 19 | 1 |
 | [rustdesk/rustdesk](#rustdeskrustdesk) | AI allowed with rules | 31 | 1 | 13 | 1 |
-| [dotnet/efcore](#dotnetefcore) | Has agent instructions | 47 | 0 | 4 | 0 |
+| [dotnet/efcore](#dotnetefcore) | Has agent instructions | 47 | 0 | 5 | 0 |
 | [files-community/Files](#files-communityfiles) | Has agent instructions | 7 | 2 | 25 | 0 |
 | [astral-sh/uv](#astral-shuv) | Forbids AI | 7 | 0 | 4 | 1 |
-| [duplicati/duplicati](#duplicatiduplicati) | No AI policy found | 83 | 1 | 9 | 1 |
-| [chartjs/Chart.js](#chartjschartjs) | No AI policy found | 12 | 2 | 3 | 0 |
-| [career-ops-hq/career-ops](#career-ops-hqcareer-ops) | Forbids AI | 54 | 0 | 2 | 0 |
+| [duplicati/duplicati](#duplicatiduplicati) | No AI policy found | 83 | 1 | 8 | 1 |
+| [chartjs/Chart.js](#chartjschartjs) | No AI policy found | 13 | 2 | 3 | 0 |
+| [career-ops-hq/career-ops](#career-ops-hqcareer-ops) | Forbids AI | 53 | 0 | 1 | 0 |
 | [danielmiessler/SecLists](#danielmiesslerseclists) | Forbids AI | 2 | 0 | 2 | 0 |
 | [Kotlin/kotlinx.coroutines](#kotlinkotlinxcoroutines) | Forbids AI | 24 | 0 | 11 | 4 |
 | [louislam/uptime-kuma](#louislamuptime-kuma) | Forbids AI | 25 | 0 | 4 | 2 |
 | [moby/moby](#mobymoby) | Forbids AI | 50 | 0 | 5 | 2 |
 | [tt-a1i/archify](#tt-a1iarchify) | Forbids AI | 3 | 0 | 4 | 0 |
-| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 30 | 0 | 4 | 0 |
+| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 31 | 0 | 2 | 0 |
+| [ClickHouse/ClickHouse](#clickhouseclickhouse) | AI allowed with rules | 46 | 0 | 11 | 0 |
+| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 34 | 0 | 12 | 0 |
 | [grafana/grafana](#grafanagrafana) | AI allowed with rules | 87 | 0 | 0 | 1 |
 | [icsharpcode/ILSpy](#icsharpcodeilspy) | AI allowed with rules | 4 | 0 | 3 | 3 |
 | [ant-design/ant-design](#ant-designant-design) | Has agent instructions | 48 | 1 | 7 | 0 |
 | [dotnet/aspnetcore](#dotnetaspnetcore) | Has agent instructions | 4 | 0 | 4 | 0 |
 | [monicahq/monica](#monicahqmonica) | Mentions AI | 49 | 1 | 5 | 0 |
 | [golang/go](#golanggo) | No AI policy found | 0 | 0 | 5 | 0 |
-| [apache/dubbo](#apachedubbo) | AI allowed with rules | 83 | 0 | 2 | 0 |
-| [dotnet/roslyn](#dotnetroslyn) | AI allowed with rules | 14 | 1 | 7 | 2 |
+| [apache/dubbo](#apachedubbo) | AI allowed with rules | 84 | 0 | 2 | 0 |
 | [meta/fresco](#metafresco) | No AI policy found | 1 | 1 | 2 | 0 |
-| [stablyai/orca](#stablyaiorca) | AI disclosure required | 94 | 0 | 3 | 1 |
+| [keycloak/keycloak](#keycloakkeycloak) | AI disclosure required | 67 | 0 | 1 | 0 |
 | [ggml-org/whisper.cpp](#ggml-orgwhispercpp) | Forbids AI | 40 | 0 | 5 | 1 |
-| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 66 | 1 | 9 | 1 |
+| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 65 | 1 | 12 | 1 |
 | [nexu-io/open-design](#nexu-ioopen-design) | AI allowed with rules | 48 | 0 | 3 | 0 |
 | [rtk-ai/rtk](#rtk-airtk) | AI allowed with rules | 51 | 0 | 2 | 0 |
-| [webpack/webpack](#webpackwebpack) | Has agent instructions | 6 | 0 | 7 | 2 |
-| [denoland/deno](#denolanddeno) | Forbids AI | 20 | 0 | 5 | 0 |
-| [dotnet/runtime](#dotnetruntime) | AI disclosure required | 13 | 0 | 8 | 1 |
+| [webpack/webpack](#webpackwebpack) | Has agent instructions | 7 | 0 | 6 | 2 |
+| [denoland/deno](#denolanddeno) | Forbids AI | 20 | 0 | 4 | 0 |
+| [dotnet/runtime](#dotnetruntime) | AI disclosure required | 13 | 0 | 11 | 1 |
 | [Leantime/leantime](#leantimeleantime) | AI disclosure required | 90 | 0 | 3 | 0 |
-| [rclone/rclone](#rclonerclone) | AI allowed with rules | 95 | 0 | 2 | 0 |
+| [dotnet/roslyn](#dotnetroslyn) | AI allowed with rules | 14 | 1 | 7 | 2 |
+| [rclone/rclone](#rclonerclone) | AI allowed with rules | 95 | 0 | 3 | 0 |
 | [anuraghazra/github-readme-stats](#anuraghazragithub-readme-stats) | No AI policy found | 0 | 0 | 13 | 2 |
 | [protocolbuffers/protobuf](#protocolbuffersprotobuf) | AI allowed with rules | 0 | 0 | 2 | 2 |
 | [alibaba/open-code-review](#alibabaopen-code-review) | Forbids AI | 100 | 0 | 4 | 0 |
 | [caddyserver/caddy](#caddyservercaddy) | Forbids AI | 57 | 0 | 1 | 0 |
 | [nodejs/node](#nodejsnode) | Forbids AI | 53 | 0 | 6 | 5 |
-| [ClickHouse/ClickHouse](#clickhouseclickhouse) | AI allowed with rules | 45 | 0 | 8 | 0 |
-| [Significant-Gravitas/AutoGPT](#significant-gravitasautogpt) | AI allowed with rules | 31 | 0 | 6 | 0 |
+| [bytedance/deer-flow](#bytedancedeer-flow) | AI disclosure required | 73 | 0 | 1 | 0 |
+| [microsoft/vscode](#microsoftvscode) | AI disclosure required | 41 | 0 | 1 | 0 |
+| [stablyai/orca](#stablyaiorca) | AI disclosure required | 91 | 1 | 5 | 1 |
+| [Significant-Gravitas/AutoGPT](#significant-gravitasautogpt) | AI allowed with rules | 33 | 0 | 6 | 0 |
 | [tesseract-ocr/tesseract](#tesseract-ocrtesseract) | AI allowed with rules | 11 | 0 | 13 | 6 |
 | [android/nowinandroid](#androidnowinandroid) | Has agent instructions | 0 | 0 | 4 | 1 |
 | [react/react-native](#reactreact-native) | Has agent instructions | 78 | 0 | 15 | 0 |
@@ -75,13 +79,9 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [alacritty/alacritty](#alacrittyalacritty) | Forbids AI | 9 | 0 | 5 | 1 |
 | [ankidroid/Anki-Android](#ankidroidanki-android) | Forbids AI | 35 | 0 | 1 | 0 |
 | [practical-tutorials/project-based-learning](#practical-tutorialsproject-based-learning) | No AI policy found | 0 | 0 | 4 | 0 |
-| [FreshRSS/FreshRSS](#freshrssfreshrss) | AI allowed with rules | 41 | 0 | 1 | 0 |
+| [FreshRSS/FreshRSS](#freshrssfreshrss) | AI allowed with rules | 42 | 0 | 1 | 0 |
 | [freeCodeCamp/freeCodeCamp](#freecodecampfreecodecamp) | AI allowed with rules | 55 | 0 | 5 | 0 |
 | [alibaba/arthas](#alibabaarthas) | Has agent instructions | 10 | 0 | 1 | 0 |
-| [bytedance/deer-flow](#bytedancedeer-flow) | AI disclosure required | 73 | 0 | 0 | 0 |
-| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 30 | 0 | 0 | 0 |
-| [keycloak/keycloak](#keycloakkeycloak) | AI disclosure required | 67 | 0 | 0 | 0 |
-| [microsoft/vscode](#microsoftvscode) | AI disclosure required | 41 | 0 | 0 | 0 |
 | [excalidraw/excalidraw](#excalidrawexcalidraw) | AI allowed with rules | 8 | 0 | 0 | 0 |
 | [langchain-ai/langchain](#langchain-ailangchain) | AI allowed with rules | 17 | 0 | 0 | 0 |
 | [prometheus/prometheus](#prometheusprometheus) | AI allowed with rules | 52 | 0 | 0 | 0 |
@@ -252,7 +252,6 @@ Hidden: 10 are not bug reports, 5 have an open PR, 1 is closed off by labels.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 71 | normal? (clear steps to reproduce) | [#68332 [Bug]: Versions in encrypted Team folders can only be decrypted by the user whose save created them](https://github.com/nextcloud/server/issues/68332) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, has an error log or stack trace |
 | 71 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#68186 [Bug]: AccountFilter dispatches CustomEvent('accounts-updated') without detail, causing TypeError (null.map) in FileListFilterAccount.vue](https://github.com/nextcloud/server/issues/68186) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 68 | normal? (clear steps to reproduce) | [#68272 [Bug]: Shared folder cache root resolves to '' for shares whose source is reached via another share → scanner removes the whole team folder from the file cache](https://github.com/nextcloud/server/issues/68272) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 68 | normal? (clear steps to reproduce) | [#68182 [Bug]: The web upgrader tries to send OCS headers after streaming progress](https://github.com/nextcloud/server/issues/68182) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
@@ -262,8 +261,9 @@ Hidden: 10 are not bug reports, 5 have an open PR, 1 is closed off by labels.
 | 63 | normal? (clear steps to reproduce) | [#68553 Saving through an editable public link fails (423) with server-side encryption, and the previous version is lost](https://github.com/nextcloud/server/issues/68553) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#68443 [Bug]: Files app: session is lost after a page reload in WebKit when the preview service worker is active (401 → 412 → login page)](https://github.com/nextcloud/server/issues/68443) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
 | 63 | normal? (clear steps to reproduce) | [#68416 [Bug]: TaskProcessing workers continue using previous AI provider after changing provider preferences](https://github.com/nextcloud/server/issues/68416) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
+| 63 | normal? (clear steps to reproduce) | [#68394 [Bug]: Unified Search Dark Mode CSS Missing Media Query](https://github.com/nextcloud/server/issues/68394) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
 
-Hidden: 8 are claimed, 4 are not bug reports, 4 have an open PR, 2 are closed off by labels.
+Hidden: 8 are claimed, 5 are not bug reports, 4 have an open PR, 2 are closed off by labels.
 
 ## TeamNewPipe/NewPipe
 
@@ -274,16 +274,16 @@ Hidden: 8 are claimed, 4 are not bug reports, 4 have an open PR, 2 are closed of
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 71 | normal? (clear steps to reproduce) | [#14156 Video playback error](https://github.com/TeamNewPipe/NewPipe/issues/14156) | labelled bug, not triaged yet (needs triage), has steps to reproduce, has an error log or stack trace |
 | 71 | normal? (clear steps to reproduce) | [#13765 Could not play stream [ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT]](https://github.com/TeamNewPipe/NewPipe/issues/13765) | labelled bug, not triaged yet (needs triage), has steps to reproduce, has an error log or stack trace |
 | 71 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#10496 Crash during channel fetch while playback - java.lang.outOfMemory](https://github.com/TeamNewPipe/NewPipe/issues/10496) | labelled bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
 | 71 | normal? (clear steps to reproduce, open for 6 years) | [#4563 java.io.IOException: write failed: EFBIG (File too large)](https://github.com/TeamNewPipe/NewPipe/issues/4563) | labelled bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
-| 66 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#14158 Crash.](https://github.com/TeamNewPipe/NewPipe/issues/14158) | labelled bug, not triaged yet (needs triage), has steps to reproduce, has an error log or stack trace |
 | 66 | normal? (clear steps to reproduce) | [#14141 Can,t download anything](https://github.com/TeamNewPipe/NewPipe/issues/14141) | labelled bug, not triaged yet (needs triage), has steps to reproduce, has an error log or stack trace |
 | 63 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#14015 YouTube Kids video cannot play](https://github.com/TeamNewPipe/NewPipe/issues/14015) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#12700 Old videos are notified as "new"](https://github.com/TeamNewPipe/NewPipe/issues/12700) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#10919 [bug] YT Music album thumbnails don't auto-regenerate on their own](https://github.com/TeamNewPipe/NewPipe/issues/10919) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce, open for 5 years) | [#6269 Can't close popup when keyboard is active](https://github.com/TeamNewPipe/NewPipe/issues/6269) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce, a crash in one known place) | [#14155 stop and crash after setting video quality to 1080p or above](https://github.com/TeamNewPipe/NewPipe/issues/14155) | labelled bug, not triaged yet (needs triage), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#14140 Download issues](https://github.com/TeamNewPipe/NewPipe/issues/14140) | labelled bug, not triaged yet (needs triage), has steps to reproduce, active in the last 2 weeks |
 
 Hidden: 15 are not bug reports, 5 have an open PR, 2 are claimed, 1 is closed off by labels, 1 is assigned.
 
@@ -300,9 +300,10 @@ Hidden: 15 are not bug reports, 5 have an open PR, 2 are claimed, 1 is closed of
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 71 | normal? (performance work, needs profiling, clear steps to reproduce) | [#76228 [Bug] [Performance]：accepted_tokens[accepted_tokens == -1] = 0 in RejectionSampler triggers implicit  performance degradation](https://github.com/vllm-project/vllm/issues/76228) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 63 | hard? (performance work, needs profiling, regression, may need bisecting) | [#76197 [Bug][Performance]: ~4.7x FlashInfer CUTLASS MoE autotune regression on H20-3e (SM90a) for DeepSeek-V4.1-Flash in vLLM 0.35.0 (28–34+ min cold start)](https://github.com/vllm-project/vllm/issues/76197) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#76011 [Bug]: rms_norm_per_block_quant returns wrong scales without any error when hidden_size / group_size exceeds the block size (division by zero in the kernel)](https://github.com/vllm-project/vllm/issues/76011) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76283 [Bug] Zero-size last dim SIGFPEs (exit 136) in ten norm/quantization launchers — numel()/hidden_size division with no zero guard](https://github.com/vllm-project/vllm/issues/76283) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 22 are not bug reports, 12 have an open PR, 3 are claimed, 1 is closed off by labels.
+Hidden: 20 are not bug reports, 14 have an open PR, 2 are claimed, 1 is closed off by labels.
 
 ## open-ani/animeko
 
@@ -492,8 +493,9 @@ Hidden: 17 have an open PR, 4 are claimed, 2 are not bug reports, 1 is closed of
 | 60 | normal? (a single bug with no special signs) | [#40079 JSON complex collection keeps the items of its initializer when loaded](https://github.com/dotnet/efcore/issues/40079) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
 | 60 | normal? (a single bug with no special signs) | [#40049 Precompiled queries: comparing two enum values with `>` fails with "The binary operator GreaterThan is not defined"](https://github.com/dotnet/efcore/issues/40049) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
 | 60 | normal? (a single bug with no special signs) | [#40032 A constant or outer-row value projected on the nullable side of LeftJoin/RightJoin is returned for unmatched rows](https://github.com/dotnet/efcore/issues/40032) | issue type is Bug, other people hit it too, active in the last 2 weeks, 1 comment |
+| 45 | normal? (a single bug with no special signs) | [#40085 efefef](https://github.com/dotnet/efcore/issues/40085) | filed with a bug template, active in the last 2 weeks, 0 comments |
 
-Hidden: 17 are not bug reports, 14 have an open PR, 4 are assigned, 1 is claimed.
+Hidden: 16 are not bug reports, 15 have an open PR, 3 are assigned, 1 is claimed.
 
 ## files-community/Files
 
@@ -548,7 +550,6 @@ Hidden: 28 are not bug reports, 4 have an open PR, 2 are assigned, 1 is closed o
 |---|---|---|---|
 | 66 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#8295 Duplicati crashes on startup with .NET time-zone enumeration stack overflow on Nobara 44](https://github.com/duplicati/duplicati/issues/8295) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#8456 "Show update" button does not show the updated changelog](https://github.com/duplicati/duplicati/issues/8456) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (performance work, needs profiling, clear steps to reproduce) | [#8372 Excessive memory usage / OOM kills and Web UI freeze on ~1.1M file backups and restores](https://github.com/duplicati/duplicati/issues/8372) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 58 | normal? (clear steps to reproduce, open for 10 years) | [#2049 Duplicati stops in the middle of backup](https://github.com/duplicati/duplicati/issues/2049) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#5830 Extremely slow HDD write on a large file](https://github.com/duplicati/duplicati/issues/5830) | labelled bug, has steps to reproduce, active in the last 2 months |
 | 53 | normal? (clear steps to reproduce) | [#8436 2.4.2.1 beta: the test after a backup reports an unchanged file as Modified in two older dlist files](https://github.com/duplicati/duplicati/issues/8436) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
@@ -556,8 +557,9 @@ Hidden: 28 are not bug reports, 4 have an open PR, 2 are assigned, 1 is closed o
 | 45 | normal? (open for 9 years) | [#2641 error "Expected hash not equal to calculated hash" when backing up to Wasabi](https://github.com/duplicati/duplicati/issues/2641) | labelled bug, not triaged yet (pending user feedback), active in the last 2 weeks |
 | 45 | normal? (open for 10 years) | [#2149 Google Drive: "Path on server" does not pick up shared folder](https://github.com/duplicati/duplicati/issues/2149) | filed with a bug template, active in the last 2 weeks, 3 comments |
 | 44 | normal? (clear steps to reproduce, 23 comments, long thread) | [#3536 Recursive Folders (due to symlinks?) in Linux](https://github.com/duplicati/duplicati/issues/3536) | labelled bug, has steps to reproduce, active in the last 2 months, 23 comments, long thread |
+| 28 | hard? (performance work, needs profiling, clear steps to reproduce) | [#2229 Windows 10 Backup Very Slow](https://github.com/duplicati/duplicati/issues/2229) | maybe fixed, filed with a bug template, has steps to reproduce, other people hit it too, merged PR #8050 mentions it, it may be fixed already |
 
-Hidden: 22 are not bug reports, 1 has an open PR, 1 is assigned.
+Hidden: 22 are not bug reports, 2 have an open PR, 1 is assigned.
 
 ## chartjs/Chart.js
 
@@ -582,10 +584,9 @@ Hidden: 19 have an open PR, 15 are not bug reports, 1 is claimed.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 63 | normal? (clear steps to reproduce) | [#9641 verify-cv-facts: an inflated count passes when the counted noun is outside the metric lexicon (33 vs 25 plugins, exit 0)](https://github.com/career-ops-hq/career-ops/issues/9641) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#9497 Implement comprehensive job search with availability verification and employer-first ranking](https://github.com/career-ops-hq/career-ops/issues/9497) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 
-Hidden: 27 are not bug reports, 11 have an open PR.
+Hidden: 27 are not bug reports, 12 have an open PR.
 
 ## danielmiessler/SecLists
 
@@ -682,6 +683,48 @@ Hidden: 14 are not bug reports, 13 have an open PR, 4 are claimed, 1 is assigned
 
 Hidden: 27 are not bug reports, 8 have an open PR, 1 is claimed.
 
+## dbeaver/dbeaver
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> AI tools disclosure: if AI tools were used to generate code, mention it in the PR description.  
+> from [AGENTS.md line 130](https://github.com/dbeaver/dbeaver/blob/devel/AGENTS.md#L130)
+
+> If your commit is mostly AI-generated (90%+), please include Assisted by: {toolname} in your commit message.  
+> from [https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code line 164](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (clear steps to reproduce) | [#43559 Certiv IndentGuide plugin disabled in new DBeaver versions](https://github.com/dbeaver/dbeaver/issues/43559) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#40597 Crash when repeatedly clicking JSONB cell in data grid (PostgreSQL)](https://github.com/dbeaver/dbeaver/issues/40597) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+
+Hidden: 21 are closed off by labels, 7 are not bug reports, 5 have an open PR, 4 are assigned, 1 is claimed.
+
+## ClickHouse/ClickHouse
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> Read and follow the "Review Instructions" section in `.claude/skills/review/SKILL.md`.  
+> from [.github/copilot-instructions.md line 1](https://github.com/ClickHouse/ClickHouse/blob/master/.github/copilot-instructions.md#L1)
+
+> You can use AI for ClickHouse development.  
+> from [AI_POLICY.md line 3](https://github.com/ClickHouse/ClickHouse/blob/master/AI_POLICY.md#L3)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (a single bug with no special signs) | [#144855 Plan-based parallel replicas: the sets of a shipped fragment lose `transform_null_in` and set size limits of their subquery](https://github.com/ClickHouse/ClickHouse/issues/144855) | labelled bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144872 `LIMIT BY` over 17-32 byte keys 1.32x slower: prefetch reruns `packFixed`](https://github.com/ClickHouse/ClickHouse/issues/144872) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144866 INSERT builds basic and uniq_v2 statistics over every row of columns that hold only defaults: a sparse column gives the same statistics and makes inserts with omitted columns up to 25% faster](https://github.com/ClickHouse/ClickHouse/issues/144866) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#144836 Parquet: field a requested `Tuple` omits is bound to another column: SIGSEGV](https://github.com/ClickHouse/ClickHouse/issues/144836) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144833 LIKE patterns like '%a%b%' run RE2 on every candidate row; matching the literals in order makes TPC-H Q13 7-11% faster](https://github.com/ClickHouse/ClickHouse/issues/144833) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144819 Merge window read: dropping the parent shifts later columns into wrong slots](https://github.com/ClickHouse/ClickHouse/issues/144819) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144786 Filesystem cache: reruns of a scan larger than the cache never hit; opt-in setting to keep a query's own entries](https://github.com/ClickHouse/ClickHouse/issues/144786) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 53 | normal? (clear steps to reproduce) | [#144777 Compact-part INSERT permutes and scans columns that hold only defaults: skipping them, as #134375 does for Wide parts, makes 10,000-row inserts with omitted columns 6-16% faster](https://github.com/ClickHouse/ClickHouse/issues/144777) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144735 Merges that apply a column TTL are forced horizontal and rebuild every column's statistics: keeping them vertical makes them 20% faster with 71% less memory](https://github.com/ClickHouse/ClickHouse/issues/144735) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 43 | normal? (clear steps to reproduce) | [#144863 Correlated scalar `count()` / `uniqExact()` over an empty group is still `NULL` when `correlated_subqueries_use_in_memory_buffer = 0`](https://github.com/ClickHouse/ClickHouse/issues/144863) | maybe fixed, labelled potential bug, has steps to reproduce, commit 326261f mentions it, it may be fixed on a branch already, active in the last 2 weeks |
+
+Hidden: 15 have an open PR, 10 are not bug reports, 2 are claimed, 1 is closed off by labels, 1 is assigned.
+
 ## elastic/elasticsearch
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -692,11 +735,17 @@ Hidden: 27 are not bug reports, 8 have an open PR, 1 is claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 63 | normal? (clear steps to reproduce, open for 4 years) | [#89671 Running feature migration in 8.x may prevent Kibana logins](https://github.com/elastic/elasticsearch/issues/89671) | labelled >bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 56 | normal? (clear steps to reproduce) | [#171263 [CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckFilterIsApplied} failing](https://github.com/elastic/elasticsearch/issues/171263) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 56 | normal? (clear steps to reproduce) | [#171249 [CI] CsvFillNullIT test {csv-spec:exemplars.onlyMetricsOfDataStreamWithoutExemplars} failing](https://github.com/elastic/elasticsearch/issues/171249) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 56 | normal? (clear steps to reproduce) | [#171240 [CI] CsvFillNullIT test {csv-spec:exemplars.overTimeAggregationInOuterAggregation} failing](https://github.com/elastic/elasticsearch/issues/171240) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 56 | normal? (clear steps to reproduce) | [#171233 [CI] CsvFillNullIT test {csv-spec:exemplars.mixedIndexPattern} failing](https://github.com/elastic/elasticsearch/issues/171233) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 46 | normal? (clear steps to reproduce) | [#171203 [CI] TimeSeriesIT testAggregationEmitPartialResultPeriodically failing](https://github.com/elastic/elasticsearch/issues/171203) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, a maintainer confirmed it in a comment |
-| 46 | normal? (clear steps to reproduce) | [#171141 [CI] SecurityPluginTests testThatPluginRealmIsLoadedAndClosed failing](https://github.com/elastic/elasticsearch/issues/171141) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, a maintainer confirmed it in a comment |
+| 38 | normal? (clear steps to reproduce) | [#171247 [CI] SearchWithRandomIOExceptionsIT testRandomDirectoryIOExceptions failing](https://github.com/elastic/elasticsearch/issues/171247) | maybe fixed, title describes a bug, has steps to reproduce, a maintainer confirmed it in a comment, commit ce34730 mentions it, it may be fixed on a branch already |
+| 36 | normal? (clear steps to reproduce) | [#171267 [CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckOnOtherMetricSelectsNothing} failing](https://github.com/elastic/elasticsearch/issues/171267) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 4d10a18 mentions it, it may be fixed on a branch already |
+| 36 | normal? (clear steps to reproduce) | [#171265 [CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithoutExemplarDataStream} failing](https://github.com/elastic/elasticsearch/issues/171265) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 22f7de0 mentions it, it may be fixed on a branch already |
+| 36 | normal? (clear steps to reproduce) | [#171259 [CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilter} failing](https://github.com/elastic/elasticsearch/issues/171259) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 6534b53 mentions it, it may be fixed on a branch already |
 
-Hidden: 13 have an open PR, 12 are not bug reports, 7 are assigned, 4 are claimed.
+Hidden: 11 have an open PR, 9 are not bug reports, 5 are assigned, 3 are claimed.
 
 ## grafana/grafana
 
@@ -772,7 +821,7 @@ Hidden: 16 have an open PR, 15 are not bug reports, 1 is claimed.
 | 28 | normal? (clear steps to reproduce) | [#71182 Virtualize (11.0.1) ignores a script scroll after an anchor restore on append, leaving an empty spacer](https://github.com/dotnet/aspnetcore/issues/71182) | maybe fixed, issue type is Bug, has steps to reproduce, a maintainer comment says it may be fixed or a duplicate, active in the last 2 weeks |
 | 28 | normal? (1 earlier attempt(s) were closed) | [#62672 [Known Build Error] `NavigationException_InAsyncContext_DoesNotBecomeUnobservedTaskException` fails with `ObjectDisposedException`](https://github.com/dotnet/aspnetcore/issues/62672) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #62812 mentions it, it may be fixed already, active in the last 2 weeks |
 
-Hidden: 19 have an open PR, 11 are not bug reports, 5 are assigned, 1 is claimed.
+Hidden: 19 have an open PR, 12 are not bug reports, 4 are assigned, 1 is claimed.
 
 ## monicahq/monica
 
@@ -820,28 +869,6 @@ Hidden: 33 are not bug reports, 2 are claimed.
 
 Hidden: 33 have an open PR, 4 are not bug reports, 1 is claimed.
 
-## dotnet/roslyn
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> The canonical, repo-wide agent guidance lives in [`.github/copilot-instructions.md`](.github/copilot-instructions.md) — read it first.  
-> from [AGENTS.md line 3](https://github.com/dotnet/roslyn/blob/main/AGENTS.md#L3)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 61 | normal? (clear steps to reproduce) | [#86795 Language server should start from long installation paths on Windows](https://github.com/dotnet/roslyn/issues/86795) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 55 | hard? (concurrency or race condition) | [#84846 [Known Build Error] System.Threading.Tasks.TaskCanceledException](https://github.com/dotnet/roslyn/issues/84846) | issue type is Bug, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#86914 Parse error in unsafe assignment with cast expression](https://github.com/dotnet/roslyn/issues/86914) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 53 | normal? (clear steps to reproduce) | [#86756 ProjectData task fallback warning fails .NET Framework MSBuild builds with warnings-as-errors](https://github.com/dotnet/roslyn/issues/86756) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 40 | normal? (2 earlier attempt(s) were closed, a crash in one known place) | [#84579 [Known Build Error] Test_Windows_Desktop_Release_32: Test host process crashed](https://github.com/dotnet/roslyn/issues/84579) | title describes a bug, active in the last 2 weeks, 3 comments |
-| 40 | normal? (a single bug with no special signs) | [#83289 [Known Build Error] SemanticSearch.ReferenceAssemblies: Error updating baseline because it is being used by another process](https://github.com/dotnet/roslyn/issues/83289) | title describes a bug, active in the last 2 weeks, 0 comments |
-| 38 | normal? (clear steps to reproduce) | [#86861 Renaming a class corrupts Razor files with generated code](https://github.com/dotnet/roslyn/issues/86861) | filed with a bug template, waiting on the reporter (Need More Info), has steps to reproduce, active in the last 2 weeks |
-| 33 | hard? (concurrency or race condition, hard to reproduce) | [#86037 DaemonServerLifecycleTests intermittently fails with lifecycle race (Expected: 0, Actual: 1)](https://github.com/dotnet/roslyn/issues/86037) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #86165 mentions it, it may be fixed already, active in the last 2 weeks |
-| 33 | normal? (a single bug with no special signs) | [#83287 [Known Build Error] VSIXInstaller.exe failed to execute](https://github.com/dotnet/roslyn/issues/83287) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #86804 mentions it, it may be fixed already, active in the last 2 weeks |
-| 10 | easy? (small text, docs or message change) | [#83176 [Known Build Error] Missing entry in RulesMissingDocumentation.md](https://github.com/dotnet/roslyn/issues/83176) | maybe fixed, title describes a bug, a maintainer comment says it may be fixed or a duplicate, active in the last 2 weeks, 1 comment |
-
-Hidden: 17 are not bug reports, 8 have an open PR, 4 are assigned, 1 is claimed.
-
 ## meta/fresco
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -854,21 +881,21 @@ Hidden: 17 are not bug reports, 8 have an open PR, 4 are assigned, 1 is claimed.
 
 Hidden: 12 are not bug reports, 2 have an open PR, 1 is claimed.
 
-## stablyai/orca
+## keycloak/keycloak
 
 **AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
 
-> AI Disclosure  
-> from [.github/pull_request_template.md line 58](https://github.com/stablyai/orca/blob/main/.github/pull_request_template.md#L58)
+> Complete solutions generated by an AI agent from a prompt that are not disclosed in the PR description (simple AI autocomplete does not need disclosure, see `CONTRIBUTING.md`)  
+> from [.github/copilot-instructions.md line 29](https://github.com/keycloak/keycloak/blob/main/.github/copilot-instructions.md#L29)
+
+> Disclose AI agent usage in a single short sentence, as required by [CONTRIBUTING.md](CONTRIBUTING.md#use-of-generative-ai), instead of a promotional footer.  
+> from [AGENTS.md line 46](https://github.com/keycloak/keycloak/blob/main/AGENTS.md#L46)
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 60 | normal? (1 earlier attempt(s) were closed) | [#76107 [Bug]: Couldn't open chat: The chat tab did not appear after it was revealed" shown although the chat opens (v1.4.316, Windows)](https://github.com/stablyai/orca/issues/76107) | labelled bug, other people hit it too, active in the last 2 weeks, 2 comments |
-| 55 | hard? (performance work, needs profiling) | [#76186 [Bug]: High Codex CPU usage and SSH failure inside Orca on Windows](https://github.com/stablyai/orca/issues/76186) | labelled bug, active in the last 2 weeks, 0 comments |
-| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#76169 [Bug]: Untagged replies in a followed Slack group DM thread do not wake the bot](https://github.com/stablyai/orca/issues/76169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 48 | normal? (clear steps to reproduce) | [#76177 [Bug]: Windows bot group and Home Chats go blank, then bot registrations disappear after restart](https://github.com/stablyai/orca/issues/76177) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 60 | normal? (a single bug with no special signs) | [#56475 AuthenticationManagementResource.updateRequiredAction should not allow chaging alias or providerId](https://github.com/keycloak/keycloak/issues/56475) | filed with a bug template, maintainers marked it priority/important, active in the last 2 weeks, 0 comments |
 
-Hidden: 19 are not bug reports, 17 have an open PR.
+Hidden: 30 are not bug reports, 4 are claimed, 4 have an open PR, 1 is assigned.
 
 ## ggml-org/whisper.cpp
 
@@ -900,18 +927,18 @@ Hidden: 23 are not bug reports, 8 are closed off by labels, 3 have an open PR.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 58 | normal? (clear steps to reproduce) | [#35406 ggml-alloc: reusing an allocation plan with a newly broadcast input fails](https://github.com/ggml-org/llama.cpp/issues/35406) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#35402 Eval bug: Muse-Glimmer-1.5-30B + draft-dflash2 on CUDA (Windows): "unparsed peg-native output" server error and unexpected server exits](https://github.com/ggml-org/llama.cpp/issues/35402) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35391 Eval bug: GGUF conversion ignores sentence-transformers `max_seq_length`; all-MiniLM-L6-v2 embeds 512 tokens instead of 256](https://github.com/ggml-org/llama.cpp/issues/35391) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#35375 Misc. bug: ggml_rope_ext(n_dims=0) loops indefinitely; rope.dimension_count=0 aborts at first decode](https://github.com/ggml-org/llama.cpp/issues/35375) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [#35366 Misc. bug: llama-server crashes when generating image embeddings with N-gram speculation](https://github.com/ggml-org/llama.cpp/issues/35366) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35359 Misc. bug: cann: HBM pool buffer under-allocation in ggml_cann_group_norm and ggml_cann_max_pool2d](https://github.com/ggml-org/llama.cpp/issues/35359) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35341 Eval bug: RISC-V SpacemiT K3: stack smashing in llama_context::decode on the A100/IME2 path (X100/IME1 fine)](https://github.com/ggml-org/llama.cpp/issues/35341) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#35284 Misc. bug: invalid device: SYCL2](https://github.com/ggml-org/llama.cpp/issues/35284) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (regression, may need bisecting, clear steps to reproduce) | [#34755 [Bug] llama-server crashes with stack overflow (0xc00000fd) on first request when model layers are offloaded to system RAM (regression between b13043 and b13265)](https://github.com/ggml-org/llama.cpp/issues/34755) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#33871 Eval bug: CUDA illegal memory access on ~20K token prefill with Qwen4-35B-A3B (qwen4exp) when -fa on, OK with -fa off](https://github.com/ggml-org/llama.cpp/issues/33871) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
 | 58 | hard? (performance work, needs profiling, regression, may need bisecting) | [#33251 Misc. bug: Performance regression: Vulkan benchmark slowdown between b12359 and b12774](https://github.com/ggml-org/llama.cpp/issues/33251) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 53 | easy? (small text, docs or message change, clear steps to reproduce) | [#35393 Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder "x"), never without the drafter](https://github.com/ggml-org/llama.cpp/issues/35393) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 43 | normal? (clear steps to reproduce) | [#31495 Misc. bug: --spec-type draft-mtp cuts HIP prefill throughput by ~80% (Vulkan unaffected)](https://github.com/ggml-org/llama.cpp/issues/31495) | title describes a bug, has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 11 are closed off by labels, 10 have an open PR, 8 are not bug reports.
+Hidden: 9 are not bug reports, 9 have an open PR, 8 are closed off by labels.
 
 ## nexu-io/open-design
 
@@ -958,7 +985,6 @@ Hidden: 23 are not bug reports, 13 have an open PR, 2 are closed off by labels.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 58 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#23271 `new URL('./source.js', import.meta.url)` produces a URL ending in `[object%20Module]` with a `javascript/auto` rule](https://github.com/webpack/webpack/issues/23271) | issue type is Bug, has steps to reproduce, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#24313 Module concatenation renames a `var` declared in a catch block but not the catch parameter of the same name](https://github.com/webpack/webpack/issues/24313) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 45 | normal? (clear steps to reproduce) | [#19615 CodeMirror 6 Package Deduplication Issue in Webpack](https://github.com/webpack/webpack/issues/19615) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
 | 37 | normal? (open for 5 years) | [#13813 Deduplicate chunks using resolved virtual filepath when using PnP (Yarn Berry)](https://github.com/webpack/webpack/issues/13813) | filed with a bug template, active in the last 6 months, 1 comment |
 | 30 | normal? (clear steps to reproduce, 28 comments, long thread) | [#17288 Apply same ESM/CJS interop in `.mts`/`.ts` files as in `.mjs`/`.js` files](https://github.com/webpack/webpack/issues/17288) | filed with a bug template, has steps to reproduce, active in the last 6 months, 28 comments, long thread |
@@ -984,10 +1010,9 @@ Hidden: 18 are not bug reports, 5 are closed off by labels, 3 have an open PR, 2
 | 55 | normal? (a single bug with no special signs) | [#28224 Bug: JSX expressions not formatted inside `<pre>`](https://github.com/denoland/deno/issues/28224) | issue type is Bug, active in the last 2 weeks, 1 comment |
 | 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#37354 Deadlock: sync `require(esm)` vs. in-flight dynamic `import()`](https://github.com/denoland/deno/issues/37354) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#36786 node:http retries an explicitly destroyed POST on a reused connection](https://github.com/denoland/deno/issues/36786) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 48 | normal? (a single bug with no special signs) | [#37397 node:http: a server's 'clientError' gets code HPE_ERROR instead of llhttp's error code](https://github.com/denoland/deno/issues/37397) | title describes a bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
 | 40 | normal? (protocol or networking internals) | [#37400 node:net: 'error: Uncaught null' replaces the error a socket's 'data' listener threw](https://github.com/denoland/deno/issues/37400) | title describes a bug, active in the last 2 weeks, 1 comment |
 
-Hidden: 24 are not bug reports, 11 have an open PR.
+Hidden: 25 are not bug reports, 11 have an open PR.
 
 ## dotnet/runtime
 
@@ -1004,14 +1029,15 @@ Hidden: 24 are not bug reports, 11 have an open PR.
 | 55 | normal? (a single bug with no special signs) | [#134176 [ci-scan] Build break: unable to pull Helix prerequisite image](https://github.com/dotnet/runtime/issues/134176) | maybe fixed, issue type is Bug, maintainers marked it Priority:1, merged PR #133972 mentions it, it may be fixed already, active in the last 2 weeks |
 | 48 | normal? (a single bug with no special signs) | [#138301 Test failure: NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected](https://github.com/dotnet/runtime/issues/138301) | maybe fixed, issue type is Bug, has an error log or stack trace, merged PR #138284 mentions it, it may be fixed already, active in the last 2 weeks |
 | 48 | normal? (hard to reproduce) | [#134778 NegotiateAuthenticationKerberosTest.ChannelBindings_* tests fail intermittently on Linux (fake KDC exchange)](https://github.com/dotnet/runtime/issues/134778) | maybe fixed, issue type is Bug, has an error log or stack trace, merged PR #137646 mentions it, it may be fixed already, active in the last 2 weeks |
-| 46 | normal? (clear steps to reproduce) | [#96798 Error while retrieving client Settings for PipelineArtifact. HttpRequestException: nodename nor servname provided, or not known (vsblobprodcus3.vsblob.visualstudio.com:443)](https://github.com/dotnet/runtime/issues/96798) | maybe fixed, filed with a bug template, has steps to reproduce, has an error log or stack trace, merged PR #135671 mentions it, it may be fixed already |
 | 40 | hard? (security sensitive) | [#138400 Test failure: System.Net.Security.Tests.CertificateValidationRemoteServer.ConnectWithRevocation_WithCallback](https://github.com/dotnet/runtime/issues/138400) | maybe fixed, issue type is Bug, merged PR #137587 mentions it, it may be fixed already, active in the last 2 weeks, 1 comment |
+| 40 | normal? (a single bug with no special signs) | [#137887 Test failure: System.Net.Http.Functional.Tests.PlatformHandler_HttpClientHandler_ServerCertificates_Http2_Test.UseCallback_BadCertificate_ExpectedPolicyErrors](https://github.com/dotnet/runtime/issues/137887) | maybe fixed, labelled test-bug, merged PR #137930 mentions it, it may be fixed already, active in the last 2 weeks, 1 comment |
+| 40 | normal? (a single bug with no special signs) | [#134884 Test failure: ServerDisconnectDuringSetup_PropagatesMeaningfulException](https://github.com/dotnet/runtime/issues/134884) | title describes a bug, active in the last 2 weeks, 2 comments |
 | 40 | normal? (a single bug with no special signs) | [#133098 [ci-scan] Hang: System.Net.Http.Functional.Tests.HttpClientHandlerTest_BasicAuth.RefreshesPreAuthCredentialsOnChange](https://github.com/dotnet/runtime/issues/133098) | maybe fixed, labelled test-bug, merged PR #133854 mentions it, it may be fixed already, active in the last 2 weeks, 2 comments |
 | 36 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#135782 [Test Failure] Http1ResponseStreamZeroByteReadTest.ZeroByteRead_BlocksUntilDataIsAvailable fails with Assert.False() on Android, Linux and macOS](https://github.com/dotnet/runtime/issues/135782) | maybe fixed, title describes a bug, not triaged yet (untriaged), has steps to reproduce, has an error log or stack trace |
 | 33 | normal? (a single bug with no special signs) | [#128758 Helix: System.IO.IOException: No space left on device](https://github.com/dotnet/runtime/issues/128758) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #134060 mentions it, it may be fixed already, active in the last 2 weeks |
-| 28 | normal? (open for 5 years) | [#53720 Test failing in CI: Microsoft.Extensions.Hosting.InternalHostTests.HostApplicationLifetimeEventsOrderedCorrectlyDuringShutdown](https://github.com/dotnet/runtime/issues/53720) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #53678 mentions it, it may be fixed already, active in the last 2 weeks |
+| 28 | normal? (a single bug with no special signs) | [#137549 Regressions/coreclr/GitHub_134724/test134724/test134724 failing in CI](https://github.com/dotnet/runtime/issues/137549) | maybe fixed, title describes a bug, not triaged yet (untriaged), has an error log or stack trace, merged PR #137539 mentions it, it may be fixed already |
 
-Hidden: 25 are not bug reports, 3 have an open PR, 3 are assigned.
+Hidden: 22 are not bug reports, 3 have an open PR, 2 are assigned, 1 is claimed.
 
 ## Leantime/leantime
 
@@ -1031,6 +1057,28 @@ Hidden: 25 are not bug reports, 3 have an open PR, 3 are assigned.
 
 Hidden: 26 are not bug reports, 7 are assigned, 4 have an open PR.
 
+## dotnet/roslyn
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> The canonical, repo-wide agent guidance lives in [`.github/copilot-instructions.md`](.github/copilot-instructions.md) — read it first.  
+> from [AGENTS.md line 3](https://github.com/dotnet/roslyn/blob/main/AGENTS.md#L3)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 55 | hard? (concurrency or race condition) | [#84846 [Known Build Error] System.Threading.Tasks.TaskCanceledException](https://github.com/dotnet/roslyn/issues/84846) | issue type is Bug, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#86940 Unexpected error using the new unsafe expression](https://github.com/dotnet/roslyn/issues/86940) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#86914 Parse error in unsafe assignment with cast expression](https://github.com/dotnet/roslyn/issues/86914) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce) | [#86756 ProjectData task fallback warning fails .NET Framework MSBuild builds with warnings-as-errors](https://github.com/dotnet/roslyn/issues/86756) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 40 | normal? (2 earlier attempt(s) were closed, a crash in one known place) | [#84579 [Known Build Error] Test_Windows_Desktop_Release_32: Test host process crashed](https://github.com/dotnet/roslyn/issues/84579) | title describes a bug, active in the last 2 weeks, 3 comments |
+| 40 | normal? (a single bug with no special signs) | [#83289 [Known Build Error] SemanticSearch.ReferenceAssemblies: Error updating baseline because it is being used by another process](https://github.com/dotnet/roslyn/issues/83289) | title describes a bug, active in the last 2 weeks, 0 comments |
+| 38 | normal? (clear steps to reproduce) | [#86861 Renaming a class corrupts Razor files with generated code](https://github.com/dotnet/roslyn/issues/86861) | filed with a bug template, waiting on the reporter (Need More Info), has steps to reproduce, active in the last 2 weeks |
+| 33 | hard? (concurrency or race condition, hard to reproduce) | [#86037 DaemonServerLifecycleTests intermittently fails with lifecycle race (Expected: 0, Actual: 1)](https://github.com/dotnet/roslyn/issues/86037) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #86165 mentions it, it may be fixed already, active in the last 2 weeks |
+| 33 | normal? (a single bug with no special signs) | [#83287 [Known Build Error] VSIXInstaller.exe failed to execute](https://github.com/dotnet/roslyn/issues/83287) | maybe fixed, title describes a bug, has an error log or stack trace, merged PR #86804 mentions it, it may be fixed already, active in the last 2 weeks |
+| 10 | easy? (small text, docs or message change) | [#83176 [Known Build Error] Missing entry in RulesMissingDocumentation.md](https://github.com/dotnet/roslyn/issues/83176) | maybe fixed, title describes a bug, a maintainer comment says it may be fixed or a duplicate, active in the last 2 weeks, 1 comment |
+
+Hidden: 17 are not bug reports, 8 have an open PR, 4 are assigned, 1 is claimed.
+
 ## rclone/rclone
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -1044,9 +1092,10 @@ Hidden: 26 are not bug reports, 7 are assigned, 4 have an open PR.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 55 | normal? (a single bug with no special signs) | [#10609 Mounted Google Drive loads files slowly, even from VFS cache](https://github.com/rclone/rclone/issues/10609) | labelled bug, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#10570 protondrive: updating a file in a folder with >150 files fails with "unable to decrypt session key: no valid decryption key" (ListChildren paging aliases FileProperties)](https://github.com/rclone/rclone/issues/10570) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 38 | normal? (clear steps to reproduce) | [#8695 OneDrive ObjectHandle Invalid error with new Microsoft accounts](https://github.com/rclone/rclone/issues/8695) | filed with a bug template, waiting on the reporter (waiting for reply...), has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 27 are not bug reports, 11 have an open PR.
+Hidden: 26 are not bug reports, 11 have an open PR.
 
 ## anuraghazra/github-readme-stats
 
@@ -1137,28 +1186,53 @@ Hidden: 33 are not bug reports, 6 have an open PR.
 
 Hidden: 11 have an open PR, 9 are not bug reports, 8 are closed off by labels, 1 is claimed.
 
-## ClickHouse/ClickHouse
+## bytedance/deer-flow
 
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
 
-> Read and follow the "Review Instructions" section in `.claude/skills/review/SKILL.md`.  
-> from [.github/copilot-instructions.md line 1](https://github.com/ClickHouse/ClickHouse/blob/master/.github/copilot-instructions.md#L1)
+> Disclosing it just helps reviewers calibrate how closely to read the diff.  
+> from [.github/pull_request_template.md line 77](https://github.com/bytedance/deer-flow/blob/main/.github/pull_request_template.md#L77)
 
-> You can use AI for ClickHouse development.  
-> from [AI_POLICY.md line 3](https://github.com/ClickHouse/ClickHouse/blob/master/AI_POLICY.md#L3)
+> AI assistance disclosure  
+> from [CONTRIBUTING.md line 353](https://github.com/bytedance/deer-flow/blob/main/CONTRIBUTING.md#L353)
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#144836 Parquet: field a requested `Tuple` omits is bound to another column: SIGSEGV](https://github.com/ClickHouse/ClickHouse/issues/144836) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144833 LIKE patterns like '%a%b%' run RE2 on every candidate row; matching the literals in order makes TPC-H Q13 7-11% faster](https://github.com/ClickHouse/ClickHouse/issues/144833) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144819 Merge window read: dropping the parent shifts later columns into wrong slots](https://github.com/ClickHouse/ClickHouse/issues/144819) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144790 A query returns a result or throws depending on a JOIN runtime filter's state](https://github.com/ClickHouse/ClickHouse/issues/144790) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144786 Filesystem cache: reruns of a scan larger than the cache never hit; opt-in setting to keep a query's own entries](https://github.com/ClickHouse/ClickHouse/issues/144786) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 53 | normal? (clear steps to reproduce) | [#144735 Merges that apply a column TTL are forced horizontal and rebuild every column's statistics: keeping them vertical makes them 20% faster with 71% less memory](https://github.com/ClickHouse/ClickHouse/issues/144735) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#144267 Repeated `SELECT DISTINCT` over unique keys hashes small streams twice in its preliminary `DISTINCT`; skipping that step when earlier runs found it useless makes three `distinct_high_cardinality` queries 23-38% faster](https://github.com/ClickHouse/ClickHouse/issues/144267) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 38 | normal? (clear steps to reproduce) | [#144820 `Merge` with `Distributed` child: `n.null + 1` reads 0 when `n` is selected](https://github.com/ClickHouse/ClickHouse/issues/144820) | maybe fixed, filed with a bug template, has steps to reproduce, merged PR #135615 mentions it, it may be fixed already, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#9578 [bug] The pipe-to-shell rule treats logical OR `\|\|` as a pipe and blocks `cmd \|\| sh ...`](https://github.com/bytedance/deer-flow/issues/9578) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 16 have an open PR, 8 are not bug reports, 6 are closed off by labels, 1 is claimed, 1 is assigned.
+Hidden: 21 are closed off by labels, 11 are not bug reports, 7 have an open PR.
+
+## microsoft/vscode
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> So are planned settings such as a rollout percentage.  
+> from [.github/copilot-instructions.md line 174](https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md#L174)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 53 | normal? (clear steps to reproduce) | [#354476 GPU-accelerated editor (editor.experimentalGpuAcceleration) silently drops inline decorations with before/after content (injected text)](https://github.com/microsoft/vscode/issues/354476) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+
+Hidden: 20 are assigned, 14 are not bug reports, 5 have an open PR.
+
+## stablyai/orca
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> AI Disclosure  
+> from [.github/pull_request_template.md line 58](https://github.com/stablyai/orca/blob/main/.github/pull_request_template.md#L58)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 53 | normal? (clear steps to reproduce) | [#76221 [Bug]: Main process hangs (native memory growth, ~50% CPU while idle) after resuming a long Codex conversation in native chat](https://github.com/stablyai/orca/issues/76221) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#52252 Worker terminals: set a title at worker-start, or a conditional terminal rename (dispatch and expected-title checks)](https://github.com/stablyai/orca/issues/52252) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 50 | hard? (performance work, needs profiling) | [#76186 [Bug]: High Codex CPU usage and SSH failure inside Orca on Windows](https://github.com/stablyai/orca/issues/76186) | labelled bug, active in the last 2 weeks |
+| 48 | normal? (a single bug with no special signs) | [#76192 [Bug]: Main process exits on uncaught TypeError in xterm Buffer._batchedMemoryCleanup (reading 'cleanupMemory')](https://github.com/stablyai/orca/issues/76192) | title describes a bug, has an error log or stack trace, active in the last 2 weeks, 1 comment |
+| 48 | normal? (clear steps to reproduce) | [#76177 [Bug]: Windows bot group and Home Chats go blank, then bot registrations disappear after restart](https://github.com/stablyai/orca/issues/76177) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 40 | normal? (a single bug with no special signs) | [#76205 [Bug]: Embedded browser tab stays shrunk (scaled down, black below) after a remote screencast viewer](https://github.com/stablyai/orca/issues/76205) | title describes a bug, active in the last 2 weeks, 1 comment |
+| 40 | easy? (small text, docs or message change) | [#70880 [Bug]: Bot-group ping on a GitHub PR emits multiple comments per question (claim placeholder + interim dispatch + duplicated result), even when a specific bot is named](https://github.com/stablyai/orca/issues/70880) | title describes a bug, active in the last 2 weeks, 0 comments |
+
+Hidden: 20 have an open PR, 12 are not bug reports, 1 is assigned.
 
 ## Significant-Gravitas/AutoGPT
 
@@ -1240,7 +1314,7 @@ Hidden: 18 are not bug reports, 7 have an open PR.
 | 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#54167 Spaces in folder name breaks iOS build](https://github.com/react/react-native/issues/54167) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 53 | normal? (clear steps to reproduce) | [#51473 The defaultSource property for the Image component does not work in version 0.79.2 on iOS.](https://github.com/react/react-native/issues/51473) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 
-Hidden: 18 have an open PR, 3 are not bug reports, 2 are claimed, 2 are closed off by labels.
+Hidden: 18 have an open PR, 3 are not bug reports, 2 are closed off by labels, 2 are claimed.
 
 ## ocornut/imgui
 
@@ -1406,59 +1480,6 @@ Hidden: 11 have an open PR, 10 are locked, 8 are not bug reports, 4 are claimed,
 
 Hidden: 35 are not bug reports, 2 have an open PR.
 
-## bytedance/deer-flow
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> Disclosing it just helps reviewers calibrate how closely to read the diff.  
-> from [.github/pull_request_template.md line 77](https://github.com/bytedance/deer-flow/blob/main/.github/pull_request_template.md#L77)
-
-> AI assistance disclosure  
-> from [CONTRIBUTING.md line 353](https://github.com/bytedance/deer-flow/blob/main/CONTRIBUTING.md#L353)
-
-No open bug looks ready to pick up.
-
-Hidden: 21 are closed off by labels, 12 are not bug reports, 7 have an open PR.
-
-## dbeaver/dbeaver
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> AI tools disclosure: if AI tools were used to generate code, mention it in the PR description.  
-> from [AGENTS.md line 130](https://github.com/dbeaver/dbeaver/blob/devel/AGENTS.md#L130)
-
-> If your commit is mostly AI-generated (90%+), please include Assisted by: {toolname} in your commit message.  
-> from [https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code line 164](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code)
-
-No open bug looks ready to pick up.
-
-Hidden: 20 are closed off by labels, 10 are not bug reports, 5 have an open PR, 4 are assigned, 1 is claimed.
-
-## keycloak/keycloak
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> Complete solutions generated by an AI agent from a prompt that are not disclosed in the PR description (simple AI autocomplete does not need disclosure, see `CONTRIBUTING.md`)  
-> from [.github/copilot-instructions.md line 29](https://github.com/keycloak/keycloak/blob/main/.github/copilot-instructions.md#L29)
-
-> Disclose AI agent usage in a single short sentence, as required by [CONTRIBUTING.md](CONTRIBUTING.md#use-of-generative-ai), instead of a promotional footer.  
-> from [AGENTS.md line 46](https://github.com/keycloak/keycloak/blob/main/AGENTS.md#L46)
-
-No open bug looks ready to pick up.
-
-Hidden: 30 are not bug reports, 5 have an open PR, 4 are claimed, 1 is assigned.
-
-## microsoft/vscode
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> So are planned settings such as a rollout percentage.  
-> from [.github/copilot-instructions.md line 174](https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md#L174)
-
-No open bug looks ready to pick up.
-
-Hidden: 17 are assigned, 15 are not bug reports, 8 have an open PR.
-
 ## excalidraw/excalidraw
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -1468,7 +1489,7 @@ Hidden: 17 are assigned, 15 are not bug reports, 8 have an open PR.
 
 No open bug looks ready to pick up.
 
-Hidden: 21 are not bug reports, 18 have an open PR, 1 is claimed.
+Hidden: 21 are not bug reports, 19 have an open PR.
 
 ## langchain-ai/langchain
 

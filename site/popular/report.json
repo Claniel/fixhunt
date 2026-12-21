@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T11:35:44Z",
+  "generated": "2026-12-21T13:04:08Z",
   "source": "the popular preset",
   "preset": "popular",
   "settings": {
@@ -20,7 +20,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "error": null,
       "description": ":books: Freely available programming books",
-      "stars": 404064,
+      "stars": 404068,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-17",
@@ -56,7 +56,7 @@
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "error": null,
       "description": "Curated list of project-based tutorials",
-      "stars": 291933,
+      "stars": 291932,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -264,8 +264,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2209,
-        "outside_prs_90d": 31,
+        "merged_prs_90d": 2211,
+        "outside_prs_90d": 33,
         "outside_authors": 4,
         "sampled": 100
       },
@@ -691,15 +691,15 @@
       "url": "https://github.com/vllm-project/vllm",
       "error": null,
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stars": 99254,
+      "stars": 99258,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 6425,
-        "outside_prs_90d": 57,
-        "outside_authors": 43,
+        "merged_prs_90d": 6429,
+        "outside_prs_90d": 59,
+        "outside_authors": 45,
         "sampled": 100
       },
       "policy": {
@@ -786,7 +786,7 @@
           "https://docs.vllm.ai/en/latest/contributing"
         ]
       },
-      "open_issues": 3519,
+      "open_issues": 3523,
       "scanned_issues": 40,
       "issues": [
         {
@@ -799,14 +799,14 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 71,
           "reasons": [
             "labelled bug",
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -822,22 +822,19 @@
           }
         },
         {
-          "ref": "#76197",
-          "number": 76197,
-          "title": "[Bug][Performance]: ~4.7x FlashInfer CUTLASS MoE autotune regression on H20-3e (SM90a) for DeepSeek-V4.1-Flash in vLLM 0.35.0 (28–34+ min cold start)",
-          "url": "https://github.com/vllm-project/vllm/issues/76197",
+          "ref": "#76011",
+          "number": 76011,
+          "title": "[Bug]: rms_norm_per_block_quant returns wrong scales without any error when hidden_size / group_size exceeds the block size (division by zero in the kernel)",
+          "url": "https://github.com/vllm-project/vllm/issues/76011",
           "labels": [
-            "bug",
-            "deepseek",
-            "nvidia",
             "quantization"
           ],
-          "created": "2026-12-21",
+          "created": "2026-12-20",
           "updated": "2026-12-21",
           "comments": 0,
-          "score": 63,
+          "score": 53,
           "reasons": [
-            "labelled bug",
+            "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
@@ -847,20 +844,48 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "performance work, needs profiling",
-              "regression, may need bisecting",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76283",
+          "number": 76283,
+          "title": "[Bug] Zero-size last dim SIGFPEs (exit 136) in ten norm/quantization launchers — numel()/hidden_size division with no zero guard",
+          "url": "https://github.com/vllm-project/vllm/issues/76283",
+          "labels": [
+            "quantization"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
               "clear steps to reproduce"
             ]
           }
         }
       ],
       "hidden": {
-        "not a fixable bug": 22,
-        "claimed": 3,
-        "has open PR": 12,
+        "claimed": 2,
+        "not a fixable bug": 20,
+        "has open PR": 14,
         "closed off by labels": 1
       }
     },
@@ -871,7 +896,7 @@
       "url": "https://github.com/bytedance/deer-flow",
       "error": null,
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": 86667,
+      "stars": 86671,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -966,11 +991,42 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 645,
+      "open_issues": 646,
       "scanned_issues": 40,
-      "issues": [],
+      "issues": [
+        {
+          "ref": "#9578",
+          "number": 9578,
+          "title": "[bug] The pipe-to-shell rule treats logical OR `||` as a pipe and blocks `cmd || sh ...`",
+          "url": "https://github.com/bytedance/deer-flow/issues/9578",
+          "labels": [
+            "needs-triage"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        }
+      ],
       "hidden": {
-        "not a fixable bug": 12,
+        "not a fixable bug": 11,
         "has open PR": 7,
         "closed off by labels": 21
       }
@@ -1311,7 +1367,7 @@
       "url": "https://github.com/scrapy/scrapy",
       "error": null,
       "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
-      "stars": 65965,
+      "stars": 65967,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-16",
@@ -1448,7 +1504,7 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "error": null,
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 460441,
+      "stars": 460442,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1767,15 +1823,15 @@
       "url": "https://github.com/stablyai/orca",
       "error": null,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 200932,
+      "stars": 201133,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 24367,
-        "outside_prs_90d": 94,
-        "outside_authors": 16,
+        "merged_prs_90d": 24383,
+        "outside_prs_90d": 91,
+        "outside_authors": 21,
         "sampled": 100
       },
       "policy": {
@@ -1825,86 +1881,17 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 8759,
+      "open_issues": 8765,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#76107",
-          "number": 76107,
-          "title": "[Bug]: Couldn't open chat: The chat tab did not appear after it was revealed\" shown although the chat opens (v1.4.316, Windows)",
-          "url": "https://github.com/stablyai/orca/issues/76107",
+          "ref": "#76221",
+          "number": 76221,
+          "title": "[Bug]: Main process hangs (native memory growth, ~50% CPU while idle) after resuming a long Codex conversation in native chat",
+          "url": "https://github.com/stablyai/orca/issues/76221",
           "labels": [
-            "bug",
             "os:Windows"
           ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 60,
-          "reasons": [
-            "labelled bug",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 76145,
-              "url": "https://github.com/stablyai/orca/pull/76145",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#76186",
-          "number": 76186,
-          "title": "[Bug]: High Codex CPU usage and SSH failure inside Orca on Windows",
-          "url": "https://github.com/stablyai/orca/issues/76186",
-          "labels": [
-            "bug",
-            "os:Windows"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling"
-            ]
-          }
-        },
-        {
-          "ref": "#76169",
-          "number": 76169,
-          "title": "[Bug]: Untagged replies in a followed Slack group DM thread do not wake the bot",
-          "url": "https://github.com/stablyai/orca/issues/76169",
-          "labels": [],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 1,
@@ -1923,26 +1910,25 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "concurrency or race condition",
               "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#76177",
-          "number": 76177,
-          "title": "[Bug]: Windows bot group and Home Chats go blank, then bot registrations disappear after restart",
-          "url": "https://github.com/stablyai/orca/issues/76177",
+          "ref": "#52252",
+          "number": 52252,
+          "title": "Worker terminals: set a title at worker-start, or a conditional terminal rename (dispatch and expected-title checks)",
+          "url": "https://github.com/stablyai/orca/issues/52252",
           "labels": [],
-          "created": "2026-12-21",
+          "created": "2026-11-29",
           "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
+          "comments": 1,
+          "score": 53,
           "reasons": [
-            "title describes a bug",
+            "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1955,11 +1941,153 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#76186",
+          "number": 76186,
+          "title": "[Bug]: High Codex CPU usage and SSH failure inside Orca on Windows",
+          "url": "https://github.com/stablyai/orca/issues/76186",
+          "labels": [
+            "bug",
+            "os:Windows"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 5,
+          "score": 50,
+          "reasons": [
+            "labelled bug",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling"
+            ]
+          }
+        },
+        {
+          "ref": "#76192",
+          "number": 76192,
+          "title": "[Bug]: Main process exits on uncaught TypeError in xterm Buffer._batchedMemoryCleanup (reading 'cleanupMemory')",
+          "url": "https://github.com/stablyai/orca/issues/76192",
+          "labels": [
+            "os:Windows"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#76177",
+          "number": 76177,
+          "title": "[Bug]: Windows bot group and Home Chats go blank, then bot registrations disappear after restart",
+          "url": "https://github.com/stablyai/orca/issues/76177",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76205",
+          "number": 76205,
+          "title": "[Bug]: Embedded browser tab stays shrunk (scaled down, black below) after a remote screencast viewer",
+          "url": "https://github.com/stablyai/orca/issues/76205",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 40,
+          "reasons": [
+            "title describes a bug",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#70880",
+          "number": 70880,
+          "title": "[Bug]: Bot-group ping on a GitHub PR emits multiple comments per question (claim placeholder + interim dispatch + duplicated result), even when a specific bot is named",
+          "url": "https://github.com/stablyai/orca/issues/70880",
+          "labels": [],
+          "created": "2026-12-16",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 40,
+          "reasons": [
+            "title describes a bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change"
+            ]
+          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 19,
-        "has open PR": 17
+        "has open PR": 20,
+        "not a fixable bug": 12,
+        "assigned": 1
       }
     },
     {
@@ -1969,7 +2097,7 @@
       "url": "https://github.com/microsoft/vscode",
       "error": null,
       "description": "Visual Studio Code",
-      "stars": 194616,
+      "stars": 194615,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2065,13 +2193,42 @@
           "https://github.com/microsoft/vscode/wiki/How-to-Contribute#pull-requests"
         ]
       },
-      "open_issues": 17328,
+      "open_issues": 17333,
       "scanned_issues": 40,
-      "issues": [],
+      "issues": [
+        {
+          "ref": "#354476",
+          "number": 354476,
+          "title": "GPU-accelerated editor (editor.experimentalGpuAcceleration) silently drops inline decorations with before/after content (injected text)",
+          "url": "https://github.com/microsoft/vscode/issues/354476",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        }
+      ],
       "hidden": {
-        "not a fixable bug": 15,
-        "assigned": 17,
-        "has open PR": 8
+        "has open PR": 5,
+        "not a fixable bug": 14,
+        "assigned": 20
       }
     },
     {
@@ -2081,7 +2238,7 @@
       "url": "https://github.com/excalidraw/excalidraw",
       "error": null,
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "stars": 137764,
+      "stars": 137770,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2145,9 +2302,8 @@
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "not a fixable bug": 21,
-        "has open PR": 18,
-        "claimed": 1
+        "has open PR": 19,
+        "not a fixable bug": 21
       }
     },
     {
@@ -2157,7 +2313,7 @@
       "url": "https://github.com/nexu-io/open-design",
       "error": null,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112975,
+      "stars": 112982,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2294,8 +2450,8 @@
             "bug"
           ],
           "created": "2026-11-25",
-          "updated": "2026-12-20",
-          "comments": 12,
+          "updated": "2026-12-21",
+          "comments": 13,
           "score": 55,
           "reasons": [
             "labelled bug",
@@ -2355,14 +2511,14 @@
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "error": null,
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 111324,
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 111361,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 4876,
+        "merged_prs_90d": 4877,
         "outside_prs_90d": 11,
         "outside_authors": 4,
         "sampled": 100
@@ -2828,7 +2984,7 @@
       "url": "https://github.com/google-gemini/gemini-cli",
       "error": null,
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "stars": 110149,
+      "stars": 110148,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -3198,9 +3354,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 29,
         "has open PR": 2,
         "assigned": 1,
-        "not a fixable bug": 29,
         "closed off by labels": 1
       }
     },
@@ -3671,15 +3827,15 @@
       "url": "https://github.com/nodejs/node",
       "error": null,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 122653,
+      "stars": 122655,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1051,
+        "merged_prs_90d": 1052,
         "outside_prs_90d": 53,
-        "outside_authors": 25,
+        "outside_authors": 24,
         "sampled": 100
       },
       "policy": {
@@ -4186,7 +4342,7 @@
       "url": "https://github.com/tt-a1i/archify",
       "error": null,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 112879,
+      "stars": 112901,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4494,7 +4650,7 @@
       "url": "https://github.com/louislam/uptime-kuma",
       "error": null,
       "description": "A fancy self-hosted monitoring tool",
-      "stars": 95770,
+      "stars": 95772,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4846,15 +5002,15 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "error": null,
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89782,
+      "stars": 89797,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3626,
-        "outside_prs_90d": 54,
-        "outside_authors": 23,
+        "merged_prs_90d": 3639,
+        "outside_prs_90d": 53,
+        "outside_authors": 24,
         "sampled": 100
       },
       "policy": {
@@ -4885,10 +5041,10 @@
           },
           {
             "file": "AGENTS.md",
-            "line": 180,
+            "line": 183,
             "text": "| Wants project or certification ideas that would close a specific JD's skill gaps | `ideas` — runs `upskill.mjs --url-text` for a zero-LLM gap list, proposes small buildable project ideas (scored with `project`'s own matrix) plus free/pai…",
             "signal": "conditions",
-            "url": "https://github.com/career-ops-hq/career-ops/blob/main/AGENTS.md#L180"
+            "url": "https://github.com/career-ops-hq/career-ops/blob/main/AGENTS.md#L183"
           },
           {
             "file": "CONTRIBUTING.md",
@@ -4946,40 +5102,9 @@
           "https://github.com/career-ops-hq/career-ops/contribute"
         ]
       },
-      "open_issues": 447,
+      "open_issues": 443,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#9641",
-          "number": 9641,
-          "title": "verify-cv-facts: an inflated count passes when the counted noun is outside the metric lexicon (33 vs 25 plugins, exit 0)",
-          "url": "https://github.com/career-ops-hq/career-ops/issues/9641",
-          "labels": [
-            "bug",
-            "🔧 scripts"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#9497",
           "number": 9497,
@@ -5012,8 +5137,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 27,
-        "has open PR": 11
+        "has open PR": 12,
+        "not a fixable bug": 27
       }
     },
     {
@@ -6012,10 +6137,10 @@
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "error": null,
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "stars": 69877,
+      "stars": 69882,
       "language": "JavaScript",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 1113,
@@ -6338,9 +6463,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 212,
-        "outside_prs_90d": 12,
-        "outside_authors": 10,
+        "merged_prs_90d": 213,
+        "outside_prs_90d": 13,
+        "outside_authors": 11,
         "sampled": 100
       },
       "policy": {
@@ -6583,8 +6708,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1686,
-        "outside_prs_90d": 6,
+        "merged_prs_90d": 1689,
+        "outside_prs_90d": 7,
         "outside_authors": 3,
         "sampled": 100
       },
@@ -6650,8 +6775,8 @@
           "webpack/.github/.github/pull_request_template.md"
         ]
       },
-      "open_issues": 45,
-      "scanned_issues": 38,
+      "open_issues": 44,
+      "scanned_issues": 37,
       "issues": [
         {
           "ref": "#23271",
@@ -6700,47 +6825,6 @@
             "reasons": [
               "clear steps to reproduce",
               "2 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#24313",
-          "number": 24313,
-          "title": "Module concatenation renames a `var` declared in a catch block but not the catch parameter of the same name",
-          "url": "https://github.com/webpack/webpack/issues/24313",
-          "labels": [
-            "area: optimization"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 24315,
-              "url": "https://github.com/webpack/webpack/pull/24315",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -7217,8 +7301,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 3,
         "not a fixable bug": 18,
+        "has open PR": 3,
         "claimed": 2,
         "closed off by labels": 5,
         "assigned": 1
@@ -7231,7 +7315,7 @@
       "url": "https://github.com/golang/go",
       "error": null,
       "description": "The Go programming language",
-      "stars": 138404,
+      "stars": 138406,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-20",
@@ -7518,7 +7602,7 @@
           "https://git.k8s.io/community/contributors/guide/README.md#sign-the-cla"
         ]
       },
-      "open_issues": 1849,
+      "open_issues": 1847,
       "scanned_issues": 40,
       "issues": [
         {
@@ -7751,7 +7835,7 @@
       "url": "https://github.com/caddyserver/caddy",
       "error": null,
       "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-      "stars": 80300,
+      "stars": 80304,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8560,7 +8644,7 @@
       "url": "https://github.com/rclone/rclone",
       "error": null,
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "stars": 61829,
+      "stars": 61830,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-18",
@@ -8654,7 +8738,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 1049,
+      "open_issues": 1050,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8683,6 +8767,44 @@
             "explicit": false,
             "reasons": [
               "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#10570",
+          "number": 10570,
+          "title": "protondrive: updating a file in a folder with >150 files fails with \"unable to decrypt session key: no valid decryption key\" (ListChildren paging aliases FileProperties)",
+          "url": "https://github.com/rclone/rclone/issues/10570",
+          "labels": [],
+          "created": "2026-12-07",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 15,
+              "url": "https://github.com/rclone/go-proton-api/pull/15",
+              "state": "OPEN",
+              "draft": false,
+              "same_repo": false,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8730,7 +8852,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 27,
+        "not a fixable bug": 26,
         "has open PR": 11
       }
     },
@@ -8741,13 +8863,13 @@
       "url": "https://github.com/alibaba/open-code-review",
       "error": null,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 59743,
+      "stars": 59745,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 234,
+        "merged_prs_90d": 235,
         "outside_prs_90d": 100,
         "outside_authors": 34,
         "sampled": 100
@@ -8960,7 +9082,7 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "error": null,
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 136691,
+      "stars": 136703,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -9598,15 +9720,15 @@
       "url": "https://github.com/tauri-apps/tauri",
       "error": null,
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "stars": 113930,
+      "stars": 113932,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 363,
-        "outside_prs_90d": 41,
-        "outside_authors": 21,
+        "merged_prs_90d": 365,
+        "outside_prs_90d": 43,
+        "outside_authors": 22,
         "sampled": 100
       },
       "policy": {
@@ -10294,7 +10416,7 @@
       "url": "https://github.com/denoland/deno",
       "error": null,
       "description": "A modern runtime for JavaScript and TypeScript.",
-      "stars": 109147,
+      "stars": 109146,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-15",
@@ -10388,7 +10510,7 @@
           "CLAUDE.md"
         ]
       },
-      "open_issues": 1422,
+      "open_issues": 1423,
       "scanned_issues": 40,
       "issues": [
         {
@@ -10498,34 +10620,6 @@
           }
         },
         {
-          "ref": "#37397",
-          "number": 37397,
-          "title": "node:http: a server's 'clientError' gets code HPE_ERROR instead of llhttp's error code",
-          "url": "https://github.com/denoland/deno/issues/37397",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "#37400",
           "number": 37400,
           "title": "node:net: 'error: Uncaught null' replaces the error a socket's 'data' listener threw",
@@ -10554,8 +10648,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 24,
-        "has open PR": 11
+        "has open PR": 11,
+        "not a fixable bug": 25
       }
     },
     {
@@ -10565,7 +10659,7 @@
       "url": "https://github.com/astral-sh/uv",
       "error": null,
       "description": "An extremely fast Python package and project manager, written in Rust.",
-      "stars": 93569,
+      "stars": 93571,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -10661,7 +10755,7 @@
           "https://github.com/astral-sh/ruff/blob/main/CONTRIBUTING.md#profiling-projects"
         ]
       },
-      "open_issues": 2377,
+      "open_issues": 2378,
       "scanned_issues": 40,
       "issues": [
         {
@@ -10895,7 +10989,7 @@
       "url": "https://github.com/rtk-ai/rtk",
       "error": null,
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90572,
+      "stars": 90579,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-18",
@@ -12189,15 +12283,15 @@
       "url": "https://github.com/elastic/elasticsearch",
       "error": null,
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "stars": 79629,
+      "stars": 79630,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 7392,
-        "outside_prs_90d": 30,
-        "outside_authors": 14,
+        "merged_prs_90d": 7412,
+        "outside_prs_90d": 34,
+        "outside_authors": 17,
         "sampled": 100
       },
       "policy": {
@@ -12286,7 +12380,7 @@
           "https://www.elastic.co/contributor-agreement/"
         ]
       },
-      "open_issues": 5037,
+      "open_issues": 5043,
       "scanned_issues": 40,
       "issues": [
         {
@@ -12325,10 +12419,10 @@
           }
         },
         {
-          "ref": "#171233",
-          "number": 171233,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.mixedIndexPattern} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171233",
+          "ref": "#171263",
+          "number": 171263,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckFilterIsApplied} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171263",
           "labels": [
             ">test-failure",
             "Team:Analytics",
@@ -12345,6 +12439,108 @@
             "has an error log or stack trace",
             "active in the last 2 weeks",
             "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171249",
+          "number": 171249,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.onlyMetricsOfDataStreamWithoutExemplars} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171249",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 56,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171240",
+          "number": 171240,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.overTimeAggregationInOuterAggregation} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171240",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "low-risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 56,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171233",
+          "number": 171233,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.mixedIndexPattern} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171233",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "low-risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 56,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -12397,28 +12593,212 @@
           }
         },
         {
-          "ref": "#171141",
-          "number": 171141,
-          "title": "[CI] SecurityPluginTests testThatPluginRealmIsLoadedAndClosed failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171141",
+          "ref": "#171247",
+          "number": 171247,
+          "title": "[CI] SearchWithRandomIOExceptionsIT testRandomDirectoryIOExceptions failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171247",
           "labels": [
+            ":Search/Search DO NOT USE",
             ">test-failure",
-            ":Security/Security",
-            "Team:Security",
+            "needs:triage",
             "needs:risk"
           ],
-          "created": "2026-12-19",
-          "updated": "2026-12-19",
-          "comments": 3,
-          "score": 46,
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 38,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "a maintainer confirmed it in a comment",
+            "commit ce34730 mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171267",
+          "number": 171267,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckOnOtherMetricSelectsNothing} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171267",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 36,
           "reasons": [
             "title describes a bug",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "a maintainer confirmed it in a comment",
-            "commit b689803 mentions it, it may be fixed on a branch already",
+            "commit 4d10a18 mentions it, it may be fixed on a branch already",
             "active in the last 2 weeks",
-            "3 comments"
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171265",
+          "number": 171265,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithoutExemplarDataStream} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171265",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 36,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "commit 22f7de0 mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171259",
+          "number": 171259,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilter} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171259",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 36,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "commit 6534b53 mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171245",
+          "number": 171245,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithTimeseries} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171245",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 36,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "commit e4b9a2d mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#171242",
+          "number": 171242,
+          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilterOnUnmappedField} failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171242",
+          "labels": [
+            ">test-failure",
+            "Team:Analytics",
+            ":Analytics/ES|QL",
+            "needs:risk"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 36,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "commit 772ec64 mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "2 comments"
           ],
           "flags": [
             "maybe fixed"
@@ -12436,10 +12816,10 @@
         }
       ],
       "hidden": {
-        "has open PR": 13,
-        "not a fixable bug": 12,
-        "assigned": 7,
-        "claimed": 4
+        "not a fixable bug": 9,
+        "has open PR": 11,
+        "assigned": 5,
+        "claimed": 3
       }
     },
     {
@@ -12449,7 +12829,7 @@
       "url": "https://github.com/termux/termux-app",
       "error": null,
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stars": 67569,
+      "stars": 67571,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -13050,8 +13430,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 901,
-        "outside_prs_90d": 30,
+        "merged_prs_90d": 905,
+        "outside_prs_90d": 31,
         "outside_authors": 11,
         "sampled": 100
       },
@@ -13138,14 +13518,78 @@
           "https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code"
         ]
       },
-      "open_issues": 3139,
+      "open_issues": 3140,
       "scanned_issues": 40,
-      "issues": [],
+      "issues": [
+        {
+          "ref": "#43559",
+          "number": 43559,
+          "title": "Certiv IndentGuide plugin disabled in new DBeaver versions",
+          "url": "https://github.com/dbeaver/dbeaver/issues/43559",
+          "labels": [
+            "wait for review"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#40597",
+          "number": 40597,
+          "title": "Crash when repeatedly clicking JSONB cell in data grid (PostgreSQL)",
+          "url": "https://github.com/dbeaver/dbeaver/issues/40597",
+          "labels": [
+            "x:postgresql",
+            "xo:linux",
+            "xf:data editor"
+          ],
+          "created": "2026-03-24",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        }
+      ],
       "hidden": {
-        "not a fixable bug": 10,
         "has open PR": 5,
-        "closed off by labels": 20,
+        "closed off by labels": 21,
         "assigned": 4,
+        "not a fixable bug": 7,
         "claimed": 1
       }
     },
@@ -13159,13 +13603,13 @@
       "stars": 41568,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 99,
-        "outside_prs_90d": 83,
+        "merged_prs_90d": 100,
+        "outside_prs_90d": 84,
         "outside_authors": 34,
-        "sampled": 99
+        "sampled": 100
       },
       "policy": {
         "label": "conditions",
@@ -13195,7 +13639,7 @@
           "https://www.apache.org/legal/generative-tooling.html"
         ]
       },
-      "open_issues": 890,
+      "open_issues": 889,
       "scanned_issues": 40,
       "issues": [
         {
@@ -13326,43 +13770,9 @@
           ".github/PULL_REQUEST_TEMPLATE.md"
         ]
       },
-      "open_issues": 1384,
+      "open_issues": 1383,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#14156",
-          "number": 14156,
-          "title": "Video playback error",
-          "url": "https://github.com/TeamNewPipe/NewPipe/issues/14156",
-          "labels": [
-            "bug",
-            "needs triage"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 3,
-          "score": 71,
-          "reasons": [
-            "labelled bug",
-            "not triaged yet (needs triage)",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#13765",
           "number": 13765,
@@ -13462,40 +13872,6 @@
             "reasons": [
               "clear steps to reproduce",
               "open for 6 years"
-            ]
-          }
-        },
-        {
-          "ref": "#14158",
-          "number": 14158,
-          "title": "Crash.",
-          "url": "https://github.com/TeamNewPipe/NewPipe/issues/14158",
-          "labels": [
-            "bug",
-            "needs triage"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 66,
-          "reasons": [
-            "labelled bug",
-            "not triaged yet (needs triage)",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "crash with a stack trace to start from"
             ]
           }
         },
@@ -13893,6 +14269,42 @@
           }
         },
         {
+          "ref": "#14158",
+          "number": 14158,
+          "title": "Crash.",
+          "url": "https://github.com/TeamNewPipe/NewPipe/issues/14158",
+          "labels": [
+            "bug",
+            "waiting for author",
+            "needs triage"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 51,
+          "reasons": [
+            "labelled bug",
+            "waiting on the reporter (waiting for author)",
+            "not triaged yet (needs triage)",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "crash with a stack trace to start from"
+            ]
+          }
+        },
+        {
           "ref": "#13812",
           "number": 13812,
           "title": "Unable to access videos using keyboard.",
@@ -13915,6 +14327,51 @@
           ],
           "flags": [],
           "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#13802",
+          "number": 13802,
+          "title": "[v0.29.2] keyboard doesn't open on the first try",
+          "url": "https://github.com/TeamNewPipe/NewPipe/issues/13802",
+          "labels": [
+            "bug",
+            "GUI",
+            "search/sort"
+          ],
+          "created": "2026-08-30",
+          "updated": "2026-12-10",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "merged PR #13711 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 13711,
+              "url": "https://github.com/TeamNewPipe/NewPipe/pull/13711",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -14036,13 +14493,48 @@
           "docs/pull_request_template.md"
         ]
       },
-      "open_issues": 3088,
+      "open_issues": 3091,
       "scanned_issues": 40,
-      "issues": [],
+      "issues": [
+        {
+          "ref": "#56475",
+          "number": 56475,
+          "title": "AuthenticationManagementResource.updateRequiredAction should not allow chaging alias or providerId",
+          "url": "https://github.com/keycloak/keycloak/issues/56475",
+          "labels": [
+            "priority/important",
+            "area/core",
+            "team/core-shared",
+            "team/core-authn",
+            "kind/weakness"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 60,
+          "reasons": [
+            "filed with a bug template",
+            "maintainers marked it priority/important",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        }
+      ],
       "hidden": {
-        "claimed": 4,
-        "has open PR": 5,
         "not a fixable bug": 30,
+        "claimed": 4,
+        "has open PR": 4,
         "assigned": 1
       }
     },
@@ -14053,7 +14545,7 @@
       "url": "https://github.com/alibaba/arthas",
       "error": null,
       "description": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas",
-      "stars": 37652,
+      "stars": 37651,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-14",
@@ -14512,7 +15004,7 @@
       "url": "https://github.com/open-ani/animeko",
       "error": null,
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stars": 22722,
+      "stars": 22725,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-13",
@@ -17076,7 +17568,7 @@
       "url": "https://github.com/ankidroid/Anki-Android",
       "error": null,
       "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
-      "stars": 12516,
+      "stars": 12517,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-21",
@@ -17456,7 +17948,7 @@
           ],
           "claim": {
             "by": "hypergonial",
-            "days": 650,
+            "days": 651,
             "maintainer": false
           },
           "skip": null,
@@ -17618,15 +18110,15 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "error": null,
       "description": "LLM inference in C/C++",
-      "stars": 140056,
+      "stars": 140067,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2458,
-        "outside_prs_90d": 66,
-        "outside_authors": 34,
+        "merged_prs_90d": 2460,
+        "outside_prs_90d": 65,
+        "outside_authors": 35,
         "sampled": 100
       },
       "policy": {
@@ -17709,6 +18201,68 @@
       "scanned_issues": 40,
       "issues": [
         {
+          "ref": "#35406",
+          "number": 35406,
+          "title": "ggml-alloc: reusing an allocation plan with a newly broadcast input fails",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35406",
+          "labels": [
+            "bug-unconfirmed"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled bug-unconfirmed",
+            "not triaged yet (bug-unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#35402",
+          "number": 35402,
+          "title": "Eval bug: Muse-Glimmer-1.5-30B + draft-dflash2 on CUDA (Windows): \"unparsed peg-native output\" server error and unexpected server exits",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35402",
+          "labels": [
+            "bug-unconfirmed"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled bug-unconfirmed",
+            "not triaged yet (bug-unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#35391",
           "number": 35391,
           "title": "Eval bug: GGUF conversion ignores sentence-transformers `max_seq_length`; all-MiniLM-L6-v2 embeds 512 tokens instead of 256",
@@ -17724,37 +18278,6 @@
             "other people hit it too",
             "active in the last 2 weeks",
             "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35375",
-          "number": 35375,
-          "title": "Misc. bug: ggml_rope_ext(n_dims=0) loops indefinitely; rope.dimension_count=0 aborts at first decode",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35375",
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "labelled bug-unconfirmed",
-            "not triaged yet (bug-unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -17840,6 +18363,37 @@
             "bug-unconfirmed"
           ],
           "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "labelled bug-unconfirmed",
+            "not triaged yet (bug-unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#35284",
+          "number": 35284,
+          "title": "Misc. bug: invalid device: SYCL2",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35284",
+          "labels": [
+            "bug-unconfirmed"
+          ],
+          "created": "2026-12-20",
           "updated": "2026-12-21",
           "comments": 1,
           "score": 58,
@@ -17970,6 +18524,58 @@
           }
         },
         {
+          "ref": "#31509",
+          "number": 31509,
+          "title": "Eval bug: vulkan: random all-NaN logits on Radeon 680M, gone with integer dot product disabled",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/31509",
+          "labels": [
+            "bug-unconfirmed"
+          ],
+          "created": "2026-11-01",
+          "updated": "2026-12-21",
+          "comments": 6,
+          "score": 58,
+          "reasons": [
+            "labelled bug-unconfirmed",
+            "not triaged yet (bug-unconfirmed)",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 33155,
+              "url": "https://github.com/ggml-org/llama.cpp/pull/33155",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            },
+            {
+              "number": 96,
+              "url": "https://github.com/sp-yduck/overlaysubs/pull/96",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "hard to reproduce",
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
           "ref": "#35393",
           "number": 35393,
           "title": "Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder \"x\"), never without the drafter",
@@ -18076,9 +18682,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 10,
-        "not a fixable bug": 8,
-        "closed off by labels": 11
+        "not a fixable bug": 9,
+        "has open PR": 9,
+        "closed off by labels": 8
       }
     },
     {
@@ -18094,9 +18700,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 866,
+        "merged_prs_90d": 871,
         "outside_prs_90d": 78,
-        "outside_authors": 10,
+        "outside_authors": 11,
         "sampled": 100
       },
       "policy": {
@@ -18708,9 +19314,9 @@
         }
       ],
       "hidden": {
+        "closed off by labels": 2,
         "has open PR": 18,
         "claimed": 2,
-        "closed off by labels": 2,
         "not a fixable bug": 3
       }
     },
@@ -18721,7 +19327,7 @@
       "url": "https://github.com/microsoft/terminal",
       "error": null,
       "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-      "stars": 105709,
+      "stars": 105711,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-20",
@@ -19552,15 +20158,15 @@
             "Needs-Triage"
           ],
           "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 3,
+          "updated": "2026-12-21",
+          "comments": 4,
           "score": 33,
           "reasons": [
             "labelled Issue-Bug",
             "has steps to reproduce",
+            "other people hit it too",
             "a maintainer comment says it may be fixed or a duplicate",
-            "active in the last 2 weeks",
-            "3 comments"
+            "active in the last 2 weeks"
           ],
           "flags": [
             "maybe fixed"
@@ -19668,7 +20274,7 @@
       "url": "https://github.com/tesseract-ocr/tesseract",
       "error": null,
       "description": "Tesseract Open Source OCR Engine (main repository)",
-      "stars": 78018,
+      "stars": 78020,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
@@ -20435,7 +21041,7 @@
       "url": "https://github.com/ocornut/imgui",
       "error": null,
       "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
-      "stars": 77568,
+      "stars": 77570,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-18",
@@ -21003,7 +21609,7 @@
       "url": "https://github.com/ggml-org/whisper.cpp",
       "error": null,
       "description": "Port of OpenAI's Whisper model in C/C++",
-      "stars": 56313,
+      "stars": 56314,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-11",
@@ -21316,9 +21922,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 13684,
-        "outside_prs_90d": 45,
-        "outside_authors": 8,
+        "merged_prs_90d": 13722,
+        "outside_prs_90d": 46,
+        "outside_authors": 6,
         "sampled": 100
       },
       "policy": {
@@ -21406,15 +22012,105 @@
           "docs/AGENTS.md"
         ]
       },
-      "open_issues": 8413,
+      "open_issues": 8410,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#144855",
+          "number": 144855,
+          "title": "Plan-based parallel replicas: the sets of a shipped fragment lose `transform_null_in` and set size limits of their subquery",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144855",
+          "labels": [
+            "bug",
+            "comp-parallel-replicas"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#144872",
+          "number": 144872,
+          "title": "`LIMIT BY` over 17-32 byte keys 1.32x slower: prefetch reruns `packFixed`",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144872",
+          "labels": [
+            "ai_p2"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#144866",
+          "number": 144866,
+          "title": "INSERT builds basic and uniq_v2 statistics over every row of columns that hold only defaults: a sparse column gives the same statistics and makes inserts with omitted columns up to 25% faster",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144866",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#144836",
           "number": 144836,
           "title": "Parquet: field a requested `Tuple` omits is bound to another column: SIGSEGV",
           "url": "https://github.com/ClickHouse/ClickHouse/issues/144836",
           "labels": [
+            "comp-parquet-reader-v3",
             "ai_p1"
           ],
           "created": "2026-12-21",
@@ -21445,7 +22141,10 @@
           "number": 144833,
           "title": "LIKE patterns like '%a%b%' run RE2 on every candidate row; matching the literals in order makes TPC-H Q13 7-11% faster",
           "url": "https://github.com/ClickHouse/ClickHouse/issues/144833",
-          "labels": [],
+          "labels": [
+            "performance",
+            "comp-regular-function"
+          ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
@@ -21500,41 +22199,12 @@
           }
         },
         {
-          "ref": "#144790",
-          "number": 144790,
-          "title": "A query returns a result or throws depending on a JOIN runtime filter's state",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/144790",
-          "labels": [
-            "comp-joins"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#144786",
           "number": 144786,
           "title": "Filesystem cache: reruns of a scan larger than the cache never hit; opt-in setting to keep a query's own entries",
           "url": "https://github.com/ClickHouse/ClickHouse/issues/144786",
           "labels": [
+            "performance",
             "comp-filesystem-cache"
           ],
           "created": "2026-12-21",
@@ -21560,11 +22230,43 @@
           }
         },
         {
+          "ref": "#144777",
+          "number": 144777,
+          "title": "Compact-part INSERT permutes and scans columns that hold only defaults: skipping them, as #134375 does for Wide parts, makes 10,000-row inserts with omitted columns 6-16% faster",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144777",
+          "labels": [
+            "performance",
+            "comp-part-formats"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#144735",
           "number": 144735,
           "title": "Merges that apply a column TTL are forced horizontal and rebuild every column's statistics: keeping them vertical makes them 20% faster with 71% less memory",
           "url": "https://github.com/ClickHouse/ClickHouse/issues/144735",
           "labels": [
+            "performance",
             "comp-merges"
           ],
           "created": "2026-12-21",
@@ -21590,25 +22292,30 @@
           }
         },
         {
-          "ref": "#144267",
-          "number": 144267,
-          "title": "Repeated `SELECT DISTINCT` over unique keys hashes small streams twice in its preliminary `DISTINCT`; skipping that step when earlier runs found it useless makes three `distinct_high_cardinality` queries 23-38% faster",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/144267",
+          "ref": "#144863",
+          "number": 144863,
+          "title": "Correlated scalar `count()` / `uniqExact()` over an empty group is still `NULL` when `correlated_subqueries_use_in_memory_buffer = 0`",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144863",
           "labels": [
-            "performance",
-            "comp-query-execution"
+            "comp-query-analyzer",
+            "potential bug",
+            "correlated subqueries",
+            "comp-distributed-query-exchange"
           ],
-          "created": "2026-12-19",
+          "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 2,
-          "score": 53,
+          "comments": 1,
+          "score": 43,
           "reasons": [
-            "filed with a bug template",
+            "labelled potential bug",
             "has steps to reproduce",
+            "commit 326261f mentions it, it may be fixed on a branch already",
             "active in the last 2 weeks",
-            "2 comments"
+            "1 comment"
           ],
-          "flags": [],
+          "flags": [
+            "maybe fixed"
+          ],
           "pull_requests": [],
           "claim": null,
           "skip": null,
@@ -21631,14 +22338,14 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 38,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "merged PR #135615 mentions it, it may be fixed already",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [
             "maybe fixed"
@@ -21666,11 +22373,11 @@
         }
       ],
       "hidden": {
-        "has open PR": 16,
-        "not a fixable bug": 8,
-        "closed off by labels": 6,
-        "claimed": 1,
-        "assigned": 1
+        "closed off by labels": 1,
+        "not a fixable bug": 10,
+        "has open PR": 15,
+        "assigned": 1,
+        "claimed": 2
       }
     },
     {
@@ -22657,7 +23364,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 748,
+        "merged_prs_90d": 749,
         "outside_prs_90d": 4,
         "outside_authors": 3,
         "sampled": 100
@@ -22683,7 +23390,7 @@
           "https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines"
         ]
       },
-      "open_issues": 4059,
+      "open_issues": 4058,
       "scanned_issues": 40,
       "issues": [
         {
@@ -22792,7 +23499,7 @@
             "Known Build Error"
           ],
           "created": "2025-07-11",
-          "updated": "2026-12-19",
+          "updated": "2026-12-21",
           "comments": 4,
           "score": 28,
           "reasons": [
@@ -22872,9 +23579,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 12,
         "has open PR": 19,
-        "not a fixable bug": 11,
-        "assigned": 5,
+        "assigned": 4,
         "claimed": 1
       }
     },
@@ -23170,7 +23877,7 @@
       "url": "https://github.com/dotnet/roslyn",
       "error": null,
       "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
-      "stars": 20813,
+      "stars": 20814,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-21",
@@ -23229,40 +23936,9 @@
           "https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md"
         ]
       },
-      "open_issues": 6038,
+      "open_issues": 6039,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#86795",
-          "number": 86795,
-          "title": "Language server should start from long installation paths on Windows",
-          "url": "https://github.com/dotnet/roslyn/issues/86795",
-          "labels": [
-            "Area-IDE"
-          ],
-          "created": "2026-12-10",
-          "updated": "2026-12-16",
-          "comments": 3,
-          "score": 61,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#84846",
           "number": 84846,
@@ -23290,6 +23966,36 @@
             "explicit": false,
             "reasons": [
               "concurrency or race condition"
+            ]
+          }
+        },
+        {
+          "ref": "#86940",
+          "number": 86940,
+          "title": "Unexpected error using the new unsafe expression",
+          "url": "https://github.com/dotnet/roslyn/issues/86940",
+          "labels": [
+            "Area-Compilers"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -23856,54 +24562,6 @@
           }
         },
         {
-          "ref": "#96798",
-          "number": 96798,
-          "title": "Error while retrieving client Settings for PipelineArtifact. HttpRequestException: nodename nor servname provided, or not known (vsblobprodcus3.vsblob.visualstudio.com:443)",
-          "url": "https://github.com/dotnet/runtime/issues/96798",
-          "labels": [
-            "arch-arm64",
-            "os-macos",
-            "area-Infrastructure",
-            "runtime-coreclr",
-            "Known Build Error"
-          ],
-          "created": "2024-01-10",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 46,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "merged PR #135671 mentions it, it may be fixed already",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [
-            {
-              "number": 135671,
-              "url": "https://github.com/dotnet/runtime/pull/135671",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#138400",
           "number": 138400,
           "title": "Test failure: System.Net.Security.Tests.CertificateValidationRemoteServer.ConnectWithRevocation_WithCallback",
@@ -23944,6 +24602,82 @@
             "explicit": false,
             "reasons": [
               "security sensitive"
+            ]
+          }
+        },
+        {
+          "ref": "#137887",
+          "number": 137887,
+          "title": "Test failure: System.Net.Http.Functional.Tests.PlatformHandler_HttpClientHandler_ServerCertificates_Http2_Test.UseCallback_BadCertificate_ExpectedPolicyErrors",
+          "url": "https://github.com/dotnet/runtime/issues/137887",
+          "labels": [
+            "area-System.Net.Http",
+            "test-bug",
+            "blocking-clean-ci",
+            "Known Build Error"
+          ],
+          "created": "2026-11-19",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 40,
+          "reasons": [
+            "labelled test-bug",
+            "merged PR #137930 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 137930,
+              "url": "https://github.com/dotnet/runtime/pull/137930",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#134884",
+          "number": 134884,
+          "title": "Test failure: ServerDisconnectDuringSetup_PropagatesMeaningfulException",
+          "url": "https://github.com/dotnet/runtime/issues/134884",
+          "labels": [
+            "area-System.Net.Http",
+            "blocking-clean-ci",
+            "Known Build Error"
+          ],
+          "created": "2026-09-29",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 40,
+          "reasons": [
+            "title describes a bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
             ]
           }
         },
@@ -24115,6 +24849,53 @@
           }
         },
         {
+          "ref": "#137549",
+          "number": 137549,
+          "title": "Regressions/coreclr/GitHub_134724/test134724/test134724 failing in CI",
+          "url": "https://github.com/dotnet/runtime/issues/137549",
+          "labels": [
+            "area-GC-coreclr",
+            "blocking-clean-ci",
+            "untriaged",
+            "Known Build Error"
+          ],
+          "created": "2026-11-14",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 28,
+          "reasons": [
+            "title describes a bug",
+            "not triaged yet (untriaged)",
+            "has an error log or stack trace",
+            "merged PR #137539 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 137539,
+              "url": "https://github.com/dotnet/runtime/pull/137539",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
           "ref": "#53720",
           "number": 53720,
           "title": "Test failing in CI: Microsoft.Extensions.Hosting.InternalHostTests.HostApplicationLifetimeEventsOrderedCorrectlyDuringShutdown",
@@ -24165,12 +24946,66 @@
               "open for 5 years"
             ]
           }
+        },
+        {
+          "ref": "#126458",
+          "number": 126458,
+          "title": "tvos-arm64 Mono AOT precompilation fails with Invalid IL code for multiple test assemblies",
+          "url": "https://github.com/dotnet/runtime/issues/126458",
+          "labels": [
+            "area-VM-meta-mono",
+            "os-tvos",
+            "Known Build Error"
+          ],
+          "created": "2026-04-02",
+          "updated": "2026-12-21",
+          "comments": 3,
+          "score": 25,
+          "reasons": [
+            "title describes a bug",
+            "merged PR #125441 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 125441,
+              "url": "https://github.com/dotnet/runtime/pull/125441",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 132489,
+              "url": "https://github.com/dotnet/runtime/pull/132489",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 25,
+        "not a fixable bug": 22,
         "has open PR": 3,
-        "assigned": 3
+        "assigned": 2,
+        "claimed": 1
       }
     },
     {
@@ -24180,7 +25015,7 @@
       "url": "https://github.com/Flow-Launcher/Flow.Launcher",
       "error": null,
       "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
-      "stars": 16388,
+      "stars": 16389,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-19",
@@ -24700,35 +25535,6 @@
           }
         },
         {
-          "ref": "#8372",
-          "number": 8372,
-          "title": "Excessive memory usage / OOM kills and Web UI freeze on ~1.1M file backups and restores",
-          "url": "https://github.com/duplicati/duplicati/issues/8372",
-          "labels": [],
-          "created": "2026-12-16",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#2049",
           "number": 2049,
           "title": "Duplicati stops in the middle of backup",
@@ -24982,7 +25788,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 1,
+        "has open PR": 2,
         "not a fixable bug": 22,
         "assigned": 1
       }
@@ -24994,13 +25800,13 @@
       "url": "https://github.com/dotnet/efcore",
       "error": null,
       "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
-      "stars": 14829,
+      "stars": 14830,
       "language": "C#",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 584,
+        "merged_prs_90d": 585,
         "outside_prs_90d": 47,
         "outside_authors": 20,
         "sampled": 100
@@ -25024,7 +25830,7 @@
           ".github/copilot-instructions.md"
         ]
       },
-      "open_issues": 2263,
+      "open_issues": 2264,
       "scanned_issues": 40,
       "issues": [
         {
@@ -25170,12 +25976,41 @@
               "a single bug with no special signs"
             ]
           }
+        },
+        {
+          "ref": "#40085",
+          "number": 40085,
+          "title": "efefef",
+          "url": "https://github.com/dotnet/efcore/issues/40085",
+          "labels": [
+            "customer-reported"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 45,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
         }
       ],
       "hidden": {
-        "has open PR": 14,
-        "assigned": 4,
-        "not a fixable bug": 17,
+        "has open PR": 15,
+        "assigned": 3,
+        "not a fixable bug": 16,
         "claimed": 1
       }
     },
@@ -25186,7 +26021,7 @@
       "url": "https://github.com/danielmiessler/SecLists",
       "error": null,
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
-      "stars": 75442,
+      "stars": 75444,
       "language": "PHP",
       "archived": false,
       "pushed": "2026-12-21",
@@ -25329,13 +26164,13 @@
       "url": "https://github.com/nextcloud/server",
       "error": null,
       "description": "☁️ Nextcloud server, a safe home for all your data",
-      "stars": 37933,
+      "stars": 37939,
       "language": "PHP",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2671,
+        "merged_prs_90d": 2672,
         "outside_prs_90d": 21,
         "outside_authors": 5,
         "sampled": 100
@@ -25429,45 +26264,6 @@
       "open_issues": 1934,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#68332",
-          "number": 68332,
-          "title": "[Bug]: Versions in encrypted Team folders can only be decrypted by the user whose save created them",
-          "url": "https://github.com/nextcloud/server/issues/68332",
-          "labels": [
-            "bug",
-            "feature: encryption (server-side)",
-            "0. Needs triage",
-            "feature: versions",
-            "feature: teams",
-            "35-feedback",
-            "team: Files"
-          ],
-          "created": "2026-12-15",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 71,
-          "reasons": [
-            "labelled bug",
-            "not triaged yet (0. Needs triage)",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#68186",
           "number": 68186,
@@ -26204,9 +27000,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 5,
         "claimed": 8,
         "closed off by labels": 2,
-        "not a fixable bug": 4,
         "has open PR": 4
       }
     },
@@ -27127,9 +27923,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 332,
-        "outside_prs_90d": 41,
-        "outside_authors": 20,
+        "merged_prs_90d": 334,
+        "outside_prs_90d": 42,
+        "outside_authors": 19,
         "sampled": 100
       },
       "policy": {
@@ -27434,15 +28230,15 @@
   ],
   "totals": {
     "repos": 79,
-    "candidates": 551,
+    "candidates": 574,
     "errors": 0,
     "difficulty": {
-      "easy": 16,
-      "normal": 486,
-      "hard": 49
+      "easy": 17,
+      "normal": 509,
+      "hard": 48
     },
     "sources": {
-      "github": 551
+      "github": 574
     }
   }
 }
