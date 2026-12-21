@@ -60,3 +60,30 @@ class CliTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SearchTest(unittest.TestCase):
+    def test_every_search_is_scanned(self):
+        queries, scanned = [], []
+
+        def fake_search(client, query, limit):
+            queries.append(query)
+            return {"language:go": ["a/go", "a/both"], "language:rust": ["a/rust", "a/both"]}[query]
+
+        def fake_scan(context, targets, options, progress):
+            scanned.extend(t["project"] for t in targets)
+            return {"source": options["source"]}
+
+        saved = cli.find_token, cli.Client, cli.search_repos, cli.scan, cli.to_json
+        cli.find_token, cli.Client = (lambda token: "token"), (lambda token: object())
+        cli.search_repos, cli.scan, cli.to_json = fake_search, fake_scan, (lambda report: report["source"])
+        try:
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                code = cli.main(["--search", "language:go", "--search", "language:rust", "--json", "--no-cache", "--quiet"])
+        finally:
+            cli.find_token, cli.Client, cli.search_repos, cli.scan, cli.to_json = saved
+        self.assertEqual(code, 0)
+        self.assertEqual(queries, ["language:go", "language:rust"])
+        self.assertEqual(scanned, ["a/go", "a/both", "a/rust"])
+        self.assertEqual(out.getvalue(), 'the search "language:go" and the search "language:rust"')
