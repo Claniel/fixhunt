@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the newcomers preset. 165 issues worth a look in 13 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 135 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,9 +8,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 37 (all) | 17 | 0 | 0 |
-| [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
-| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 1 |
+| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 36 (all) | 17 | 0 | 0 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
@@ -21,6 +19,8 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
+| [KDE junior jobs](https://bugs.kde.org) | could not scan | | | | |
+| [okular](https://bugs.kde.org) | could not scan | | | | |
 
 ## forgejo/forgejo (codeberg.org)
 
@@ -44,41 +44,6 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 Hidden: 20 are not bug reports, 3 have an open PR.
 
-## KDE junior jobs (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 73 | easy (marked junior-jobs by the project) | [bug 364598 Environment variables are not expanded while debugging the same way as while running](https://bugs.kde.org/show_bug.cgi?id=364598) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
-| 69 | easy (marked junior-jobs by the project) | [bug 526784 Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened](https://bugs.kde.org/show_bug.cgi?id=526784) | labelled regression, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 522959 Applets/widgets can unexpectedly be moved across displays using a global shortcut](https://bugs.kde.org/show_bug.cgi?id=522959) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 505714 Way to delete an environment variable is unclear](https://bugs.kde.org/show_bug.cgi?id=505714) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 65 | easy (marked junior-jobs by the project) | [bug 509066 Flathub screenshot images show background color and a second shadow](https://bugs.kde.org/show_bug.cgi?id=509066) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 65 | easy (marked junior-jobs by the project) | [bug 386103 Frame stack depth hard coded to 20](https://bugs.kde.org/show_bug.cgi?id=386103) | filed as a bug, status is Confirmed, active in the last 2 weeks, 2 comments |
-| 61 | easy (marked junior-jobs by the project) | [bug 482242 Displayed checksum length should be limited](https://bugs.kde.org/show_bug.cgi?id=482242) | filed as a bug, status is Confirmed, active in the last 2 months, 2 comments |
-
-Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
-
-## okular (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 73 | normal? (clear steps to reproduce) | [bug 529949 after saving document stamp cannot be moved](https://bugs.kde.org/show_bug.cgi?id=529949) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
-| 73 | normal? (clear steps to reproduce, open for 8 years) | [bug 398113 Go to page links work erratically](https://bugs.kde.org/show_bug.cgi?id=398113) | filed as a bug, maintainers marked it triaged, has steps to reproduce, active in the last 2 weeks |
-| 59 | normal? (clear steps to reproduce) | [bug 529112 Okular repeatedly reloads unchanged PDF files on NFS4 home directory](https://bugs.kde.org/show_bug.cgi?id=529112) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
-| 58 | normal? (clear steps to reproduce) | [bug 530415 Annotation Toolbar scales badly when put on the sides.](https://bugs.kde.org/show_bug.cgi?id=530415) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 530318 Annotations are super tiny and modifying config font sizes has no effect](https://bugs.kde.org/show_bug.cgi?id=530318) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [bug 530191 PDF viewer - gif animation slow](https://bugs.kde.org/show_bug.cgi?id=530191) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce, a crash in one known place) | [bug 530148 Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)](https://bugs.kde.org/show_bug.cgi?id=530148) | labelled crash, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 529801 Text markup automatically fills the highlighted text into the text box](https://bugs.kde.org/show_bug.cgi?id=529801) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 520824 Mouse edge warping broken on wayland](https://bugs.kde.org/show_bug.cgi?id=520824) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 54 | normal? (clear steps to reproduce) | [bug 529822 X11: Okular still serves the previous PRIMARY selection after the text highlight disappears](https://bugs.kde.org/show_bug.cgi?id=529822) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 months |
-
-Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
-
 ## Apache newcomer bugs (issues.apache.org/jira)
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -91,8 +56,8 @@ Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
 | 69 | easy (marked beginner by the project) | [FINERACT-2682 Bulk client import fails when a mandatory datatable is configured on the Client entity](https://issues.apache.org/jira/browse/FINERACT-2682) | filed as a Bug, labelled beginner, has steps to reproduce, active in the last 2 months |
 | 65 | easy (marked beginner by the project) | [MINIFICPP-2853 ClassLoaderImpl::instantiateRaw: may leak obj if filter throws](https://issues.apache.org/jira/browse/MINIFICPP-2853) | filed as a Bug, labelled beginner, active in the last 2 weeks, 0 comments |
 | 63 | easy (marked newbie by the project) | [ZEPPELIN-6592 New UI: notebook search stops handling later queries after a failed request](https://issues.apache.org/jira/browse/ZEPPELIN-6592) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 56 | easy (marked beginner by the project) | [FINERACT-2639 Implement office-hierarchy access checks for monetary transactions](https://issues.apache.org/jira/browse/FINERACT-2639) | filed as a Bug, labelled beginner, active in the last 2 months |
 | 54 | easy (marked newbie by the project) | [PHOENIX-1938 Like operator should throw proper exception when it is used with data type other then Varcahr and Char](https://issues.apache.org/jira/browse/PHOENIX-1938) | filed as a Bug, has an error log or stack trace, active in the last 2 months |
+| 52 | easy (marked beginner by the project) | [FINERACT-2639 Implement office-hierarchy access checks for monetary transactions](https://issues.apache.org/jira/browse/FINERACT-2639) | filed as a Bug, labelled beginner, active in the last 6 months |
 | 51 | easy (marked starter by the project) | [FLINK-41477 Overload resolution for overlapping signatures changes between JVM runs](https://issues.apache.org/jira/browse/FLINK-41477) | filed as a Bug, active in the last 2 months, 0 comments |
 | 51 | easy (marked starter by the project) | [FLINK-35561 Flink REST API incorrect documentation](https://issues.apache.org/jira/browse/FLINK-35561) | filed as a Bug, active in the last 2 months, 0 comments |
 | 51 | easy (marked newbie by the project) | [IMPALA-15812 statestored, catalogd and admissiond fail to start with --tcmalloc_aggressive_memory_decommit=false](https://issues.apache.org/jira/browse/IMPALA-15812) | filed as a Bug, active in the last 2 months, 0 comments |
@@ -210,7 +175,7 @@ Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
 | 58 | normal? (clear steps to reproduce, a crash in one known place) | [#13811 Crash in NodeTool::root_handler](https://gitlab.com/inkscape/inbox/-/work_items/13811) | labelled crash, has steps to reproduce, active in the last 2 weeks |
 | 53 | normal? (clear steps to reproduce) | [#14171 The Universal Stroke path effect behaves like the Fill Between Many](https://gitlab.com/inkscape/inbox/-/work_items/14171) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 

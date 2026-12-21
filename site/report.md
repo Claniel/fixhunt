@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-20 by fixhunt 0.2.0 for the minecraft preset. 237 issues worth a look in 30 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 238 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,7 +8,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 58 | 1 | 34 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 57 | 1 | 34 | 2 |
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
@@ -20,7 +20,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
 | [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | No AI policy found | 3 | 0 | 21 | 0 |
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 10 | 0 | 9 | 1 |
-| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 8 | 0 |
+| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 9 | 0 |
 | [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
 | [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 29 | 0 | 4 | 0 |
 | [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 1 |
@@ -28,7 +28,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 1 | 0 |
 | [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 1 | 13 | 0 |
 | [NEZNAMY/TAB](#neznamytab) | No AI policy found | 4 | 0 | 1 | 0 |
-| [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 30 | 0 | 1 | 0 |
+| [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 29 | 0 | 1 | 0 |
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
 | [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 7 | 0 | 1 | 0 |
 | [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
@@ -81,7 +81,7 @@ Hidden: 1 is assigned, 1 has an open PR, 1 is not a bug report.
 | 54 | normal? (clear steps to reproduce) | [#14470 Odd issue when entities move across a subchunk border](https://github.com/PaperMC/Paper/issues/14470) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#14466 Observer Bug while running server with abit of lags](https://github.com/PaperMC/Paper/issues/14466) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 
-Hidden: 12 are not bug reports, 11 have an open PR, 5 are closed off by labels.
+Hidden: 12 are not bug reports, 12 have an open PR, 4 are closed off by labels.
 
 ## EssentialsX/Essentials
 
@@ -155,10 +155,10 @@ Hidden: 12 are not bug reports, 2 are assigned, 1 has an open PR.
 | 61 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#560 [spark] Exception occurred whilst executing a spark command java.lang.IllegalStateException: Could not find VMThread bridge. Unsupported JVM?](https://github.com/lucko/spark/issues/560) | labelled bug, has steps to reproduce, has an error log or stack trace, 0 comments |
 | 59 | normal? (clear steps to reproduce) | [#601 [Fabric 26.3] Game freeze after quitting to menu](https://github.com/lucko/spark/issues/601) | labelled bug, has steps to reproduce, active in the last 2 months, 1 comment |
 | 59 | normal? (clear steps to reproduce, a crash in one known place) | [#565 Crashes with 1.21.x, Java25 and Linux](https://github.com/lucko/spark/issues/565) | labelled bug, has steps to reproduce, active in the last 2 months, 3 comments |
+| 58 | normal? (clear steps to reproduce) | [#561 spark.lucko.me is not accessible](https://github.com/lucko/spark/issues/561) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 55 | normal? (clear steps to reproduce) | [#590 spark The mod generates numbers. Extremely large numbers.](https://github.com/lucko/spark/issues/590) | labelled bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce, a crash in one known place) | [#587 [1.21.1] Segfault on MacOS](https://github.com/lucko/spark/issues/587) | labelled bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#579 NeoForge 1.21.11 profiler is missing Mods / Sources View](https://github.com/lucko/spark/issues/579) | labelled bug, has steps to reproduce, active in the last 6 months, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#574 [1.20.1] Failed to open profiler](https://github.com/lucko/spark/issues/574) | labelled bug, has steps to reproduce, 0 comments |
 
 Hidden: 15 are not bug reports.
 
@@ -204,7 +204,7 @@ Hidden: 19 are not bug reports.
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce, a crash in one known place) | [#3212 Server Crash](https://github.com/AuthMe/AuthMeReloaded/issues/3212) | labelled Type: bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 64 | normal? (clear steps to reproduce) | [#3090 Premium verification fails with keepOfflineUuidCompatibility: true on Velocity](https://github.com/AuthMe/AuthMeReloaded/issues/3090) | labelled Type: bug, has steps to reproduce, other people hit it too, active in the last 2 months |
-| 63 | normal? (clear steps to reproduce) | [#3211 Ender pearl disappears after /kick command](https://github.com/AuthMe/AuthMeReloaded/issues/3211) | labelled Type: bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#3211 Ender pearl disappears after /kick command](https://github.com/AuthMe/AuthMeReloaded/issues/3211) | labelled Type: bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 59 | normal? (clear steps to reproduce) | [#3159 Velocity version: After automatic login, chat and commands have no response.](https://github.com/AuthMe/AuthMeReloaded/issues/3159) | labelled Type: bug, has steps to reproduce, active in the last 2 months, 1 comment |
 | 55 | normal? (clear steps to reproduce) | [#3155 E-mail confimation inconsistency](https://github.com/AuthMe/AuthMeReloaded/issues/3155) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | easy? (small text, docs or message change, clear steps to reproduce) | [#3152 Permission-Based Tab Completion for OutMe Subcommands](https://github.com/AuthMe/AuthMeReloaded/issues/3152) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
@@ -274,9 +274,10 @@ Hidden: 17 are not bug reports, 6 have an open PR, 3 are closed off by labels.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 61 | normal? (clear steps to reproduce) | [#4354 Fabric Permissions API 0.7.1+ causes AbstractMethodError with LuckPerms Fabric](https://github.com/LuckPerms/LuckPerms/issues/4354) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#4333 Commands don't work when run from command block](https://github.com/LuckPerms/LuckPerms/issues/4333) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 54 | normal? (clear steps to reproduce) | [#4333 Commands don't work when run from command block](https://github.com/LuckPerms/LuckPerms/issues/4333) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
+| 53 | normal? (clear steps to reproduce) | [#4358 Hytale: removeAllUsersFromGroup and getUsersInGroup do not sync with PlayerVirtualGroupsMap](https://github.com/LuckPerms/LuckPerms/issues/4358) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#4355 Perfixes Not Showing On New Rank Creation](https://github.com/LuckPerms/LuckPerms/issues/4355) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 49 | normal? (clear steps to reproduce) | [#4346 Editor is not usable on Mobile](https://github.com/LuckPerms/LuckPerms/issues/4346) | filed with a bug template, has steps to reproduce, active in the last 2 months, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#4346 Editor is not usable on Mobile](https://github.com/LuckPerms/LuckPerms/issues/4346) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 49 | normal? (concurrency or race condition, clear steps to reproduce) | [#4338 Thread starvation or clock leap detected](https://github.com/LuckPerms/LuckPerms/issues/4338) | filed with a bug template, has steps to reproduce, active in the last 2 months, 1 comment |
 | 45 | normal? (clear steps to reproduce) | [#4324 Commands not working with Bedrock usernames](https://github.com/LuckPerms/LuckPerms/issues/4324) | filed with a bug template, has steps to reproduce, active in the last 6 months, 0 comments |
 | 45 | normal? (clear steps to reproduce) | [#4308 MySQL connections are repeatedly closed, causing HikariCP connection timeouts](https://github.com/LuckPerms/LuckPerms/issues/4308) | filed with a bug template, has steps to reproduce, active in the last 6 months, 2 comments |

@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-20T21:12:45Z",
+  "generated": "2026-12-21T05:21:54Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -411,8 +411,8 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 75,
-      "scanned_issues": 23,
+      "open_issues": 76,
+      "scanned_issues": 24,
       "issues": [
         {
           "ref": "#4354",
@@ -456,13 +456,41 @@
           "created": "2026-10-13",
           "updated": "2026-12-06",
           "comments": 1,
-          "score": 58,
+          "score": 54,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "other people hit it too",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#4358",
+          "number": 4358,
+          "title": "Hytale: removeAllUsersFromGroup and getUsersInGroup do not sync with PlayerVirtualGroupsMap",
+          "url": "https://github.com/LuckPerms/LuckPerms/issues/4358",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -515,14 +543,14 @@
             "type: issue"
           ],
           "created": "2026-12-01",
-          "updated": "2026-12-01",
-          "comments": 0,
-          "score": 49,
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 53,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -721,14 +749,14 @@
           {
             "file": "AGENTS.md",
             "line": 14,
-            "text": "Evidence** (required for non-trivial or performance-related changes): logs, benchmarks, profiling results, or a reproducible bug scenario",
+            "text": "Evidence (required for non-trivial or performance-related changes): logs, benchmarks, profiling results, or a reproducible bug scenario",
             "signal": "conditions",
             "url": "https://github.com/ViaVersion/ViaVersion/blob/master/AGENTS.md#L14"
           },
           {
             "file": "AGENTS.md",
             "line": 16,
-            "text": "Reasoned explanation** (allowed for simple or obvious issues): a clear technical explanation of why the current behavior is incorrect or suboptimal",
+            "text": "Reasoned explanation (allowed for simple or obvious issues): a clear technical explanation of why the current behavior is incorrect or suboptimal",
             "signal": "conditions",
             "url": "https://github.com/ViaVersion/ViaVersion/blob/master/AGENTS.md#L16"
           },
@@ -929,14 +957,14 @@
           {
             "file": "AGENTS.md",
             "line": 14,
-            "text": "Evidence** (required for non-trivial or performance-related changes): logs, benchmarks, profiling results, or a reproducible bug scenario",
+            "text": "Evidence (required for non-trivial or performance-related changes): logs, benchmarks, profiling results, or a reproducible bug scenario",
             "signal": "conditions",
             "url": "https://github.com/ViaVersion/ViaBackwards/blob/master/AGENTS.md#L14"
           },
           {
             "file": "AGENTS.md",
             "line": 16,
-            "text": "Reasoned explanation** (allowed for simple or obvious issues): a clear technical explanation of why the current behavior is incorrect or suboptimal",
+            "text": "Reasoned explanation (allowed for simple or obvious issues): a clear technical explanation of why the current behavior is incorrect or suboptimal",
             "signal": "conditions",
             "url": "https://github.com/ViaVersion/ViaBackwards/blob/master/AGENTS.md#L16"
           },
@@ -1412,7 +1440,7 @@
       "stars": 1333,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 32,
@@ -1555,12 +1583,12 @@
       "stars": 6019,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 109,
-        "outside_prs_90d": 58,
-        "outside_authors": 23,
+        "merged_prs_90d": 111,
+        "outside_prs_90d": 57,
+        "outside_authors": 22,
         "sampled": 100
       },
       "policy": {
@@ -1645,7 +1673,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 298,
+      "open_issues": 297,
       "scanned_issues": 40,
       "issues": [
         {
@@ -2158,34 +2186,6 @@
           }
         },
         {
-          "ref": "#6927",
-          "number": 6927,
-          "title": "Bedrock player moves extremely fast after a cross-world teleport until relog",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6927",
-          "labels": [],
-          "created": "2026-11-18",
-          "updated": "2026-12-05",
-          "comments": 2,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6798",
           "number": 6798,
           "title": "Player takes fall damage when landing on a waterlogged chest while colliding with the side of an adjacent full block",
@@ -2215,6 +2215,34 @@
               "what": "PR"
             }
           ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6927",
+          "number": 6927,
+          "title": "Bedrock player moves extremely fast after a cross-world teleport until relog",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6927",
+          "labels": [],
+          "created": "2026-11-18",
+          "updated": "2026-12-05",
+          "comments": 2,
+          "score": 59,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -3076,10 +3104,10 @@
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 30,
-        "outside_prs_90d": 30,
-        "outside_authors": 11,
-        "sampled": 30
+        "merged_prs_90d": 29,
+        "outside_prs_90d": 29,
+        "outside_authors": 10,
+        "sampled": 29
       },
       "policy": {
         "label": "none",
@@ -3647,7 +3675,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 234,
+            "days": 235,
             "maintainer": true
           },
           "skip": null,
@@ -3799,15 +3827,15 @@
             "Type: bug"
           ],
           "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 2,
+          "updated": "2026-12-20",
+          "comments": 3,
           "score": 68,
           "reasons": [
             "labelled Type: bug",
             "has steps to reproduce",
             "other people hit it too",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3862,14 +3890,14 @@
             "Type: bug"
           ],
           "created": "2026-12-17",
-          "updated": "2026-12-17",
-          "comments": 0,
+          "updated": "2026-12-20",
+          "comments": 1,
           "score": 63,
           "reasons": [
             "labelled Type: bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4691,6 +4719,35 @@
           }
         },
         {
+          "ref": "#561",
+          "number": 561,
+          "title": "spark.lucko.me is not accessible",
+          "url": "https://github.com/lucko/spark/issues/561",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-04-04",
+          "updated": "2026-12-20",
+          "comments": 4,
+          "score": 58,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#590",
           "number": 590,
           "title": "spark The mod generates numbers. Extremely large numbers.",
@@ -4896,35 +4953,6 @@
               "concurrency or race condition",
               "clear steps to reproduce",
               "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#561",
-          "number": 561,
-          "title": "spark.lucko.me is not accessible",
-          "url": "https://github.com/lucko/spark/issues/561",
-          "labels": [
-            "bug"
-          ],
-          "created": "2026-04-04",
-          "updated": "2026-05-12",
-          "comments": 3,
-          "score": 53,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -5980,16 +6008,16 @@
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
       "error": null,
       "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-      "stars": 2892,
+      "stars": 2893,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-17",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 49,
+        "merged_prs_90d": 46,
         "outside_prs_90d": 7,
         "outside_authors": 5,
-        "sampled": 49
+        "sampled": 46
       },
       "policy": {
         "label": "conditions",
@@ -6095,10 +6123,10 @@
       "pushed": "2026-12-18",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 16,
+        "merged_prs_90d": 15,
         "outside_prs_90d": 1,
         "outside_authors": 1,
-        "sampled": 16
+        "sampled": 15
       },
       "policy": {
         "label": "none",
@@ -6128,10 +6156,10 @@
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 70,
+        "merged_prs_90d": 71,
         "outside_prs_90d": 4,
         "outside_authors": 3,
-        "sampled": 70
+        "sampled": 71
       },
       "policy": {
         "label": "conditions",
@@ -6176,7 +6204,7 @@
           {
             "file": "BentoBoxWorld/.github/AI_POLICY.md",
             "line": 27,
-            "text": "What matters is that **you can stand behind your code**: you understand what it does, you can answer questions about it in review, and you can fix it when asked — at least until it is accepted.",
+            "text": "What matters is that you can stand behind your code: you understand what it does, you can answer questions about it in review, and you can fix it when asked — at least until it is accepted.",
             "signal": "conditions",
             "url": "https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L27"
           },
@@ -6204,7 +6232,7 @@
           {
             "file": "CLAUDE.md",
             "line": 70,
-            "text": "Despite the name, that map is the rank each *new island* is created with — the admin panel's **Island Defaults tab (`IslandDefaultSettingsTab`) — and has no bearing on what is allowed outside an island.",
+            "text": "Despite the name, that map is the rank each new island is created with — the admin panel's Island Defaults tab (`IslandDefaultSettingsTab`) — and has no bearing on what is allowed outside an island.",
             "signal": "conditions",
             "url": "https://github.com/BentoBoxWorld/BentoBox/blob/develop/CLAUDE.md#L70"
           }
@@ -6367,13 +6395,13 @@
       "stars": 816,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 61,
+        "merged_prs_90d": 63,
         "outside_prs_90d": 27,
         "outside_authors": 13,
-        "sampled": 61
+        "sampled": 63
       },
       "policy": {
         "label": "none",
@@ -6993,13 +7021,13 @@
       "stars": 660,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 25,
+        "merged_prs_90d": 27,
         "outside_prs_90d": 3,
         "outside_authors": 3,
-        "sampled": 25
+        "sampled": 27
       },
       "policy": {
         "label": "none",
@@ -7676,10 +7704,10 @@
       "pushed": "2026-12-18",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 30,
+        "merged_prs_90d": 29,
         "outside_prs_90d": 7,
         "outside_authors": 7,
-        "sampled": 30
+        "sampled": 29
       },
       "policy": {
         "label": "disclosure",
@@ -8141,7 +8169,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 467,
+      "open_issues": 466,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8577,8 +8605,8 @@
       ],
       "hidden": {
         "not a fixable bug": 12,
-        "has open PR": 11,
-        "closed off by labels": 5
+        "has open PR": 12,
+        "closed off by labels": 4
       }
     },
     {
@@ -9227,15 +9255,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 237,
+    "candidates": 238,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 224,
+      "normal": 225,
       "hard": 7
     },
     "sources": {
-      "github": 237
+      "github": 238
     }
   }
 }
