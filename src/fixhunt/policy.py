@@ -255,7 +255,7 @@ EMPHASIS = re.compile(r"(\*\*|__|\*)(?=\S)(.+?)(?<=\S)\1")
 
 
 def _clean(line: str) -> str:
-    line = re.sub(r"<!--|-->", " ", line)
+    line = re.sub(r"<!--|--!?>", " ", line)
     line = BULLET.sub("", line, count=1)
     line = EMPHASIS.sub(r"\2", line)
     return line.strip().strip("*_").strip()
