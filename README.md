@@ -93,6 +93,8 @@ fixhunt --contributors-of @your-login --skip-policy forbids,disclosure
 
 # projects found through who follows whom: the people you follow, then the people they follow
 fixhunt --following-of @your-login --max-people 30
+# the same, and also the projects these people starred last
+fixhunt --following-of @your-login --max-people 30 --with-stars
 # start from two maintainers, one step only, and also walk the people who follow them
 fixhunt --following-of @mcollina --following-of @hugovk --depth 1 --with-followers
 
@@ -143,9 +145,12 @@ Good projects are often one person away from the ones you already know. fixhunt 
 * `--following-of` walks who follows whom. Following is a strong signal, because people tend to follow the maintainers
   whose work they use. One GraphQL call per person returns who they follow, their own most starred public projects and
   the projects that merged their pull requests, so a walk over 40 people costs about 40 API points and takes about half a
-  minute.
+  minute. With `--with-stars` the same call also returns the 20 projects each person starred last. A star counts half as
+  much as owning a project or getting a pull request merged, so a project that several of these people starred still
+  rises, but a single star never beats real work on a project.
 
-Both print who led to each project, and the JSON, Markdown and web reports keep that list under every project.
+Both print who led to each project ("Found through @alice, starred by @bob"), and the JSON (`via` and `starred_by`),
+Markdown and web reports keep those lists under every project.
 
 <details>
 <summary>All options</summary>
@@ -161,6 +166,7 @@ Both print who led to each project, and the JSON, Markdown and web reports keep 
 | `--depth N` | Steps `--following-of` walks from the people you start with (default 2) |
 | `--max-people N` | Most people `--following-of` looks at, not counting the ones you start with (default 60). In each step the people that more of the previous step follow go first, then the ones with more followers |
 | `--with-followers` | Also walk the people who follow them. Followers are noisier, so this is off by default and they count for less |
+| `--with-stars`, `--no-stars` | Also take the 20 projects each person starred last, or leave them out even when a preset takes them. A star counts half as much as a contribution. Off by default, on in the `people` preset |
 | `--min-stars N` | Skip projects with fewer stars for `--contributors-of` and `--following-of` (default 50) |
 | `--source NAME` | Tracker for `--project`, `--product` and `--jql`: `github`, `gitlab`, `gitea`, `bugzilla`, `jira`, `launchpad` |
 | `--host HOST` | Tracker host, like `gitlab.gnome.org`, `bugs.kde.org` or `issues.apache.org/jira` |
@@ -329,8 +335,8 @@ Four pages, refreshed every day by a GitHub Actions workflow that commits only w
   ([`site/popular/report.json`](site/popular/report.json), [`site/popular/report.md`](site/popular/report.md)).
 * [claniel.github.io/fixhunt/people](https://claniel.github.io/fixhunt/people/) starts from five long time maintainers
   (Node.js and Fastify, CPython and Pillow, Rust, Go and Vim, Vite and Vue) who follow hundreds of other developers,
-  looks at 40 of the people they follow and scans the 20 projects that most of those people lead to, each with who
-  led there
+  looks at 40 of the people they follow and scans the 20 projects that most of those people work on or starred, each
+  with who led there
   ([`site/people/report.json`](site/people/report.json), [`site/people/report.md`](site/people/report.md)).
 
 All have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to

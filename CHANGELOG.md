@@ -3,6 +3,7 @@
 ## Unreleased
 
 - New `--following-of @login` finds projects by walking who follows whom, breadth first: the people a person follows, then the people they follow (`--depth`, default 2). Nobody is looked at twice, no project is listed twice, and `--max-people` (default 60) caps the walk. Every person brings their own most starred public projects and the projects where their pull requests were merged in the last year, and projects that more people lead to come first. `--with-followers` also walks the people who follow them. Bots, organizations and private repositories are skipped, and one GraphQL call per person keeps it cheap.
+- `--with-stars` adds the projects each person in a `--following-of` walk starred last (20 per person, in the same API call). A star counts half as much as owning a project or getting a pull request merged, the same filters apply, and the reports say who starred each project (`starred_by` in the JSON). `--no-stars` turns it off for a preset. The `people` preset and its live page now take stars.
 - Projects found through people (`--contributors-of` and `--following-of`) now say who led to them in the terminal, JSON, Markdown and web reports.
 - A `people` preset and a fourth live page that walks from five well known maintainers every day. The daily job runs the newcomers and people pages next to the popular one, so it stays quick.
 - Logins that end in `-bot` or `_bot` now count as bots too.

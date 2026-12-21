@@ -8,8 +8,8 @@ language, where {language} is the language and {since} is the date
 "pushed_days" ago. "limit" is how many repositories each search takes.
 
 Or a "following" walk, like --following-of: "seeds" are the people to start
-from, and "depth", "max_people", "limit", "min_stars" and "with_followers"
-work like the command line options (which win when given).
+from, and "depth", "max_people", "limit", "min_stars", "with_followers" and
+"with_stars" work like the command line options (which win when given).
 """
 
 PRESETS = {
@@ -94,6 +94,7 @@ PRESETS = {
             "max_people": 40,
             "limit": 20,
             "min_stars": 200,
+            "with_stars": True,
         },
     },
 }

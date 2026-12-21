@@ -26,9 +26,11 @@ query($q: String!, $n: Int!) {
 """ % REPO_FIELDS
 
 # One call per person: who they follow (and who follows them), their own most starred
-# public repositories, and the projects of other people where their pull requests were merged.
+# public repositories, the projects of other people where their pull requests were merged,
+# and the repositories they starred last.
 PERSON_QUERY = """
-query($login: String!, $q: String!, $expand: Boolean!, $followers: Boolean!, $collect: Boolean!, $repos: Int!, $n: Int!) {
+query($login: String!, $q: String!, $expand: Boolean!, $followers: Boolean!, $collect: Boolean!, $starred: Boolean!,
+      $repos: Int!, $n: Int!, $stars: Int!) {
   rateLimit { cost remaining resetAt }
   user(login: $login) {
     login
@@ -38,12 +40,19 @@ query($login: String!, $q: String!, $expand: Boolean!, $followers: Boolean!, $co
                  orderBy: {field: STARGAZERS, direction: DESC}) @include(if: $collect) {
       nodes { %s }
     }
+    starredRepositories(first: $stars, orderBy: {field: STARRED_AT, direction: DESC}) @include(if: $starred) {
+      nodes { %s }
+    }
   }
   search(query: $q, type: ISSUE, first: $n) @include(if: $collect) {
     nodes { ... on PullRequest { repository { %s } } }
   }
 }
-""" % (REPO_FIELDS, REPO_FIELDS)
+""" % (REPO_FIELDS, REPO_FIELDS, REPO_FIELDS)
+
+# How much one person adds to a project: their own project or a merged pull request
+# counts twice as much as a star, so a single star never beats a real contribution.
+WORKED_ON, STARRED = 2, 1
 
 # Accounts that are bots even though GitHub lists them as users.
 BOT_LOGIN = re.compile(r"(\[bot\]|[-_]bot|[-_]robot)$", re.IGNORECASE)
@@ -174,10 +183,13 @@ def person(
     expand: bool = True,
     followers: bool = False,
     collect: bool = True,
+    starred: bool = False,
     own_repos: int = 10,
     per_person: int = 50,
+    stars: int = 20,
 ) -> Optional[dict]:
-    """Who this person follows, and the projects they own or got pull requests merged into.
+    """Who this person follows, the projects they own or got pull requests merged into,
+    and with `starred` the projects they starred last.
 
     Returns None for organizations, bots and accounts that do not exist.
     """
@@ -187,8 +199,10 @@ def person(
         "expand": expand,
         "followers": followers,
         "collect": collect,
+        "starred": starred and collect,
         "repos": max(1, min(own_repos, 100)),
         "n": max(1, min(per_person, 100)),
+        "stars": max(1, min(stars, 100)),
     }
     data, errors = client.graphql(PERSON_QUERY, variables)
     user = data.get("user")
@@ -202,12 +216,16 @@ def person(
         nodes = (user.get(key) or {}).get("nodes") or []
         return [(n["login"], ((n.get("followers") or {}).get("totalCount") or 0)) for n in nodes if n and n.get("login")]
 
+    def repos(key: str) -> List[dict]:
+        return [r for r in ((user.get(key) or {}).get("nodes") or []) if r and r.get("nameWithOwner")]
+
     return {
         "login": user.get("login") or login,
         "following": logins("following"),
         "followers": logins("followers"),
-        "own": [r for r in ((user.get("repositories") or {}).get("nodes") or []) if r and r.get("nameWithOwner")],
+        "own": repos("repositories"),
         "merged": repos_of_search(data.get("search")),
+        "starred": repos("starredRepositories"),
     }
 
 
@@ -217,6 +235,7 @@ def find_through_following(
     depth: int = 2,
     max_people: int = 60,
     with_followers: bool = False,
+    with_stars: bool = False,
     limit: int = 20,
     min_stars: int = 50,
     days: int = 365,
@@ -234,11 +253,14 @@ def find_through_following(
     Bots, organizations and accounts that do not exist are skipped.
 
     Every person brings their own most starred public projects and the projects where their
-    pull requests were merged in the last `days`. Projects are ranked by how many different
-    people lead to them, then by stars, and each one is listed once. The seeds are where the
-    walk starts, so their own projects are never suggested. Private projects never are.
+    pull requests were merged in the last `days`. With `with_stars` they also bring the
+    projects they starred last, which count half as much. Projects are ranked by how much the
+    people who lead to them add up to, then by stars, and each one is listed once. The seeds
+    are where the walk starts, so their own projects are never suggested. Private projects
+    never are.
 
-    Returns the project names, the people who lead to each one, and a summary of the walk.
+    Returns the project names, the people who worked on each one, and a summary of the walk
+    whose "starred_by" names the people who only starred each project.
     """
     since = ((now or datetime.now(timezone.utc)) - timedelta(days=days)).strftime("%Y-%m-%d")
     say = progress or (lambda _message: None)
@@ -254,7 +276,8 @@ def find_through_following(
     seeds_low = {s.lower() for s in level}
     seen: Set[str] = set(seeds_low)
 
-    via: Dict[str, Set[str]] = defaultdict(set)
+    via: Dict[str, Set[str]] = defaultdict(set)  # people who own the project or got a pull request merged
+    starrers: Dict[str, Set[str]] = defaultdict(set)  # people who starred it
     names: Dict[str, str] = {}
     stars: Dict[str, int] = {}
     visited: List[str] = []
@@ -266,7 +289,9 @@ def find_through_following(
 
     def look(login: str, expand: bool, collect: bool) -> Tuple[str, Optional[dict], str]:
         try:
-            found = person(client, login, since, expand=expand, followers=with_followers and expand, collect=collect)
+            found = person(
+                client, login, since, expand=expand, followers=with_followers and expand, collect=collect, starred=with_stars
+            )
             return login, found, ""
         except GitHubError as error:
             return login, None, str(error) or "lookup failed"
@@ -299,15 +324,16 @@ def find_through_following(
                         continue
                     if collect:
                         visited.append(found["login"])
-                        for repo in found["own"] + found["merged"]:
-                            name = repo["nameWithOwner"]
-                            owner = ((repo.get("owner") or {}).get("login") or name.split("/")[0]).lower()
-                            if owner in seeds_low or not usable(repo, min_stars):
-                                continue
-                            key = name.lower()
-                            names.setdefault(key, name)
-                            via[key].add(found["login"])
-                            stars[key] = repo.get("stargazerCount") or 0
+                        for kind, repos in ((via, found["own"] + found["merged"]), (starrers, found["starred"])):
+                            for repo in repos:
+                                name = repo["nameWithOwner"]
+                                owner = ((repo.get("owner") or {}).get("login") or name.split("/")[0]).lower()
+                                if owner in seeds_low or not usable(repo, min_stars):
+                                    continue
+                                key = name.lower()
+                                names.setdefault(key, name)
+                                kind[key].add(found["login"])
+                                stars[key] = repo.get("stargazerCount") or 0
                     # following is the strong signal, followers only add a little
                     for weight, logins in ((2, found["following"]), (1, found["followers"])):
                         for place, (other, fans) in enumerate(logins):
@@ -323,15 +349,23 @@ def find_through_following(
 
     if tried and len(failed) == tried:
         raise GitHubError(last_error)
-    ranked = sorted(via, key=lambda key: (-len(via[key]), -stars[key], key))[: max(1, limit)]
+    for key in starrers:
+        starrers[key] -= via.get(key, set())  # someone who worked on it counts once, as a contributor
+
+    def weight(key: str) -> Tuple[int, int, int, str]:
+        worked, starred = len(via.get(key, ())), len(starrers.get(key, ()))
+        return (-(WORKED_ON * worked + STARRED * starred), -worked, -stars[key], key)
+
+    ranked = sorted(names, key=weight)[: max(1, limit)]
     summary = {
         "people": visited,
-        "projects": len(via),
+        "projects": len(names),
+        "starred_by": {names[key]: sorted(starrers[key], key=str.lower) for key in ranked if starrers.get(key)},
         "not_people": not_people,
         "failed": failed,
         "stopped": stopped,
     }
-    return [names[key] for key in ranked], {names[key]: sorted(via[key], key=str.lower) for key in ranked}, summary
+    return [names[key] for key in ranked], {names[key]: sorted(via.get(key, ()), key=str.lower) for key in ranked}, summary
 
 
 def client_low(client: Client, reserve: int) -> bool:
