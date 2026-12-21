@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fixhunt"
 version = "0.2.0"
-description = "Find open bugs worth fixing on GitHub, GitLab, Codeberg, Bugzilla, Jira and Launchpad, sorted by difficulty, with each project's AI policy."
+description = "Good first issue finder: open bugs worth fixing on GitHub, GitLab, Codeberg, Bugzilla, Jira and Launchpad, sorted by difficulty, with each project's AI policy, and paid GitHub bounties with scams filtered out."
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
-keywords = ["github", "gitlab", "codeberg", "bugzilla", "jira", "launchpad", "open-source", "contributing", "good-first-issue", "bugs", "ai-policy", "minecraft"]
+keywords = ["good-first-issue", "help-wanted", "first-timers-only", "beginner-friendly", "open-source", "contributing", "bounty", "algora", "opire", "github", "gitlab", "codeberg", "bugzilla", "jira", "launchpad", "bugs", "ai-policy", "minecraft"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Environment :: Console",

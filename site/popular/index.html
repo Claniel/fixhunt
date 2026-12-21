@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-TS/npF3M6RYt5QZfVhOIN4CeJEbE9ck5HQTbv5tLIcI=&#x27; &#x27;sha256-jGVFtJMUMghiHD58SmKeb4AWWXBFeHF08UWPe7y08Dw=&#x27;; style-src &#x27;sha256-mcmRxDOkUw5gI7y8TDJvSycFRMR1CCulAXYTAYNZMEw=&#x27;; font-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-TS/npF3M6RYt5QZfVhOIN4CeJEbE9ck5HQTbv5tLIcI=&#x27; &#x27;sha256-vLMqo+gHs2zaxvKL+WVxOwwtlUf+enbY2MYZEZZcf2o=&#x27;; style-src &#x27;sha256-P6nAAEp5kxUIbETQowl4odVWYksKUbCP4H2ioDz/xtI=&#x27;; font-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Help wanted bugs in popular open source projects | fixhunt</title>
 <meta name="description" content="Open bugs in well known open source projects whose maintainers label issues as help wanted, across ten languages, scored, sorted by difficulty and explained, with each project&#x27;s AI policy. Updated every day.">
@@ -415,6 +415,56 @@ details.why[open] summary { color: var(--ink); }
 }
 .empty[hidden] { display: none; }
 
+/* Bounties ------------------------------------------------------------ */
+
+.bounty { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 4px 20px; padding-left: 24px; }
+.bounty::before {
+  content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 0;
+  border-left: 4px solid var(--edge, var(--normal)); border-radius: 0 4px 4px 0;
+}
+.bounty.est::before { border-left-style: dashed; }
+.prize { display: flex; flex-direction: column; gap: 4px; padding-top: 2px; }
+.amount { font-size: 1.7rem; line-height: 1; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.prize .via { color: var(--muted); font-size: .88rem; font-weight: 700; }
+.prize .via a { color: inherit; }
+.bounty-body { min-width: 0; }
+.bounty h2 { font-size: 1.12rem; }
+.where { margin: 4px 0 0; font-size: .95rem; color: var(--muted); }
+.where a { color: var(--ink); text-decoration: none; }
+.where a:hover { text-decoration: underline; }
+.where b { font-weight: 800; }
+.facts li.busy { background: var(--accent-soft); }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 0; }
+.tags .lvl { margin-top: 0; }
+.warnings { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: .92rem; }
+.warnings li { position: relative; padding-left: 22px; color: var(--ink); }
+.warnings li::before {
+  content: "!"; position: absolute; left: 0; top: .15em; display: grid; place-items: center; width: 15px; height: 15px;
+  border-radius: 99px; background: var(--disclosure); color: var(--surface); font-size: .7rem; font-weight: 800;
+}
+.trust-reasons { margin: 8px 0 0; padding: 0 0 0 18px; display: grid; gap: 3px; }
+.trust-reasons.good li::marker { color: var(--easy); }
+.trust-reasons.bad li::marker { color: var(--hard); }
+
+.hidden-section { margin: 36px 0 0; }
+.hidden-section h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.hidden-section > p { margin: 0; color: var(--muted); max-width: 70ch; }
+.hidden-results { margin-top: 14px; }
+.hidden-results[hidden] { display: none; }
+.hidden-box summary { cursor: pointer; margin-top: 12px; font-weight: 700; }
+.hidden-bounty { border-style: dashed; box-shadow: none; }
+.hidden-bounty h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; font-weight: 600; overflow-wrap: anywhere; }
+.hidden-bounty h3 a { color: var(--ink); }
+.hidden-bounty .amount { font-size: 1.05rem; color: var(--muted); text-decoration: line-through; text-decoration-thickness: 2px; }
+.hidden-bounty .amount.none { text-decoration: none; font-weight: 600; font-size: .9rem; }
+
+.rule-list { margin: 10px 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 8px 22px; }
+.rule-list li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+.rule-list small { color: var(--muted); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rules h3 { margin: 18px 0 6px; font-size: 1rem; }
+.platform-list { margin: 0; padding-left: 18px; display: grid; gap: 4px; color: var(--muted); font-size: .93rem; max-width: 80ch; }
+.platform-list a { font-weight: 700; }
+
 /* Legend and footer --------------------------------------------------- */
 
 .legend { margin: 36px 0 0; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
@@ -484,6 +534,10 @@ footer a { font-weight: 600; }
   .levels span { padding: 0 6px; font-size: .88rem; }
   .picker { flex: 1 1 calc(50% - 8px); }
   .picker select { width: 100%; max-width: none; }
+  .pages ul { width: max-content; padding-right: 20px; }
+  .bounty { grid-template-columns: minmax(0, 1fr); padding-left: 18px; }
+  .prize { flex-direction: row; align-items: baseline; gap: 10px; }
+  .amount { font-size: 1.45rem; }
 }
 
 @media print {
@@ -498,7 +552,7 @@ footer a { font-weight: 600; }
 <a class="skip" href="#results">Skip to the results</a>
 <header class="top">
 <a class="brand" href="../" aria-label="fixhunt home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle class="mark-ring" cx="16" cy="16" r="11"/><circle class="mark-ring" cx="16" cy="16" r="5"/><circle class="mark-dot" cx="16" cy="16" r="2"/><path class="mark-ring" d="M16 1v6M16 25v6M1 16h6M25 16h6"/></svg><span>fixhunt</span></a>
-<nav class="pages" aria-label="Reports"><ul><li><a href="../">Minecraft</a></li><li><a href="../newcomers/">Newcomers</a></li><li><a href="../popular/" aria-current="page">Popular</a></li><li><a href="../people/">People</a></li></ul></nav>
+<nav class="pages" aria-label="Reports"><ul><li><a href="../">Minecraft</a></li><li><a href="../newcomers/">Newcomers</a></li><li><a href="../popular/" aria-current="page">Popular</a></li><li><a href="../people/">People</a></li><li><a href="../bounties/">Bounties</a></li></ul></nav>
 <button class="theme" type="button" data-theme-toggle data-mode="auto" aria-label="Theme: same as your system. Change theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
 </header>
 <main id="main">
@@ -2198,6 +2252,14 @@ footer a { font-weight: 600; }
     });
   }
 
+  /* On a narrow screen the page list scrolls: show the current page ------ */
+  var pagesNav = document.querySelector(".pages");
+  var current = pagesNav && pagesNav.querySelector('[aria-current="page"]');
+  if (current && pagesNav.scrollWidth > pagesNav.clientWidth) {
+    var left = current.getBoundingClientRect().left - pagesNav.getBoundingClientRect().left + pagesNav.scrollLeft;
+    pagesNav.scrollLeft = left - (pagesNav.clientWidth - current.offsetWidth) / 2;
+  }
+
   /* On a phone the how-to starts folded, so the list is close ---------- */
   var how = document.querySelector("details.how");
   if (how && window.matchMedia("(max-width: 560px)").matches) how.open = false;
@@ -2478,7 +2540,7 @@ footer a { font-weight: 600; }
 
   function hiddenCard(item) {
     var card = document.createElement("article");
-    card.className = "card bounty hidden-bounty enter";
+    card.className = "card hidden-bounty enter";
     var head = document.createElement("div");
     head.className = "card-head";
     var h = document.createElement("h3");
@@ -2487,7 +2549,7 @@ footer a { font-weight: 600; }
     a.rel = "nofollow noopener ugc";
     h.appendChild(a);
     head.appendChild(h);
-    head.appendChild(text("span", item.amount_text || "amount unknown", "amount"));
+    head.appendChild(text("span", item.amount_text || "amount not stated", item.amount == null ? "amount none" : "amount"));
     card.appendChild(head);
     var facts = [item.repo, item.platform_name, item.posted ? "posted " + item.posted : ""].filter(Boolean).join(", ");
     card.appendChild(text("p", facts, "meta"));

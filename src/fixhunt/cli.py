@@ -9,7 +9,7 @@ import sys
 from datetime import date, timedelta
 from typing import List, Optional
 
-from . import __version__
+from . import __version__, bounties
 from .difficulty import wanted
 from .github import Client, GitHubError, find_token
 from .http import Http, default_cache_dir
@@ -38,6 +38,7 @@ EXAMPLES = """examples:
   fixhunt scan --source jira --project KAFKA --label newbie
   fixhunt scan --source launchpad --project nova --label low-hanging-fruit
   fixhunt --preset minecraft --skip-policy forbids,disclosure --markdown > bugs.md
+  fixhunt --bounties --min-amount 100 --difficulty easy,normal
 """
 
 # who led to a project found through people: they never make two targets different
@@ -50,7 +51,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fixhunt",
         description="Find open bugs worth fixing in other people's projects, sorted by difficulty, "
-        "and see what each project says about AI help.",
+        "and see what each project says about AI help. With --bounties, find paid bounties on GitHub issues "
+        "with scams filtered out.",
         epilog=EXAMPLES,
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
@@ -95,6 +97,11 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument(
         "--min-stars", type=int, default=None, help="skip projects with fewer stars for --contributors-of and --following-of (default 50)"
     )
+    pick.add_argument(
+        "--bounties", action="store_true",
+        help="find open GitHub issues with a paid bounty (Algora, Opire, BountyHub, IssueHunt and more), hiding "
+        "the ones that break a scam or junk rule. Same as --preset bounties",
+    )
     pick.add_argument("--list-presets", action="store_true", help="show the presets and exit")
 
     other = parser.add_argument_group("other trackers")
@@ -126,6 +133,11 @@ def build_parser() -> argparse.ArgumentParser:
         help=f"hide issues from projects with these AI policy labels, comma separated: {','.join(ORDER)}",
     )
     tune.add_argument("--no-follow", action="store_true", help="do not read contribution guides linked from a repository")
+    tune.add_argument("--min-amount", type=float, default=0, metavar="DOLLARS", help="for --bounties, hide bounties worth less")
+    tune.add_argument(
+        "--platform", action="append", metavar="NAME",
+        help=f"for --bounties, only these platforms (repeatable or comma separated): {','.join(bounties.PLATFORMS)}",
+    )
     tune.add_argument("--claim-days", type=int, default=90, help="a claim older than this no longer blocks an issue (default 90)")
 
     out = parser.add_argument_group("output")
@@ -224,6 +236,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         for name, preset in sorted(PRESETS.items()):
             searches = preset_searches(name)
             walk = preset_following(name)
+            if preset.get("bounties"):
+                print(f"{name}: {preset['title']} ({len(bounties.SEARCHES)} GitHub searches)")
+                continue
             if walk:
                 size = f"up to {walk.get('limit', 20)} projects through people"
             else:
@@ -256,6 +271,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         levels = wanted(args.difficulty)
     except ValueError as error:
         parser.error(str(error))
+
+    if args.bounties or (args.preset and PRESETS[args.preset].get("bounties")):
+        return run_bounties(args, parser, levels)
 
     targets: List[dict] = []
     sources = []
@@ -441,4 +459,61 @@ def main(argv: Optional[List[str]] = None) -> int:
             print(f"GitHub API: used {client.cost} points, {client.remaining} left this hour.", file=sys.stderr)
         if http.calls or http.cached:
             print(f"Other trackers: {http.calls} requests, {http.cached} answered from the cache.", file=sys.stderr)
+    return 0
+
+
+def run_bounties(args, parser, levels) -> int:
+    """--bounties: search GitHub for paid bounties and check every one."""
+    platforms: List[str] = []
+    for value in args.platform or []:
+        platforms += [p.strip().lower() for p in value.split(",") if p.strip()]
+    unknown = [p for p in platforms if p not in bounties.PLATFORMS]
+    if unknown:
+        parser.error(f"unknown platform {unknown[0]!r}, use: {', '.join(bounties.PLATFORMS)}")
+    if args.include_all or args.include_taken:
+        parser.error("--all and --include-taken do not apply to --bounties")
+    skip = [s.strip() for s in (args.skip_policy or "").split(",") if s.strip()]
+    unknown = [s for s in skip if s not in LABELS]
+    if unknown:
+        parser.error(f"unknown policy label {unknown[0]!r}, use: {', '.join(ORDER)}")
+    token = find_token(args.token)
+    if not token:
+        print("fixhunt needs a GitHub token to search for bounties (no scopes needed).\n"
+              "Set GITHUB_TOKEN, or log in with the GitHub CLI: gh auth login", file=sys.stderr)
+        return 2
+    client = Client(token)
+
+    def say(message: str) -> None:
+        if not args.quiet:
+            print(f"\rLooking at {message[:60]:<60}", end="", file=sys.stderr, flush=True)
+
+    options = {
+        "platforms": platforms,
+        "min_amount": args.min_amount,
+        "skip_policy": skip,
+        "follow_links": not args.no_follow,
+        "jobs": args.jobs,
+        "preset": "bounties" if (args.preset == "bounties" or args.bounties) else args.preset,
+    }
+    report = bounties.collect(client, options, say)
+    if levels:
+        report["bounties"] = [i for i in report["bounties"] if (i.get("difficulty") or {}).get("level") in levels]
+        report["totals"]["shown"] = len(report["bounties"])
+    if not args.quiet:
+        print("\r" + " " * 72 + "\r", end="", file=sys.stderr)
+    if args.json:
+        sys.stdout.write(to_json(report))
+    elif args.markdown:
+        sys.stdout.write(to_markdown(report))
+    elif args.html:
+        with open(args.html, "w", encoding="utf-8") as fh:
+            fh.write(to_html(report, root="", in_site=False, with_font=False))
+        print(f"Wrote {args.html}", file=sys.stderr)
+    elif args.site:
+        changed = write_site(report, args.site)
+        print(f"{'Updated' if changed else 'No changes in'} {args.site}", file=sys.stderr)
+    else:
+        print(to_terminal(report, color=False if args.no_color else None))
+    if not args.quiet and client.remaining is not None:
+        print(f"GitHub API: used {client.cost} points, {client.remaining} left this hour.", file=sys.stderr)
     return 0
