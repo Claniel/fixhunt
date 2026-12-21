@@ -9,6 +9,7 @@ import sys
 import textwrap
 from typing import Dict, List, Optional
 
+from . import web
 from .difficulty import LEVELS
 from .policy import LABELS, ORDER
 
@@ -53,35 +54,6 @@ def hidden_text(hidden: Dict[str, int]) -> str:
 
 
 LEVEL_COLORS = {"easy": "32", "normal": "33", "hard": "31"}
-
-PAGES = {
-    "minecraft": (
-        "fixhunt: Minecraft plugin bugs worth fixing",
-        "Open bugs in popular Minecraft plugins that look ready to fix, scored, sorted by difficulty and explained, "
-        "with what each project says about using AI tools.",
-    ),
-    "newcomers": (
-        "fixhunt: newcomer friendly bugs outside GitHub",
-        "Open bugs from newcomer friendly projects on GitLab, Codeberg, Bugzilla, Jira and Launchpad, "
-        "scored, sorted by difficulty and explained, with each project's AI policy.",
-    ),
-    "popular": (
-        "fixhunt: bugs in popular projects that ask for help",
-        "Open bugs in well known projects whose maintainers label issues as help wanted, across ten languages, "
-        "scored, sorted by difficulty and explained, with what each project says about using AI tools.",
-    ),
-    "people": (
-        "fixhunt: bugs in projects found through people",
-        "Open bugs in the projects of people that well known open source maintainers follow, found by walking "
-        "who follows whom, scored, sorted by difficulty and explained, with what each project says about AI tools.",
-    ),
-}
-NAV = (
-    ("minecraft", "Minecraft plugins", ""),
-    ("newcomers", "Newcomer bugs outside GitHub", "newcomers/"),
-    ("popular", "Popular projects asking for help", "popular/"),
-    ("people", "Found through people", "people/"),
-)
 
 
 def ref(issue: dict) -> str:
@@ -314,267 +286,238 @@ def to_markdown(report: dict, top: int = 10) -> str:
 
 # Web page ----------------------------------------------------------------
 
-STYLE = """
-:root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#7ee787; --link:#58a6ff;
-  --forbids:#f85149; --disclosure:#d29922; --conditions:#39c5cf; --agents:#3fb950; --mentions:#bc8cff; --none:#8b949e; }
-@media (prefers-color-scheme: light) { :root { --bg:#f6f8fa; --panel:#ffffff; --line:#d0d7de; --text:#1f2328; --muted:#59636e;
-  --link:#0969da; --accent:#1a7f37; --forbids:#cf222e; --disclosure:#9a6700; --conditions:#1b7c83; --agents:#1a7f37;
-  --mentions:#8250df; --none:#59636e; } }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
-header { padding:48px 20px 24px; text-align:center; }
-header h1 { margin:0; font-size:44px; letter-spacing:-1px; }
-header h1 span { color:var(--accent); }
-header p { margin:10px auto 0; max-width:720px; color:var(--muted); font-size:17px; }
-.stats { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:22px; }
-.stat { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 18px; min-width:130px; }
-.stat b { display:block; font-size:24px; } .stat small { color:var(--muted); }
-main { max-width:1000px; margin:0 auto; padding:0 16px 60px; }
-.tools { position:sticky; top:0; z-index:2; background:var(--bg); padding:12px 0; display:flex; gap:8px; flex-wrap:wrap;
-  align-items:center; border-bottom:1px solid var(--line); margin-bottom:18px; }
-.tools input { flex:1 1 220px; padding:9px 12px; border-radius:8px; border:1px solid var(--line); background:var(--panel);
-  color:var(--text); font:inherit; }
-.chip { border:1px solid var(--line); background:var(--panel); border-radius:999px; padding:6px 12px; font:inherit;
-  font-size:13px; cursor:pointer; }
-.chip[aria-pressed="false"] { opacity:.4; }
-@media (max-width: 640px) { .tools { position:static; } }
-.repo { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:0 0 16px; }
-.repo h2 { margin:0; font-size:19px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
-.repo h2 small { color:var(--muted); font-weight:400; font-size:13px; }
-.desc { color:var(--muted); margin:4px 0 10px; font-size:14px; }
-.badge { display:inline-block; border-radius:999px; padding:2px 10px; font-size:12px; font-weight:600; border:1px solid currentColor; }
-.forbids { color:var(--forbids); } .disclosure { color:var(--disclosure); } .conditions { color:var(--conditions); }
-.agents { color:var(--agents); } .mentions { color:var(--mentions); } .none { color:var(--none); }
-.meta { color:var(--muted); font-size:13px; margin:6px 0 0; }
-details { margin:8px 0 0; font-size:13px; } summary { cursor:pointer; color:var(--muted); }
-blockquote { margin:8px 0; padding:6px 12px; border-left:3px solid var(--line); color:var(--text); }
-ol { list-style:none; padding:0; margin:14px 0 0; }
-li.issue { display:grid; grid-template-columns:44px 1fr; gap:10px; padding:10px 0; border-top:1px solid var(--line); }
-.score { font-weight:700; font-size:18px; text-align:center; border-radius:10px; padding:4px 0; background:var(--bg);
-  border:1px solid var(--line); align-self:start; }
-.why { color:var(--muted); font-size:13px; }
-.flag { color:var(--disclosure); font-weight:600; }
-.hidden { color:var(--muted); font-size:13px; margin-top:8px; }
-.empty { color:var(--muted); font-size:14px; margin-top:10px; }
-.note { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:0 0 20px; font-size:14px; }
-.note h3 { margin:0 0 6px; font-size:15px; }
-.legend { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:8px 16px; margin-top:10px; }
-.legend div { color:var(--muted); }
-footer { text-align:center; color:var(--muted); font-size:13px; padding:20px; }
-nav.pages { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
-nav.pages a { border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:14px; color:var(--text); }
-nav.pages a[aria-current="page"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
-.tabs { display:flex; gap:6px; flex-wrap:wrap; width:100%; }
-.tab { border:1px solid var(--line); background:var(--panel); color:var(--text); border-radius:10px; padding:7px 14px;
-  font:inherit; font-size:14px; cursor:pointer; }
-.tab[aria-selected="true"] { border-color:var(--accent); box-shadow:inset 0 -2px 0 var(--accent); font-weight:600; }
-.tab b { font-weight:600; color:var(--muted); margin-left:4px; }
-.lvl { display:inline-block; border-radius:6px; padding:0 7px; font-size:12px; font-weight:600; margin-right:6px;
-  border:1px solid currentColor; vertical-align:1px; }
-.lvl.est { border-style:dashed; }
-.lvl.easy { color:var(--agents); } .lvl.normal { color:var(--disclosure); } .lvl.hard { color:var(--forbids); }
-.host { font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:0 6px; }
-.curated { font-size:11px; color:var(--muted); border:1px dashed var(--line); border-radius:6px; padding:0 5px; margin-left:4px; }
-"""
-
-SCRIPT = """
-(() => {
-  const q = document.getElementById('q');
-  const chips = [...document.querySelectorAll('.chip')];
-  const tabs = [...document.querySelectorAll('.tab')];
-  const repos = [...document.querySelectorAll('.repo')];
-  let level = (location.hash.match(/^#(easy|normal|hard)$/) || [])[1] || 'all';
-  function apply() {
-    const on = new Set(chips.filter(c => c.getAttribute('aria-pressed') === 'true').map(c => c.dataset.label));
-    const term = q.value.trim().toLowerCase();
-    tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.level === level)));
-    for (const repo of repos) {
-      let shown = 0;
-      const repoMatch = repo.dataset.name.includes(term);
-      for (const li of repo.querySelectorAll('li.issue')) {
-        const ok = (!term || repoMatch || li.dataset.title.includes(term)) && (level === 'all' || li.dataset.difficulty === level);
-        li.hidden = !ok; if (ok) shown++;
-      }
-      repo.hidden = !on.has(repo.dataset.label) || ((term || level !== 'all') && shown === 0);
-    }
-  }
-  chips.forEach(c => c.addEventListener('click', () => {
-    c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); apply();
-  }));
-  tabs.forEach(t => t.addEventListener('click', () => {
-    level = t.dataset.level;
-    history.replaceState(null, '', level === 'all' ? location.pathname : '#' + level);
-    apply();
-  }));
-  q.addEventListener('input', apply);
-  apply();
-})();
-"""
-
-
 def _e(text) -> str:
     return html.escape(str(text if text is not None else ""), quote=True)
 
 
-def _repo_block(r: dict, top: Optional[int]) -> str:
+def long_date(stamp: str) -> str:
+    """2026-12-21 as 21 December 2026."""
+    months = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December")
+    try:
+        year, month, day = (int(x) for x in stamp[:10].split("-"))
+        return f"{day} {months[month - 1]} {year}"
+    except (ValueError, IndexError):
+        return stamp[:10]
+
+
+def _policy_details(policy: dict) -> str:
+    label = policy.get("label", "none")
+    evidence = policy.get("evidence") or []
+    if not evidence:
+        checked = ", ".join(policy.get("files_checked") or []) or policy.get("note") or "no contribution docs found"
+        return f'<details class="why"><summary>What was checked</summary><p class="quote">{_e(checked)}</p></details>'
+    quotes = []
+    for item in evidence[:4]:
+        place = item["file"] + (f" line {item['line']}" if item.get("line") else "")
+        link = f'<a href="{_e(item["url"])}">{_e(place)}</a>' if item.get("url") else _e(place)
+        tag = '<span class="tag">curated</span>' if item.get("curated") else ""
+        quotes.append(
+            f'<blockquote class="quote"><span class="policy {_e(item["signal"])}">{_e(LABELS[item["signal"]][0])}</span>'
+            f'<p>{_e(item["text"])}</p><span class="source">{link}{tag}</span></blockquote>'
+        )
+    return f'<details class="why"><summary>Why “{_e(LABELS[label][0])}”</summary>{"".join(quotes)}</details>'
+
+
+def _facts(r: dict) -> str:
+    facts = []
+    if r.get("stars") is not None:
+        facts.append(f'<li title="{_e(r.get("stars"))} stars">{web.ICONS["star"]}{_e(stars(r.get("stars")))}</li>')
+    if r.get("language"):
+        facts.append(f"<li>{_e(r['language'])}</li>")
+    if where(r):
+        facts.append(f'<li class="host">{_e(where(r))}</li>')
+    if r.get("archived"):
+        facts.append("<li>archived</li>")
+    return f'<ul class="facts">{"".join(facts)}</ul>' if facts else ""
+
+
+def _issue_row(i: dict, index: int) -> str:
+    difficulty = i.get("difficulty") or {}
+    level = level_of(i)
+    how = "set by the project" if difficulty.get("explicit") else "estimated by fixhunt"
+    hint = f"{level}, {how}: " + "; ".join(difficulty.get("reasons") or [])
+    est = "" if difficulty.get("explicit") else " est"
+    extra = " extra" if index >= web.FIRST else ""
+    flags = "".join(f'<span class="flag">{_e(f)}</span>, ' for f in i["flags"])
+    labels = " ".join(i.get("labels") or []).lower()
+    return (
+        f'<li class="issue lvl-{_e(level)}{est}{extra}" data-difficulty="{_e(level)}" data-labels="{_e(labels)}">'
+        f'<span class="score" title="Score {_e(i["score"])} out of 100">{_e(i["score"])}</span>'
+        f'<div><a class="issue-title" href="{_e(i["url"])}"><span class="ref">{_e(ref(i))}</span>{_e(i["title"])}</a>'
+        f'<p class="reasons">{flags}{_e(", ".join(i["reasons"][:6]))}</p></div>'
+        f'<span class="lvl {_e(level)}{est}" title="{_e(hint)}">{_e(level_text(i))}</span></li>'
+    )
+
+
+def _repo_card(r: dict, top: Optional[int]) -> str:
     policy = r.get("policy") or {}
     label = policy.get("label", "none")
-    meta = []
-    if where(r):
-        meta.append(f'<span class="host">{_e(where(r))}</span>')
-    if r.get("stars") is not None:
-        meta.append(f"★ {_e(stars(r.get('stars')))}")
-    if r.get("language"):
-        meta.append(_e(r["language"]))
+    owner, _, name = r["repo"].rpartition("/")
+    shown_name = f"{_e(owner)}/<b>{_e(name)}</b>" if owner else f"<b>{_e(name)}</b>"
     parts = [
-        f'<section class="repo" data-label="{_e(label)}" data-name="{_e(_title(r).lower())}">',
-        f'<h2><a href="{_e(r["url"])}">{_e(r["repo"])}</a> <small>{" · ".join(meta)}</small>'
-        f' <span class="badge {_e(label)}" title="{_e(LABELS[label][1])}">{_e(LABELS[label][0])}</span></h2>',
+        f'<article class="card" data-lang="{_e((r.get("language") or "").lower())}" data-policy="{_e(label)}" '
+        f'data-source="{_e(r.get("source", "github"))}">',
+        '<div class="card-head">',
+        f'<h2><a href="{_e(r["url"])}">{shown_name}</a></h2>',
+        f'<span class="policy {_e(label)}" title="{_e(LABELS[label][1])}">{_e(LABELS[label][0])}</span>',
+        "</div>",
+        _facts(r),
     ]
     if r.get("description"):
-        parts.append(f'<div class="desc">{_e(r["description"])}</div>')
+        parts.append(f'<p class="desc">{_e(r["description"])}</p>')
     facts = [health_text(r.get("health")), f"{r.get('open_issues', 0)} open issues"]
-    parts.append(f'<div class="meta">{_e(" · ".join(f for f in facts if f))}</div>')
+    parts.append(f'<p class="meta">{_e(". ".join(f for f in facts if f))}.</p>')
     if r.get("via") or r.get("starred_by"):
-        parts.append(f'<div class="meta via">{via_text(r, shown=5, link=True)}</div>')
-    evidence = policy.get("evidence") or []
-    if evidence:
-        quotes = []
-        for e in evidence[:4]:
-            place = e["file"] + (f" line {e['line']}" if e.get("line") else "")
-            link = f'<a href="{_e(e["url"])}">{_e(place)}</a>' if e.get("url") else _e(place)
-            tag = '<span class="curated">curated</span>' if e.get("curated") else ""
-            quotes.append(
-                f'<blockquote><span class="badge {_e(e["signal"])}">{_e(LABELS[e["signal"]][0])}</span> '
-                f'{_e(e["text"])}<br>{link}{tag}</blockquote>'
-            )
-        parts.append(f'<details><summary>Why “{_e(LABELS[label][0])}”</summary>{"".join(quotes)}</details>')
-    else:
-        checked = ", ".join(policy.get("files_checked") or []) or policy.get("note") or "no contribution docs found"
-        parts.append(f"<details><summary>What was checked</summary><p>{_e(checked)}</p></details>")
-    issues = r.get("issues") or []
+        parts.append(f'<p class="meta via">{via_text(r, shown=5, link=True)}.</p>')
+    parts.append(_policy_details(policy))
+    issues = (r.get("issues") or [])[:top]
     if issues:
-        parts.append("<ol>")
-        for i in issues[:top]:
-            flags = "".join(f'<span class="flag">{_e(f)}</span> · ' for f in i["flags"])
-            difficulty = i.get("difficulty") or {}
-            level = level_of(i)
-            how = "set by the project" if difficulty.get("explicit") else "estimated by fixhunt"
-            hint = f"{level}, {how}: " + "; ".join(difficulty.get("reasons") or [])
-            est = "" if difficulty.get("explicit") else " est"
-            parts.append(
-                f'<li class="issue" data-title="{_e(i["title"].lower())}" data-difficulty="{_e(level)}">'
-                f'<div class="score" title="score out of 100">{_e(i["score"])}</div>'
-                f'<div><span class="lvl {_e(level)}{est}" title="{_e(hint)}">{_e(level_text(i))}</span>'
-                f'<a href="{_e(i["url"])}">{_e(ref(i))} {_e(i["title"])}</a>'
-                f'<div class="why">{flags}{_e(" · ".join(i["reasons"][:6]))}</div></div></li>'
-            )
+        parts.append('<ol class="issues">')
+        parts += [_issue_row(i, n) for n, i in enumerate(issues)]
         parts.append("</ol>")
+        more = len(issues) - web.FIRST
+        if more > 0:
+            label_more = f"Show {more} more {'bug' if more == 1 else 'bugs'}"
+            parts.append(
+                f'<button class="more" type="button" aria-expanded="false" data-label="{_e(label_more)}">{_e(label_more)}</button>'
+            )
     else:
-        parts.append('<div class="empty">No open bug looks ready to pick up right now.</div>')
+        parts.append('<p class="none-ready">No open bug looks ready to pick up right now.</p>')
     if r.get("hidden"):
-        parts.append(f'<div class="hidden">Not shown: {_e(hidden_text(r["hidden"]))}.</div>')
+        parts.append(f'<p class="note">Not shown: {_e(hidden_text(r["hidden"]))}.</p>')
     for caveat in r.get("caveats") or []:
-        parts.append(f'<div class="hidden">Note: {_e(caveat)}.</div>')
-    parts.append("</section>")
+        parts.append(f'<p class="note">Note: {_e(caveat)}.</p>')
+    parts.append("</article>")
     return "\n".join(parts)
 
 
-def _nav(preset: Optional[str]) -> str:
-    if preset not in dict((p, 1) for p, _, _ in NAV):
-        return ""
-    base = "../" if dict((p, path) for p, _, path in NAV)[preset] else ""
-    links = []
-    for name, text, path in NAV:
-        current = ' aria-current="page"' if name == preset else ""
-        links.append(f'<a href="{_e(base + path) or "./"}"{current}>{_e(text)}</a>')
-    return f'<nav class="pages">{"".join(links)}</nav>'
+def to_html(
+    report: dict,
+    top: Optional[int] = None,
+    title: Optional[str] = None,
+    root: Optional[str] = None,
+    in_site: Optional[bool] = None,
+    with_font: bool = True,
+) -> str:
+    """The web page for a scan report.
 
-
-def to_html(report: dict, top: Optional[int] = None, title: Optional[str] = None) -> str:
+    ``root`` is the way from the page to the site root ("" or "../"), and
+    ``in_site`` says whether the page sits in the multi page site, so the
+    navigation can use relative links.
+    """
     preset = report.get("preset")
-    page_title, lead = PAGES.get(preset, ("fixhunt: bugs worth fixing", "Open bugs that look ready to fix, scored, "
-                                          "sorted by difficulty and explained, with what each project says about AI tools."))
-    title = title or page_title
+    page = web.page_for(preset) or web.GENERIC
+    if root is None:
+        root = "../" if page.path else ""
+    if in_site is None:
+        in_site = page is not web.GENERIC
     repos = [r for r in sort_repos(report["repos"]) if not r.get("error")]
-    counts: Dict[str, int] = {}
+    policies: Dict[str, int] = {}
+    languages: Dict[str, int] = {}
+    sources: Dict[str, int] = {}
     for r in repos:
         label = (r.get("policy") or {}).get("label", "none")
-        counts[label] = counts.get(label, 0) + 1
-    chips = "\n".join(
-        f'<button class="chip {k}" data-label="{k}" aria-pressed="true">{_e(LABELS[k][0])} ({counts[k]})</button>'
-        for k in ORDER
-        if counts.get(k)
-    )
-    legend = "".join(f'<div><span class="badge {k}">{_e(LABELS[k][0])}</span> {_e(LABELS[k][1])}</div>' for k in ORDER)
+        policies[label] = policies.get(label, 0) + 1
+        if r.get("language"):
+            languages[r["language"]] = languages.get(r["language"], 0) + 1
+        sources[r.get("source", "github")] = sources.get(r.get("source", "github"), 0) + 1
     shown = [i for r in repos for i in (r.get("issues") or [])[:top]]  # top=None shows every issue
-    tab_counts = {level: sum(1 for i in shown if level_of(i) == level) for level in LEVELS}
-    tabs = f'<button class="tab" data-level="all" aria-selected="true">All<b>{len(shown)}</b></button>' + "".join(
-        f'<button class="tab" data-level="{level}" aria-selected="false">{level.title()}<b>{tab_counts[level]}</b></button>'
-        for level in LEVELS
-    )
-    allowed = sum(counts.get(k, 0) for k in ("disclosure", "conditions", "agents"))
+    levels = {level: sum(1 for i in shown if level_of(i) == level) for level in LEVELS}
+    allowed = sum(policies.get(k, 0) for k in ("disclosure", "conditions", "agents"))
     version = report["tool"].split(" ")[-1]
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_e(title)}</title>
-<meta name="description" content="{_e(lead)}">
-<meta property="og:title" content="{_e(title)}">
-<meta property="og:description" content="{_e(lead)}">
-<meta name="color-scheme" content="dark light">
-<style>{STYLE}</style>
-</head>
-<body>
-<header>
-<h1>fix<span>hunt</span></h1>
-<p>{_e(lead)}</p>
-<div class="stats">
-<div class="stat"><b>{_e(report["totals"]["candidates"])}</b><small>issues worth a look</small></div>
-<div class="stat"><b>{_e(report["totals"]["repos"])}</b><small>projects scanned</small></div>
-<div class="stat"><b>{_e(allowed)}</b><small>allow AI help</small></div>
-<div class="stat"><b>{_e(report["generated"][:10])}</b><small>last updated</small></div>
-</div>
-{_nav(preset)}
-</header>
-<main>
-<div class="note">
-<h3>Read this first</h3>
-Scores and labels are a starting point, not a verdict. Before you start, read the issue and the project's
-contribution guide, reproduce the bug and test your fix. One real fix beats ten claims.
-Difficulty with a solid border was set by the project. A dashed border and a ? mean fixhunt estimated it from the
-report, so hover it to see why.
-<div class="legend">{legend}</div>
-</div>
-<div class="tools">
-<div class="tabs" role="tablist" aria-label="Difficulty">{tabs}</div>
-<input id="q" type="search" placeholder="Filter by project or issue title" aria-label="Filter">
-{chips}
-</div>
-{"".join(_repo_block(r, top) for r in repos)}
-</main>
-<footer>Made with <a href="https://github.com/Claniel/fixhunt">fixhunt</a> {_e(version)}. Refreshed every day.
-<a href="report.json">report.json</a> · <a href="report.md">report.md</a></footer>
-<script>{SCRIPT}</script>
-</body>
-</html>
-"""
+    generated = report.get("generated") or ""
 
+    hero = (
+        '<section class="hero"><div>'
+        f"<h1>{_e(page.h1)}</h1>"
+        f'<p class="lead">{_e(page.lead)}</p>'
+        f'<p class="stats"><strong>{len(shown)}</strong> {"bug" if len(shown) == 1 else "bugs"} ready to pick up in '
+        f'<strong>{len(repos)}</strong> {"project" if len(repos) == 1 else "projects"}. '
+        f'<strong>{allowed}</strong> of the projects allow AI help, some with rules. '
+        f'Updated <time datetime="{_e(generated)}">{_e(long_date(generated))}</time>.</p>'
+        "</div>"
+        + web.how_to(
+            [
+                "Narrow the list: pick a difficulty, a language or an AI policy, or search for a word.",
+                "Open a bug and read all of it, every comment and the project's contribution guide.",
+                "Reproduce it, fix it and test it. Say in the pull request how you tested.",
+            ],
+            "A solid edge on a bug means the project set its difficulty. A dashed edge and a ? mean fixhunt estimated "
+            "it, so hover it to see why.",
+        )
+        + "</section>"
+    )
+    pickers = []
+    if len(languages) > 1:
+        pickers.append(web.select("language", "Language", "Every language",
+                                  [(k.lower(), f"{k} ({n})") for k, n in sorted(languages.items(), key=lambda kv: (-kv[1], kv[0]))]))
+    pickers.append(web.select("policy", "AI policy", "Any AI policy", web.policy_options(policies)))
+    if len(sources) > 1:
+        pickers.append(web.select("source", "Tracker", "Every tracker",
+                                  [(k, f"{web.SOURCE_NAMES.get(k, k)} ({n})") for k, n in sorted(sources.items(), key=lambda kv: -kv[1])]))
+    pickers.append('<button class="reset" type="button" hidden>Clear filters</button>')
+    filters = (
+        '<form class="filters" role="search" aria-label="Filter the bugs">'
+        + web.search_html("Search projects, bugs and labels")
+        + web.levels_html(levels, len(shown))
+        + f'<div class="pickers">{"".join(pickers)}</div></form>'
+    )
+    body = [
+        filters,
+        f'<p class="count" aria-live="polite" data-count>Showing <strong data-n>{len(shown)}</strong> '
+        f'<span data-u>{"bug" if len(shown) == 1 else "bugs"}</span> in <strong data-m>{len(repos)}</strong> '
+        f'<span data-p>{"project" if len(repos) == 1 else "projects"}</span>.</p>',
+        '<div id="results" class="results" data-unit="bugs" data-unit-one="bug">',
+        "\n".join(_repo_card(r, top) for r in repos),
+        "</div>",
+        '<div class="empty" data-empty hidden><p>No bug matches these filters.</p>'
+        '<button type="button">Clear the filters</button></div>',
+        web.legend_html(),
+    ]
+    return web.layout(
+        preset=preset,
+        page=page,
+        hero=hero,
+        body="\n".join(body),
+        generated=generated,
+        version=version,
+        root=root,
+        in_site=in_site,
+        with_font=with_font,
+        json_ld=web.json_ld(page, generated, in_site),
+        title=title,
+    )
+
+
+def site_position(report: dict, folder: str):
+    """Where a page sits: (way to the site root, whether it is part of the site)."""
+    page = web.page_for(report.get("preset"))
+    if page is None:
+        return "", False
+    if not page.path:
+        return "", True
+    if os.path.basename(os.path.normpath(folder)) == page.path.strip("/"):
+        return "../", True
+    return "", False
 
 def to_json(report: dict) -> str:
     return json.dumps(report, indent=2, ensure_ascii=False) + "\n"
 
 
 def write_site(report: dict, folder: str) -> bool:
-    """Write index.html, report.json and report.md.
+    """Write index.html, report.json and report.md, and the font next to them.
 
     Returns False and leaves the files alone when nothing but the date changed,
     so a daily job only commits real changes.
     """
     os.makedirs(folder, exist_ok=True)
+    root, in_site = site_position(report, folder)
+    web.write_assets(os.path.normpath(os.path.join(folder, root)))
+
+    def page(data: dict) -> str:
+        return to_html(data, root=root, in_site=in_site)
+
     path = os.path.join(folder, "report.json")
     try:
         with open(path, encoding="utf-8") as fh:
@@ -584,7 +527,7 @@ def write_site(report: dict, folder: str) -> bool:
             # the data is the same, but the page may look different in a newer version
             dated = {**report, "generated": old.get("generated"), "tool": old.get("tool")}
             with open(os.path.join(folder, "index.html"), encoding="utf-8") as fh:
-                same = fh.read() == to_html(dated)
+                same = fh.read() == page(dated)
         if same:
             return False
     except (OSError, ValueError):
@@ -592,7 +535,7 @@ def write_site(report: dict, folder: str) -> bool:
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(to_json(report))
     with open(os.path.join(folder, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(to_html(report))
+        fh.write(page(report))
     with open(os.path.join(folder, "report.md"), "w", encoding="utf-8") as fh:
         fh.write(to_markdown(report))
     return True

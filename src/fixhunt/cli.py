@@ -429,7 +429,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         sys.stdout.write(to_markdown(report, top=max(args.top, 10)))
     elif args.html:
         with open(args.html, "w", encoding="utf-8") as fh:
-            fh.write(to_html(report))
+            fh.write(to_html(report, root="", in_site=False, with_font=False))
         print(f"Wrote {args.html}", file=sys.stderr)
     elif args.site:
         changed = write_site(report, args.site)

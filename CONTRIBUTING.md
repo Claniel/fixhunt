@@ -15,6 +15,9 @@ python -m unittest discover -s tests -t tests
 PYTHONPATH=src python -m fixhunt --repo owner/name
 ```
 
+Changing the web pages? `python scripts/build_site.py site public` builds them from the saved reports into `public/`
+without a scan, and the `Web pages` workflow checks them in three browsers on your pull request.
+
 The code uses only the Python standard library and must keep working on Python 3.9. Please keep it that way.
 
 ## AI tools

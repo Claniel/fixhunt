@@ -368,7 +368,7 @@ class ViaInReportTest(unittest.TestCase):
         self.assertIn("Starred by @dave.", to_markdown(report))
         page = to_html(report)
         self.assertIn('Found through <a href="https://github.com/alice">@alice</a>, starred by <a href="https://github.com/bob">@bob</a>', page)
-        self.assertIn('<div class="meta via">Starred by <a href="https://github.com/dave">@dave</a></div>', page)
+        self.assertIn('<p class="meta via">Starred by <a href="https://github.com/dave">@dave</a>.</p>', page)
 
     def test_every_format_names_the_people(self):
         report = {
@@ -383,7 +383,7 @@ class ViaInReportTest(unittest.TestCase):
         self.assertIn('Found through <a href="https://github.com/alice">@alice</a>', page)
         self.assertIn(" and 1 more", page)
         self.assertIn('href="../people/" aria-current="page"', page)
-        self.assertIn("projects found through people", page)
+        self.assertIn("Projects found through people", page)
 
 
 if __name__ == "__main__":

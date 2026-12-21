@@ -22,7 +22,7 @@ disclose them, or welcome them with rules.
 
 [**Live report**](https://claniel.github.io/fixhunt/) · [Install](#-install) · [Usage](#-usage) · [Trackers](#-trackers) · [Difficulty](#-difficulty) · [AI policy](#-ai-policy-labels) · [Scoring](#-how-issues-are-scored) · [Etiquette](#-before-you-pick-an-issue)
 
-<a href="https://claniel.github.io/fixhunt/newcomers/"><img src="docs/images/report.png" alt="The fixhunt report page: bugs with scores, difficulty tabs, reasons and AI policy badges" width="90%"></a>
+<a href="https://claniel.github.io/fixhunt/newcomers/"><img src="docs/images/report.png" alt="The fixhunt report page: a search box, difficulty, AI policy and tracker filters, and bugs with scores, reasons and AI policy badges" width="90%"></a>
 
 </div>
 
@@ -339,7 +339,13 @@ Four pages, refreshed every day by a GitHub Actions workflow that commits only w
   with who led there
   ([`site/people/report.json`](site/people/report.json), [`site/people/report.md`](site/people/report.md)).
 
-All have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to
+Every page has a search box and filters for difficulty, language, AI policy and tracker. The filters are kept in the
+link, so you can share a filtered view, and the page works on a phone, with a light and a dark theme that follows your
+system unless you pick one. The pages load nothing from other sites: no trackers, no CDN, and the font
+([Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), SIL Open Font License) is
+served with the pages. A strict Content Security Policy only lets the page's own style and script run.
+
+Want another preset? Open an issue or a pull request that adds one to
 [`src/fixhunt/presets.py`](src/fixhunt/presets.py). Presets can mix trackers.
 
 ## 🛠️ Development
@@ -350,7 +356,13 @@ cd fixhunt
 python -m unittest discover -s tests -t tests
 PYTHONPATH=src python -m fixhunt scan --source launchpad --project nova
 python scripts/check_curated.py   # checks the curated policy quotes against the live pages
+python scripts/build_site.py      # rebuilds the web pages from the reports in site/, no scan needed
 ```
+
+The web pages are checked in Chromium, Firefox and WebKit, on a desktop and a phone screen, by
+[`scripts/check_site.mjs`](scripts/check_site.mjs): no console errors, no requests to other sites, working filters and
+theme switch, and no [axe-core](https://github.com/dequelabs/axe-core) accessibility violations in the light or the dark
+theme. The `Web pages` workflow runs it in the official Playwright container on every pull request that touches them.
 
 The unit tests run without a network. Each tracker has a parser test built from recorded API answers in
 [`tests/fixtures`](tests/fixtures), and the policy tests use real snippets from projects' contribution docs.
