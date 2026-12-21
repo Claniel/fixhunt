@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T05:22:14Z",
+  "generated": "2026-12-21T10:12:49Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -1016,23 +1016,20 @@
           }
         },
         {
-          "ref": "#13811",
-          "number": 13811,
-          "title": "Crash in NodeTool::root_handler",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13811",
-          "labels": [
-            "Tool::Node",
-            "crash",
-            "needs triaging"
-          ],
-          "created": "2026-08-24",
-          "updated": "2026-12-17",
-          "comments": 7,
-          "score": 58,
+          "ref": "#14173",
+          "number": 14173,
+          "title": "Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14173",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 53,
           "reasons": [
-            "labelled crash",
+            "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 weeks"
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1042,8 +1039,8 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
+              "regression, may need bisecting",
+              "clear steps to reproduce"
             ]
           }
         },
@@ -1112,13 +1109,13 @@
           "labels": [],
           "created": "2026-12-20",
           "updated": "2026-12-21",
-          "comments": 2,
+          "comments": 3,
           "score": 53,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1903,7 +1900,7 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5961,
+      "stars": 5962,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -3108,6 +3105,46 @@
           }
         },
         {
+          "ref": "bug 1399580",
+          "number": 1399580,
+          "title": "When aria-haspopup contains an unrecognized value, it should be exposed as false; not true",
+          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1399580",
+          "labels": [
+            "good-first-bug",
+            "[a11yImpact2027]"
+          ],
+          "created": "2017-09-13",
+          "updated": "2026-12-21",
+          "comments": 5,
+          "score": 68,
+          "reasons": [
+            "filed as a defect",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "old claim with no PR since, ask before starting",
+            "active in the last 2 weeks",
+            "has a mentor"
+          ],
+          "flags": [
+            "old claim"
+          ],
+          "pull_requests": [],
+          "claim": {
+            "by": null,
+            "days": 517,
+            "maintainer": false
+          },
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good-first-bug by the project",
+              "a mentor offered to help"
+            ]
+          }
+        },
+        {
           "ref": "bug 2013678",
           "number": 2013678,
           "title": "Typo in custom_properties.rs",
@@ -3225,6 +3262,38 @@
             "explicit": true,
             "reasons": [
               "marked good-first-bug by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 1849260",
+          "number": 1849260,
+          "title": "role=\"button\" only with aria-haspopup=\"true\" or aria-haspopup=\"menu\" should resolve in IA2 ROLE_SYSTEM_BUTTONMENU",
+          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1849260",
+          "labels": [
+            "good-first-bug",
+            "[a11yImpact2027]"
+          ],
+          "created": "2023-08-17",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 60,
+          "reasons": [
+            "filed as a defect",
+            "status is Confirmed",
+            "active in the last 2 weeks",
+            "has a mentor"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good-first-bug by the project",
+              "a mentor offered to help"
             ]
           }
         },
@@ -3380,45 +3449,6 @@
           }
         },
         {
-          "ref": "bug 1399580",
-          "number": 1399580,
-          "title": "When aria-haspopup contains an unrecognized value, it should be exposed as false; not true",
-          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1399580",
-          "labels": [
-            "good-first-bug"
-          ],
-          "created": "2017-09-13",
-          "updated": "2025-09-29",
-          "comments": 5,
-          "score": 48,
-          "reasons": [
-            "filed as a defect",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "old claim with no PR since, ask before starting",
-            "quiet for over a year",
-            "has a mentor"
-          ],
-          "flags": [
-            "old claim"
-          ],
-          "pull_requests": [],
-          "claim": {
-            "by": null,
-            "days": 516,
-            "maintainer": false
-          },
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked good-first-bug by the project",
-              "a mentor offered to help"
-            ]
-          }
-        },
-        {
           "ref": "bug 1641717",
           "number": 1641717,
           "title": "Remove unused tokens from accessible.properties",
@@ -3529,33 +3559,39 @@
           }
         },
         {
-          "ref": "bug 1849260",
-          "number": 1849260,
-          "title": "role=\"button\" only with aria-haspopup=\"true\" or aria-haspopup=\"menu\" should resolve in IA2 ROLE_SYSTEM_BUTTONMENU",
-          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1849260",
+          "ref": "bug 1935996",
+          "number": 1935996,
+          "title": "Violation samples are not clipped as per the CSP spec",
+          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1935996",
           "labels": [
-            "good-first-bug"
+            "good-first-bug",
+            "[domsecurity-backlog]"
           ],
-          "created": "2023-08-17",
-          "updated": "2025-06-24",
-          "comments": 4,
+          "created": "2024-12-09",
+          "updated": "2025-03-31",
+          "comments": 5,
           "score": 40,
           "reasons": [
             "filed as a defect",
             "status is Confirmed",
-            "quiet for over a year",
-            "has a mentor"
+            "old claim with no PR since, ask before starting",
+            "quiet for over a year"
           ],
-          "flags": [],
+          "flags": [
+            "old claim"
+          ],
           "pull_requests": [],
-          "claim": null,
+          "claim": {
+            "by": null,
+            "days": 633,
+            "maintainer": false
+          },
           "skip": null,
           "difficulty": {
             "level": "easy",
             "explicit": true,
             "reasons": [
-              "marked good-first-bug by the project",
-              "a mentor offered to help"
+              "marked good-first-bug by the project"
             ]
           }
         },
@@ -3673,9 +3709,9 @@
         }
       ],
       "hidden": {
-        "has patch": 18,
-        "claimed": 5,
         "not a fixable bug": 57,
+        "has patch": 17,
+        "claimed": 5,
         "closed off by labels": 2
       }
     },
@@ -3683,19 +3719,948 @@
       "source": "bugzilla",
       "host": "bugs.kde.org",
       "repo": "KDE junior jobs",
-      "url": "https://bugs.kde.org",
-      "error": "bugs.kde.org kept failing: [Errno 101] Network is unreachable",
-      "issues": [],
-      "hidden": {}
+      "url": "https://bugs.kde.org/buglist.cgi?resolution=---&keywords=junior-jobs&keywords_type=anywords",
+      "description": "Bugzilla on bugs.kde.org, keywords: junior-jobs",
+      "stars": null,
+      "language": null,
+      "archived": false,
+      "pushed": "",
+      "health": null,
+      "policy": {
+        "label": "none",
+        "title": "No AI policy found",
+        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
+        "evidence": [],
+        "files_checked": [],
+        "note": "This tracker has no repository files to read, so only curated project policies are checked."
+      },
+      "error": null,
+      "open_issues": 40,
+      "scanned_issues": 40,
+      "issues": [
+        {
+          "ref": "bug 364598",
+          "number": 364598,
+          "title": "Environment variables are not expanded while debugging the same way as while running",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=364598",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2016-06-21",
+          "updated": "2026-12-08",
+          "comments": 1,
+          "score": 73,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 526784",
+          "number": 526784,
+          "title": "Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=526784",
+          "labels": [
+            "junior-jobs",
+            "regression",
+            "usability"
+          ],
+          "created": "2026-10-07",
+          "updated": "2026-11-24",
+          "comments": 5,
+          "score": 69,
+          "reasons": [
+            "labelled regression",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 522959",
+          "number": 522959,
+          "title": "Applets/widgets can unexpectedly be moved across displays using a global shortcut",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=522959",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2026-07-12",
+          "updated": "2026-11-10",
+          "comments": 4,
+          "score": 69,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 505714",
+          "number": 505714,
+          "title": "Way to delete an environment variable is unclear",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=505714",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2025-06-17",
+          "updated": "2026-11-07",
+          "comments": 8,
+          "score": 69,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 509066",
+          "number": 509066,
+          "title": "Flathub screenshot images show background color and a second shadow",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=509066",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2025-09-03",
+          "updated": "2026-10-04",
+          "comments": 12,
+          "score": 65,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 6 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 386103",
+          "number": 386103,
+          "title": "Frame stack depth hard coded to 20",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=386103",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2017-10-23",
+          "updated": "2026-12-08",
+          "comments": 2,
+          "score": 65,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
+          "ref": "bug 482242",
+          "number": 482242,
+          "title": "Displayed checksum length should be limited",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=482242",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2024-03-02",
+          "updated": "2026-10-28",
+          "comments": 2,
+          "score": 61,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "active in the last 2 months",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        }
+      ],
+      "hidden": {
+        "claimed": 1,
+        "not a fixable bug": 23,
+        "assigned": 9
+      }
     },
     {
       "source": "bugzilla",
       "host": "bugs.kde.org",
       "repo": "okular",
-      "url": "https://bugs.kde.org",
-      "error": "bugs.kde.org kept failing: [Errno 101] Network is unreachable",
-      "issues": [],
-      "hidden": {}
+      "url": "https://bugs.kde.org/buglist.cgi?resolution=---&product=okular",
+      "description": "Bugzilla on bugs.kde.org",
+      "stars": null,
+      "language": null,
+      "archived": false,
+      "pushed": "",
+      "health": null,
+      "policy": {
+        "label": "none",
+        "title": "No AI policy found",
+        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
+        "evidence": [],
+        "files_checked": [],
+        "note": "This tracker has no repository files to read, so only curated project policies are checked."
+      },
+      "error": null,
+      "open_issues": 40,
+      "scanned_issues": 40,
+      "issues": [
+        {
+          "ref": "bug 529949",
+          "number": 529949,
+          "title": "after saving document stamp cannot be moved",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529949",
+          "labels": [],
+          "created": "2026-12-06",
+          "updated": "2026-12-07",
+          "comments": 3,
+          "score": 73,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 398113",
+          "number": 398113,
+          "title": "Go to page links work erratically",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=398113",
+          "labels": [
+            "triaged"
+          ],
+          "created": "2018-08-31",
+          "updated": "2026-12-10",
+          "comments": 10,
+          "score": 73,
+          "reasons": [
+            "filed as a bug",
+            "maintainers marked it triaged",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529112",
+          "number": 529112,
+          "title": "Okular repeatedly reloads unchanged PDF files on NFS4 home directory",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529112",
+          "labels": [],
+          "created": "2026-11-19",
+          "updated": "2026-12-04",
+          "comments": 1,
+          "score": 59,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530415",
+          "number": 530415,
+          "title": "Annotation Toolbar scales badly when put on the sides.",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530415",
+          "labels": [],
+          "created": "2026-12-15",
+          "updated": "2026-12-15",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530318",
+          "number": 530318,
+          "title": "Annotations are super tiny and modifying config font sizes has no effect",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530318",
+          "labels": [],
+          "created": "2026-12-13",
+          "updated": "2026-12-13",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530191",
+          "number": 530191,
+          "title": "PDF viewer - gif animation slow",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530191",
+          "labels": [],
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530148",
+          "number": 530148,
+          "title": "Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530148",
+          "labels": [
+            "crash"
+          ],
+          "created": "2026-12-10",
+          "updated": "2026-12-10",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled crash",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529801",
+          "number": 529801,
+          "title": "Text markup automatically fills the highlighted text into the text box",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529801",
+          "labels": [],
+          "created": "2026-12-03",
+          "updated": "2026-12-15",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 520824",
+          "number": 520824,
+          "title": "Mouse edge warping broken on wayland",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=520824",
+          "labels": [],
+          "created": "2026-05-30",
+          "updated": "2026-12-09",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529822",
+          "number": 529822,
+          "title": "X11: Okular still serves the previous PRIMARY selection after the text highlight disappears",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529822",
+          "labels": [],
+          "created": "2026-12-03",
+          "updated": "2026-12-03",
+          "comments": 0,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529796",
+          "number": 529796,
+          "title": "PDF file rendered differently depending on zoom level",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529796",
+          "labels": [],
+          "created": "2026-12-03",
+          "updated": "2026-12-03",
+          "comments": 1,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529759",
+          "number": 529759,
+          "title": "Message bars at the top of the document are clipped when the window is narrow",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529759",
+          "labels": [],
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "comments": 0,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529744",
+          "number": 529744,
+          "title": "Documents in Okular are completely inaccessible to Orca / AT-SPI clients",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529744",
+          "labels": [],
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "comments": 0,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 528760",
+          "number": 528760,
+          "title": "Bookmark button is not visible in mobile",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=528760",
+          "labels": [],
+          "created": "2026-11-12",
+          "updated": "2026-12-01",
+          "comments": 2,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 431049",
+          "number": 431049,
+          "title": "Okular cannot open PDF files from kdeconnect",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=431049",
+          "labels": [],
+          "created": "2021-01-02",
+          "updated": "2026-12-01",
+          "comments": 3,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "open for 5 years"
+            ]
+          }
+        },
+        {
+          "ref": "bug 423360",
+          "number": 423360,
+          "title": "Viewport blinks (flashes, disappears) while scrolling or dragging at moderate or high zoom levels",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=423360",
+          "labels": [],
+          "created": "2020-06-22",
+          "updated": "2026-12-03",
+          "comments": 11,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530547",
+          "number": 530547,
+          "title": "when I tick the checkboxes, they do not appear when I exit the form view.",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530547",
+          "labels": [],
+          "created": "2026-12-18",
+          "updated": "2026-12-18",
+          "comments": 4,
+          "score": 53,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 528458",
+          "number": 528458,
+          "title": "Japanese text is not rendered for PDFs that use non-embedded CID fonts with obfuscated font names (UniJIS-UCS2-HW-H) — macOS build",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=528458",
+          "labels": [],
+          "created": "2026-11-07",
+          "updated": "2026-12-14",
+          "comments": 6,
+          "score": 53,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 525803",
+          "number": 525803,
+          "title": "Okular fails to remember Highlighter Color Pallette",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=525803",
+          "labels": [],
+          "created": "2026-09-15",
+          "updated": "2026-12-18",
+          "comments": 7,
+          "score": 53,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530344",
+          "number": 530344,
+          "title": "Performance is bad on scolling bigger markdown document",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530344",
+          "labels": [],
+          "created": "2026-12-14",
+          "updated": "2026-12-14",
+          "comments": 0,
+          "score": 50,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling"
+            ]
+          }
+        },
+        {
+          "ref": "bug 530343",
+          "number": 530343,
+          "title": "Support more symbols on render",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=530343",
+          "labels": [],
+          "created": "2026-12-14",
+          "updated": "2026-12-14",
+          "comments": 1,
+          "score": 50,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "bug 466293",
+          "number": 466293,
+          "title": "Cannot scroll beyond the border of the screen using Wayland",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=466293",
+          "labels": [],
+          "created": "2023-02-23",
+          "updated": "2026-12-09",
+          "comments": 4,
+          "score": 50,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 3 years"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529813",
+          "number": 529813,
+          "title": "Okular: Typewriter annotation does not respect custom font settings",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529813",
+          "labels": [],
+          "created": "2026-12-03",
+          "updated": "2026-12-03",
+          "comments": 4,
+          "score": 49,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        }
+      ],
+      "hidden": {
+        "assigned": 5,
+        "not a fixable bug": 11,
+        "has patch": 1
+      }
     },
     {
       "source": "jira",
@@ -4143,7 +5108,7 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 701,
+      "open_issues": 699,
       "scanned_issues": 40,
       "issues": [
         {
@@ -4335,8 +5300,8 @@
         }
       ],
       "hidden": {
-        "claimed": 9,
         "assigned": 21,
+        "claimed": 9,
         "has patch": 4
       }
     },
@@ -4446,13 +5411,14 @@
             "low-hanging-fruit"
           ],
           "created": "2026-03-06",
-          "updated": "2026-03-09",
-          "comments": 0,
-          "score": 40,
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 50,
           "reasons": [
             "reported as a bug",
             "not triaged yet (status is Unconfirmed)",
-            "0 comments",
+            "active in the last 2 weeks",
+            "1 comment",
             "importance Low"
           ],
           "flags": [],
@@ -4784,17 +5750,17 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 135,
-    "errors": 2,
+    "candidates": 166,
+    "errors": 0,
     "difficulty": {
-      "easy": 68,
-      "normal": 65,
-      "hard": 2
+      "easy": 77,
+      "normal": 86,
+      "hard": 3
     },
     "sources": {
       "gitlab": 55,
       "gitea": 30,
-      "bugzilla": 20,
+      "bugzilla": 51,
       "jira": 18,
       "launchpad": 12
     }

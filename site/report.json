@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T05:21:54Z",
+  "generated": "2026-12-21T10:12:28Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -709,7 +709,7 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1667,
+      "stars": 1668,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -779,8 +779,8 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 47,
-      "scanned_issues": 11,
+      "open_issues": 48,
+      "scanned_issues": 12,
       "issues": [
         {
           "ref": "#4340",
@@ -798,6 +798,37 @@
             "labelled Bug",
             "has steps to reproduce",
             "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#5210",
+          "number": 5210,
+          "title": "Pre-26.4 clients stuck in login (\"Took too long to log in\") on Paper 26.4.1",
+          "url": "https://github.com/ViaVersion/ViaVersion/issues/5210",
+          "labels": [
+            "Unconfirmed"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "not triaged yet (Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -917,7 +948,7 @@
       "url": "https://github.com/ViaVersion/ViaBackwards",
       "error": null,
       "description": "Allows older clients to connect to newer server versions for Minecraft servers.",
-      "stars": 616,
+      "stars": 617,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -1580,7 +1611,7 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6019,
+      "stars": 6020,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2831,7 +2862,7 @@
       "url": "https://github.com/GeyserMC/Floodgate",
       "error": null,
       "description": "Hybrid mode plugin to allow for connections from Geyser to join online mode servers.",
-      "stars": 710,
+      "stars": 712,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -3797,7 +3828,7 @@
       "url": "https://github.com/AuthMe/AuthMeReloaded",
       "error": null,
       "description": "The best authentication plugin for the Bukkit/Spigot API!",
-      "stars": 903,
+      "stars": 904,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-13",
@@ -6011,7 +6042,7 @@
       "stars": 2893,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-17",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 46,
@@ -6117,7 +6148,7 @@
       "url": "https://github.com/Multiverse/Multiverse-Core",
       "error": null,
       "description": "The original Bukkit Multi-World Plugin! ",
-      "stars": 1102,
+      "stars": 1101,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -6153,7 +6184,7 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 71,
@@ -7698,7 +7729,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3560,
+      "stars": 3561,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -7970,6 +8001,55 @@
           }
         },
         {
+          "ref": "#2342",
+          "number": 2342,
+          "title": "WorldGuardPlayerListener#onPlayerJoin throws RejectedExecutionException during join bursts (>21 joins)",
+          "url": "https://github.com/EngineHub/WorldGuard/issues/2342",
+          "labels": [],
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "comments": 0,
+          "score": 61,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 2343,
+              "url": "https://github.com/EngineHub/WorldGuard/pull/2343",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            },
+            {
+              "number": 1,
+              "url": "https://github.com/Beehtrix/WorldGuard/pull/1",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "2 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
           "ref": "#2280",
           "number": 2280,
           "title": "FlagValueCalculator error",
@@ -8064,9 +8144,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 3,
         "closed off by labels": 1,
-        "not a fixable bug": 15
+        "not a fixable bug": 15,
+        "has open PR": 2
       }
     },
     {
@@ -8337,7 +8417,7 @@
             "version: 26.4.1"
           ],
           "created": "2026-12-18",
-          "updated": "2026-12-19",
+          "updated": "2026-12-21",
           "comments": 2,
           "score": 58,
           "reasons": [
@@ -9255,15 +9335,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 238,
+    "candidates": 240,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 225,
+      "normal": 227,
       "hard": 7
     },
     "sources": {
-      "github": 238
+      "github": 240
     }
   }
 }

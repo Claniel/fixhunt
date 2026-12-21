@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 135 issues worth a look in 13 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 166 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -9,18 +9,18 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
 | [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 36 (all) | 17 | 0 | 0 |
+| [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
+| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 1 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
-| [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 18 | 0 | 0 |
+| [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 19 | 0 | 0 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
 | [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 6 | 0 |
 | [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 30 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
-| [KDE junior jobs](https://bugs.kde.org) | could not scan | | | | |
-| [okular](https://bugs.kde.org) | could not scan | | | | |
 
 ## forgejo/forgejo (codeberg.org)
 
@@ -43,6 +43,41 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 70 | easy (marked good first issue by the project) | [#10961 bug: Issue template validation does not work on dropdowns](https://codeberg.org/forgejo/forgejo/issues/10961) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, 3 comments |
 
 Hidden: 20 are not bug reports, 3 have an open PR.
+
+## KDE junior jobs (bugs.kde.org)
+
+**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 73 | easy (marked junior-jobs by the project) | [bug 364598 Environment variables are not expanded while debugging the same way as while running](https://bugs.kde.org/show_bug.cgi?id=364598) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
+| 69 | easy (marked junior-jobs by the project) | [bug 526784 Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened](https://bugs.kde.org/show_bug.cgi?id=526784) | labelled regression, status is Confirmed, has steps to reproduce, other people hit it too |
+| 69 | easy (marked junior-jobs by the project) | [bug 522959 Applets/widgets can unexpectedly be moved across displays using a global shortcut](https://bugs.kde.org/show_bug.cgi?id=522959) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
+| 69 | easy (marked junior-jobs by the project) | [bug 505714 Way to delete an environment variable is unclear](https://bugs.kde.org/show_bug.cgi?id=505714) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
+| 65 | easy (marked junior-jobs by the project) | [bug 509066 Flathub screenshot images show background color and a second shadow](https://bugs.kde.org/show_bug.cgi?id=509066) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
+| 65 | easy (marked junior-jobs by the project) | [bug 386103 Frame stack depth hard coded to 20](https://bugs.kde.org/show_bug.cgi?id=386103) | filed as a bug, status is Confirmed, active in the last 2 weeks, 2 comments |
+| 61 | easy (marked junior-jobs by the project) | [bug 482242 Displayed checksum length should be limited](https://bugs.kde.org/show_bug.cgi?id=482242) | filed as a bug, status is Confirmed, active in the last 2 months, 2 comments |
+
+Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
+
+## okular (bugs.kde.org)
+
+**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 73 | normal? (clear steps to reproduce) | [bug 529949 after saving document stamp cannot be moved](https://bugs.kde.org/show_bug.cgi?id=529949) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
+| 73 | normal? (clear steps to reproduce, open for 8 years) | [bug 398113 Go to page links work erratically](https://bugs.kde.org/show_bug.cgi?id=398113) | filed as a bug, maintainers marked it triaged, has steps to reproduce, active in the last 2 weeks |
+| 59 | normal? (clear steps to reproduce) | [bug 529112 Okular repeatedly reloads unchanged PDF files on NFS4 home directory](https://bugs.kde.org/show_bug.cgi?id=529112) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
+| 58 | normal? (clear steps to reproduce) | [bug 530415 Annotation Toolbar scales badly when put on the sides.](https://bugs.kde.org/show_bug.cgi?id=530415) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [bug 530318 Annotations are super tiny and modifying config font sizes has no effect](https://bugs.kde.org/show_bug.cgi?id=530318) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [bug 530191 PDF viewer - gif animation slow](https://bugs.kde.org/show_bug.cgi?id=530191) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce, a crash in one known place) | [bug 530148 Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)](https://bugs.kde.org/show_bug.cgi?id=530148) | labelled crash, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [bug 529801 Text markup automatically fills the highlighted text into the text box](https://bugs.kde.org/show_bug.cgi?id=529801) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [bug 520824 Mouse edge warping broken on wayland](https://bugs.kde.org/show_bug.cgi?id=520824) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 54 | normal? (clear steps to reproduce) | [bug 529822 X11: Okular still serves the previous PRIMARY selection after the text highlight disappears](https://bugs.kde.org/show_bug.cgi?id=529822) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 months |
+
+Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
 
 ## Apache newcomer bugs (issues.apache.org/jira)
 
@@ -115,17 +150,17 @@ Hidden: 32 are assigned, 1 is not a bug report.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 68 | easy (marked good-first-bug by the project) | [bug 1901224 Videos pausing with bluetooth headphones (Bose 45)](https://bugzilla.mozilla.org/show_bug.cgi?id=1901224) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
+| 68 | easy (marked good-first-bug by the project, a mentor offered to help) | [bug 1399580 When aria-haspopup contains an unrecognized value, it should be exposed as false; not true](https://bugzilla.mozilla.org/show_bug.cgi?id=1399580) | old claim, filed as a defect, status is Confirmed, has steps to reproduce, old claim with no PR since, ask before starting |
 | 65 | easy (marked good-first-bug by the project) | [bug 2013678 Typo in custom_properties.rs](https://bugzilla.mozilla.org/show_bug.cgi?id=2013678) | filed as a defect, status is Confirmed, active in the last 2 weeks, 3 comments |
 | 65 | easy (marked good-first-bug by the project) | [bug 1979581 navigator.maxTouchPoints incorrectly returns 256 on a desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=1979581) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
 | 63 | easy (marked good-first-bug by the project) | [bug 1976403 YouTube videos intermittently looping (playing from the start on reaching end of video)](https://bugzilla.mozilla.org/show_bug.cgi?id=1976403) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
 | 63 | easy (marked good-first-bug by the project) | [bug 1509860 Webm clusters ignored with mediasource API](https://bugzilla.mozilla.org/show_bug.cgi?id=1509860) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
+| 60 | easy (marked good-first-bug by the project, a mentor offered to help) | [bug 1849260 role="button" only with aria-haspopup="true" or aria-haspopup="menu" should resolve in IA2 ROLE_SYSTEM_BUTTONMENU](https://bugzilla.mozilla.org/show_bug.cgi?id=1849260) | filed as a defect, status is Confirmed, active in the last 2 weeks, has a mentor |
 | 57 | easy (marked good-first-bug by the project) | [bug 1978074 `navigator.serviceWorker` is available on blob worker on Firefox but not on Chrome](https://bugzilla.mozilla.org/show_bug.cgi?id=1978074) | filed as a defect, status is Confirmed, active in the last 6 months, 2 comments |
 | 57 | easy (marked good-first-bug by the project) | [bug 659201 globalCompositeOperation not applied when draw made with degenerate non-invertible transform](https://bugzilla.mozilla.org/show_bug.cgi?id=659201) | filed as a defect, status is Confirmed, active in the last 6 months, 3 comments |
 | 55 | easy (marked good-first-bug by the project) | [bug 1890466 EmailInputType::PunycodeEncodeEmailAddress does not check for hyphen](https://bugzilla.mozilla.org/show_bug.cgi?id=1890466) | filed as a defect, status is Confirmed, 2 comments |
-| 55 | easy (marked good-first-bug by the project) | [bug 1848571 network.dns.upgrade_with_https_rr blocks mixed display content](https://bugzilla.mozilla.org/show_bug.cgi?id=1848571) | labelled regression, maintainers marked it [necko-triaged] |
-| 53 | easy (marked good-first-bug by the project) | [bug 1731885 VO reports incorrect imagemap role description](https://bugzilla.mozilla.org/show_bug.cgi?id=1731885) | filed as a defect, status is Confirmed, has steps to reproduce, quiet for over a year |
 
-Hidden: 57 are not bug reports, 18 have a patch or linked fix, 5 are claimed, 2 are closed off by labels.
+Hidden: 57 are not bug reports, 17 have a patch or linked fix, 5 are claimed, 2 are closed off by labels.
 
 ## neutron (launchpad.net)
 
@@ -138,7 +173,7 @@ Hidden: 57 are not bug reports, 18 have a patch or linked fix, 5 are claimed, 2 
 |---|---|---|---|
 | 65 | easy (marked low-hanging-fruit by the project) | [bug 2191499 Openstack projects still use python-neutronclient code even though it has been deprecated](https://bugs.launchpad.net/neutron/+bug/2191499) | reported as a bug, status is Triaged, active in the last 2 weeks, 0 comments |
 | 63 | easy (marked low-hanging-fruit by the project) | [bug 2076181 Accidentally no-allocation-pool for subnet leads to poor diagnosis of build-in dhcp service issues](https://bugs.launchpad.net/neutron/+bug/2076181) | reported as a bug, status is Confirmed, has an error log or stack trace, 2 comments |
-| 40 | easy (marked low-hanging-fruit by the project) | [bug 2143560 Optimization: create a bulk operation for ``_create_port_security_group_binding``](https://bugs.launchpad.net/neutron/+bug/2143560) | reported as a bug, not triaged yet (status is Unconfirmed), 0 comments, importance Low |
+| 50 | easy (marked low-hanging-fruit by the project) | [bug 2143560 Optimization: create a bulk operation for ``_create_port_security_group_binding``](https://bugs.launchpad.net/neutron/+bug/2143560) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 2 weeks, 1 comment |
 | 30 | easy (marked low-hanging-fruit by the project) | [bug 2132004 [FT] Remove ``oslo_config.cfg.NotInitializedError`` error message from the output](https://bugs.launchpad.net/neutron/+bug/2132004) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 0 comments |
 | 30 | easy (marked low-hanging-fruit by the project) | [bug 2030735 HA router state may be set incorrectly in the Neutron DB in some cases](https://bugs.launchpad.net/neutron/+bug/2030735) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 3 comments |
 
@@ -172,10 +207,10 @@ Hidden: 21 are assigned, 9 are claimed, 4 have a patch or linked fix.
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12369 Inkscape crashes after duplicating a element in a window opened from a now closed window](https://gitlab.com/inkscape/inbox/-/work_items/12369) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12346 Odd crash from rescaling ui](https://gitlab.com/inkscape/inbox/-/work_items/12346) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#11858 Constant catchpoint throwing when running Inkscape with GDB](https://gitlab.com/inkscape/inbox/-/work_items/11858) | labelled Debugging, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 58 | normal? (clear steps to reproduce, a crash in one known place) | [#13811 Crash in NodeTool::root_handler](https://gitlab.com/inkscape/inbox/-/work_items/13811) | labelled crash, has steps to reproduce, active in the last 2 weeks |
+| 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14173 Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5](https://gitlab.com/inkscape/inbox/-/work_items/14173) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 53 | normal? (clear steps to reproduce) | [#14171 The Universal Stroke path effect behaves like the Fill Between Many](https://gitlab.com/inkscape/inbox/-/work_items/14171) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 

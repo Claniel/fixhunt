@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 238 issues worth a look in 30 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 240 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -14,7 +14,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 18 | 1 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
-| [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 4 | 0 |
+| [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 5 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 18 | 0 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
@@ -22,7 +22,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 10 | 0 | 9 | 1 |
 | [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 9 | 0 |
 | [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
-| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 29 | 0 | 4 | 0 |
+| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 29 | 0 | 5 | 0 |
 | [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 1 |
 | [GeyserMC/Floodgate](#geysermcfloodgate) | AI disclosure required | 1 | 0 | 6 | 0 |
 | [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 1 | 0 |
@@ -175,11 +175,12 @@ Hidden: 15 are not bug reports.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce) | [#2337 Error on player logout on a Happy Ghast](https://github.com/EngineHub/WorldGuard/issues/2337) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, a maintainer confirmed it in a comment |
+| 61 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#2342 WorldGuardPlayerListener#onPlayerJoin throws RejectedExecutionException during join bursts (>21 joins)](https://github.com/EngineHub/WorldGuard/issues/2342) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 48 | normal? (clear steps to reproduce) | [#2280 FlagValueCalculator error](https://github.com/EngineHub/WorldGuard/issues/2280) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, 1 comment |
 | 48 | normal? (clear steps to reproduce) | [#2267 Wind Charge (Breeze) knockback blocked in global region (global) on 1.21.x](https://github.com/EngineHub/WorldGuard/issues/2267) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, 0 comments |
 | 45 | normal? (clear steps to reproduce) | [#2302 Enderpearl, chorus fruit and (maybe) some other flags doesn't work on CanvasMC (Folia)](https://github.com/EngineHub/WorldGuard/issues/2302) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 6 months |
 
-Hidden: 15 are not bug reports, 3 have an open PR, 1 is closed off by labels.
+Hidden: 15 are not bug reports, 2 have an open PR, 1 is closed off by labels.
 
 ## mcMMO-Dev/mcMMO
 
@@ -314,6 +315,7 @@ Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 58 | normal? (clear steps to reproduce) | [#4340 On proxies, signs do not prompt player to enter text for 1.19+ clients](https://github.com/ViaVersion/ViaVersion/issues/4340) | labelled Bug, has steps to reproduce, active in the last 2 weeks |
+| 48 | normal? (clear steps to reproduce) | [#5210 Pre-26.4 clients stuck in login ("Took too long to log in") on Paper 26.4.1](https://github.com/ViaVersion/ViaVersion/issues/5210) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 48 | normal? (clear steps to reproduce) | [#5197 Kick when joining a pre-1.20.2 server near items using datapack block tags in CanPlaceOn/CanDestroy](https://github.com/ViaVersion/ViaVersion/issues/5197) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 45 | normal? (clear steps to reproduce) | [#4933 Issues joining server on 5.9.1](https://github.com/ViaVersion/ViaVersion/issues/4933) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, a maintainer confirmed it in a comment |
 | 45 | normal? (clear steps to reproduce) | [#4800 Can't pickup items above farmland blocks](https://github.com/ViaVersion/ViaVersion/issues/4800) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
