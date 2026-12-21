@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The `--!>` form of an HTML comment end is now left out of policy quotes too, like `-->`.
 - A `popular` preset and a third live page: every day it searches GitHub for well known projects (3000+ stars) in ten languages that were pushed to in the last two weeks and have help wanted issues, and scans the top eight of each. Presets can now hold a GitHub search with `{language}` and `{since}` in it, and `--list-presets` shows the searches.
 - New `--contributors-of OWNER/NAME` finds projects through people: it follows the top contributors of a repository to the other projects where their pull requests were merged in the last year, and scans those. `--contributors-of @login` starts from every project that person contributed to. `--people` and `--min-stars` tune it, private repositories are never included, and the terminal shows who led to each project.
 - Projects whose contributing guide says they take no outside pull requests or code contributions at all are now detected. Their issues are hidden by default (shown with `--include-taken`), and the report quotes the line.

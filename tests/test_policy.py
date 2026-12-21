@@ -79,6 +79,12 @@ class PolicyTest(unittest.TestCase):
         for text in ("AI", "LLM generated code", "ChatGPT", "AI-assisted changes", "Copilot", "large language models"):
             self.assertTrue(mentions_ai(text), text)
 
+    def test_comment_markers_are_left_out_of_quotes(self):
+        for end in ("-->", "--!>"):
+            policy = classify({".github/pull_request_template.md": f"<!-- We do not accept AI-generated pull requests. {end}\n"})
+            self.assertEqual(policy.label, "forbids")
+            self.assertEqual(policy.evidence[0].text, "We do not accept AI-generated pull requests.", end)
+
     def test_plain_bans(self):
         for text in (
             "We do not accept AI-generated pull requests.",
