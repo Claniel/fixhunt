@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 590 issues worth a look in 79 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the popular preset. 602 issues worth a look in 79 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -12,24 +12,26 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [scikit-learn/scikit-learn](#scikit-learnscikit-learn) | Forbids AI | 20 | 0 | 6 | 0 |
 | [heygen-com/hyperframes](#heygen-comhyperframes) | AI allowed with rules | 11 | 0 | 7 | 0 |
 | [matomo-org/matomo](#matomo-orgmatomo) | AI allowed with rules | 84 | 0 | 16 | 0 |
-| [kubernetes/kubernetes](#kuberneteskubernetes) | AI disclosure required | 44 | 0 | 3 | 1 |
+| [kubernetes/kubernetes](#kuberneteskubernetes) | AI disclosure required | 44 | 0 | 3 | 2 |
 | [termux/termux-app](#termuxtermux-app) | No AI policy found | 5 | 0 | 15 | 2 |
 | [libre-tube/LibreTube](#libre-tubelibretube) | Forbids AI | 46 | 0 | 24 | 0 |
-| [nextcloud/server](#nextcloudserver) | Forbids AI | 21 | 1 | 20 | 0 |
 | [TeamNewPipe/NewPipe](#teamnewpipenewpipe) | Forbids AI | 37 | 0 | 14 | 2 |
-| [vllm-project/vllm](#vllm-projectvllm) | AI disclosure required | 59 | 1 | 12 | 0 |
+| [vllm-project/vllm](#vllm-projectvllm) | AI disclosure required | 61 | 1 | 29 | 1 |
+| [ClickHouse/ClickHouse](#clickhouseclickhouse) | AI allowed with rules | 47 | 0 | 14 | 0 |
 | [open-ani/animeko](#open-anianimeko) | AI allowed with rules | 17 | 0 | 13 | 0 |
 | [coil-kt/coil](#coil-ktcoil) | Has agent instructions | 7 | 3 | 7 | 0 |
+| [webpack/webpack](#webpackwebpack) | Has agent instructions | 7 | 0 | 7 | 2 |
 | [bilawalsidhu/gods-eye-view](#bilawalsidhugods-eye-view) | Mentions AI | 4 | 0 | 9 | 0 |
 | [Flow-Launcher/Flow.Launcher](#flow-launcherflowlauncher) | No AI policy found | 30 | 0 | 12 | 0 |
 | [google-gemini/gemini-cli](#google-geminigemini-cli) | AI disclosure required | 78 | 0 | 7 | 0 |
-| [tauri-apps/tauri](#tauri-appstauri) | AI allowed with rules | 44 | 0 | 12 | 0 |
+| [tauri-apps/tauri](#tauri-appstauri) | AI allowed with rules | 44 | 0 | 13 | 0 |
 | [meilisearch/meilisearch](#meilisearchmeilisearch) | Forbids AI | 45 | 0 | 19 | 1 |
-| [rustdesk/rustdesk](#rustdeskrustdesk) | AI allowed with rules | 31 | 1 | 13 | 1 |
+| [nextcloud/server](#nextcloudserver) | Forbids AI | 21 | 1 | 20 | 0 |
+| [rustdesk/rustdesk](#rustdeskrustdesk) | AI allowed with rules | 31 | 1 | 12 | 1 |
 | [dotnet/efcore](#dotnetefcore) | Has agent instructions | 47 | 0 | 5 | 0 |
 | [files-community/Files](#files-communityfiles) | Has agent instructions | 7 | 2 | 25 | 0 |
 | [astral-sh/uv](#astral-shuv) | Forbids AI | 7 | 0 | 4 | 1 |
-| [duplicati/duplicati](#duplicatiduplicati) | No AI policy found | 83 | 1 | 8 | 1 |
+| [duplicati/duplicati](#duplicatiduplicati) | No AI policy found | 81 | 1 | 8 | 1 |
 | [chartjs/Chart.js](#chartjschartjs) | No AI policy found | 13 | 2 | 3 | 0 |
 | [career-ops-hq/career-ops](#career-ops-hqcareer-ops) | Forbids AI | 53 | 0 | 1 | 0 |
 | [danielmiessler/SecLists](#danielmiesslerseclists) | Forbids AI | 2 | 0 | 2 | 0 |
@@ -37,26 +39,24 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [louislam/uptime-kuma](#louislamuptime-kuma) | Forbids AI | 25 | 0 | 4 | 2 |
 | [moby/moby](#mobymoby) | Forbids AI | 50 | 0 | 5 | 2 |
 | [tt-a1i/archify](#tt-a1iarchify) | Forbids AI | 3 | 0 | 4 | 0 |
-| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 32 | 0 | 3 | 0 |
+| [dbeaver/dbeaver](#dbeaverdbeaver) | AI disclosure required | 32 | 0 | 2 | 0 |
 | [grafana/grafana](#grafanagrafana) | AI allowed with rules | 87 | 0 | 0 | 1 |
 | [icsharpcode/ILSpy](#icsharpcodeilspy) | AI allowed with rules | 4 | 0 | 3 | 3 |
 | [ant-design/ant-design](#ant-designant-design) | Has agent instructions | 48 | 1 | 7 | 0 |
 | [dotnet/aspnetcore](#dotnetaspnetcore) | Has agent instructions | 4 | 0 | 4 | 0 |
 | [monicahq/monica](#monicahqmonica) | Mentions AI | 49 | 1 | 5 | 0 |
 | [golang/go](#golanggo) | No AI policy found | 0 | 0 | 5 | 0 |
-| [apache/dubbo](#apachedubbo) | AI allowed with rules | 84 | 0 | 4 | 0 |
+| [apache/dubbo](#apachedubbo) | AI allowed with rules | 85 | 0 | 4 | 0 |
 | [meta/fresco](#metafresco) | No AI policy found | 1 | 1 | 2 | 0 |
 | [keycloak/keycloak](#keycloakkeycloak) | AI disclosure required | 67 | 0 | 1 | 0 |
 | [ggml-org/whisper.cpp](#ggml-orgwhispercpp) | Forbids AI | 40 | 0 | 5 | 1 |
-| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 65 | 1 | 12 | 1 |
-| [nexu-io/open-design](#nexu-ioopen-design) | AI allowed with rules | 48 | 0 | 3 | 0 |
-| [rtk-ai/rtk](#rtk-airtk) | AI allowed with rules | 51 | 0 | 2 | 0 |
-| [webpack/webpack](#webpackwebpack) | Has agent instructions | 7 | 0 | 6 | 2 |
-| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 33 | 0 | 12 | 0 |
+| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 65 | 1 | 13 | 1 |
+| [nexu-io/open-design](#nexu-ioopen-design) | AI allowed with rules | 48 | 0 | 4 | 0 |
+| [rtk-ai/rtk](#rtk-airtk) | AI allowed with rules | 51 | 0 | 3 | 0 |
 | [denoland/deno](#denolanddeno) | Forbids AI | 20 | 0 | 4 | 0 |
 | [dotnet/runtime](#dotnetruntime) | AI disclosure required | 13 | 0 | 11 | 1 |
 | [Leantime/leantime](#leantimeleantime) | AI disclosure required | 90 | 0 | 3 | 0 |
-| [stablyai/orca](#stablyaiorca) | AI disclosure required | 89 | 1 | 8 | 1 |
+| [stablyai/orca](#stablyaiorca) | AI disclosure required | 84 | 0 | 8 | 0 |
 | [dotnet/roslyn](#dotnetroslyn) | AI allowed with rules | 14 | 1 | 7 | 2 |
 | [rclone/rclone](#rclonerclone) | AI allowed with rules | 95 | 0 | 3 | 0 |
 | [anuraghazra/github-readme-stats](#anuraghazragithub-readme-stats) | No AI policy found | 0 | 0 | 13 | 2 |
@@ -64,8 +64,6 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [alibaba/open-code-review](#alibabaopen-code-review) | Forbids AI | 100 | 0 | 4 | 0 |
 | [caddyserver/caddy](#caddyservercaddy) | Forbids AI | 57 | 0 | 1 | 0 |
 | [nodejs/node](#nodejsnode) | Forbids AI | 53 | 0 | 6 | 5 |
-| [microsoft/vscode](#microsoftvscode) | AI disclosure required | 41 | 0 | 1 | 0 |
-| [ClickHouse/ClickHouse](#clickhouseclickhouse) | AI allowed with rules | 46 | 0 | 12 | 0 |
 | [Significant-Gravitas/AutoGPT](#significant-gravitasautogpt) | AI allowed with rules | 33 | 0 | 6 | 0 |
 | [tesseract-ocr/tesseract](#tesseract-ocrtesseract) | AI allowed with rules | 11 | 0 | 13 | 6 |
 | [android/nowinandroid](#androidnowinandroid) | Has agent instructions | 0 | 0 | 4 | 1 |
@@ -76,12 +74,14 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [bumptech/glide](#bumptechglide) | No AI policy found | 0 | 1 | 7 | 0 |
 | [pppscn/SmsForwarder](#pppscnsmsforwarder) | No AI policy found | 3 | 0 | 2 | 0 |
 | [alacritty/alacritty](#alacrittyalacritty) | Forbids AI | 9 | 0 | 5 | 1 |
+| [elastic/elasticsearch](#elasticelasticsearch) | AI allowed with rules | 32 | 1 | 2 | 0 |
 | [ankidroid/Anki-Android](#ankidroidanki-android) | Forbids AI | 35 | 0 | 1 | 0 |
 | [practical-tutorials/project-based-learning](#practical-tutorialsproject-based-learning) | No AI policy found | 0 | 0 | 4 | 0 |
 | [FreshRSS/FreshRSS](#freshrssfreshrss) | AI allowed with rules | 42 | 0 | 1 | 0 |
 | [freeCodeCamp/freeCodeCamp](#freecodecampfreecodecamp) | AI allowed with rules | 55 | 0 | 5 | 0 |
 | [alibaba/arthas](#alibabaarthas) | Has agent instructions | 10 | 0 | 1 | 0 |
 | [bytedance/deer-flow](#bytedancedeer-flow) | AI disclosure required | 73 | 0 | 0 | 0 |
+| [microsoft/vscode](#microsoftvscode) | AI disclosure required | 41 | 0 | 0 | 0 |
 | [excalidraw/excalidraw](#excalidrawexcalidraw) | AI allowed with rules | 8 | 0 | 0 | 0 |
 | [langchain-ai/langchain](#langchain-ailangchain) | AI allowed with rules | 17 | 0 | 0 | 0 |
 | [prometheus/prometheus](#prometheusprometheus) | AI allowed with rules | 52 | 0 | 0 | 0 |
@@ -193,9 +193,10 @@ Hidden: 16 are not bug reports, 5 have an open PR, 2 are closed off by labels, 1
 | 73 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#136471 kubelet static pod initialization doesn't replicate API defaulting+PrepareForCreate+PrepareForUpdate](https://github.com/kubernetes/kubernetes/issues/136471) | labelled kind/bug, maintainers marked it triage/accepted, has steps to reproduce, active in the last 2 weeks |
 | 63 | normal? (performance work, needs profiling, clear steps to reproduce) | [#145183 Pod CPU usage (and so HPA) counts hypervisor steal as container usage when CONFIG_PARAVIRT_TIME_ACCOUNTING is unset; HPA over-scales on CPU-starved VMs and under-scales when it is set](https://github.com/kubernetes/kubernetes/issues/145183) | labelled kind/bug, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (hard to reproduce, clear steps to reproduce) | [#144848 [kube-proxy] Hardcoded --random-fully in v1.37 breaks ClusterIP on systems with iptables < 1.6.2 (e.g. CentOS 7) without documented breaking change](https://github.com/kubernetes/kubernetes/issues/144848) | labelled kind/bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 58 | hard? (clear steps to reproduce, 38 comments, much history to read) | [#83107 Ephemeral storage doesn't account for deleted files with open handles](https://github.com/kubernetes/kubernetes/issues/83107) | maybe fixed, labelled kind/bug, maintainers marked it priority/important-longterm, labelled help wanted, has steps to reproduce |
 | 40 | hard? (29 comments, long thread, open for 4 years and 4 closed attempt(s)) | [#110210 The current use of etcd Leases in Kubernetes violates the invariants needed for watch to function correctly](https://github.com/kubernetes/kubernetes/issues/110210) | maybe fixed, labelled kind/bug, maintainers marked it priority/important-soon, merged PR #144133 mentions it, it may be fixed already, active in the last 2 weeks |
 
-Hidden: 18 are not bug reports, 11 have an open PR, 3 are claimed, 2 are assigned, 2 are closed off by labels.
+Hidden: 18 are not bug reports, 11 have an open PR, 3 are claimed, 2 are assigned, 1 is closed off by labels.
 
 ## termux/termux-app
 
@@ -241,31 +242,6 @@ Hidden: 21 are not bug reports, 2 have an open PR.
 
 Hidden: 10 are not bug reports, 5 have an open PR, 1 is closed off by labels.
 
-## nextcloud/server
-
-**AI policy: forbids ai.** The project asks for contributions made without AI tools.
-
-> AI-generated code must not include material from sources incompatible with AGPL-3.0-or-later.  
-> from [AGENTS.md line 110](https://github.com/nextcloud/server/blob/master/AGENTS.md#L110)
-
-> Submitting large AI code blobs without meaningful oversight - sometimes called "vibe coding" or "prompt dumping" - is prohibited.  
-> from [nextcloud/.github/AI_POLICY.md line 79](https://github.com/nextcloud/.github/blob/HEAD/AI_POLICY.md#L79)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 71 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#68186 [Bug]: AccountFilter dispatches CustomEvent('accounts-updated') without detail, causing TypeError (null.map) in FileListFilterAccount.vue](https://github.com/nextcloud/server/issues/68186) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 68 | normal? (clear steps to reproduce) | [#68272 [Bug]: Shared folder cache root resolves to '' for shares whose source is reached via another share → scanner removes the whole team folder from the file cache](https://github.com/nextcloud/server/issues/68272) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 68 | normal? (clear steps to reproduce) | [#68182 [Bug]: The web upgrader tries to send OCS headers after streaming progress](https://github.com/nextcloud/server/issues/68182) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 68 | normal? (clear steps to reproduce) | [#68101 S3: SeekableHttpStream silently returns a truncated file when the S3 connection closes early (no reconnect on premature EOF)](https://github.com/nextcloud/server/issues/68101) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 68 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#66693 [Bug]: Imaginary preview provider sends the start of a JPEG twice (AppendStream is rewound), resulting in mostly gray previews](https://github.com/nextcloud/server/issues/66693) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 63 | normal? (clear steps to reproduce) | [#68555 [Bug]: Interrupted overwrite of an encrypted file on object storage replaces it with the partial upload](https://github.com/nextcloud/server/issues/68555) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#68553 Saving through an editable public link fails (423) with server-side encryption, and the previous version is lost](https://github.com/nextcloud/server/issues/68553) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#68443 [Bug]: Files app: session is lost after a page reload in WebKit when the preview service worker is active (401 → 412 → login page)](https://github.com/nextcloud/server/issues/68443) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
-| 63 | normal? (clear steps to reproduce) | [#68416 [Bug]: TaskProcessing workers continue using previous AI provider after changing provider preferences](https://github.com/nextcloud/server/issues/68416) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
-| 63 | normal? (clear steps to reproduce) | [#68394 [Bug]: Unified Search Dark Mode CSS Missing Media Query](https://github.com/nextcloud/server/issues/68394) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
-
-Hidden: 8 are claimed, 5 are not bug reports, 4 have an open PR, 2 are closed off by labels.
-
 ## TeamNewPipe/NewPipe
 
 **AI policy: forbids ai.** The project asks for contributions made without AI tools.
@@ -300,18 +276,43 @@ Hidden: 15 are not bug reports, 5 have an open PR, 2 are claimed, 1 is closed of
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 71 | normal? (performance work, needs profiling, clear steps to reproduce) | [#76228 [Bug] [Performance]：accepted_tokens[accepted_tokens == -1] = 0 in RejectionSampler triggers implicit  performance degradation](https://github.com/vllm-project/vllm/issues/76228) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 68 | normal? (clear steps to reproduce) | [#74211 [Bug] Zero-size last dim SIGFPEs (exit 136) in ten norm/quantization launchers — numel()/hidden_size division with no zero guard](https://github.com/vllm-project/vllm/issues/74211) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 61 | easy? (small text, docs or message change, clear steps to reproduce) | [#76299 [Bug]: concat_mla_q accepts nope_dim != 512 (silently miswriting nope_dim=1024, failing on 0) and omits vector-alignment checks on strided views](https://github.com/vllm-project/vllm/issues/76299) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 56 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#76298 [Bug] recompute_w_u_fwd (KDA chunk path, kimi_k3 nvidia/amd + glm5next copies) silently computes wrong results for non-contiguous k / v / gk / beta / A (flat-offset loads, no stride checks); gk=None crashes kernel compilation despite the Optional signature](https://github.com/vllm-project/vllm/issues/76298) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#76011 [Bug]: rms_norm_per_block_quant returns wrong scales without any error when hidden_size / group_size exceeds the block size (division by zero in the kernel)](https://github.com/vllm-project/vllm/issues/76011) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 48 | normal? (clear steps to reproduce) | [#76296 [Bug] beam_rms_norm (Beam draft path, nvidia + amd copies) silently computes wrong results for a non-contiguous weight (flat weight load while x strides are asserted/plumbed)](https://github.com/vllm-project/vllm/issues/76296) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 48 | normal? (clear steps to reproduce) | [#76295 [Bug] beam_silu_mul (Beam DFlash2 draft path, nvidia + amd copies) silently computes wrong results for non-contiguous input (flat-offset loads, zero stride checks)](https://github.com/vllm-project/vllm/issues/76295) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 48 | normal? (clear steps to reproduce) | [#76294 [Bug] vendored flash_linear_attention ops (GDN path) silently miscompute for non-contiguous inputs and strided cu_seqlens (raw flat-offset loads in 7+ files, zero validation)](https://github.com/vllm-project/vllm/issues/76294) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 48 | normal? (clear steps to reproduce) | [#76293 [Bug] fused_eh_norm (MTP input fusion, deepseek_v32 / glm5next) silently misreads non-contiguous enorm_w / hnorm_w (flat weight loads while activations get strides)](https://github.com/vllm-project/vllm/issues/76293) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 48 | normal? (clear steps to reproduce) | [#76291 [Bug] vllm.models.inkling.ops.norm (rmsnorm / add_rmsnorm / embed_rmsnorm) ignore tensor strides — silently wrong (catastrophic for strided weights)](https://github.com/vllm-project/vllm/issues/76291) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 71 | hard? (security sensitive, clear steps to reproduce) | [#76303 [Bug]: DFlash draft with compressed-tensors Hadamard transform gets 0% acceptance - draft quant config never receives `packed_modules_mapping`](https://github.com/vllm-project/vllm/issues/76303) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 48 | normal? (clear steps to reproduce) | [#76345 [Bug] Spec-decode AR family (dflash / standalone_ar / target_dependent_ar / multi_module_mtp): prepare/update kernels consume idx_mapping, num_rejected and last_token_indices without bounds — OOB reads/writes and silent cross-request corruption](https://github.com/vllm-project/vllm/issues/76345) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | easy? (small text, docs or message change, clear steps to reproduce) | [#76344 [Bug] _apply_grammar_bitmask_kernel: mapping entries consumed as cu_num_logits row index without bounds — grammar bans written to out-of-range logits rows](https://github.com/vllm-project/vllm/issues/76344) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76343 [Bug] StagedWriteTensor.apply_write: row index and start offset consumed without bounds — OOB row writes and silent cross-row spill into neighboring requests' metadata](https://github.com/vllm-project/vllm/issues/76343) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76342 [Bug] ReplaySSM output-only decode: write_pos consumed unclamped (cache appends past max_cache_len) and state_batch_indices without an upper bound — OOB reads/writes across 4 buffers](https://github.com/vllm-project/vllm/issues/76342) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76341 [Bug] _prepare_input_hidden_states_and_embeddings_kernel: reprefill loop endpoint and copy window consumed without bounds — OOB sweeps, backward cache-row reads, missing idx_mapping <0 skip](https://github.com/vllm-project/vllm/issues/76341) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76340 [Bug] prepare_input_buffers: idx_mapping values are used as unbounded offsets — out-of-range reads flow into the next draft tokens](https://github.com/vllm-project/vllm/issues/76340) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76339 [Bug] cache_inputs: idx_mapping values index the cached buffers without bounds — out-of-range rows written past the tensors](https://github.com/vllm-project/vllm/issues/76339) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce) | [#76338 [Bug] pad_trailing_draft_slots writes past the slot_mappings tensor — last_token_indices / query_start_loc consumed without bounds](https://github.com/vllm-project/vllm/issues/76338) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 48 | normal? (clear steps to reproduce, a crash in one known place) | [#76337 [Bug] trace_decode_token_ids lacks a vocabulary bound — user-provided ids overwrite sampled tokens and are consumed as raw logits offsets (silent wrong logprobs, or a single-request crash)](https://github.com/vllm-project/vllm/issues/76337) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 14 have an open PR, 10 are not bug reports, 3 are claimed.
+Hidden: 5 have an open PR, 4 are not bug reports.
+
+## ClickHouse/ClickHouse
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> Read and follow the "Review Instructions" section in `.claude/skills/review/SKILL.md`.  
+> from [.github/copilot-instructions.md line 1](https://github.com/ClickHouse/ClickHouse/blob/master/.github/copilot-instructions.md#L1)
+
+> You can use AI for ClickHouse development.  
+> from [AI_POLICY.md line 3](https://github.com/ClickHouse/ClickHouse/blob/master/AI_POLICY.md#L3)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 71 | normal? (clear steps to reproduce) | [#140124 A table with a `vector_similarity` index over the new limits cannot be loaded or dropped after the upgrade to 26.11, and `system.tables` fails](https://github.com/ClickHouse/ClickHouse/issues/140124) | labelled potential bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#144903 dictIsIn/dictGetHierarchy give wrong results on cyclic hierarchies](https://github.com/ClickHouse/ClickHouse/issues/144903) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144895 Array-key dictionaries over ClickHouse source throw TOO_BIG_AST on large lookups](https://github.com/ClickHouse/ClickHouse/issues/144895) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#144892 A full filesystem cache in tmpfs can halve `max_threads` (3400 MiB cgroup modelling a 4 GiB machine): the free-memory thread limit plans from the dynamically lowered limit, not `max_server_memory_usage`](https://github.com/ClickHouse/ClickHouse/issues/144892) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#144888 `UPDATE` reading its table via `Alias`/`Merge` self-deadlocks: lock keys split](https://github.com/ClickHouse/ClickHouse/issues/144888) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144886 Queued `MATERIALIZE STATISTICS c` plus `DROP COLUMN c` wedges the mutation queue](https://github.com/ClickHouse/ClickHouse/issues/144886) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144872 `LIMIT BY` over 17-32 byte keys 1.32x slower: prefetch reruns `packFixed`](https://github.com/ClickHouse/ClickHouse/issues/144872) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144866 INSERT builds basic and uniq_v2 statistics over every row of columns that hold only defaults: a sparse column gives the same statistics and makes inserts with omitted columns up to 25% faster](https://github.com/ClickHouse/ClickHouse/issues/144866) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#144836 Parquet: field a requested `Tuple` omits is bound to another column: SIGSEGV](https://github.com/ClickHouse/ClickHouse/issues/144836) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#144833 LIKE patterns like '%a%b%' run RE2 on every candidate row; matching the literals in order makes TPC-H Q13 7-11% faster](https://github.com/ClickHouse/ClickHouse/issues/144833) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+
+Hidden: 12 have an open PR, 10 are not bug reports, 2 are closed off by labels, 1 is assigned, 1 is claimed.
 
 ## open-ani/animeko
 
@@ -356,6 +357,27 @@ Hidden: 25 are not bug reports, 2 have an open PR.
 | 43 | normal? (clear steps to reproduce) | [#2936 Flicker in AsyncImage inside LazyVerticalGrid after upgrade to 3.1.0](https://github.com/coil-kt/coil/issues/2936) | filed with a bug template, has steps to reproduce, other people hit it too |
 
 Hidden: 9 are not bug reports, 6 have an open PR, 1 is claimed.
+
+## webpack/webpack
+
+**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
+
+> AGENTS.md gives instructions to coding agents  
+> from [AGENTS.md](https://github.com/webpack/webpack/blob/main/AGENTS.md)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 71 | normal? (clear steps to reproduce) | [#24327 5.114: JS minifier drops a const's initializer when it inlines it into a call argument (SyntaxError)](https://github.com/webpack/webpack/issues/24327) | labelled regression, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#23271 `new URL('./source.js', import.meta.url)` produces a URL ending in `[object%20Module]` with a `javascript/auto` rule](https://github.com/webpack/webpack/issues/23271) | issue type is Bug, has steps to reproduce, active in the last 2 weeks |
+| 45 | normal? (clear steps to reproduce) | [#19615 CodeMirror 6 Package Deduplication Issue in Webpack](https://github.com/webpack/webpack/issues/19615) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
+| 37 | normal? (open for 5 years) | [#13813 Deduplicate chunks using resolved virtual filepath when using PnP (Yarn Berry)](https://github.com/webpack/webpack/issues/13813) | filed with a bug template, active in the last 6 months, 1 comment |
+| 30 | normal? (clear steps to reproduce, 28 comments, long thread) | [#17288 Apply same ESM/CJS interop in `.mts`/`.ts` files as in `.mjs`/`.js` files](https://github.com/webpack/webpack/issues/17288) | filed with a bug template, has steps to reproduce, active in the last 6 months, 28 comments, long thread |
+| 25 | hard? (clear steps to reproduce, 32 comments, much history to read) | [#16173 Using Webpack Module Federation breaks Workers](https://github.com/webpack/webpack/issues/16173) | maybe fixed, old claim, issue type is Bug, has steps to reproduce, merged PR #18859 mentions it, it may be fixed already, old claim by @ScriptedAlchemy with no PR since, ask before starting |
+| 25 | normal? (open for 5 years) | [#13034 Improve Persistent Caching for multiple configurations](https://github.com/webpack/webpack/issues/13034) | maybe fixed, filed with a bug template, merged PR #15460 mentions it, it may be fixed already, active in the last 2 weeks |
+| 23 | normal? (clear steps to reproduce, open for 6 years and 2 closed attempt(s)) | [#10537 Webpack 5 entry dependOn property with UMD exports does not allow AMD loader to load dependent modules](https://github.com/webpack/webpack/issues/10537) | maybe fixed, filed with a bug template, has steps to reproduce, other people hit it too, commit 4573b68 mentions it, it may be fixed on a branch already |
+| 12 | hard? (40 comments, much history to read, open for 11 years and 2 closed attempt(s)) | [#985 Unexpected behavior with linked NPM modules](https://github.com/webpack/webpack/issues/985) | maybe fixed, old claim, filed with a bug template, other people hit it too, merged PR #3266 mentions it, it may be fixed already, old claim by @vankop with no PR since, ask before starting |
+
+Hidden: 18 are not bug reports, 5 are closed off by labels, 3 have an open PR, 2 are claimed, 1 is assigned.
 
 ## bilawalsidhu/gods-eye-view
 
@@ -436,10 +458,10 @@ Hidden: 29 are not bug reports, 2 have an open PR, 1 is assigned, 1 is closed of
 | 54 | normal? (clear steps to reproduce) | [#16733 Linux/WebKitGTK: AT-SPI tree drops a modal dialog mounted in a grid fragment; bare block text reads empty (upstream WebKitGTK bugs 334497, 334498)](https://github.com/tauri-apps/tauri/issues/16733) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (clear steps to reproduce) | [#16717 [bug] macOS: a window built right after another window is destroyed can be removed by the old window's `Destroyed` (window id is the reused `NSWindow` address)](https://github.com/tauri-apps/tauri/issues/16717) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (clear steps to reproduce) | [#16708 [bug][cef][linux] Menu item accelerators never fire](https://github.com/tauri-apps/tauri/issues/16708) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
+| 54 | normal? (clear steps to reproduce) | [#16673 [bug][cef] Proxy preference persists in the profile after the app stops setting it](https://github.com/tauri-apps/tauri/issues/16673) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 53 | normal? (clear steps to reproduce) | [#16797 [bug] Frameless window (decorations: false) disappears for several frames on maximize/restore on Windows](https://github.com/tauri-apps/tauri/issues/16797) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#10744 [bug] DragDropEvent payload position is incorrect](https://github.com/tauri-apps/tauri/issues/10744) | labelled type: bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 13 are not bug reports, 12 have an open PR, 2 are claimed, 1 is closed off by labels.
+Hidden: 12 are not bug reports, 12 have an open PR, 2 are claimed, 1 is closed off by labels.
 
 ## meilisearch/meilisearch
 
@@ -463,6 +485,31 @@ Hidden: 13 are not bug reports, 12 have an open PR, 2 are claimed, 1 is closed o
 
 Hidden: 15 are not bug reports, 5 have an open PR.
 
+## nextcloud/server
+
+**AI policy: forbids ai.** The project asks for contributions made without AI tools.
+
+> AI-generated code must not include material from sources incompatible with AGPL-3.0-or-later.  
+> from [AGENTS.md line 110](https://github.com/nextcloud/server/blob/master/AGENTS.md#L110)
+
+> Submitting large AI code blobs without meaningful oversight - sometimes called "vibe coding" or "prompt dumping" - is prohibited.  
+> from [nextcloud/.github/AI_POLICY.md line 79](https://github.com/nextcloud/.github/blob/HEAD/AI_POLICY.md#L79)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 68 | normal? (clear steps to reproduce) | [#68272 [Bug]: Shared folder cache root resolves to '' for shares whose source is reached via another share → scanner removes the whole team folder from the file cache](https://github.com/nextcloud/server/issues/68272) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 68 | normal? (clear steps to reproduce) | [#68182 [Bug]: The web upgrader tries to send OCS headers after streaming progress](https://github.com/nextcloud/server/issues/68182) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 68 | normal? (clear steps to reproduce) | [#68101 S3: SeekableHttpStream silently returns a truncated file when the S3 connection closes early (no reconnect on premature EOF)](https://github.com/nextcloud/server/issues/68101) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 68 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#66693 [Bug]: Imaginary preview provider sends the start of a JPEG twice (AppendStream is rewound), resulting in mostly gray previews](https://github.com/nextcloud/server/issues/66693) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 63 | normal? (clear steps to reproduce) | [#68555 [Bug]: Interrupted overwrite of an encrypted file on object storage replaces it with the partial upload](https://github.com/nextcloud/server/issues/68555) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#68553 Saving through an editable public link fails (423) with server-side encryption, and the previous version is lost](https://github.com/nextcloud/server/issues/68553) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#68443 [Bug]: Files app: session is lost after a page reload in WebKit when the preview service worker is active (401 → 412 → login page)](https://github.com/nextcloud/server/issues/68443) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
+| 63 | normal? (clear steps to reproduce) | [#68416 [Bug]: TaskProcessing workers continue using previous AI provider after changing provider preferences](https://github.com/nextcloud/server/issues/68416) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
+| 63 | normal? (clear steps to reproduce) | [#68394 [Bug]: Unified Search Dark Mode CSS Missing Media Query](https://github.com/nextcloud/server/issues/68394) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
+| 63 | easy? (small text, docs or message change, clear steps to reproduce) | [#68367 [Bug]: Welcome email: "Set your password" is not rendered as a button in Outlook for Windows and reads like a label of "Install Client"](https://github.com/nextcloud/server/issues/68367) | labelled bug, not triaged yet (0. Needs triage), has steps to reproduce, other people hit it too |
+
+Hidden: 8 are claimed, 5 are not bug reports, 4 have an open PR, 2 are closed off by labels.
+
 ## rustdesk/rustdesk
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -476,7 +523,6 @@ Hidden: 15 are not bug reports, 5 have an open PR.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce) | [#17746 Permissions panel "Configure" button does nothing on macOS 27.3](https://github.com/rustdesk/rustdesk/issues/17746) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 63 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#17756 macOS: Shift + mouse wheel does not scroll horizontally (1.5.5)](https://github.com/rustdesk/rustdesk/issues/17756) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 63 | normal? (concurrency or race condition, clear steps to reproduce) | [#17716 Windows 11 → macOS: Firefox Copy Image loses image data during clipboard synchronization](https://github.com/rustdesk/rustdesk/issues/17716) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (hard to reproduce, clear steps to reproduce) | [#17701 [Linux Wayland][DRM] Intermittent black screen and stuck reconnects from Windows](https://github.com/rustdesk/rustdesk/issues/17701) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 63 | normal? (clear steps to reproduce) | [#17649 Frequent remote desktop disconnections when interacting with an active SSH terminal on Ubuntu 25.04 — RustDesk 1.5.5 (X11 and Wayland)](https://github.com/rustdesk/rustdesk/issues/17649) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
@@ -485,8 +531,9 @@ Hidden: 15 are not bug reports, 5 have an open PR.
 | 59 | easy? (small text, docs or message change, clear steps to reproduce) | [#17338 Windows -> Terminal (beta) - Color](https://github.com/rustdesk/rustdesk/issues/17338) | labelled bug, has steps to reproduce, active in the last 2 months, 2 comments |
 | 59 | normal? (clear steps to reproduce) | [#16643 [iPadOS 1.5.0] Magic Mouse 2 single clicks register as double clicks when controlling Windows](https://github.com/rustdesk/rustdesk/issues/16643) | labelled bug, has steps to reproduce, active in the last 2 months, 3 comments |
 | 54 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#16953 Android to macOS: on-screen Ctrl+Left/Right fails to switch Spaces](https://github.com/rustdesk/rustdesk/issues/16953) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
+| 53 | normal? (clear steps to reproduce) | [#17582 Windows 11 service install: incoming clipboard is applied but never reaches the desktop clipboard](https://github.com/rustdesk/rustdesk/issues/17582) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 
-Hidden: 17 have an open PR, 4 are claimed, 2 are not bug reports, 1 is closed off by labels, 1 is assigned.
+Hidden: 17 have an open PR, 5 are claimed, 2 are not bug reports, 1 is closed off by labels, 1 is assigned.
 
 ## dotnet/efcore
 
@@ -594,7 +641,7 @@ Hidden: 19 have an open PR, 15 are not bug reports, 1 is claimed.
 |---|---|---|---|
 | 63 | normal? (clear steps to reproduce) | [#9497 Implement comprehensive job search with availability verification and employer-first ranking](https://github.com/career-ops-hq/career-ops/issues/9497) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 
-Hidden: 27 are not bug reports, 12 have an open PR.
+Hidden: 26 are not bug reports, 13 have an open PR.
 
 ## danielmiessler/SecLists
 
@@ -703,11 +750,10 @@ Hidden: 27 are not bug reports, 8 have an open PR, 1 is claimed.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 63 | normal? (clear steps to reproduce) | [#43560 Apache Doris: deleting an index in the table editor fails with "mismatched input '.' expecting 'ON'"](https://github.com/dbeaver/dbeaver/issues/43560) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 63 | normal? (clear steps to reproduce) | [#43559 Certiv IndentGuide plugin disabled in new DBeaver versions](https://github.com/dbeaver/dbeaver/issues/43559) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#40597 Crash when repeatedly clicking JSONB cell in data grid (PostgreSQL)](https://github.com/dbeaver/dbeaver/issues/40597) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 
-Hidden: 20 are closed off by labels, 7 are not bug reports, 5 are assigned, 4 have an open PR, 1 is claimed.
+Hidden: 20 are closed off by labels, 7 are not bug reports, 5 have an open PR, 5 are assigned, 1 is claimed.
 
 ## grafana/grafana
 
@@ -831,7 +877,7 @@ Hidden: 33 are not bug reports, 2 are claimed.
 | 53 | normal? (clear steps to reproduce) | [#16809 [Bug] [Dubbo-python] An unreachable check=false registry holds startup for minutes, and other defects](https://github.com/apache/dubbo/issues/16809) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 51 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#16597 [Bug] Dubbo 3.3.7 managed Fastjson2 fails to decode collection fields with TYPED_ANY](https://github.com/apache/dubbo/issues/16597) | maybe fixed, filed with a bug template, has steps to reproduce, has an error log or stack trace, other people hit it too |
 
-Hidden: 31 have an open PR, 4 are not bug reports, 1 is claimed.
+Hidden: 29 have an open PR, 6 are not bug reports, 1 is claimed.
 
 ## meta/fresco
 
@@ -859,7 +905,7 @@ Hidden: 12 are not bug reports, 2 have an open PR, 1 is claimed.
 |---|---|---|---|
 | 60 | normal? (a single bug with no special signs) | [#56475 AuthenticationManagementResource.updateRequiredAction should not allow chaging alias or providerId](https://github.com/keycloak/keycloak/issues/56475) | filed with a bug template, maintainers marked it priority/important, active in the last 2 weeks, 0 comments |
 
-Hidden: 30 are not bug reports, 4 have an open PR, 4 are claimed, 1 is assigned.
+Hidden: 29 are not bug reports, 5 have an open PR, 3 are claimed, 2 are assigned.
 
 ## ggml-org/whisper.cpp
 
@@ -897,12 +943,12 @@ Hidden: 23 are not bug reports, 8 are closed off by labels, 3 have an open PR.
 | 58 | normal? (clear steps to reproduce) | [#35359 Misc. bug: cann: HBM pool buffer under-allocation in ggml_cann_group_norm and ggml_cann_max_pool2d](https://github.com/ggml-org/llama.cpp/issues/35359) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35341 Eval bug: RISC-V SpacemiT K3: stack smashing in llama_context::decode on the A100/IME2 path (X100/IME1 fine)](https://github.com/ggml-org/llama.cpp/issues/35341) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#35284 Misc. bug: invalid device: SYCL2](https://github.com/ggml-org/llama.cpp/issues/35284) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#35043 Misc. bug: resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled](https://github.com/ggml-org/llama.cpp/issues/35043) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (regression, may need bisecting, clear steps to reproduce) | [#34755 [Bug] llama-server crashes with stack overflow (0xc00000fd) on first request when model layers are offloaded to system RAM (regression between b13043 and b13265)](https://github.com/ggml-org/llama.cpp/issues/34755) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#33871 Eval bug: CUDA illegal memory access on ~20K token prefill with Qwen4-35B-A3B (qwen4exp) when -fa on, OK with -fa off](https://github.com/ggml-org/llama.cpp/issues/33871) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
 | 58 | hard? (performance work, needs profiling, regression, may need bisecting) | [#33251 Misc. bug: Performance regression: Vulkan benchmark slowdown between b12359 and b12774](https://github.com/ggml-org/llama.cpp/issues/33251) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (hard to reproduce, clear steps to reproduce) | [#31509 Eval bug: vulkan: random all-NaN logits on Radeon 680M, gone with integer dot product disabled](https://github.com/ggml-org/llama.cpp/issues/31509) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
 
-Hidden: 10 have an open PR, 9 are not bug reports, 5 are closed off by labels, 1 is assigned, 1 is claimed.
+Hidden: 10 have an open PR, 9 are not bug reports, 4 are closed off by labels, 1 is assigned, 1 is claimed.
 
 ## nexu-io/open-design
 
@@ -916,11 +962,12 @@ Hidden: 10 have an open PR, 9 are not bug reports, 5 are closed off by labels, 1
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 58 | normal? (clear steps to reproduce) | [#9976 [Bug] amr-link: paid annual workspace returns 503 `upstream_rate_limited` after every single large request; a control account runs 4/4 OK](https://github.com/nexu-io/open-design/issues/9976) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#9354 [Bug]: Cloud Responses API returns HTTP 400 for namespaced custom tools on deepseek-v4.1-flash (Codex)](https://github.com/nexu-io/open-design/issues/9354) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 55 | normal? (a single bug with no special signs) | [#9623 [Bug]: OpenDesign Cloud API gateway returned HTTP 524 (origin response timeout)](https://github.com/nexu-io/open-design/issues/9623) | labelled bug, other people hit it too, active in the last 2 weeks |
 | 53 | normal? (clear steps to reproduce) | [#10055 [Bug]: Claude Code shows as "not authenticated" when auth comes from ~/.zshrc exports (GUI launch does not inherit shell env)](https://github.com/nexu-io/open-design/issues/10055) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 
-Hidden: 22 are closed off by labels, 10 have an open PR, 5 are not bug reports.
+Hidden: 22 are closed off by labels, 9 have an open PR, 5 are not bug reports.
 
 ## rtk-ai/rtk
 
@@ -935,51 +982,10 @@ Hidden: 22 are closed off by labels, 10 have an open PR, 5 are not bug reports.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 58 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#4627 Claude Code auto mode: each Bash call the hook rewrites loses the server-side review and gets its own local classifier request](https://github.com/rtk-ai/rtk/issues/4627) | labelled bug, maintainers marked it priority:medium, waiting on the reporter (needs-info), has steps to reproduce |
+| 48 | normal? (clear steps to reproduce, a crash in one known place) | [#5576 ESLint crash (exit 2, empty stdout) is shown as "JSON parse failed"; stderr is hidden](https://github.com/rtk-ai/rtk/issues/5576) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 40 | normal? (a crash in one known place) | [#5526 v1.4.0 x86_64 Linux binaries crash with SIGILL on CPUs without AVX2](https://github.com/rtk-ai/rtk/issues/5526) | title describes a bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 23 are not bug reports, 13 have an open PR, 2 are closed off by labels.
-
-## webpack/webpack
-
-**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
-
-> AGENTS.md gives instructions to coding agents  
-> from [AGENTS.md](https://github.com/webpack/webpack/blob/main/AGENTS.md)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 58 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#23271 `new URL('./source.js', import.meta.url)` produces a URL ending in `[object%20Module]` with a `javascript/auto` rule](https://github.com/webpack/webpack/issues/23271) | issue type is Bug, has steps to reproduce, active in the last 2 weeks |
-| 45 | normal? (clear steps to reproduce) | [#19615 CodeMirror 6 Package Deduplication Issue in Webpack](https://github.com/webpack/webpack/issues/19615) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
-| 37 | normal? (open for 5 years) | [#13813 Deduplicate chunks using resolved virtual filepath when using PnP (Yarn Berry)](https://github.com/webpack/webpack/issues/13813) | filed with a bug template, active in the last 6 months, 1 comment |
-| 30 | normal? (clear steps to reproduce, 28 comments, long thread) | [#17288 Apply same ESM/CJS interop in `.mts`/`.ts` files as in `.mjs`/`.js` files](https://github.com/webpack/webpack/issues/17288) | filed with a bug template, has steps to reproduce, active in the last 6 months, 28 comments, long thread |
-| 25 | hard? (clear steps to reproduce, 32 comments, much history to read) | [#16173 Using Webpack Module Federation breaks Workers](https://github.com/webpack/webpack/issues/16173) | maybe fixed, old claim, issue type is Bug, has steps to reproduce, merged PR #18859 mentions it, it may be fixed already, old claim by @ScriptedAlchemy with no PR since, ask before starting |
-| 25 | normal? (open for 5 years) | [#13034 Improve Persistent Caching for multiple configurations](https://github.com/webpack/webpack/issues/13034) | maybe fixed, filed with a bug template, merged PR #15460 mentions it, it may be fixed already, active in the last 2 weeks |
-| 23 | normal? (clear steps to reproduce, open for 6 years and 2 closed attempt(s)) | [#10537 Webpack 5 entry dependOn property with UMD exports does not allow AMD loader to load dependent modules](https://github.com/webpack/webpack/issues/10537) | maybe fixed, filed with a bug template, has steps to reproduce, other people hit it too, commit 4573b68 mentions it, it may be fixed on a branch already |
-| 12 | hard? (40 comments, much history to read, open for 11 years and 2 closed attempt(s)) | [#985 Unexpected behavior with linked NPM modules](https://github.com/webpack/webpack/issues/985) | maybe fixed, old claim, filed with a bug template, other people hit it too, merged PR #3266 mentions it, it may be fixed already, old claim by @vankop with no PR since, ask before starting |
-
-Hidden: 18 are not bug reports, 5 are closed off by labels, 3 have an open PR, 2 are claimed, 1 is assigned.
-
-## elastic/elasticsearch
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> You may use LLMs to assist with your contribution, but you must add value to the contribution yourself too.  
-> from [CONTRIBUTING.md line 926](https://github.com/elastic/elasticsearch/blob/main/CONTRIBUTING.md#L926)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 56 | normal? (clear steps to reproduce) | [#171263 [CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckFilterIsApplied} failing](https://github.com/elastic/elasticsearch/issues/171263) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 56 | normal? (clear steps to reproduce) | [#171249 [CI] CsvFillNullIT test {csv-spec:exemplars.onlyMetricsOfDataStreamWithoutExemplars} failing](https://github.com/elastic/elasticsearch/issues/171249) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 56 | normal? (clear steps to reproduce) | [#171240 [CI] CsvFillNullIT test {csv-spec:exemplars.overTimeAggregationInOuterAggregation} failing](https://github.com/elastic/elasticsearch/issues/171240) | title describes a bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 46 | normal? (clear steps to reproduce) | [#171203 [CI] TimeSeriesIT testAggregationEmitPartialResultPeriodically failing](https://github.com/elastic/elasticsearch/issues/171203) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, a maintainer confirmed it in a comment |
-| 38 | normal? (clear steps to reproduce) | [#171247 [CI] SearchWithRandomIOExceptionsIT testRandomDirectoryIOExceptions failing](https://github.com/elastic/elasticsearch/issues/171247) | maybe fixed, title describes a bug, has steps to reproduce, a maintainer confirmed it in a comment, commit ce34730 mentions it, it may be fixed on a branch already |
-| 36 | normal? (clear steps to reproduce) | [#171272 [CI] CsvFillNullIT test {csv-spec:exemplars.metricsWithoutExemplarDataStreamWildcard} failing](https://github.com/elastic/elasticsearch/issues/171272) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 15c695f mentions it, it may be fixed on a branch already |
-| 36 | normal? (clear steps to reproduce) | [#171267 [CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckOnOtherMetricSelectsNothing} failing](https://github.com/elastic/elasticsearch/issues/171267) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 4d10a18 mentions it, it may be fixed on a branch already |
-| 36 | normal? (clear steps to reproduce) | [#171265 [CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithoutExemplarDataStream} failing](https://github.com/elastic/elasticsearch/issues/171265) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 22f7de0 mentions it, it may be fixed on a branch already |
-| 36 | normal? (clear steps to reproduce) | [#171259 [CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilter} failing](https://github.com/elastic/elasticsearch/issues/171259) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit 6534b53 mentions it, it may be fixed on a branch already |
-| 36 | normal? (clear steps to reproduce) | [#171245 [CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithTimeseries} failing](https://github.com/elastic/elasticsearch/issues/171245) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit e4b9a2d mentions it, it may be fixed on a branch already |
-
-Hidden: 12 have an open PR, 9 are not bug reports, 4 are assigned, 3 are claimed.
+Hidden: 22 are not bug reports, 13 have an open PR, 2 are closed off by labels.
 
 ## denoland/deno
 
@@ -1052,18 +1058,16 @@ Hidden: 26 are not bug reports, 7 are assigned, 4 have an open PR.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 55 | normal? (a single bug with no special signs) | [#76255 [Bug]: macOS: System default Claude login is "not found" when Orca is launched via Raycast; Finder, Dock, `open -a` and terminal launches all work](https://github.com/stablyai/orca/issues/76255) | labelled bug, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#76252 [Bug]: Local legacy-repo folder project removal is a no-op on 1.4.316](https://github.com/stablyai/orca/issues/76252) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#76221 [Bug]: Main process hangs (native memory growth, ~50% CPU while idle) after resuming a long Codex conversation in native chat](https://github.com/stablyai/orca/issues/76221) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 55 | normal? (a single bug with no special signs) | [#76255 [Bug]: macOS: System default Claude login is "not found" when Orca is launched via Raycast; Finder, Dock, `open -a` and terminal launches all work](https://github.com/stablyai/orca/issues/76255) | labelled bug, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#76252 [Bug]: Local legacy-repo folder project removal is a no-op on 1.4.316](https://github.com/stablyai/orca/issues/76252) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 53 | normal? (clear steps to reproduce) | [#71569 [Bug]: Chat keeps showing Claude usage limit after the API key is replaced; only switching to Codex and back clears it](https://github.com/stablyai/orca/issues/71569) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#70691 [Bug]: Starting a new Home Chat silently aborts pending inter-bot handoffs, injects raw English system errors into the sender Bot chat, and leaves the sender spinning](https://github.com/stablyai/orca/issues/70691) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 53 | normal? (clear steps to reproduce) | [#69863 [Bug]: Stale finished background task keeps Bot Home Chat in abnormal state and blocks starting a new Home Chat](https://github.com/stablyai/orca/issues/69863) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#52252 Worker terminals: set a title at worker-start, or a conditional terminal rename (dispatch and expected-title checks)](https://github.com/stablyai/orca/issues/52252) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 50 | hard? (performance work, needs profiling) | [#76186 [Bug]: High Codex CPU usage and SSH failure inside Orca on Windows](https://github.com/stablyai/orca/issues/76186) | labelled bug, active in the last 2 weeks |
+| 48 | normal? (clear steps to reproduce) | [#76277 Locked login keyring makes all browser tab creation fail with browser_session_cookie_restore_unread](https://github.com/stablyai/orca/issues/76277) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 48 | normal? (clear steps to reproduce) | [#70777 [Bug]: OpenCode 2 worker composer shows a different model from its native turns](https://github.com/stablyai/orca/issues/70777) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 43 | normal? (performance work, needs profiling, clear steps to reproduce) | [#70352 [Bug]: Bot Chat keeps showing "Working..." after the agent finished, and the loader lags](https://github.com/stablyai/orca/issues/70352) | title describes a bug, has steps to reproduce, active in the last 2 weeks |
-| 40 | easy? (small text, docs or message change) | [#70880 [Bug]: Bot-group ping on a GitHub PR emits multiple comments per question (claim placeholder + interim dispatch + duplicated result), even when a specific bot is named](https://github.com/stablyai/orca/issues/70880) | title describes a bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 15 have an open PR, 14 are not bug reports, 1 is assigned.
+Hidden: 17 are not bug reports, 15 have an open PR.
 
 ## dotnet/roslyn
 
@@ -1193,44 +1197,6 @@ Hidden: 33 are not bug reports, 6 have an open PR.
 | 45 | hard? (security sensitive, hard to reproduce) | [#66845 Intermittent crash on out/doc/llms.txt target on RISC-V](https://github.com/nodejs/node/issues/66845) | title describes a bug, other people hit it too, active in the last 2 weeks, 2 comments |
 
 Hidden: 11 have an open PR, 9 are not bug reports, 8 are closed off by labels, 1 is claimed.
-
-## microsoft/vscode
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> So are planned settings such as a rollout percentage.  
-> from [.github/copilot-instructions.md line 174](https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md#L174)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 53 | normal? (clear steps to reproduce) | [#354477 Pylance semantic highlighting is missing on the original side of side-by-side Python diffs](https://github.com/microsoft/vscode/issues/354477) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-
-Hidden: 19 are assigned, 14 are not bug reports, 6 have an open PR.
-
-## ClickHouse/ClickHouse
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> Read and follow the "Review Instructions" section in `.claude/skills/review/SKILL.md`.  
-> from [.github/copilot-instructions.md line 1](https://github.com/ClickHouse/ClickHouse/blob/master/.github/copilot-instructions.md#L1)
-
-> You can use AI for ClickHouse development.  
-> from [AI_POLICY.md line 3](https://github.com/ClickHouse/ClickHouse/blob/master/AI_POLICY.md#L3)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#144892 A full filesystem cache in tmpfs can halve `max_threads` (3400 MiB cgroup modelling a 4 GiB machine): the free-memory thread limit plans from the dynamically lowered limit, not `max_server_memory_usage`](https://github.com/ClickHouse/ClickHouse/issues/144892) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#144888 `UPDATE` reading its table via `Alias`/`Merge` self-deadlocks: lock keys split](https://github.com/ClickHouse/ClickHouse/issues/144888) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144886 Queued `MATERIALIZE STATISTICS c` plus `DROP COLUMN c` wedges the mutation queue](https://github.com/ClickHouse/ClickHouse/issues/144886) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144872 `LIMIT BY` over 17-32 byte keys 1.32x slower: prefetch reruns `packFixed`](https://github.com/ClickHouse/ClickHouse/issues/144872) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144866 INSERT builds basic and uniq_v2 statistics over every row of columns that hold only defaults: a sparse column gives the same statistics and makes inserts with omitted columns up to 25% faster](https://github.com/ClickHouse/ClickHouse/issues/144866) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#144836 Parquet: field a requested `Tuple` omits is bound to another column: SIGSEGV](https://github.com/ClickHouse/ClickHouse/issues/144836) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144833 LIKE patterns like '%a%b%' run RE2 on every candidate row; matching the literals in order makes TPC-H Q13 7-11% faster](https://github.com/ClickHouse/ClickHouse/issues/144833) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144819 Merge window read: dropping the parent shifts later columns into wrong slots](https://github.com/ClickHouse/ClickHouse/issues/144819) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#144786 Filesystem cache: reruns of a scan larger than the cache never hit; opt-in setting to keep a query's own entries](https://github.com/ClickHouse/ClickHouse/issues/144786) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 53 | normal? (clear steps to reproduce) | [#144777 Compact-part INSERT permutes and scans columns that hold only defaults: skipping them, as #134375 does for Wide parts, makes 10,000-row inserts with omitted columns 6-16% faster](https://github.com/ClickHouse/ClickHouse/issues/144777) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-
-Hidden: 15 have an open PR, 9 are not bug reports, 2 are closed off by labels, 1 is assigned, 1 is claimed.
 
 ## Significant-Gravitas/AutoGPT
 
@@ -1403,6 +1369,21 @@ Hidden: 14 are not bug reports, 7 are assigned, 1 has an open PR.
 
 Hidden: 33 are not bug reports, 1 has an open PR.
 
+## elastic/elasticsearch
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> You may use LLMs to assist with your contribution, but you must add value to the contribution yourself too.  
+> from [CONTRIBUTING.md line 926](https://github.com/elastic/elasticsearch/blob/main/CONTRIBUTING.md#L926)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 46 | normal? (clear steps to reproduce) | [#171203 [CI] TimeSeriesIT testAggregationEmitPartialResultPeriodically failing](https://github.com/elastic/elasticsearch/issues/171203) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, a maintainer confirmed it in a comment |
+| 38 | normal? (clear steps to reproduce) | [#171247 [CI] SearchWithRandomIOExceptionsIT testRandomDirectoryIOExceptions failing](https://github.com/elastic/elasticsearch/issues/171247) | maybe fixed, title describes a bug, has steps to reproduce, a maintainer confirmed it in a comment, commit ce34730 mentions it, it may be fixed on a branch already |
+| 36 | easy? (clear steps to reproduce, stack trace points at one file) | [#171285 [CI] IntoTypesIT testEveryTypeIsWrittenTwiceToADynamicDestination failing](https://github.com/elastic/elasticsearch/issues/171285) | maybe fixed, title describes a bug, has steps to reproduce, has an error log or stack trace, commit c64c5b5 mentions it, it may be fixed on a branch already |
+
+Hidden: 14 are assigned, 12 have an open PR, 8 are not bug reports, 3 are claimed.
+
 ## ankidroid/Anki-Android
 
 **AI policy: forbids ai.** The project asks for contributions made without AI tools.
@@ -1492,6 +1473,17 @@ No open bug looks ready to pick up.
 
 Hidden: 21 are closed off by labels, 11 are not bug reports, 8 have an open PR.
 
+## microsoft/vscode
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> So are planned settings such as a rollout percentage.  
+> from [.github/copilot-instructions.md line 174](https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md#L174)
+
+No open bug looks ready to pick up.
+
+Hidden: 20 are assigned, 14 are not bug reports, 6 have an open PR.
+
 ## excalidraw/excalidraw
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -1501,7 +1493,7 @@ Hidden: 21 are closed off by labels, 11 are not bug reports, 8 have an open PR.
 
 No open bug looks ready to pick up.
 
-Hidden: 21 are not bug reports, 19 have an open PR.
+Hidden: 22 are not bug reports, 18 have an open PR.
 
 ## langchain-ai/langchain
 

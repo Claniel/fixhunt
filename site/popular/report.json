@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T13:35:53Z",
+  "generated": "2026-12-21T13:56:07Z",
   "source": "the popular preset",
   "preset": "popular",
   "settings": {
@@ -20,7 +20,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "error": null,
       "description": ":books: Freely available programming books",
-      "stars": 404072,
+      "stars": 404073,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-17",
@@ -56,7 +56,7 @@
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "error": null,
       "description": "Curated list of project-based tutorials",
-      "stars": 291932,
+      "stars": 291934,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -258,7 +258,7 @@
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "error": null,
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188658,
+      "stars": 188659,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -583,7 +583,7 @@
       "url": "https://github.com/langchain-ai/langchain",
       "error": null,
       "description": "The agent engineering platform.",
-      "stars": 151025,
+      "stars": 151026,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -691,14 +691,14 @@
       "url": "https://github.com/vllm-project/vllm",
       "error": null,
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stars": 99259,
+      "stars": 99262,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 6429,
-        "outside_prs_90d": 59,
+        "merged_prs_90d": 6432,
+        "outside_prs_90d": 61,
         "outside_authors": 45,
         "sampled": 100
       },
@@ -786,87 +786,83 @@
           "https://docs.vllm.ai/en/latest/contributing"
         ]
       },
-      "open_issues": 3535,
+      "open_issues": 3571,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#76228",
-          "number": 76228,
-          "title": "[Bug] [Performance]：accepted_tokens[accepted_tokens == -1] = 0 in RejectionSampler triggers implicit  performance degradation",
-          "url": "https://github.com/vllm-project/vllm/issues/76228",
+          "ref": "#76303",
+          "number": 76303,
+          "title": "[Bug]: DFlash draft with compressed-tensors Hadamard transform gets 0% acceptance - draft quant config never receives `packed_modules_mapping`",
+          "url": "https://github.com/vllm-project/vllm/issues/76303",
           "labels": [
-            "bug"
+            "bug",
+            "quantization"
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 1,
+          "comments": 0,
           "score": 71,
           "reasons": [
             "labelled bug",
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "1 comment"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "normal",
+            "level": "hard",
             "explicit": false,
             "reasons": [
-              "performance work, needs profiling",
+              "security sensitive",
               "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#74211",
-          "number": 74211,
-          "title": "[Bug] Zero-size last dim SIGFPEs (exit 136) in ten norm/quantization launchers — numel()/hidden_size division with no zero guard",
-          "url": "https://github.com/vllm-project/vllm/issues/74211",
-          "labels": [
-            "bug",
-            "quantization"
-          ],
-          "created": "2026-12-14",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 68,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76299",
-          "number": 76299,
-          "title": "[Bug]: concat_mla_q accepts nope_dim != 512 (silently miswriting nope_dim=1024, failing on 0) and omits vector-alignment checks on strided views",
-          "url": "https://github.com/vllm-project/vllm/issues/76299",
+          "ref": "#76345",
+          "number": 76345,
+          "title": "[Bug] Spec-decode AR family (dflash / standalone_ar / target_dependent_ar / multi_module_mtp): prepare/update kernels consume idx_mapping, num_rejected and last_token_indices without bounds — OOB reads/writes and silent cross-request corruption",
+          "url": "https://github.com/vllm-project/vllm/issues/76345",
           "labels": [],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
-          "score": 61,
+          "score": 48,
           "reasons": [
-            "filed with a bug template",
+            "title describes a bug",
             "has steps to reproduce",
-            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76344",
+          "number": 76344,
+          "title": "[Bug] _apply_grammar_bitmask_kernel: mapping entries consumed as cu_num_logits row index without bounds — grammar bans written to out-of-range logits rows",
+          "url": "https://github.com/vllm-project/vllm/issues/76344",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
           ],
@@ -884,26 +880,188 @@
           }
         },
         {
-          "ref": "#76298",
-          "number": 76298,
-          "title": "[Bug] recompute_w_u_fwd (KDA chunk path, kimi_k3 nvidia/amd + glm5next copies) silently computes wrong results for non-contiguous k / v / gk / beta / A (flat-offset loads, no stride checks); gk=None crashes kernel compilation despite the Optional signature",
-          "url": "https://github.com/vllm-project/vllm/issues/76298",
-          "labels": [
-            "rocm",
-            "nvidia",
-            "kimi",
-            "glm"
-          ],
+          "ref": "#76343",
+          "number": 76343,
+          "title": "[Bug] StagedWriteTensor.apply_write: row index and start offset consumed without bounds — OOB row writes and silent cross-row spill into neighboring requests' metadata",
+          "url": "https://github.com/vllm-project/vllm/issues/76343",
+          "labels": [],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 1,
-          "score": 56,
+          "comments": 0,
+          "score": 48,
           "reasons": [
             "title describes a bug",
             "has steps to reproduce",
-            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "1 comment"
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76342",
+          "number": 76342,
+          "title": "[Bug] ReplaySSM output-only decode: write_pos consumed unclamped (cache appends past max_cache_len) and state_batch_indices without an upper bound — OOB reads/writes across 4 buffers",
+          "url": "https://github.com/vllm-project/vllm/issues/76342",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76341",
+          "number": 76341,
+          "title": "[Bug] _prepare_input_hidden_states_and_embeddings_kernel: reprefill loop endpoint and copy window consumed without bounds — OOB sweeps, backward cache-row reads, missing idx_mapping <0 skip",
+          "url": "https://github.com/vllm-project/vllm/issues/76341",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76340",
+          "number": 76340,
+          "title": "[Bug] prepare_input_buffers: idx_mapping values are used as unbounded offsets — out-of-range reads flow into the next draft tokens",
+          "url": "https://github.com/vllm-project/vllm/issues/76340",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76339",
+          "number": 76339,
+          "title": "[Bug] cache_inputs: idx_mapping values index the cached buffers without bounds — out-of-range rows written past the tensors",
+          "url": "https://github.com/vllm-project/vllm/issues/76339",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76338",
+          "number": 76338,
+          "title": "[Bug] pad_trailing_draft_slots writes past the slot_mappings tensor — last_token_indices / query_start_loc consumed without bounds",
+          "url": "https://github.com/vllm-project/vllm/issues/76338",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76337",
+          "number": 76337,
+          "title": "[Bug] trace_decode_token_ids lacks a vocabulary bound — user-provided ids overwrite sampled tokens and are consumed as raw logits offsets (silent wrong logprobs, or a single-request crash)",
+          "url": "https://github.com/vllm-project/vllm/issues/76337",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -914,107 +1072,15 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce",
-              "crash with a stack trace to start from"
+              "a crash in one known place"
             ]
           }
         },
         {
-          "ref": "#76011",
-          "number": 76011,
-          "title": "[Bug]: rms_norm_per_block_quant returns wrong scales without any error when hidden_size / group_size exceeds the block size (division by zero in the kernel)",
-          "url": "https://github.com/vllm-project/vllm/issues/76011",
-          "labels": [
-            "quantization"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76296",
-          "number": 76296,
-          "title": "[Bug] beam_rms_norm (Beam draft path, nvidia + amd copies) silently computes wrong results for a non-contiguous weight (flat weight load while x strides are asserted/plumbed)",
-          "url": "https://github.com/vllm-project/vllm/issues/76296",
-          "labels": [
-            "rocm",
-            "nvidia"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76295",
-          "number": 76295,
-          "title": "[Bug] beam_silu_mul (Beam DFlash2 draft path, nvidia + amd copies) silently computes wrong results for non-contiguous input (flat-offset loads, zero stride checks)",
-          "url": "https://github.com/vllm-project/vllm/issues/76295",
-          "labels": [
-            "rocm",
-            "nvidia"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76294",
-          "number": 76294,
-          "title": "[Bug] vendored flash_linear_attention ops (GDN path) silently miscompute for non-contiguous inputs and strided cu_seqlens (raw flat-offset loads in 7+ files, zero validation)",
-          "url": "https://github.com/vllm-project/vllm/issues/76294",
+          "ref": "#76336",
+          "number": 76336,
+          "title": "[Bug] apply_thinking_budget: strides ignored on budget/marker tensors, and reasoning_end_token_ids values are used as unvalidated logits offsets (1e9 forced write crosses into the next request's row)",
+          "url": "https://github.com/vllm-project/vllm/issues/76336",
           "labels": [],
           "created": "2026-12-21",
           "updated": "2026-12-21",
@@ -1039,132 +1105,547 @@
           }
         },
         {
-          "ref": "#76293",
-          "number": 76293,
-          "title": "[Bug] fused_eh_norm (MTP input fusion, deepseek_v32 / glm5next) silently misreads non-contiguous enorm_w / hnorm_w (flat weight loads while activations get strides)",
-          "url": "https://github.com/vllm-project/vllm/issues/76293",
-          "labels": [
-            "deepseek",
-            "glm"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76291",
-          "number": 76291,
-          "title": "[Bug] vllm.models.inkling.ops.norm (rmsnorm / add_rmsnorm / embed_rmsnorm) ignore tensor strides — silently wrong (catastrophic for strided weights)",
-          "url": "https://github.com/vllm-project/vllm/issues/76291",
-          "labels": [
-            "inkling"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76290",
-          "number": 76290,
-          "title": "[Bug] vllm.models.inkling.ops.mm_towers (dmel_embed_sum_norm / rmsnorm_gelu) ignore strides of the weight tensors — silent wrong output on strided views",
-          "url": "https://github.com/vllm-project/vllm/issues/76290",
-          "labels": [
-            "inkling"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76289",
-          "number": 76289,
-          "title": "[Bug] vllm.models.inkling.ops.sink_silu_mul_epilogue ignores strides of the 1-D per-expert alphas/ratios tensors — silent wrong output on strided views",
-          "url": "https://github.com/vllm-project/vllm/issues/76289",
-          "labels": [
-            "inkling"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76288",
-          "number": 76288,
-          "title": "[Bug] moe_lora_align_block_size writes sorted_token_ids assuming contiguity / step-1 layout",
-          "url": "https://github.com/vllm-project/vllm/issues/76288",
+          "ref": "#76335",
+          "number": 76335,
+          "title": "[Bug] _compact_sampling_mask_kernel uses cu_num_logits as an unvalidated source-row index — out-of-range rows silently feed the sampling mask",
+          "url": "https://github.com/vllm-project/vllm/issues/76335",
           "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76334",
+          "number": 76334,
+          "title": "[Bug] get_prompt_logprobs_token_ids: num_computed_tokens is used as an unvalidated read offset into all_token_ids",
+          "url": "https://github.com/vllm-project/vllm/issues/76334",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76333",
+          "number": 76333,
+          "title": "[Bug] XPress argmax kernels ignore strides: blk writes land outside the view, base/cand column strides silently change the drafted token",
+          "url": "https://github.com/vllm-project/vllm/issues/76333",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76332",
+          "number": 76332,
+          "title": "[Bug] apply_logit_bias uses logit_bias/stop/allowed token ids as unvalidated logits offsets — out-of-range ids write into the next request's row",
+          "url": "https://github.com/vllm-project/vllm/issues/76332",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76331",
+          "number": 76331,
+          "title": "[Bug] apply_penalties silently reads wrong penalty / input_ids values for non-contiguous tensors (strides ignored)",
+          "url": "https://github.com/vllm-project/vllm/issues/76331",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76330",
+          "number": 76330,
+          "title": "[Bug] apply_min_p silently reads wrong min_p values for non-contiguous tensors (strides ignored, log(min_p)=NaN disables the filter)",
+          "url": "https://github.com/vllm-project/vllm/issues/76330",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76328",
+          "number": 76328,
+          "title": "[Bug] rejection_sample silently reads wrong temperature/seed values for non-contiguous tensors — spec-decode acceptance decisions flip",
+          "url": "https://github.com/vllm-project/vllm/issues/76328",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76327",
+          "number": 76327,
+          "title": "[Bug] philox_gumbel_sample: seeds stride ignored, unbounded request slot — silent wrong tokens and out-of-bounds logits-cache writes",
+          "url": "https://github.com/vllm-project/vllm/issues/76327",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76326",
+          "number": 76326,
+          "title": "[Bug] gumbel_sample / apply_temperature: temperature/seed strides ignored and expanded_idx_mapping has no upper bound — silent wrong sampling and out-of-bounds cache writes",
+          "url": "https://github.com/vllm-project/vllm/issues/76326",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76325",
+          "number": 76325,
+          "title": "[Bug] apply_top_k_top_p_triton silently reads wrong per-row k/p values for non-contiguous k/p tensors (strides ignored)",
+          "url": "https://github.com/vllm-project/vllm/issues/76325",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76324",
+          "number": 76324,
+          "title": "[Bug] build_prefill_topk_ragged_indices trusts block_table width/ids: short tables silently compute slots from the wrong page, garbage page ids propagate into ragged indices",
+          "url": "https://github.com/vllm-project/vllm/issues/76324",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76323",
+          "number": 76323,
+          "title": "[Bug] build_ragged_indices_from_dense silently drops valid entries for non-contiguous (column-strided) indices",
+          "url": "https://github.com/vllm-project/vllm/issues/76323",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76322",
+          "number": 76322,
+          "title": "[Bug] triton_reshape_and_cache_flash: no slot upper bound (silent OOB write past the pool, same face as the CUDA kernel), slot_mapping/key strides not plumbed",
+          "url": "https://github.com/vllm-project/vllm/issues/76322",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76320",
+          "number": 76320,
+          "title": "[Bug] stage_prefill_pages (step5 sparse prefill staging) does no page-id validation: out-of-range ids silently stage zero/garbage pages, negative/far ids CUDA IMA",
+          "url": "https://github.com/vllm-project/vllm/issues/76320",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76319",
+          "number": 76319,
+          "title": "[Bug] chunk_kda_scaled_dot_kkt_fwd silently misreads strided q/k/gk/beta/cu_seqlens (FLA-vendored KDA chunk, 3 copies)",
+          "url": "https://github.com/vllm-project/vllm/issues/76319",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76317",
+          "number": 76317,
+          "title": "[Bug] triton prefill kernels: grid is sized from the caller-supplied max_input_len; underreporting silently skips query rows (output rows left unwritten)",
+          "url": "https://github.com/vllm-project/vllm/issues/76317",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76315",
+          "number": 76315,
+          "title": "[Bug] context_attention_fwd (paged prefill) reads sinks out of bounds when sinks is shorter than the query-head count; sibling kernel asserts, this one doesn't",
+          "url": "https://github.com/vllm-project/vllm/issues/76315",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76314",
+          "number": 76314,
+          "title": "[Bug] context_attention_fwd (v1 triton paged prefill) does no block-table validation: short b_loc rows silently corrupt output, unchecked page ids read out of bounds / CUDA IMA",
+          "url": "https://github.com/vllm-project/vllm/issues/76314",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76307",
+          "number": 76307,
+          "title": "[Bug] fused_mtp_input (Kimi-K3 MTP input prep) silently misreads non-contiguous enorm/hnorm weights, inputs_embeds and positions",
+          "url": "https://github.com/vllm-project/vllm/issues/76307",
+          "labels": [
+            "kimi"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#76304",
+          "number": 76304,
+          "title": "[Bug] _fused_kda_gate_beta (Kimi-K3 KDA decode gate) silently misreads non-contiguous dt_bias / A_log (flat 1-D loads while raw_g/raw_beta strides are asserted and plumbed)",
+          "url": "https://github.com/vllm-project/vllm/issues/76304",
+          "labels": [
+            "kimi"
+          ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
           "comments": 0,
@@ -1189,9 +1670,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 10,
-        "claimed": 3,
-        "has open PR": 14
+        "not a fixable bug": 4,
+        "has open PR": 5
       }
     },
     {
@@ -1300,8 +1780,8 @@
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "has open PR": 8,
         "not a fixable bug": 11,
+        "has open PR": 8,
         "closed off by labels": 21
       }
     },
@@ -2083,8 +2563,8 @@
         }
       ],
       "hidden": {
-        "locked": 10,
         "claimed": 4,
+        "locked": 10,
         "has open PR": 11,
         "not a fixable bug": 8,
         "closed off by labels": 2
@@ -2097,15 +2577,15 @@
       "url": "https://github.com/stablyai/orca",
       "error": null,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 201209,
+      "stars": 201255,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 24392,
-        "outside_prs_90d": 89,
-        "outside_authors": 21,
+        "merged_prs_90d": 24397,
+        "outside_prs_90d": 84,
+        "outside_authors": 19,
         "sampled": 100
       },
       "policy": {
@@ -2155,7 +2635,7 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 8760,
+      "open_issues": 8766,
       "scanned_issues": 40,
       "issues": [
         {
@@ -2169,12 +2649,12 @@
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 0,
+          "comments": 1,
           "score": 55,
           "reasons": [
             "labelled bug",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2195,36 +2675,6 @@
           "url": "https://github.com/stablyai/orca/issues/76252",
           "labels": [
             "os:macos"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76221",
-          "number": 76221,
-          "title": "[Bug]: Main process hangs (native memory growth, ~50% CPU while idle) after resuming a long Codex conversation in native chat",
-          "url": "https://github.com/stablyai/orca/issues/76221",
-          "labels": [
-            "os:Windows"
           ],
           "created": "2026-12-21",
           "updated": "2026-12-21",
@@ -2277,6 +2727,34 @@
           }
         },
         {
+          "ref": "#70691",
+          "number": 70691,
+          "title": "[Bug]: Starting a new Home Chat silently aborts pending inter-bot handoffs, injects raw English system errors into the sender Bot chat, and leaves the sender spinning",
+          "url": "https://github.com/stablyai/orca/issues/70691",
+          "labels": [],
+          "created": "2026-12-16",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#69863",
           "number": 69863,
           "title": "[Bug]: Stale finished background task keeps Bot Home Chat in abnormal state and blocks starting a new Home Chat",
@@ -2305,20 +2783,20 @@
           }
         },
         {
-          "ref": "#52252",
-          "number": 52252,
-          "title": "Worker terminals: set a title at worker-start, or a conditional terminal rename (dispatch and expected-title checks)",
-          "url": "https://github.com/stablyai/orca/issues/52252",
+          "ref": "#76277",
+          "number": 76277,
+          "title": "Locked login keyring makes all browser tab creation fail with browser_session_cookie_restore_unread",
+          "url": "https://github.com/stablyai/orca/issues/76277",
           "labels": [],
-          "created": "2026-11-29",
+          "created": "2026-12-21",
           "updated": "2026-12-21",
-          "comments": 1,
-          "score": 53,
+          "comments": 0,
+          "score": 48,
           "reasons": [
-            "filed with a bug template",
+            "title describes a bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2329,35 +2807,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#76186",
-          "number": 76186,
-          "title": "[Bug]: High Codex CPU usage and SSH failure inside Orca on Windows",
-          "url": "https://github.com/stablyai/orca/issues/76186",
-          "labels": [
-            "bug",
-            "os:Windows"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 5,
-          "score": 50,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling"
             ]
           }
         },
@@ -2416,39 +2865,11 @@
               "clear steps to reproduce"
             ]
           }
-        },
-        {
-          "ref": "#70880",
-          "number": 70880,
-          "title": "[Bug]: Bot-group ping on a GitHub PR emits multiple comments per question (claim placeholder + interim dispatch + duplicated result), even when a specific bot is named",
-          "url": "https://github.com/stablyai/orca/issues/70880",
-          "labels": [],
-          "created": "2026-12-16",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 40,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change"
-            ]
-          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 14,
-        "has open PR": 15,
-        "assigned": 1
+        "not a fixable bug": 17,
+        "has open PR": 15
       }
     },
     {
@@ -2556,42 +2977,11 @@
       },
       "open_issues": 17334,
       "scanned_issues": 40,
-      "issues": [
-        {
-          "ref": "#354477",
-          "number": 354477,
-          "title": "Pylance semantic highlighting is missing on the original side of side-by-side Python diffs",
-          "url": "https://github.com/microsoft/vscode/issues/354477",
-          "labels": [
-            "new release"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        }
-      ],
+      "issues": [],
       "hidden": {
         "not a fixable bug": 14,
-        "has open PR": 6,
-        "assigned": 19
+        "assigned": 20,
+        "has open PR": 6
       }
     },
     {
@@ -2601,7 +2991,7 @@
       "url": "https://github.com/excalidraw/excalidraw",
       "error": null,
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "stars": 137768,
+      "stars": 137770,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2665,8 +3055,8 @@
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "has open PR": 19,
-        "not a fixable bug": 21
+        "not a fixable bug": 22,
+        "has open PR": 18
       }
     },
     {
@@ -2676,7 +3066,7 @@
       "url": "https://github.com/nexu-io/open-design",
       "error": null,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112985,
+      "stars": 112988,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -2776,6 +3166,35 @@
       "scanned_issues": 40,
       "issues": [
         {
+          "ref": "#9976",
+          "number": 9976,
+          "title": "[Bug] amr-link: paid annual workspace returns 503 `upstream_rate_limited` after every single large request; a control account runs 4/4 OK",
+          "url": "https://github.com/nexu-io/open-design/issues/9976",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-12-17",
+          "updated": "2026-12-21",
+          "comments": 5,
+          "score": 58,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#9354",
           "number": 9354,
           "title": "[Bug]: Cloud Responses API returns HTTP 400 for namespaced custom tools on deepseek-v4.1-flash (Codex)",
@@ -2863,7 +3282,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 10,
+        "has open PR": 9,
         "closed off by labels": 22,
         "not a fixable bug": 5
       }
@@ -2875,7 +3294,7 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "error": null,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 111376,
+      "stars": 111384,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -3758,7 +4177,7 @@
       "url": "https://github.com/ant-design/ant-design",
       "error": null,
       "description": "An enterprise-class UI design language and React UI library",
-      "stars": 100681,
+      "stars": 100682,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4218,7 +4637,7 @@
       "url": "https://github.com/nodejs/node",
       "error": null,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 122655,
+      "stars": 122656,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4733,7 +5152,7 @@
       "url": "https://github.com/tt-a1i/archify",
       "error": null,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 112907,
+      "stars": 112911,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -5041,7 +5460,7 @@
       "url": "https://github.com/louislam/uptime-kuma",
       "error": null,
       "description": "A fancy self-hosted monitoring tool",
-      "stars": 95769,
+      "stars": 95771,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -5393,13 +5812,13 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "error": null,
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89805,
+      "stars": 89810,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3639,
+        "merged_prs_90d": 3640,
         "outside_prs_90d": 53,
         "outside_authors": 24,
         "sampled": 100
@@ -5493,7 +5912,7 @@
           "https://github.com/career-ops-hq/career-ops/contribute"
         ]
       },
-      "open_issues": 443,
+      "open_issues": 442,
       "scanned_issues": 40,
       "issues": [
         {
@@ -5528,8 +5947,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 12,
-        "not a fixable bug": 27
+        "has open PR": 13,
+        "not a fixable bug": 26
       }
     },
     {
@@ -6528,7 +6947,7 @@
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "error": null,
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "stars": 69887,
+      "stars": 69889,
       "language": "JavaScript",
       "archived": false,
       "pushed": "2026-12-21",
@@ -6854,7 +7273,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 213,
+        "merged_prs_90d": 214,
         "outside_prs_90d": 13,
         "outside_authors": 11,
         "sampled": 100
@@ -7166,9 +7585,52 @@
           "webpack/.github/.github/pull_request_template.md"
         ]
       },
-      "open_issues": 44,
-      "scanned_issues": 37,
+      "open_issues": 45,
+      "scanned_issues": 38,
       "issues": [
+        {
+          "ref": "#24327",
+          "number": 24327,
+          "title": "5.114: JS minifier drops a const's initializer when it inlines it into a call argument (SyntaxError)",
+          "url": "https://github.com/webpack/webpack/issues/24327",
+          "labels": [
+            "area: optimization",
+            "needs: reproduction",
+            "regression"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 71,
+          "reasons": [
+            "labelled regression",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 340,
+              "url": "https://github.com/Mustry-Solutions/mustry-perspective-component-module/pull/340",
+              "state": "OPEN",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#23271",
           "number": 23271,
@@ -7728,7 +8190,7 @@
           "https://golang.org/doc/contribute.html"
         ]
       },
-      "open_issues": 9345,
+      "open_issues": 9346,
       "scanned_issues": 40,
       "issues": [
         {
@@ -7933,7 +8395,7 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "error": null,
       "description": "Production-Grade Container Scheduling and Management",
-      "stars": 127848,
+      "stars": 127849,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8118,6 +8580,76 @@
           }
         },
         {
+          "ref": "#83107",
+          "number": 83107,
+          "title": "Ephemeral storage doesn't account for deleted files with open handles",
+          "url": "https://github.com/kubernetes/kubernetes/issues/83107",
+          "labels": [
+            "kind/bug",
+            "sig/node",
+            "help wanted",
+            "priority/important-longterm",
+            "lifecycle/frozen",
+            "triage/accepted"
+          ],
+          "created": "2019-09-25",
+          "updated": "2026-12-21",
+          "comments": 38,
+          "score": 58,
+          "reasons": [
+            "labelled kind/bug",
+            "maintainers marked it priority/important-longterm",
+            "labelled help wanted",
+            "has steps to reproduce",
+            "merged PR #107329 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "38 comments, long thread"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 2697,
+              "url": "https://github.com/kubernetes/enhancements/pull/2697",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 107329,
+              "url": "https://github.com/kubernetes/kubernetes/pull/107329",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 112626,
+              "url": "https://github.com/kubernetes/kubernetes/pull/112626",
+              "state": "CLOSED",
+              "draft": true,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "38 comments, much history to read",
+              "open for 7 years and 1 closed attempt(s)"
+            ]
+          }
+        },
+        {
           "ref": "#110210",
           "number": 110210,
           "title": "The current use of etcd Leases in Kubernetes violates the invariants needed for watch to function correctly",
@@ -8216,7 +8748,7 @@
         "has open PR": 11,
         "claimed": 3,
         "assigned": 2,
-        "closed off by labels": 2
+        "closed off by labels": 1
       }
     },
     {
@@ -8226,7 +8758,7 @@
       "url": "https://github.com/caddyserver/caddy",
       "error": null,
       "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-      "stars": 80303,
+      "stars": 80306,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-21",
@@ -9473,7 +10005,7 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "error": null,
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "stars": 136710,
+      "stars": 136714,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -9598,47 +10130,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#17756",
-          "number": 17756,
-          "title": "macOS: Shift + mouse wheel does not scroll horizontally (1.5.5)",
-          "url": "https://github.com/rustdesk/rustdesk/issues/17756",
-          "labels": [
-            "bug"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 17758,
-              "url": "https://github.com/rustdesk/rustdesk/pull/17758",
-              "state": "CLOSED",
-              "draft": true,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -10097,8 +10588,8 @@
         }
       ],
       "hidden": {
+        "claimed": 5,
         "has open PR": 17,
-        "claimed": 4,
         "not a fixable bug": 2,
         "closed off by labels": 1,
         "assigned": 1
@@ -10175,7 +10666,7 @@
           ".github/PULL_REQUEST_TEMPLATE.md"
         ]
       },
-      "open_issues": 1308,
+      "open_issues": 1307,
       "scanned_issues": 40,
       "issues": [
         {
@@ -10534,6 +11025,49 @@
           }
         },
         {
+          "ref": "#16673",
+          "number": 16673,
+          "title": "[bug][cef] Proxy preference persists in the profile after the app stops setting it",
+          "url": "https://github.com/tauri-apps/tauri/issues/16673",
+          "labels": [
+            "type: bug",
+            "status: needs triage",
+            "scope: cef"
+          ],
+          "created": "2026-11-28",
+          "updated": "2026-11-28",
+          "comments": 0,
+          "score": 54,
+          "reasons": [
+            "labelled type: bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 1,
+              "url": "https://github.com/SpikeHD/tauri-runtime-cef/pull/1",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#16797",
           "number": 16797,
           "title": "[bug] Frameless window (decorations: false) disappears for several frames on maximize/restore on Windows",
@@ -10796,7 +11330,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 13,
+        "not a fixable bug": 12,
         "claimed": 2,
         "has open PR": 12,
         "closed off by labels": 1
@@ -11052,7 +11586,7 @@
       "url": "https://github.com/astral-sh/uv",
       "error": null,
       "description": "An extremely fast Python package and project manager, written in Rust.",
-      "stars": 93571,
+      "stars": 93572,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-21",
@@ -11382,7 +11916,7 @@
       "url": "https://github.com/rtk-ai/rtk",
       "error": null,
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90584,
+      "stars": 90586,
       "language": "Rust",
       "archived": false,
       "pushed": "2026-12-18",
@@ -11476,7 +12010,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 965,
+      "open_issues": 966,
       "scanned_issues": 40,
       "issues": [
         {
@@ -11534,6 +12068,35 @@
           }
         },
         {
+          "ref": "#5576",
+          "number": 5576,
+          "title": "ESLint crash (exit 2, empty stdout) is shown as \"JSON parse failed\"; stderr is hidden",
+          "url": "https://github.com/rtk-ai/rtk/issues/5576",
+          "labels": [],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
           "ref": "#5526",
           "number": 5526,
           "title": "v1.4.0 x86_64 Linux binaries crash with SIGILL on CPUs without AVX2",
@@ -11572,7 +12135,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 23,
+        "not a fixable bug": 22,
         "closed off by labels": 2,
         "has open PR": 13
       }
@@ -12682,8 +13245,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 7416,
-        "outside_prs_90d": 33,
+        "merged_prs_90d": 7419,
+        "outside_prs_90d": 32,
         "outside_authors": 16,
         "sampled": 100
       },
@@ -12773,111 +13336,9 @@
           "https://www.elastic.co/contributor-agreement/"
         ]
       },
-      "open_issues": 5044,
+      "open_issues": 5046,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#171263",
-          "number": 171263,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckFilterIsApplied} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171263",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 56,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171249",
-          "number": 171249,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.onlyMetricsOfDataStreamWithoutExemplars} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171249",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "medium-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 56,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171240",
-          "number": 171240,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.overTimeAggregationInOuterAggregation} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171240",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 56,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#171203",
           "number": 171203,
@@ -12954,10 +13415,10 @@
           }
         },
         {
-          "ref": "#171272",
-          "number": 171272,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.metricsWithoutExemplarDataStreamWildcard} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171272",
+          "ref": "#171285",
+          "number": 171285,
+          "title": "[CI] IntoTypesIT testEveryTypeIsWrittenTwiceToADynamicDestination failing",
+          "url": "https://github.com/elastic/elasticsearch/issues/171285",
           "labels": [
             ">test-failure",
             "Team:Analytics",
@@ -12972,7 +13433,7 @@
             "title describes a bug",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "commit 15c695f mentions it, it may be fixed on a branch already",
+            "commit c64c5b5 mentions it, it may be fixed on a branch already",
             "active in the last 2 weeks",
             "2 comments"
           ],
@@ -12983,240 +13444,19 @@
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "normal",
+            "level": "easy",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171267",
-          "number": 171267,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.metricNotNullCheckOnOtherMetricSelectsNothing} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171267",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "needs:risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 2,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit 4d10a18 mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171265",
-          "number": 171265,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithoutExemplarDataStream} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171265",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit 22f7de0 mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171259",
-          "number": 171259,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilter} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171259",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit 6534b53 mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171245",
-          "number": 171245,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.exemplarsWithTimeseries} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171245",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit e4b9a2d mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171242",
-          "number": 171242,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.dimensionFilterOnUnmappedField} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171242",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit 772ec64 mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#171233",
-          "number": 171233,
-          "title": "[CI] CsvFillNullIT test {csv-spec:exemplars.mixedIndexPattern} failing",
-          "url": "https://github.com/elastic/elasticsearch/issues/171233",
-          "labels": [
-            ">test-failure",
-            "Team:Analytics",
-            ":Analytics/ES|QL",
-            "low-risk"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 3,
-          "score": 36,
-          "reasons": [
-            "title describes a bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "commit 883403c mentions it, it may be fixed on a branch already",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [
-            "maybe fixed"
-          ],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "stack trace points at one file"
             ]
           }
         }
       ],
       "hidden": {
+        "assigned": 14,
         "has open PR": 12,
-        "not a fixable bug": 9,
-        "assigned": 4,
+        "not a fixable bug": 8,
         "claimed": 3
       }
     },
@@ -13227,7 +13467,7 @@
       "url": "https://github.com/termux/termux-app",
       "error": null,
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stars": 67573,
+      "stars": 67574,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -13828,9 +14068,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 906,
+        "merged_prs_90d": 907,
         "outside_prs_90d": 32,
-        "outside_authors": 11,
+        "outside_authors": 12,
         "sampled": 100
       },
       "policy": {
@@ -13916,40 +14156,9 @@
           "https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code"
         ]
       },
-      "open_issues": 3141,
+      "open_issues": 3140,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#43560",
-          "number": 43560,
-          "title": "Apache Doris: deleting an index in the table editor fails with \"mismatched input '.' expecting 'ON'\"",
-          "url": "https://github.com/dbeaver/dbeaver/issues/43560",
-          "labels": [
-            "xf:metadata",
-            "x:doris"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#43559",
           "number": 43559,
@@ -14015,10 +14224,10 @@
         }
       ],
       "hidden": {
+        "has open PR": 5,
         "not a fixable bug": 7,
         "assigned": 5,
         "closed off by labels": 20,
-        "has open PR": 4,
         "claimed": 1
       }
     },
@@ -14035,9 +14244,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 102,
-        "outside_prs_90d": 84,
-        "outside_authors": 32,
+        "merged_prs_90d": 104,
+        "outside_prs_90d": 85,
+        "outside_authors": 31,
         "sampled": 100
       },
       "policy": {
@@ -14068,7 +14277,7 @@
           "https://www.apache.org/legal/generative-tooling.html"
         ]
       },
-      "open_issues": 888,
+      "open_issues": 886,
       "scanned_issues": 40,
       "issues": [
         {
@@ -14237,8 +14446,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 4,
-        "has open PR": 31,
+        "not a fixable bug": 6,
+        "has open PR": 29,
         "claimed": 1
       }
     },
@@ -14255,10 +14464,10 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 74,
+        "merged_prs_90d": 75,
         "outside_prs_90d": 37,
         "outside_authors": 19,
-        "sampled": 74
+        "sampled": 75
       },
       "policy": {
         "label": "forbids",
@@ -14933,7 +15142,7 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1346,
+        "merged_prs_90d": 1347,
         "outside_prs_90d": 67,
         "outside_authors": 22,
         "sampled": 100
@@ -15022,7 +15231,7 @@
           "docs/pull_request_template.md"
         ]
       },
-      "open_issues": 3091,
+      "open_issues": 3092,
       "scanned_issues": 40,
       "issues": [
         {
@@ -15061,10 +15270,10 @@
         }
       ],
       "hidden": {
-        "has open PR": 4,
-        "not a fixable bug": 30,
-        "claimed": 4,
-        "assigned": 1
+        "has open PR": 5,
+        "not a fixable bug": 29,
+        "assigned": 2,
+        "claimed": 3
       }
     },
     {
@@ -15533,7 +15742,7 @@
       "url": "https://github.com/open-ani/animeko",
       "error": null,
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stars": 22725,
+      "stars": 22724,
       "language": "Kotlin",
       "archived": false,
       "pushed": "2026-12-13",
@@ -18645,9 +18854,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2462,
+        "merged_prs_90d": 2463,
         "outside_prs_90d": 65,
-        "outside_authors": 35,
+        "outside_authors": 34,
         "sampled": 100
       },
       "policy": {
@@ -18892,6 +19101,37 @@
             "bug-unconfirmed"
           ],
           "created": "2026-12-20",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "labelled bug-unconfirmed",
+            "not triaged yet (bug-unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#35043",
+          "number": 35043,
+          "title": "Misc. bug: resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35043",
+          "labels": [
+            "bug-unconfirmed"
+          ],
+          "created": "2026-12-17",
           "updated": "2026-12-21",
           "comments": 1,
           "score": 58,
@@ -19212,7 +19452,7 @@
         "claimed": 1,
         "has open PR": 10,
         "not a fixable bug": 9,
-        "closed off by labels": 5
+        "closed off by labels": 4
       }
     },
     {
@@ -19222,7 +19462,7 @@
       "url": "https://github.com/react/react-native",
       "error": null,
       "description": "A framework for building native applications using React",
-      "stars": 127178,
+      "stars": 127179,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-21",
@@ -21537,7 +21777,7 @@
       "url": "https://github.com/ocornut/imgui",
       "error": null,
       "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
-      "stars": 77570,
+      "stars": 77571,
       "language": "C++",
       "archived": false,
       "pushed": "2026-12-18",
@@ -22418,8 +22658,8 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 13725,
-        "outside_prs_90d": 46,
+        "merged_prs_90d": 13731,
+        "outside_prs_90d": 47,
         "outside_authors": 6,
         "sampled": 100
       },
@@ -22508,9 +22748,102 @@
           "docs/AGENTS.md"
         ]
       },
-      "open_issues": 8413,
+      "open_issues": 8415,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#140124",
+          "number": 140124,
+          "title": "A table with a `vector_similarity` index over the new limits cannot be loaded or dropped after the upgrade to 26.11, and `system.tables` fails",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/140124",
+          "labels": [
+            "potential bug",
+            "comp-vector-index",
+            "v26.11-affected"
+          ],
+          "created": "2026-12-11",
+          "updated": "2026-12-21",
+          "comments": 2,
+          "score": 71,
+          "reasons": [
+            "labelled potential bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#144903",
+          "number": 144903,
+          "title": "dictIsIn/dictGetHierarchy give wrong results on cyclic hierarchies",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144903",
+          "labels": [
+            "ai_p2"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#144895",
+          "number": 144895,
+          "title": "Array-key dictionaries over ClickHouse source throw TOO_BIG_AST on large lookups",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/144895",
+          "labels": [
+            "ai_p2"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#144892",
           "number": 144892,
@@ -22726,37 +23059,6 @@
           }
         },
         {
-          "ref": "#144819",
-          "number": 144819,
-          "title": "Merge window read: dropping the parent shifts later columns into wrong slots",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/144819",
-          "labels": [
-            "comp-storage-merge",
-            "ai_p2"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#144786",
           "number": 144786,
           "title": "Filesystem cache: reruns of a scan larger than the cache never hit; opt-in setting to keep a query's own entries",
@@ -22774,37 +23076,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#144777",
-          "number": 144777,
-          "title": "Compact-part INSERT permutes and scans columns that hold only defaults: skipping them, as #134375 does for Wide parts, makes 10,000-row inserts with omitted columns 6-16% faster",
-          "url": "https://github.com/ClickHouse/ClickHouse/issues/144777",
-          "labels": [
-            "performance",
-            "comp-part-formats"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -22850,6 +23121,50 @@
           }
         },
         {
+          "ref": "#143845",
+          "number": 143845,
+          "title": "`Protobuf` specialized string parsers silently discard trailing data",
+          "url": "https://github.com/ClickHouse/ClickHouse/issues/143845",
+          "labels": [
+            "bug",
+            "comp-formats"
+          ],
+          "created": "2026-12-18",
+          "updated": "2026-12-21",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "labelled bug",
+            "has an error log or stack trace",
+            "merged PR #142807 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 142807,
+              "url": "https://github.com/ClickHouse/ClickHouse/pull/142807",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
           "ref": "#144863",
           "number": 144863,
           "title": "Correlated scalar `count()` / `uniqExact()` over an empty group is still `NULL` when `correlated_subqueries_use_in_memory_buffer = 0`",
@@ -22887,9 +23202,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 15,
-        "not a fixable bug": 9,
+        "not a fixable bug": 10,
         "closed off by labels": 2,
+        "has open PR": 12,
         "assigned": 1,
         "claimed": 1
       }
@@ -25934,9 +26249,9 @@
       "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1013,
-        "outside_prs_90d": 83,
-        "outside_authors": 3,
+        "merged_prs_90d": 1019,
+        "outside_prs_90d": 81,
+        "outside_authors": 4,
         "sampled": 100
       },
       "policy": {
@@ -25946,7 +26261,7 @@
         "evidence": [],
         "files_checked": []
       },
-      "open_issues": 98,
+      "open_issues": 97,
       "scanned_issues": 35,
       "issues": [
         {
@@ -26733,53 +27048,9 @@
           "nextcloud/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 1934,
+      "open_issues": 1935,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#68186",
-          "number": 68186,
-          "title": "[Bug]: AccountFilter dispatches CustomEvent('accounts-updated') without detail, causing TypeError (null.map) in FileListFilterAccount.vue",
-          "url": "https://github.com/nextcloud/server/issues/68186",
-          "labels": [
-            "bug",
-            "1. to develop",
-            "35-feedback"
-          ],
-          "created": "2026-12-12",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 71,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 68220,
-              "url": "https://github.com/nextcloud/server/pull/68220",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
         {
           "ref": "#68272",
           "number": 68272,
@@ -27200,6 +27471,38 @@
           }
         },
         {
+          "ref": "#68564",
+          "number": 68564,
+          "title": "[Bug]: Windows desktop client 35.0.6 - Excel closes when choosing a location in \"Save As\" while sync is running",
+          "url": "https://github.com/nextcloud/server/issues/68564",
+          "labels": [
+            "bug",
+            "0. Needs triage"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled bug",
+            "not triaged yet (0. Needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#68529",
           "number": 68529,
           "title": "[Bug]: CalDAV sync-collection REPORT fails for federated calendars on Nextcloud 35.0.4",
@@ -27210,8 +27513,8 @@
             "35-feedback"
           ],
           "created": "2026-12-19",
-          "updated": "2026-12-20",
-          "comments": 4,
+          "updated": "2026-12-21",
+          "comments": 5,
           "score": 58,
           "reasons": [
             "labelled bug",
@@ -27557,7 +27860,7 @@
       "stars": 26123,
       "language": "PHP",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 274,
@@ -28389,7 +28692,7 @@
       "url": "https://github.com/FreshRSS/FreshRSS",
       "error": null,
       "description": "A free, self-hostable news aggregator…",
-      "stars": 16829,
+      "stars": 16830,
       "language": "PHP",
       "archived": false,
       "pushed": "2026-12-21",
@@ -28702,15 +29005,15 @@
   ],
   "totals": {
     "repos": 79,
-    "candidates": 590,
+    "candidates": 602,
     "errors": 0,
     "difficulty": {
       "easy": 18,
-      "normal": 524,
-      "hard": 48
+      "normal": 535,
+      "hard": 49
     },
     "sources": {
-      "github": 590
+      "github": 602
     }
   }
 }
