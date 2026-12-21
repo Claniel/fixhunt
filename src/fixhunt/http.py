@@ -4,6 +4,7 @@ the same host, Retry-After support and a small on-disk cache."""
 from __future__ import annotations
 
 import hashlib
+import http.client
 import json
 import os
 import threading
@@ -104,8 +105,9 @@ class Http:
                     last = f"HTTP {error.code}"
                     continue
                 raise SourceError(f"HTTP {error.code} from {host}") from None
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
-                last = str(getattr(error, "reason", error))
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as error:
+                # HTTPException covers an answer cut off half way (IncompleteRead): ask again
+                last = str(getattr(error, "reason", error)) or type(error).__name__
                 time.sleep(2 * (attempt + 1))
         else:
             raise SourceError(f"{host} kept failing: {last}")
