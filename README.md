@@ -11,6 +11,7 @@ disclose them, or welcome them with rules.
 
 [![Live report: Minecraft plugins](https://img.shields.io/badge/Live_report-Minecraft_plugins-7ee787?style=for-the-badge)](https://claniel.github.io/fixhunt/)
 [![Live report: newcomer bugs outside GitHub](https://img.shields.io/badge/Live_report-Newcomers_outside_GitHub-58a6ff?style=for-the-badge)](https://claniel.github.io/fixhunt/newcomers/)
+[![Live report: popular projects asking for help](https://img.shields.io/badge/Live_report-Popular_projects_asking_for_help-d2a8ff?style=for-the-badge)](https://claniel.github.io/fixhunt/popular/)
 
 [![Tests](https://github.com/Claniel/fixhunt/actions/workflows/test.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/test.yml)
 [![Daily report](https://github.com/Claniel/fixhunt/actions/workflows/report.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/report.yml)
@@ -72,6 +73,9 @@ fixhunt --preset minecraft
 
 # newcomer friendly projects on GitLab, Codeberg, Bugzilla, Jira and Launchpad, easy bugs only
 fixhunt --preset newcomers --difficulty easy
+
+# well known projects (3000+ stars, ten languages) whose maintainers label issues as help wanted
+fixhunt --preset popular --skip-policy forbids,disclosure
 
 # your own list of GitHub repositories, or whatever a GitHub search finds
 fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
@@ -285,15 +289,19 @@ fixhunt points you at candidates. The rest is on you, and it is what maintainers
 
 ## 🌐 Live report
 
-Two pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
+Three pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
 
 * [claniel.github.io/fixhunt](https://claniel.github.io/fixhunt/) scans 30 popular Minecraft server plugins and tools
   on GitHub ([`site/report.json`](site/report.json), [`site/report.md`](site/report.md)).
 * [claniel.github.io/fixhunt/newcomers](https://claniel.github.io/fixhunt/newcomers/) scans newcomer friendly projects
   on GitLab, Codeberg, Bugzilla, Jira and Launchpad
   ([`site/newcomers/report.json`](site/newcomers/report.json), [`site/newcomers/report.md`](site/newcomers/report.md)).
+* [claniel.github.io/fixhunt/popular](https://claniel.github.io/fixhunt/popular/) searches GitHub every day for well
+  known projects in Python, TypeScript, JavaScript, Go, Rust, Java, Kotlin, C++, C# and PHP that were pushed to in the
+  last two weeks and have help wanted issues, and scans the top eight of each
+  ([`site/popular/report.json`](site/popular/report.json), [`site/popular/report.md`](site/popular/report.md)).
 
-Both have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to
+All have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to
 [`src/fixhunt/presets.py`](src/fixhunt/presets.py). Presets can mix trackers.
 
 ## 🛠️ Development
