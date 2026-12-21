@@ -1,6 +1,10 @@
+import base64
+import hashlib
 import json
+import re
 import tempfile
 import unittest
+from html.parser import HTMLParser
 from pathlib import Path
 
 import _path  # noqa: F401
@@ -26,6 +30,34 @@ REPORT = {
         {"repo": "owner/gone", "url": "https://github.com/owner/gone", "error": "repository not found"},
     ],
 }
+
+
+class _Inline(HTMLParser):
+    """Collects the text of inline scripts (not JSON-LD data) and style blocks."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.scripts, self.styles, self.inside = [], [], None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "style" or (tag == "script" and not dict(attrs).get("type")):
+            self.inside = tag
+            (self.scripts if tag == "script" else self.styles).append("")
+
+    def handle_endtag(self, tag):
+        if tag == self.inside:
+            self.inside = None
+
+    def handle_data(self, data):
+        if self.inside:
+            target = self.scripts if self.inside == "script" else self.styles
+            target[-1] += data
+
+
+def inline_blocks(page):
+    parser = _Inline()
+    parser.feed(page)
+    return parser.scripts, parser.styles
 
 
 class ReportTest(unittest.TestCase):
@@ -73,17 +105,54 @@ class ReportTest(unittest.TestCase):
         self.assertIn('data-difficulty="easy"', page)
         self.assertIn('class="lvl easy est"', page)
         self.assertIn(">easy?<", page)
-        self.assertIn('data-level="hard"', page)
-        self.assertIn('<span class="host">bugs.kde.org</span>', page)
+        self.assertIn('name="difficulty" value="hard"', page)
+        self.assertIn('<li class="host">bugs.kde.org</li>', page)
         self.assertIn('href="../newcomers/" aria-current="page"', page)
         self.assertIn('href="../popular/"', page)
         report["preset"] = "popular"
         page = to_html(report)
         self.assertIn('href="../popular/" aria-current="page"', page)
         self.assertIn('href="../newcomers/"', page)
-        self.assertIn("bugs in popular projects that ask for help", page)
+        self.assertIn("Popular projects asking for help", page)
         self.assertIn("bug 7", to_terminal(report, color=False))
         self.assertIn("| easy? (typo) |", to_markdown(report))
+
+    def test_only_inline_blocks_with_a_hash_may_run(self):
+        page = to_html(dict(REPORT, preset="minecraft"))
+        csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', page).group(1).replace("&#x27;", "'")
+        self.assertIn("default-src 'none'", csp)
+        self.assertNotIn("unsafe-inline", csp)
+        blocks, styles = inline_blocks(page)
+        self.assertEqual((len(blocks), len(styles)), (2, 1))
+        for text in blocks + styles:
+            digest = base64.b64encode(hashlib.sha256(text.encode()).digest()).decode()
+            self.assertIn(f"'sha256-{digest}'", csp)
+        self.assertNotIn(" style=", page)
+        self.assertNotIn("https://fonts.", page)
+        self.assertIn('<link rel="canonical" href="https://claniel.github.io/fixhunt/">', page)
+        start = page.index('<script type="application/ld+json">') + len('<script type="application/ld+json">')
+        data = json.loads(page[start:page.index("</script>", start)])
+        self.assertEqual(data["about"]["codeRepository"], "https://github.com/Claniel/fixhunt")
+
+    def test_a_custom_page_links_to_the_live_site(self):
+        page = to_html(REPORT, root="", in_site=False, with_font=False)
+        self.assertNotIn('rel="canonical"', page)
+        self.assertNotIn("@font-face", page)
+        self.assertIn('href="https://claniel.github.io/fixhunt/newcomers/"', page)
+        self.assertNotIn('aria-current="page">', page)
+
+    def test_site_writes_the_font_once_at_the_root(self):
+        with tempfile.TemporaryDirectory() as folder:
+            nested = Path(folder) / "popular"
+            write_site(dict(REPORT, preset="popular"), str(nested))
+            write_site(dict(REPORT, preset="minecraft"), folder)
+            self.assertTrue((Path(folder) / "assets" / "atkinson-hyperlegible-next.woff2").exists())
+            self.assertFalse((nested / "assets").exists())
+            self.assertIn('href="../assets/atkinson-hyperlegible-next.woff2"', (nested / "index.html").read_text())
+            # the popular page written anywhere else is not part of the site, so it links to the live one
+            other = Path(folder) / "elsewhere"
+            write_site(dict(REPORT, preset="popular"), str(other))
+            self.assertIn('href="https://claniel.github.io/fixhunt/"', (other / "index.html").read_text())
 
 
 if __name__ == "__main__":
