@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 240 issues worth a look in 30 projects.
+Generated 2026-12-21 by fixhunt 0.2.0 for the minecraft preset. 238 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -12,11 +12,11 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 11 | 0 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | No AI policy found | 27 | 1 | 17 | 0 |
-| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 18 | 1 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 12 | 0 | 5 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 2 | 0 | 3 | 0 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 18 | 0 |
+| [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 17 | 1 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
 | [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | No AI policy found | 3 | 0 | 21 | 0 |
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 10 | 0 | 9 | 1 |
@@ -32,7 +32,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
 | [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 7 | 0 | 1 | 0 |
 | [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
-| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 29 | 0 | 3 | 0 |
+| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 29 | 0 | 2 | 0 |
 | [TownyAdvanced/Towny](#townyadvancedtowny) | Forbids AI | 13 | 0 | 2 | 0 |
 | [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 9 | 0 | 2 | 0 |
 | [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 0 | 0 |
@@ -121,28 +121,6 @@ Hidden: 25 are not bug reports, 2 have an open PR, 1 is claimed, 1 is closed off
 
 Hidden: 10 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
 
-## SkinsRestorer/SkinsRestorer
-
-**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
-
-> AGENTS.md gives instructions to coding agents  
-> from [AGENTS.md](https://github.com/SkinsRestorer/SkinsRestorer/blob/dev/AGENTS.md)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 76 | normal? (clear steps to reproduce) | [#2167 [Bug] Error while refreshing skin via ViaBackwards (NoSuchElementException)](https://github.com/SkinsRestorer/SkinsRestorer/issues/2167) | issue type is Bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#2183 Inconsistent MiniMessage formatting in Cloud command exception messages](https://github.com/SkinsRestorer/SkinsRestorer/issues/2183) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | hard? (security sensitive, clear steps to reproduce) | [#2171 Some Exploit](https://github.com/SkinsRestorer/SkinsRestorer/issues/2171) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
-| 63 | normal? (clear steps to reproduce) | [#2139 JPMS split-package conflict with EasyBot mod (org.intellij.lang.annotations) prevents NeoForge server from starting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2139) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
-| 63 | normal? (clear steps to reproduce) | [#2117 "You are running and old version of Skinsrestorer" - but there is no newer version](https://github.com/SkinsRestorer/SkinsRestorer/issues/2117) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 61 | normal? (clear steps to reproduce) | [#2104 plugin stuck in offline mode](https://github.com/SkinsRestorer/SkinsRestorer/issues/2104) | issue type is Bug, has steps to reproduce, has an error log or stack trace, 0 comments |
-| 55 | normal? (clear steps to reproduce) | [#2161 Failed to fetch](https://github.com/SkinsRestorer/SkinsRestorer/issues/2161) | issue type is Bug, has steps to reproduce, active in the last 6 months, 1 comment |
-| 55 | normal? (clear steps to reproduce) | [#2157 Skin Doesn't Update When Joining](https://github.com/SkinsRestorer/SkinsRestorer/issues/2157) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
-| 55 | normal? (clear steps to reproduce) | [#2145 Backend error reporting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2145) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
-| 55 | normal? (clear steps to reproduce) | [#2141 Unable to set a skin when using Authlib-Injector](https://github.com/SkinsRestorer/SkinsRestorer/issues/2141) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
-
-Hidden: 12 are not bug reports, 2 are assigned, 1 has an open PR.
-
 ## lucko/spark
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -215,6 +193,28 @@ Hidden: 19 are not bug reports.
 | 55 | normal? (clear steps to reproduce) | [#3114 ForceSingleSession not work](https://github.com/AuthMe/AuthMeReloaded/issues/3114) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 
 Hidden: 12 are not bug reports, 5 have an open PR, 1 is claimed.
+
+## SkinsRestorer/SkinsRestorer
+
+**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
+
+> AGENTS.md gives instructions to coding agents  
+> from [AGENTS.md](https://github.com/SkinsRestorer/SkinsRestorer/blob/dev/AGENTS.md)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#2183 Inconsistent MiniMessage formatting in Cloud command exception messages](https://github.com/SkinsRestorer/SkinsRestorer/issues/2183) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | hard? (security sensitive, clear steps to reproduce) | [#2171 Some Exploit](https://github.com/SkinsRestorer/SkinsRestorer/issues/2171) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
+| 63 | normal? (clear steps to reproduce) | [#2139 JPMS split-package conflict with EasyBot mod (org.intellij.lang.annotations) prevents NeoForge server from starting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2139) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
+| 63 | normal? (clear steps to reproduce) | [#2117 "You are running and old version of Skinsrestorer" - but there is no newer version](https://github.com/SkinsRestorer/SkinsRestorer/issues/2117) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 61 | normal? (clear steps to reproduce) | [#2104 plugin stuck in offline mode](https://github.com/SkinsRestorer/SkinsRestorer/issues/2104) | issue type is Bug, has steps to reproduce, has an error log or stack trace, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2161 Failed to fetch](https://github.com/SkinsRestorer/SkinsRestorer/issues/2161) | issue type is Bug, has steps to reproduce, active in the last 6 months, 1 comment |
+| 55 | normal? (clear steps to reproduce) | [#2157 Skin Doesn't Update When Joining](https://github.com/SkinsRestorer/SkinsRestorer/issues/2157) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2145 Backend error reporting](https://github.com/SkinsRestorer/SkinsRestorer/issues/2145) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2141 Unable to set a skin when using Authlib-Injector](https://github.com/SkinsRestorer/SkinsRestorer/issues/2141) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+| 55 | normal? (clear steps to reproduce) | [#2138 Nexo glyph MiniMessage tags are not parsed in SkinsRestorer messages](https://github.com/SkinsRestorer/SkinsRestorer/issues/2138) | issue type is Bug, has steps to reproduce, active in the last 6 months, 0 comments |
+
+Hidden: 12 are not bug reports, 2 have an open PR, 2 are assigned.
 
 ## DiscordSRV/DiscordSRV
 
@@ -470,7 +470,6 @@ Hidden: 5 are not bug reports, 1 has an open PR.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 42 | normal? (clear steps to reproduce) | [#3669 BlockingOperationException in ServerStatusPacketListenerImpl.handlePingRequest with Leaf 26.2 and io_uring](https://github.com/dmulloy2/ProtocolLib/issues/3669) | filed with a bug template, waiting on the reporter (waiting), has steps to reproduce, has an error log or stack trace |
 | 42 | normal? (clear steps to reproduce) | [#3527 Error when loading on Spigot1.8.8](https://github.com/dmulloy2/ProtocolLib/issues/3527) | maybe fixed, labelled bug, has steps to reproduce, has an error log or stack trace, other people hit it too |
 | 34 | normal? (clear steps to reproduce) | [#3590 Fake player NPC: skin overlays (hat/jacket/sleeves/pants) never render on 1.21.11 (ProtocolLib 5.4.1-SNAPSHOT-1257506)](https://github.com/dmulloy2/ProtocolLib/issues/3590) | filed with a bug template, waiting on the reporter (waiting), has steps to reproduce, active in the last 2 months |
 
