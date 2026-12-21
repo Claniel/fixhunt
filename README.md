@@ -12,6 +12,7 @@ disclose them, or welcome them with rules.
 [![Live report: Minecraft plugins](https://img.shields.io/badge/Live_report-Minecraft_plugins-7ee787?style=for-the-badge)](https://claniel.github.io/fixhunt/)
 [![Live report: newcomer bugs outside GitHub](https://img.shields.io/badge/Live_report-Newcomers_outside_GitHub-58a6ff?style=for-the-badge)](https://claniel.github.io/fixhunt/newcomers/)
 [![Live report: popular projects asking for help](https://img.shields.io/badge/Live_report-Popular_projects_asking_for_help-d2a8ff?style=for-the-badge)](https://claniel.github.io/fixhunt/popular/)
+[![Live report: projects found through people](https://img.shields.io/badge/Live_report-Found_through_people-ffa657?style=for-the-badge)](https://claniel.github.io/fixhunt/people/)
 
 [![Tests](https://github.com/Claniel/fixhunt/actions/workflows/test.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/test.yml)
 [![Daily report](https://github.com/Claniel/fixhunt/actions/workflows/report.yml/badge.svg)](https://github.com/Claniel/fixhunt/actions/workflows/report.yml)
@@ -46,6 +47,7 @@ difficulty tabs tell you where to start and where to go when you want a real cha
 | 🙋 | **Skips taken work** | Open pull requests, patches under review, assignees and fresh "can I take this?" comments are flagged and hidden, and the report says how many |
 | 🤖 | **Reads the AI policy** | CONTRIBUTING, pull and merge request templates, AGENTS.md, CLAUDE.md, Copilot instructions, AI_POLICY.md, linked contribution pages, and a short list of verified project wide policies |
 | 💚 | **Checks the project is alive** | How many pull or merge requests were merged in the last 90 days, and on GitHub how many came from outside contributors |
+| 🧭 | **Finds projects through people** | Where the contributors of a project also get pull requests merged, or a walk over who follows whom that says who led to each project |
 | 🌍 | **Works across trackers** | GitHub, GitLab, Gitea and Forgejo, Bugzilla, Jira and Launchpad, mixed freely in one scan |
 | 📄 | **Shows it your way** | Terminal table, JSON, Markdown, or a static web page with difficulty tabs |
 
@@ -77,6 +79,9 @@ fixhunt --preset newcomers --difficulty easy
 # well known projects (3000+ stars, ten languages) whose maintainers label issues as help wanted
 fixhunt --preset popular --skip-policy forbids,disclosure
 
+# projects that five well known maintainers lead to through the people they follow
+fixhunt --preset people
+
 # your own list of GitHub repositories, or whatever a GitHub search finds
 fixhunt --repo dmulloy2/ProtocolLib --repo lucko/spark
 fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
@@ -85,6 +90,11 @@ fixhunt --search "topic:minecraft-plugin stars:>300" --limit 15
 fixhunt --contributors-of SkinsRestorer/SkinsRestorer --people 15
 # start from every project you contributed to, and only show projects that are fine with AI help
 fixhunt --contributors-of @your-login --skip-policy forbids,disclosure
+
+# projects found through who follows whom: the people you follow, then the people they follow
+fixhunt --following-of @your-login --max-people 30
+# start from two maintainers, one step only, and also walk the people who follow them
+fixhunt --following-of @mcollina --following-of @hugovk --depth 1 --with-followers
 
 # other trackers ("scan" is optional)
 fixhunt scan --source gitlab --host gitlab.gnome.org --project GNOME/gnome-calculator
@@ -124,6 +134,19 @@ Example output:
   hidden: 11 are not bug reports, 4 are assigned, 1 has a patch or linked fix
 ```
 
+### Finding projects through people
+
+Good projects are often one person away from the ones you already know. fixhunt has two ways to walk there:
+
+* `--contributors-of` takes the top contributors of a project, or `@you`, and looks at where else their pull requests
+  were merged in the last year.
+* `--following-of` walks who follows whom. Following is a strong signal, because people tend to follow the maintainers
+  whose work they use. One GraphQL call per person returns who they follow, their own most starred public projects and
+  the projects that merged their pull requests, so a walk over 40 people costs about 40 API points and takes about half a
+  minute.
+
+Both print who led to each project, and the JSON, Markdown and web reports keep that list under every project.
+
 <details>
 <summary>All options</summary>
 
@@ -134,7 +157,11 @@ Example output:
 | `--search QUERY` | Scan repositories from a GitHub search, `--limit` sets how many per search. Repeat it to combine searches |
 | `--contributors-of OWNER/NAME` | Scan the projects where the top contributors of this repository also got pull requests merged in the last year (repeatable). `@LOGIN` starts from the projects that person contributed to. Projects that more of these people lead to come first, `--limit` sets how many. Private repositories are never included |
 | `--people N` | Contributors to follow per repository for `--contributors-of` (default 10, bots are skipped) |
-| `--min-stars N` | Skip projects with fewer stars for `--contributors-of` (default 50) |
+| `--following-of @LOGIN` | Scan the projects of the people this person follows, then of the people they follow, breadth first (repeatable). Each person is looked at once and each project is listed once. Every person brings their own most starred public projects and the projects where their pull requests were merged in the last year. Projects that more people lead to come first, `--limit` sets how many. Bots, organizations, private repositories and the starting people's own projects are left out |
+| `--depth N` | Steps `--following-of` walks from the people you start with (default 2) |
+| `--max-people N` | Most people `--following-of` looks at, not counting the ones you start with (default 60). In each step the people that more of the previous step follow go first, then the ones with more followers |
+| `--with-followers` | Also walk the people who follow them. Followers are noisier, so this is off by default and they count for less |
+| `--min-stars N` | Skip projects with fewer stars for `--contributors-of` and `--following-of` (default 50) |
 | `--source NAME` | Tracker for `--project`, `--product` and `--jql`: `github`, `gitlab`, `gitea`, `bugzilla`, `jira`, `launchpad` |
 | `--host HOST` | Tracker host, like `gitlab.gnome.org`, `bugs.kde.org` or `issues.apache.org/jira` |
 | `--gitlab-host`, `--gitea-host`, `--bugzilla-host`, `--jira-host` | Shortcuts for `--source` plus `--host` |
@@ -289,7 +316,7 @@ fixhunt points you at candidates. The rest is on you, and it is what maintainers
 
 ## 🌐 Live report
 
-Three pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
+Four pages, refreshed every day by a GitHub Actions workflow that commits only when something changed:
 
 * [claniel.github.io/fixhunt](https://claniel.github.io/fixhunt/) scans 30 popular Minecraft server plugins and tools
   on GitHub ([`site/report.json`](site/report.json), [`site/report.md`](site/report.md)).
@@ -300,6 +327,11 @@ Three pages, refreshed every day by a GitHub Actions workflow that commits only 
   known projects in Python, TypeScript, JavaScript, Go, Rust, Java, Kotlin, C++, C# and PHP that were pushed to in the
   last two weeks and have help wanted issues, and scans the top eight of each
   ([`site/popular/report.json`](site/popular/report.json), [`site/popular/report.md`](site/popular/report.md)).
+* [claniel.github.io/fixhunt/people](https://claniel.github.io/fixhunt/people/) starts from five long time maintainers
+  (Node.js and Fastify, CPython and Pillow, Rust, Go and Vim, Vite and Vue) who follow hundreds of other developers,
+  looks at 40 of the people they follow and scans the 20 projects that most of those people lead to, each with who
+  led there
+  ([`site/people/report.json`](site/people/report.json), [`site/people/report.md`](site/people/report.md)).
 
 All have Easy, Normal and Hard tabs. Want another preset? Open an issue or a pull request that adds one to
 [`src/fixhunt/presets.py`](src/fixhunt/presets.py). Presets can mix trackers.

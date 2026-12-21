@@ -70,11 +70,17 @@ PAGES = {
         "Open bugs in well known projects whose maintainers label issues as help wanted, across ten languages, "
         "scored, sorted by difficulty and explained, with what each project says about using AI tools.",
     ),
+    "people": (
+        "fixhunt: bugs in projects found through people",
+        "Open bugs in the projects of people that well known open source maintainers follow, found by walking "
+        "who follows whom, scored, sorted by difficulty and explained, with what each project says about AI tools.",
+    ),
 }
 NAV = (
     ("minecraft", "Minecraft plugins", ""),
     ("newcomers", "Newcomer bugs outside GitHub", "newcomers/"),
     ("popular", "Popular projects asking for help", "popular/"),
+    ("people", "Found through people", "people/"),
 )
 
 
@@ -109,6 +115,15 @@ def health_text(health: Optional[dict]) -> str:
     merged = health.get("merged_prs_90d", 0)
     more = "+" if merged and merged >= 100 else ""
     return f"{what} merged in 90 days: {merged}{more} by {_plural(health.get('authors') or 0, 'person', 'people')}"
+
+
+def via_text(r: dict, shown: int = 3) -> str:
+    """Who led to a project found through people."""
+    people = r.get("via") or []
+    if not people:
+        return ""
+    more = f" and {len(people) - shown} more" if len(people) > shown else ""
+    return f"Found through {', '.join('@' + p for p in people[:shown])}{more}"
 
 
 def stars(n: Optional[int]) -> str:
@@ -176,6 +191,8 @@ def to_terminal(report: dict, top: int = 5, color: Optional[bool] = None, width:
         health = health_text(repo.get("health"))
         if health:
             lines.append(f"  {health}")
+        if repo.get("via"):
+            lines.append(paint(f"  {via_text(repo)}", "2"))
         issues = repo.get("issues") or []
         for issue in issues[:top]:
             level = level_text(issue)
@@ -256,7 +273,10 @@ def to_markdown(report: dict, top: int = 10) -> str:
             continue
         policy = r.get("policy") or {}
         label = policy.get("label", "none")
-        out += ["", f"## {_title(r)}", "", f"**AI policy: {LABELS[label][0].lower()}.** {LABELS[label][1]}", ""]
+        out += ["", f"## {_title(r)}", ""]
+        if r.get("via"):
+            out += [_md(via_text(r, shown=10)) + ".", ""]
+        out += [f"**AI policy: {LABELS[label][0].lower()}.** {LABELS[label][1]}", ""]
         for e in [e for e in policy.get("evidence") or [] if e["signal"] == label][:2]:
             place = e["file"] + (f" line {e['line']}" if e.get("line") else "")
             link = f"[{place}]({e['url']})" if e.get("url") else place
@@ -407,6 +427,11 @@ def _repo_block(r: dict, top: Optional[int]) -> str:
         parts.append(f'<div class="desc">{_e(r["description"])}</div>')
     facts = [health_text(r.get("health")), f"{r.get('open_issues', 0)} open issues"]
     parts.append(f'<div class="meta">{_e(" · ".join(f for f in facts if f))}</div>')
+    if r.get("via"):
+        people = r["via"]
+        links = ", ".join(f'<a href="https://github.com/{_e(p)}">@{_e(p)}</a>' for p in people[:5])
+        more = f" and {len(people) - 5} more" if len(people) > 5 else ""
+        parts.append(f'<div class="meta via">Found through {links}{_e(more)}</div>')
     evidence = policy.get("evidence") or []
     if evidence:
         quotes = []
