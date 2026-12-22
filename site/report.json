@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T20:41:19Z",
+  "generated": "2026-12-22T12:43:54Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -43,101 +43,14 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 156,
+      "open_issues": 158,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#6598",
-          "number": 6598,
-          "title": "EssentialX-antibuild has strong protection for signs",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6598",
-          "labels": [
-            "bug: confirmed"
-          ],
-          "created": "2026-07-31",
-          "updated": "2026-12-14",
-          "comments": 2,
-          "score": 78,
-          "reasons": [
-            "labelled bug: confirmed",
-            "maintainers marked it bug: confirmed",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6695",
-          "number": 6695,
-          "title": "/pay creates money when the recipient would go over max-money (Vault economy)",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6695",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#6694",
           "number": 6694,
           "title": "Teleport warmup is not cancelled when the player jumps or moves a short distance",
           "url": "https://github.com/EssentialsX/Essentials/issues/6694",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6693",
-          "number": 6693,
-          "title": "Command cooldown is applied to /tpr even when the teleport warmup is cancelled",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6693",
           "labels": [],
           "created": "2026-12-20",
           "updated": "2026-12-20",
@@ -210,37 +123,6 @@
             "has steps to reproduce",
             "active in the last 6 months",
             "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6589",
-          "number": 6589,
-          "title": "[AntiBuild] Piston incorrectly cancelled on 1.21.11 when pushing chain: movable block → breakable block (moss/melon) → sign",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6589",
-          "labels": [
-            "bug: unconfirmed"
-          ],
-          "created": "2026-07-11",
-          "updated": "2026-07-31",
-          "comments": 3,
-          "score": 50,
-          "reasons": [
-            "labelled bug: unconfirmed",
-            "not triaged yet (bug: unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -378,9 +260,9 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 25,
+        "not a fixable bug": 24,
+        "has open PR": 7,
         "claimed": 1,
-        "has open PR": 2,
         "closed off by labels": 1
       }
     },
@@ -843,37 +725,6 @@
           }
         },
         {
-          "ref": "#5197",
-          "number": 5197,
-          "title": "Kick when joining a pre-1.20.2 server near items using datapack block tags in CanPlaceOn/CanDestroy",
-          "url": "https://github.com/ViaVersion/ViaVersion/issues/5197",
-          "labels": [
-            "Unconfirmed"
-          ],
-          "created": "2026-12-13",
-          "updated": "2026-12-13",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4933",
           "number": 4933,
           "title": "Issues joining server on 5.9.1",
@@ -936,7 +787,7 @@
         }
       ],
       "hidden": {
-        "has open PR": 4,
+        "has open PR": 5,
         "assigned": 1,
         "not a fixable bug": 2
       }
@@ -954,10 +805,10 @@
       "pushed": "2026-12-16",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 28,
-        "outside_prs_90d": 13,
+        "merged_prs_90d": 27,
+        "outside_prs_90d": 12,
         "outside_authors": 6,
-        "sampled": 28
+        "sampled": 27
       },
       "policy": {
         "label": "conditions",
@@ -1468,7 +1319,7 @@
       "url": "https://github.com/dmulloy2/ProtocolLib",
       "error": null,
       "description": "Provides read and write access to the Minecraft protocol with Bukkit.",
-      "stars": 1333,
+      "stars": 1332,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -1579,10 +1430,10 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6021,
+      "stars": 6022,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 117,
@@ -1672,7 +1523,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 297,
+      "open_issues": 298,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1788,37 +1639,6 @@
           }
         },
         {
-          "ref": "#6485",
-          "number": 6485,
-          "title": "Minecart Visual Lag/desync",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6485",
-          "labels": [],
-          "created": "2026-06-27",
-          "updated": "2026-12-06",
-          "comments": 1,
-          "score": 68,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "protocol or networking internals",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6923",
           "number": 6923,
           "title": "NetherNet Doesn't Work on FreeBSD",
@@ -1862,6 +1682,65 @@
             "other people hit it too",
             "active in the last 2 months",
             "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6485",
+          "number": 6485,
+          "title": "Minecart Visual Lag/desync",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6485",
+          "labels": [],
+          "created": "2026-06-27",
+          "updated": "2026-12-06",
+          "comments": 1,
+          "score": 64,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "performance work, needs profiling",
+              "protocol or networking internals",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7049",
+          "number": 7049,
+          "title": "Players on bedrock can't create paths using a shovel",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7049",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2197,6 +2076,34 @@
           }
         },
         {
+          "ref": "#6574",
+          "number": 6574,
+          "title": "Bedrock chat not visible to Java players & Bedrock skins show as Steve/Alex",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6574",
+          "labels": [],
+          "created": "2026-07-28",
+          "updated": "2026-12-22",
+          "comments": 1,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#6927",
           "number": 6927,
           "title": "Bedrock player moves extremely fast after a cross-world teleport until relog",
@@ -2220,45 +2127,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6850",
-          "number": 6850,
-          "title": "NetherNet seems to kick some bedrock players at seemingly random intervals",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6850",
-          "labels": [],
-          "created": "2026-10-31",
-          "updated": "2026-11-21",
-          "comments": 10,
-          "score": 59,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 121,
-              "url": "https://github.com/CloudburstMC/Network/pull/121",
-              "state": "OPEN",
-              "draft": true,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "hard to reproduce",
               "clear steps to reproduce"
             ]
           }
@@ -2663,44 +2531,6 @@
           }
         },
         {
-          "ref": "#6939",
-          "number": 6939,
-          "title": "Trident does not launch player with riptide",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6939",
-          "labels": [],
-          "created": "2026-11-24",
-          "updated": "2026-11-24",
-          "comments": 0,
-          "score": 49,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 8,
-              "url": "https://github.com/engrkarlo/Twilight/pull/8",
-              "state": "OPEN",
-              "draft": true,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6940",
           "number": 6940,
           "title": "Geyser is not correctly interpreting IPs delivered via TCP+UDP tunnels using Proxy Protocol V2.",
@@ -3041,10 +2871,10 @@
       "url": "https://github.com/PlayPro/CoreProtect",
       "error": null,
       "description": "CoreProtect is a blazing fast data logging and anti-griefing tool for Minecraft servers.",
-      "stars": 1016,
+      "stars": 1015,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 29,
@@ -3063,8 +2893,8 @@
           "https://www.contributor-covenant.org/version/2/0/code_of_conduct.html"
         ]
       },
-      "open_issues": 107,
-      "scanned_issues": 25,
+      "open_issues": 108,
+      "scanned_issues": 26,
       "issues": [
         {
           "ref": "#1080",
@@ -3093,6 +2923,33 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#1087",
+          "number": 1087,
+          "title": "Purge always fails when processing sign",
+          "url": "https://github.com/PlayPro/CoreProtect/issues/1087",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 40,
+          "reasons": [
+            "title describes a bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
         }
       ],
       "hidden": {
@@ -3110,7 +2967,7 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 44,
@@ -3618,7 +3475,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 235,
+            "days": 236,
             "maintainer": true
           },
           "skip": null,
@@ -3740,16 +3597,16 @@
       "url": "https://github.com/AuthMe/AuthMeReloaded",
       "error": null,
       "description": "The best authentication plugin for the Bukkit/Spigot API!",
-      "stars": 904,
+      "stars": 905,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 11,
-        "outside_prs_90d": 10,
-        "outside_authors": 5,
-        "sampled": 11
+        "merged_prs_90d": 10,
+        "outside_prs_90d": 9,
+        "outside_authors": 4,
+        "sampled": 10
       },
       "policy": {
         "label": "none",
@@ -3758,41 +3615,9 @@
         "evidence": [],
         "files_checked": []
       },
-      "open_issues": 38,
-      "scanned_issues": 38,
+      "open_issues": 34,
+      "scanned_issues": 34,
       "issues": [
-        {
-          "ref": "#3212",
-          "number": 3212,
-          "title": "Server Crash",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3212",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-12-18",
-          "updated": "2026-12-20",
-          "comments": 3,
-          "score": 68,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
         {
           "ref": "#3090",
           "number": 3090,
@@ -3833,44 +3658,14 @@
             "Type: bug"
           ],
           "created": "2026-12-17",
-          "updated": "2026-12-20",
-          "comments": 1,
+          "updated": "2026-12-22",
+          "comments": 2,
           "score": 63,
           "reasons": [
             "labelled Type: bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#3159",
-          "number": 3159,
-          "title": "Velocity version: After automatic login, chat and commands have no response.",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3159",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-10-03",
-          "updated": "2026-11-26",
-          "comments": 1,
-          "score": 59,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4126,35 +3921,6 @@
           }
         },
         {
-          "ref": "#3094",
-          "number": 3094,
-          "title": "teleportUnAuthedToSpawn, ForceSpawnLocOnJoin,",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3094",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-06-11",
-          "updated": "2026-06-18",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#3088",
           "number": 3088,
           "title": "\"captcha\" option does not apply to dialog registration",
@@ -4193,35 +3959,6 @@
           ],
           "created": "2026-05-31",
           "updated": "2026-05-31",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#3086",
-          "number": 3086,
-          "title": "keepOfflineUuidCompatibility option is missing and ignored in Velocity config",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3086",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-05-30",
-          "updated": "2026-05-30",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -4408,9 +4145,39 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 113,
-      "scanned_issues": 34,
+      "open_issues": 114,
+      "scanned_issues": 35,
       "issues": [
+        {
+          "ref": "#5083",
+          "number": 5083,
+          "title": "MySQL Column Size Error",
+          "url": "https://github.com/plan-player-analytics/Plan/issues/5083",
+          "labels": [
+            "Bug"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-21",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
         {
           "ref": "#3728",
           "number": 3728,
@@ -5132,7 +4899,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 225,
+      "open_issues": 226,
       "scanned_issues": 40,
       "issues": [
         {
@@ -5199,8 +4966,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 36,
-        "locked": 2
+        "not a fixable bug": 37,
+        "locked": 1
       }
     },
     {
@@ -5273,7 +5040,7 @@
       "url": "https://github.com/SkinsRestorer/SkinsRestorer",
       "error": null,
       "description": "🎨 The most popular skin plugin for Minecraft",
-      "stars": 721,
+      "stars": 720,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -5306,35 +5073,6 @@
       "open_issues": 98,
       "scanned_issues": 35,
       "issues": [
-        {
-          "ref": "#2183",
-          "number": 2183,
-          "title": "Inconsistent MiniMessage formatting in Cloud command exception messages",
-          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2183",
-          "labels": [],
-          "created": "2026-12-11",
-          "updated": "2026-12-11",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
         {
           "ref": "#2171",
           "number": 2171,
@@ -5843,7 +5581,7 @@
       ],
       "hidden": {
         "not a fixable bug": 12,
-        "has open PR": 2,
+        "has open PR": 3,
         "assigned": 2
       }
     },
@@ -5854,7 +5592,7 @@
       "url": "https://github.com/NEZNAMY/TAB",
       "error": null,
       "description": "\"That\" TAB plugin.",
-      "stars": 1104,
+      "stars": 1103,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-17",
@@ -6000,7 +5738,7 @@
       "url": "https://github.com/pop4959/Chunky",
       "error": null,
       "description": "Pre-generates chunks, quickly, efficiently, and safely.",
-      "stars": 764,
+      "stars": 765,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -6066,7 +5804,7 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 71,
@@ -6317,10 +6055,74 @@
         "sampled": 63
       },
       "policy": {
-        "label": "none",
-        "title": "No AI policy found",
-        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
-        "evidence": [],
+        "label": "forbids",
+        "title": "Forbids AI",
+        "meaning": "The project asks for contributions made without AI tools.",
+        "evidence": [
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "We do not accept contributions from autonomous agents or bots, except for those we set up ourselves.",
+            "signal": "forbids",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 25,
+            "text": "You may use AI tools as an aid, as long as you are the one contributing: disclose in the pull request description that you used them, understand and test every change you submit, and answer review questions yourself.",
+            "signal": "disclosure",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L25"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "This includes pull requests, issues, reviews and comments that were generated and submitted without a human reviewing them first.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "We close them without review, and may block accounts that mass-submit them.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 25,
+            "text": "If you cannot explain a change, please do not submit it.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L25"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 35,
+            "text": "GitHub will request a review from a maintainer automatically.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L35"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 37,
+            "text": "The smaller the PR change is, the easier and faster it is to review.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L37"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 6,
+            "text": "[AI policy](#ai-policy)",
+            "signal": "mentions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L6"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 21,
+            "text": "AI policy",
+            "signal": "mentions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L21"
+          }
+        ],
         "files_checked": [
           "IntellectualSites/.github/.github/PULL_REQUEST_TEMPLATE.md",
           "IntellectualSites/.github/CONTRIBUTING.md"
@@ -6352,14 +6154,25 @@
             "2 comments"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 3770,
+              "url": "https://github.com/IntellectualSites/FastAsyncWorldEdit/pull/3770",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -6469,7 +6282,17 @@
             "active in the last 6 months"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 3771,
+              "url": "https://github.com/IntellectualSites/FastAsyncWorldEdit/pull/3771",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -6477,7 +6300,7 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce",
-              "open for 3 years"
+              "open for 3 years and 1 closed attempt(s)"
             ]
           }
         },
@@ -6943,10 +6766,74 @@
         "sampled": 27
       },
       "policy": {
-        "label": "none",
-        "title": "No AI policy found",
-        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
-        "evidence": [],
+        "label": "forbids",
+        "title": "Forbids AI",
+        "meaning": "The project asks for contributions made without AI tools.",
+        "evidence": [
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "We do not accept contributions from autonomous agents or bots, except for those we set up ourselves.",
+            "signal": "forbids",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 25,
+            "text": "You may use AI tools as an aid, as long as you are the one contributing: disclose in the pull request description that you used them, understand and test every change you submit, and answer review questions yourself.",
+            "signal": "disclosure",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L25"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "This includes pull requests, issues, reviews and comments that were generated and submitted without a human reviewing them first.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 23,
+            "text": "We close them without review, and may block accounts that mass-submit them.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 25,
+            "text": "If you cannot explain a change, please do not submit it.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L25"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 35,
+            "text": "GitHub will request a review from a maintainer automatically.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L35"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 37,
+            "text": "The smaller the PR change is, the easier and faster it is to review.",
+            "signal": "conditions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L37"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 6,
+            "text": "[AI policy](#ai-policy)",
+            "signal": "mentions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L6"
+          },
+          {
+            "file": "IntellectualSites/.github/CONTRIBUTING.md",
+            "line": 21,
+            "text": "AI policy",
+            "signal": "mentions",
+            "url": "https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L21"
+          }
+        ],
         "files_checked": [
           "IntellectualSites/.github/.github/PULL_REQUEST_TEMPLATE.md",
           "IntellectualSites/.github/CONTRIBUTING.md"
@@ -6974,15 +6861,26 @@
             "0 comments"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 4997,
+              "url": "https://github.com/IntellectualSites/PlotSquared/pull/4997",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "normal",
+            "level": "hard",
             "explicit": false,
             "reasons": [
               "performance work, needs profiling",
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -7611,7 +7509,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3561,
+      "stars": 3560,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -8038,13 +7936,13 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12911,
+      "stars": 12914,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 173,
+        "merged_prs_90d": 170,
         "outside_prs_90d": 45,
         "outside_authors": 32,
         "sampled": 100
@@ -9089,13 +8987,13 @@
       "stars": 1121,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-09",
+      "pushed": "2026-12-21",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2,
-        "outside_prs_90d": 2,
+        "merged_prs_90d": 1,
+        "outside_prs_90d": 1,
         "outside_authors": 1,
-        "sampled": 2
+        "sampled": 1
       },
       "policy": {
         "label": "agents",
@@ -9217,15 +9115,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 236,
+    "candidates": 228,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 223,
-      "hard": 7
+      "normal": 214,
+      "hard": 8
     },
     "sources": {
-      "github": 236
+      "github": 228
     }
   }
 }

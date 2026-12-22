@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-21T20:41:41Z",
+  "generated": "2026-12-22T12:44:17Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -864,7 +864,7 @@
       "stars": 47,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 0,
@@ -987,38 +987,6 @@
           }
         },
         {
-          "ref": "#12369",
-          "number": 12369,
-          "title": "Inkscape crashes after duplicating a element in a window opened from a now closed window",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12369",
-          "labels": [
-            "crash",
-            "needs triaging"
-          ],
-          "created": "2025-06-11",
-          "updated": "2026-12-18",
-          "comments": 3,
-          "score": 63,
-          "reasons": [
-            "labelled crash",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#11858",
           "number": 11858,
           "title": "Constant catchpoint throwing when running Inkscape with GDB",
@@ -1035,34 +1003,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14175",
-          "number": 14175,
-          "title": "Feature Request: Allow a preference to enable/disable symbol scaling when document units/scaling don't match the symbol libary file units/scaling",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14175",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1274,56 +1214,23 @@
           }
         },
         {
-          "ref": "#14161",
-          "number": 14161,
-          "title": "fill properties not reset when changing color",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14161",
+          "ref": "#13279",
+          "number": 13279,
+          "title": "Command Pallete Show untranslated (English) names doesn't do anything",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13279",
           "labels": [
-            "Project::SVG2",
-            "save+export"
+            "Project::Command palette",
+            "needs triaging"
           ],
-          "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 3,
+          "created": "2026-02-24",
+          "updated": "2026-12-22",
+          "comments": 0,
           "score": 53,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14156",
-          "number": 14156,
-          "title": "Emojis are rasterized rather than vector",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14156",
-          "labels": [
-            "canvas",
-            "rendering",
-            "text"
-          ],
-          "created": "2026-12-16",
-          "updated": "2026-12-18",
-          "comments": 2,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1338,35 +1245,32 @@
           }
         },
         {
-          "ref": "#13303",
-          "number": 13303,
-          "title": "Text with a stroke makes the whole text that color",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13303",
+          "ref": "#13258",
+          "number": 13258,
+          "title": "Comments to Meassure Segments",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13258",
           "labels": [
-            "LaTeX",
-            "PDF",
-            "needs triaging",
-            "save+export"
+            "Tool::Measurements",
+            "needs separation"
           ],
-          "created": "2026-03-06",
-          "updated": "2026-12-18",
-          "comments": 0,
+          "created": "2026-02-17",
+          "updated": "2026-12-22",
+          "comments": 1,
           "score": 53,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "easy",
+            "level": "normal",
             "explicit": false,
             "reasons": [
-              "small text, docs or message change",
               "clear steps to reproduce"
             ]
           }
@@ -1390,6 +1294,38 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#13046",
+          "number": 13046,
+          "title": "GTK contextual menus don't display icons - MacOS",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13046",
+          "labels": [
+            "Menus",
+            "OS::macOS",
+            "needs triaging"
+          ],
+          "created": "2025-12-19",
+          "updated": "2026-12-22",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1468,37 +1404,6 @@
           }
         },
         {
-          "ref": "#12321",
-          "number": 12321,
-          "title": "Recent files list stops adding entries",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12321",
-          "labels": [
-            "Recent Files",
-            "needs triaging"
-          ],
-          "created": "2025-06-03",
-          "updated": "2026-12-18",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#12311",
           "number": 12311,
           "title": "Exporting optimized SVGs makes embedded image paths absolute",
@@ -1518,16 +1423,7 @@
             "0 comments"
           ],
           "flags": [],
-          "pull_requests": [
-            {
-              "number": 7248,
-              "url": "https://gitlab.com/inkscape/inkscape/-/merge_requests/7248",
-              "state": "OPEN",
-              "draft": false,
-              "same_repo": false,
-              "what": "MR"
-            }
-          ],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -1588,37 +1484,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#11894",
-          "number": 11894,
-          "title": "Printing a path formed as a rectangle - but with one sided open, the print is \"converted\" into a closed rectangle",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11894",
-          "labels": [
-            "needs triaging",
-            "printing"
-          ],
-          "created": "2025-03-16",
-          "updated": "2026-12-19",
-          "comments": 2,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1729,40 +1594,6 @@
           }
         },
         {
-          "ref": "#14160",
-          "number": 14160,
-          "title": "Crash when trying to save a PDF (with some non-printable Unicode glyph)",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14160",
-          "labels": [
-            "PDF",
-            "crash",
-            "needs reproducibility"
-          ],
-          "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 2,
-          "score": 48,
-          "reasons": [
-            "labelled crash",
-            "waiting on the reporter (needs reproducibility)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14159",
           "number": 14159,
           "title": "Crash when editing bezier curve shape nodes on Inkscape 1.4.4",
@@ -1797,6 +1628,104 @@
           }
         },
         {
+          "ref": "#14156",
+          "number": 14156,
+          "title": "Emojis are rasterized rather than vector",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14156",
+          "labels": [
+            "canvas",
+            "rendering",
+            "text"
+          ],
+          "created": "2026-12-16",
+          "updated": "2026-12-22",
+          "comments": 4,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12546",
+          "number": 12546,
+          "title": "Inkscape crashing on wayland",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12546",
+          "labels": [
+            "Wayland",
+            "crash",
+            "needs reproducibility"
+          ],
+          "created": "2025-08-07",
+          "updated": "2026-12-22",
+          "comments": 1,
+          "score": 48,
+          "reasons": [
+            "labelled crash",
+            "waiting on the reporter (needs reproducibility)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14160",
+          "number": 14160,
+          "title": "Crash when trying to save a PDF (with some non-printable Unicode glyph)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14160",
+          "labels": [
+            "PDF",
+            "crash",
+            "needs reproducibility"
+          ],
+          "created": "2026-12-18",
+          "updated": "2026-12-22",
+          "comments": 4,
+          "score": 43,
+          "reasons": [
+            "labelled crash",
+            "waiting on the reporter (needs reproducibility)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
           "ref": "#14118",
           "number": 14118,
           "title": "1.5-dev: Crash and rendering issues with the Text and Font dialog",
@@ -1808,8 +1737,8 @@
             "rendering"
           ],
           "created": "2026-12-07",
-          "updated": "2026-12-20",
-          "comments": 10,
+          "updated": "2026-12-22",
+          "comments": 11,
           "score": 43,
           "reasons": [
             "labelled crash",
@@ -1895,6 +1824,38 @@
           }
         },
         {
+          "ref": "#11894",
+          "number": 11894,
+          "title": "Printing a path formed as a rectangle - but with one sided open, the print is \"converted\" into a closed rectangle",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11894",
+          "labels": [
+            "needs info",
+            "printing"
+          ],
+          "created": "2025-03-16",
+          "updated": "2026-12-21",
+          "comments": 3,
+          "score": 38,
+          "reasons": [
+            "filed with a bug template",
+            "waiting on the reporter (needs info)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#14163",
           "number": 14163,
           "title": "Sliders behave inconsistently in Filter Editor",
@@ -1929,8 +1890,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 7,
-        "closed off by labels": 1
+        "closed off by labels": 2,
+        "not a fixable bug": 7
       }
     },
     {
@@ -1939,13 +1900,13 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5962,
+      "stars": 5965,
       "language": "Go",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 35,
+        "merged_prs_90d": 32,
         "outside_prs_90d": null,
         "authors": 16,
         "sampled": 50
@@ -2988,8 +2949,8 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 25,
-      "scanned_issues": 25,
+      "open_issues": 26,
+      "scanned_issues": 26,
       "issues": [
         {
           "ref": "bug 2086098",
@@ -3065,7 +3026,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 16,
+        "not a fixable bug": 17,
         "assigned": 1,
         "has patch": 6
       }
@@ -3170,7 +3131,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 517,
+            "days": 518,
             "maintainer": false
           },
           "skip": null,
@@ -3652,7 +3613,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 633,
+            "days": 634,
             "maintainer": false
           },
           "skip": null,
@@ -3689,7 +3650,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1370,
+            "days": 1371,
             "maintainer": false
           },
           "skip": null,
@@ -5063,7 +5024,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2104,
+            "days": 2105,
             "maintainer": false
           },
           "skip": null,
@@ -5098,7 +5059,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3531,
+            "days": 3532,
             "maintainer": false
           },
           "skip": null,
@@ -5177,30 +5138,25 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 698,
+      "open_issues": 688,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "KAFKA-21842",
-          "number": 21842,
-          "title": "AsyncKafkaConsumer close skips remaining offset commit callbacks when an earlier callback throws an exception",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21842",
-          "labels": [
-            "callback",
-            "consumer",
-            "offset-commit",
-            "reliability",
-            "shutdown"
-          ],
-          "created": "2026-12-16",
-          "updated": "2026-12-16",
-          "comments": 2,
-          "score": 63,
+          "ref": "KAFKA-21889",
+          "number": 21889,
+          "title": "Idle connection expiry is counted as a failed metadata update and can block send() for seconds",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21889",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 71,
           "reasons": [
             "filed as a Bug",
             "has steps to reproduce",
+            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "2 comments"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -5210,24 +5166,18 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
+              "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "KAFKA-21841",
-          "number": 21841,
-          "title": "KafkaOffsetBackingStore exposes mutable partition sets during concurrent offset updates",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21841",
-          "labels": [
-            "concurrency",
-            "connect",
-            "offset-management",
-            "thread-safety"
-          ],
-          "created": "2026-12-16",
-          "updated": "2026-12-17",
+          "ref": "KAFKA-21896",
+          "number": 21896,
+          "title": "Streams group: a heartbeat with owned tasks of removed partitions fails with INVALID_REQUEST after a source topic is recreated with fewer partitions",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21896",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
           "comments": 0,
           "score": 63,
           "reasons": [
@@ -5244,7 +5194,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "concurrency or race condition",
               "clear steps to reproduce"
             ]
           }
@@ -5367,13 +5316,40 @@
           }
         },
         {
-          "ref": "KAFKA-10512",
-          "number": 10512,
-          "title": "JmxTool Can Crash on Unmarshall Error",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-10512",
+          "ref": "KAFKA-21898",
+          "number": 21898,
+          "title": "Streams group: the stream thread dies if the member is fenced while a restored task fetches its committed offsets",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21898",
           "labels": [],
-          "created": "2020-09-23",
-          "updated": "2026-12-15",
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21897",
+          "number": 21897,
+          "title": "Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21897",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
           "comments": 0,
           "score": 55,
           "reasons": [
@@ -5389,16 +5365,179 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "open for 6 years",
-              "a crash in one known place"
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21895",
+          "number": 21895,
+          "title": "Streams group: a task can lose its recorded owner if the log cleaner runs during a coordinator load",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21895",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21894",
+          "number": 21894,
+          "title": "Streams group: offsets of an empty group expire based on the last commit, not on when the group became empty",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21894",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21893",
+          "number": 21893,
+          "title": "Streams group: a member fenced during unsubscribe() loses its next subscription",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21893",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21892",
+          "number": 21892,
+          "title": "Streams group: GROUP_ID_NOT_FOUND in a heartbeat response is always fatal for the member",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21892",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21891",
+          "number": 21891,
+          "title": "Streams group: a failed older heartbeat completes a leave that is still in flight",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21891",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-20667",
+          "number": 20667,
+          "title": " O(N) ACL scan in StandardAuthorizerData.checkSection",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-20667",
+          "labels": [
+            "authorization",
+            "perfomance"
+          ],
+          "created": "2026-06-05",
+          "updated": "2026-12-21",
+          "comments": 4,
+          "score": 50,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
             ]
           }
         }
       ],
       "hidden": {
-        "assigned": 22,
-        "claimed": 8,
-        "has patch": 3
+        "assigned": 21,
+        "claimed": 4,
+        "has patch": 1
       }
     },
     {
@@ -5432,9 +5571,41 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 9,
-      "scanned_issues": 9,
+      "open_issues": 10,
+      "scanned_issues": 10,
       "issues": [
+        {
+          "ref": "bug 1863579",
+          "number": 1863579,
+          "title": "Unhandled error - WSREP has not yet prepared node for application use",
+          "url": "https://bugs.launchpad.net/neutron/+bug/1863579",
+          "labels": [
+            "db",
+            "low-hanging-fruit"
+          ],
+          "created": "2020-02-17",
+          "updated": "2026-12-22",
+          "comments": 4,
+          "score": 68,
+          "reasons": [
+            "reported as a bug",
+            "status is Confirmed",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "importance Medium"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked low-hanging-fruit by the project"
+            ]
+          }
+        },
         {
           "ref": "bug 2191499",
           "number": 2191499,
@@ -5672,15 +5843,15 @@
           "url": "https://bugs.launchpad.net/horizon/+bug/2167332",
           "labels": [],
           "created": "2026-09-15",
-          "updated": "2026-12-10",
-          "comments": 2,
+          "updated": "2026-12-22",
+          "comments": 3,
           "score": 58,
           "reasons": [
             "reported as a bug",
             "not triaged yet (status is Unconfirmed)",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -5691,35 +5862,6 @@
             "explicit": false,
             "reasons": [
               "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "bug 2172296",
-          "number": 2172296,
-          "title": "Instances tab - filtering by Image/Image ID does not work",
-          "url": "https://bugs.launchpad.net/horizon/+bug/2172296",
-          "labels": [],
-          "created": "2026-10-27",
-          "updated": "2026-10-27",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "reported as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -5839,25 +5981,25 @@
         }
       ],
       "hidden": {
-        "assigned": 32,
+        "assigned": 33,
         "not a fixable bug": 1
       }
     }
   ],
   "totals": {
     "repos": 13,
-    "candidates": 168,
+    "candidates": 174,
     "errors": 0,
     "difficulty": {
-      "easy": 78,
-      "normal": 87,
-      "hard": 3
+      "easy": 77,
+      "normal": 93,
+      "hard": 4
     },
     "sources": {
-      "gitlab": 55,
+      "gitlab": 54,
       "gitea": 30,
       "bugzilla": 52,
-      "jira": 19,
+      "jira": 26,
       "launchpad": 12
     }
   }

@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-21 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 projects.
+Generated 2026-12-22 by fixhunt 0.2.0 for the newcomers preset. 174 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,16 +8,16 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 35 (all) | 17 | 0 | 0 |
+| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 32 (all) | 17 | 0 | 0 |
 | [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
 | [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 1 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 13 | 1 |
 | [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
-| [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 6 | 1 |
+| [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 5 | 1 |
+| [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 6 | 0 | 0 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 20 | 0 | 0 |
-| [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 5 | 0 | 0 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 0 |
-| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 2 | 30 | 0 |
+| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 0 | 31 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
 | [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
@@ -79,6 +79,28 @@ Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
 
 Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
 
+## KAFKA (issues.apache.org/jira)
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
+> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 71 | normal? (clear steps to reproduce) | [KAFKA-21889 Idle connection expiry is counted as a failed metadata update and can block send() for seconds](https://issues.apache.org/jira/browse/KAFKA-21889) | filed as a Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 63 | normal? (clear steps to reproduce) | [KAFKA-21896 Streams group: a heartbeat with owned tasks of removed partitions fails with INVALID_REQUEST after a source topic is recreated with fewer partitions](https://issues.apache.org/jira/browse/KAFKA-21896) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [KAFKA-21840 KafkaOffsetBackingStore future may block indefinitely when remaining timeout reaches zero](https://issues.apache.org/jira/browse/KAFKA-21840) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [KAFKA-21826 TransactionStateManager.updateCacheCallback throws uncaught IllegalStateException on purgatory completion when metadata shifts](https://issues.apache.org/jira/browse/KAFKA-21826) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [KAFKA-21825 Deduplicate WriteTxnMarkersRequest entries per producerId and guard stale or disconnected marker completion](https://issues.apache.org/jira/browse/KAFKA-21825) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (a single bug with no special signs) | [KAFKA-17521 bootstrap-controller option buggy behavior](https://issues.apache.org/jira/browse/KAFKA-17521) | filed as a Bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
+| 55 | hard? (concurrency or race condition) | [KAFKA-21898 Streams group: the stream thread dies if the member is fenced while a restored task fetches its committed offsets](https://issues.apache.org/jira/browse/KAFKA-21898) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21897 Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it](https://issues.apache.org/jira/browse/KAFKA-21897) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21895 Streams group: a task can lose its recorded owner if the log cleaner runs during a coordinator load](https://issues.apache.org/jira/browse/KAFKA-21895) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21894 Streams group: offsets of an empty group expire based on the last commit, not on when the group became empty](https://issues.apache.org/jira/browse/KAFKA-21894) | filed as a Bug, active in the last 2 weeks, 0 comments |
+
+Hidden: 21 are assigned, 4 are claimed, 1 has a patch or linked fix.
+
 ## Apache newcomer bugs (issues.apache.org/jira)
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -116,7 +138,7 @@ Hidden: 9 are assigned, 8 have an open PR, 7 are claimed, 4 have a patch or link
 | 69 | easy (marked good-first-bug by the project) | [bug 2086098 [Rollout] The microsurvey's radio buttons are vertically misaligned with their corresponding labels, causing the text to appear slightly lower or higher than the centerline of the radio buttons](https://bugzilla.mozilla.org/show_bug.cgi?id=2086098) | filed as a defect, status is Confirmed, has steps to reproduce, active in the last 2 months |
 | 50 | easy (marked good-first-bug by the project) | [bug 257780 title attributes added by setAttributeNS are displayed as XHTML-title whatever is there namespace](https://bugzilla.mozilla.org/show_bug.cgi?id=257780) | old claim, filed as a defect, status is Confirmed, has steps to reproduce, old claim with no PR since, ask before starting |
 
-Hidden: 16 are not bug reports, 6 have a patch or linked fix, 1 is assigned.
+Hidden: 17 are not bug reports, 6 have a patch or linked fix, 1 is assigned.
 
 ## horizon (launchpad.net)
 
@@ -129,13 +151,30 @@ Hidden: 16 are not bug reports, 6 have a patch or linked fix, 1 is assigned.
 |---|---|---|---|
 | 68 | hard? (security sensitive, clear steps to reproduce) | [bug 2160160 Cross-Site Request Forgery in switch_system_scope Session Scope Switch](https://bugs.launchpad.net/horizon/+bug/2160160) | reported as a bug, status is Confirmed, has steps to reproduce, has an error log or stack trace |
 | 58 | normal? (a single bug with no special signs) | [bug 2167332 Browser receives "max_workers must be greater than zero" in Launch Instance dialog](https://bugs.launchpad.net/horizon/+bug/2167332) | reported as a bug, not triaged yet (status is Unconfirmed), has an error log or stack trace, active in the last 2 weeks |
-| 54 | normal? (clear steps to reproduce) | [bug 2172296 Instances tab - filtering by Image/Image ID does not work](https://bugs.launchpad.net/horizon/+bug/2172296) | reported as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 months |
 | 50 | normal? (clear steps to reproduce) | [bug 2167165 Horizon becomes completely unusable (sidebar/logout fail to render) when the currently selected AVAILABLE_REGIONS region becomes unreachable](https://bugs.launchpad.net/horizon/+bug/2167165) | reported as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 6 months |
 | 45 | normal? (clear steps to reproduce) | [bug 2163119 Unauthenticated SSRF via unvalidated Referer header in WebSSO login](https://bugs.launchpad.net/horizon/+bug/2163119) | reported as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 6 months |
 | 42 | normal? (a single bug with no special signs) | [bug 2074128 community image inconsistency](https://bugs.launchpad.net/horizon/+bug/2074128) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 6 months, 1 comment |
 | 37 | normal? (a single bug with no special signs) | [bug 2049541 User without barbican "creator" role gets "Forbidden" when creating an LB](https://bugs.launchpad.net/horizon/+bug/2049541) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 6 months |
 
-Hidden: 32 are assigned, 1 is not a bug report.
+Hidden: 33 are assigned, 1 is not a bug report.
+
+## neutron (launchpad.net)
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> Material AI use is disclosed. When AI tools materially shape a contribution, that fact is recorded in the commit metadata using a machine-readable label, so the origin of the work can be understood later if questions arise.  
+> from [OpenStack (OpenInfra Foundation) policy (curated)](https://openinfra.org/legal/ai-policy/)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 68 | easy (marked low-hanging-fruit by the project) | [bug 1863579 Unhandled error - WSREP has not yet prepared node for application use](https://bugs.launchpad.net/neutron/+bug/1863579) | reported as a bug, status is Confirmed, has an error log or stack trace, active in the last 2 weeks |
+| 65 | easy (marked low-hanging-fruit by the project) | [bug 2191499 Openstack projects still use python-neutronclient code even though it has been deprecated](https://bugs.launchpad.net/neutron/+bug/2191499) | reported as a bug, status is Triaged, active in the last 2 weeks, 0 comments |
+| 63 | easy (marked low-hanging-fruit by the project) | [bug 2076181 Accidentally no-allocation-pool for subnet leads to poor diagnosis of build-in dhcp service issues](https://bugs.launchpad.net/neutron/+bug/2076181) | reported as a bug, status is Confirmed, has an error log or stack trace, 2 comments |
+| 50 | easy (marked low-hanging-fruit by the project) | [bug 2143560 Optimization: create a bulk operation for ``_create_port_security_group_binding``](https://bugs.launchpad.net/neutron/+bug/2143560) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 2 weeks, 1 comment |
+| 30 | easy (marked low-hanging-fruit by the project) | [bug 2132004 [FT] Remove ``oslo_config.cfg.NotInitializedError`` error message from the output](https://bugs.launchpad.net/neutron/+bug/2132004) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 0 comments |
+| 30 | easy (marked low-hanging-fruit by the project) | [bug 2030735 HA router state may be set incorrectly in the Neutron DB in some cases](https://bugs.launchpad.net/neutron/+bug/2030735) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 3 comments |
+
+Hidden: 2 are not bug reports, 2 are assigned.
 
 ## Core (bugzilla.mozilla.org)
 
@@ -162,42 +201,6 @@ Hidden: 32 are assigned, 1 is not a bug report.
 
 Hidden: 57 are not bug reports, 16 have a patch or linked fix, 5 are claimed, 2 are closed off by labels.
 
-## neutron (launchpad.net)
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> Material AI use is disclosed. When AI tools materially shape a contribution, that fact is recorded in the commit metadata using a machine-readable label, so the origin of the work can be understood later if questions arise.  
-> from [OpenStack (OpenInfra Foundation) policy (curated)](https://openinfra.org/legal/ai-policy/)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 65 | easy (marked low-hanging-fruit by the project) | [bug 2191499 Openstack projects still use python-neutronclient code even though it has been deprecated](https://bugs.launchpad.net/neutron/+bug/2191499) | reported as a bug, status is Triaged, active in the last 2 weeks, 0 comments |
-| 63 | easy (marked low-hanging-fruit by the project) | [bug 2076181 Accidentally no-allocation-pool for subnet leads to poor diagnosis of build-in dhcp service issues](https://bugs.launchpad.net/neutron/+bug/2076181) | reported as a bug, status is Confirmed, has an error log or stack trace, 2 comments |
-| 50 | easy (marked low-hanging-fruit by the project) | [bug 2143560 Optimization: create a bulk operation for ``_create_port_security_group_binding``](https://bugs.launchpad.net/neutron/+bug/2143560) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 2 weeks, 1 comment |
-| 30 | easy (marked low-hanging-fruit by the project) | [bug 2132004 [FT] Remove ``oslo_config.cfg.NotInitializedError`` error message from the output](https://bugs.launchpad.net/neutron/+bug/2132004) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 0 comments |
-| 30 | easy (marked low-hanging-fruit by the project) | [bug 2030735 HA router state may be set incorrectly in the Neutron DB in some cases](https://bugs.launchpad.net/neutron/+bug/2030735) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 3 comments |
-
-Hidden: 2 are not bug reports, 2 are assigned.
-
-## KAFKA (issues.apache.org/jira)
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
-> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [KAFKA-21842 AsyncKafkaConsumer close skips remaining offset commit callbacks when an earlier callback throws an exception](https://issues.apache.org/jira/browse/KAFKA-21842) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 63 | normal? (concurrency or race condition, clear steps to reproduce) | [KAFKA-21841 KafkaOffsetBackingStore exposes mutable partition sets during concurrent offset updates](https://issues.apache.org/jira/browse/KAFKA-21841) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [KAFKA-21840 KafkaOffsetBackingStore future may block indefinitely when remaining timeout reaches zero](https://issues.apache.org/jira/browse/KAFKA-21840) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [KAFKA-21826 TransactionStateManager.updateCacheCallback throws uncaught IllegalStateException on purgatory completion when metadata shifts](https://issues.apache.org/jira/browse/KAFKA-21826) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [KAFKA-21825 Deduplicate WriteTxnMarkersRequest entries per producerId and guard stale or disconnected marker completion](https://issues.apache.org/jira/browse/KAFKA-21825) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (a single bug with no special signs) | [KAFKA-17521 bootstrap-controller option buggy behavior](https://issues.apache.org/jira/browse/KAFKA-17521) | filed as a Bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
-| 55 | normal? (open for 6 years, a crash in one known place) | [KAFKA-10512 JmxTool Can Crash on Unmarshall Error](https://issues.apache.org/jira/browse/KAFKA-10512) | filed as a Bug, active in the last 2 weeks, 0 comments |
-
-Hidden: 22 are assigned, 8 are claimed, 3 have a patch or linked fix.
-
 ## inkscape/inbox (gitlab.com)
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -207,15 +210,15 @@ Hidden: 22 are assigned, 8 are claimed, 3 have a patch or linked fix.
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14164 DVD Cover template silently crashes Inkscape on open.](https://gitlab.com/inkscape/inbox/-/work_items/14164) | labelled crash, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12369 Inkscape crashes after duplicating a element in a window opened from a now closed window](https://gitlab.com/inkscape/inbox/-/work_items/12369) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce) | [#11858 Constant catchpoint throwing when running Inkscape with GDB](https://gitlab.com/inkscape/inbox/-/work_items/11858) | labelled Debugging, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#14175 Feature Request: Allow a preference to enable/disable symbol scaling when document units/scaling don't match the symbol libary file units/scaling](https://gitlab.com/inkscape/inbox/-/work_items/14175) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14174 Document properties tab not visible after changing number of screens](https://gitlab.com/inkscape/inbox/-/work_items/14174) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14173 Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5](https://gitlab.com/inkscape/inbox/-/work_items/14173) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14167 Zoom with Stylus is backwards](https://gitlab.com/inkscape/inbox/-/work_items/14167) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14166 Large Canvas size is causing freeze on copy to clipboard](https://gitlab.com/inkscape/inbox/-/work_items/14166) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14162 Importing a file using extension-curve adds two pages (Inkscape 1.5)](https://gitlab.com/inkscape/inbox/-/work_items/14162) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 
-Hidden: 7 are not bug reports, 1 is closed off by labels.
+Hidden: 7 are not bug reports, 2 are closed off by labels.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 
