@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-22 by fixhunt 0.2.0 for the minecraft preset. 228 issues worth a look in 30 projects.
+Generated 2026-12-23 by fixhunt 0.2.0 for the minecraft preset. 234 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,34 +8,34 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 32 | 2 |
-| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 45 | 0 | 10 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 33 | 2 |
+| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | Forbids AI | 27 | 1 | 17 | 0 |
+| [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 10 | 0 | 11 | 0 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 14 | 0 | 5 | 0 |
-| [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 1 | 0 | 3 | 0 |
+| [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 0 | 0 | 3 | 0 |
+| [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 2 | 0 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 14 | 0 |
-| [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | Forbids AI | 3 | 0 | 20 | 1 |
-| [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 2 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 16 | 1 |
-| [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 0 | 0 | 2 | 0 |
-| [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 10 | 0 | 9 | 1 |
+| [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 9 | 0 | 9 | 1 |
 | [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 9 | 0 |
-| [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
-| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 29 | 0 | 4 | 0 |
+| [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | Forbids AI | 5 | 0 | 21 | 1 |
+| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 34 | 0 | 4 | 0 |
 | [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 1 |
 | [GeyserMC/Floodgate](#geysermcfloodgate) | AI disclosure required | 1 | 0 | 6 | 0 |
-| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 12 | 1 | 13 | 0 |
+| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 0 | 8 | 0 |
 | [NEZNAMY/TAB](#neznamytab) | No AI policy found | 4 | 0 | 1 | 0 |
+| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 1 | 0 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 7 | 0 |
 | [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 29 | 0 | 2 | 0 |
+| [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 1 | 0 |
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
-| [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 7 | 0 | 1 | 0 |
+| [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 6 | 0 | 1 | 0 |
 | [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
-| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 29 | 0 | 2 | 0 |
+| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 30 | 0 | 2 | 0 |
 | [TownyAdvanced/Towny](#townyadvancedtowny) | Forbids AI | 13 | 0 | 2 | 0 |
 | [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 9 | 0 | 2 | 0 |
-| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 0 | 0 |
 | [Multiverse/Multiverse-Core](#multiversemultiverse-core) | No AI policy found | 1 | 0 | 0 | 0 |
 | [pop4959/Chunky](#pop4959chunky) | No AI policy found | 7 | 0 | 0 | 0 |
 
@@ -59,7 +59,7 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 63 | normal? (clear steps to reproduce) | [#7043 Chunks failing to load upon login](https://github.com/GeyserMC/Geyser/issues/7043) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce) | [#7021 when bedrock players join server some of items on inventory goes invisibility](https://github.com/GeyserMC/Geyser/issues/7021) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 3 have an open PR, 1 is assigned, 1 is not a bug report.
+Hidden: 2 have an open PR, 1 is assigned, 1 is not a bug report.
 
 ## PaperMC/Paper
 
@@ -81,7 +81,7 @@ Hidden: 3 have an open PR, 1 is assigned, 1 is not a bug report.
 | 54 | normal? (clear steps to reproduce) | [#14470 Odd issue when entities move across a subchunk border](https://github.com/PaperMC/Paper/issues/14470) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#14466 Observer Bug while running server with abit of lags](https://github.com/PaperMC/Paper/issues/14466) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 
-Hidden: 12 are not bug reports, 12 have an open PR, 4 are closed off by labels.
+Hidden: 13 are not bug reports, 11 have an open PR, 4 are closed off by labels.
 
 ## IntellectualSites/FastAsyncWorldEdit
 
@@ -104,6 +104,25 @@ Hidden: 12 are not bug reports, 12 have an open PR, 4 are closed off by labels.
 | 51 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#3483 Crash when using a brush](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/3483) | filed with a bug template, has steps to reproduce, has an error log or stack trace, 0 comments |
 
 Hidden: 10 have an open PR, 8 are not bug reports, 2 are locked, 2 are claimed.
+
+## DiscordSRV/DiscordSRV
+
+**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 71 | normal? (clear steps to reproduce, open for 4 years) | [#1436 NoClassDefFoundError with Alerts](https://github.com/DiscordSRV/DiscordSRV/issues/1436) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 63 | normal? (clear steps to reproduce) | [#1874 DiscordSRV with PremiumVanish not work correctly](https://github.com/DiscordSRV/DiscordSRV/issues/1874) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce) | [#1847 Discord to Minecraft replies](https://github.com/DiscordSRV/DiscordSRV/issues/1847) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce) | [#1775 Commands are not being sent to Console when Console sends too much data to Discord](https://github.com/DiscordSRV/DiscordSRV/issues/1775) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce) | [#1756 Found a bug where a role is not issued when linking an account.](https://github.com/DiscordSRV/DiscordSRV/issues/1756) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce, open for 4 years) | [#1370 A deleted discord account keeps as banned in the storage](https://github.com/DiscordSRV/DiscordSRV/issues/1370) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce, open for 4 years) | [#1365 Auto-Mute Not Removing in Proximity to Others](https://github.com/DiscordSRV/DiscordSRV/issues/1365) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 58 | normal? (clear steps to reproduce) | [#1776 Connection timeouts when using Spigot 1.21.3](https://github.com/DiscordSRV/DiscordSRV/issues/1776) | labelled bug, has steps to reproduce, active in the last 2 weeks |
+| 50 | normal? (open for 5 years) | [#1112 Error linking and bypass](https://github.com/DiscordSRV/DiscordSRV/issues/1112) | labelled bug, active in the last 2 weeks |
+| 43 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#1889 Exception when sending a .gif sticker](https://github.com/DiscordSRV/DiscordSRV/issues/1889) | maybe fixed, labelled bug, has steps to reproduce, has an error log or stack trace, commit 7c4a2a2 mentions it, it may be fixed on a branch already |
+
+Hidden: 28 are not bug reports, 1 is locked.
 
 ## lucko/spark
 
@@ -159,6 +178,23 @@ Hidden: 15 are not bug reports, 2 have an open PR, 1 is closed off by labels.
 
 Hidden: 19 are not bug reports.
 
+## EngineHub/WorldEdit
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> Disclose meaningful AI involvement as part of your pull request description.  
+> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
+
+> Beyond a certain point, we require that you disclose the level of AI involvement.  
+> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 66 | normal? (clear steps to reproduce) | [#3066 WorldEdit 7.4.7 fails to adapt items on Spigot 26.4 (CraftItemStack WrongMethodTypeException)](https://github.com/EngineHub/WorldEdit/issues/3066) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, has an error log or stack trace |
+| 58 | normal? (clear steps to reproduce) | [#3065 AffineTransform's implementation of combine is inconsistent](https://github.com/EngineHub/WorldEdit/issues/3065) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 2 weeks |
+
+Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
+
 ## AuthMe/AuthMeReloaded
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -177,42 +213,6 @@ Hidden: 19 are not bug reports.
 | 55 | normal? (clear steps to reproduce) | [#3095 Enabling automatic transfer to another sub-server after successful login will prevent returning to the lobby server.](https://github.com/AuthMe/AuthMeReloaded/issues/3095) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 1 comment |
 
 Hidden: 12 are not bug reports, 5 have an open PR, 1 is claimed.
-
-## IntellectualSites/PlotSquared
-
-**AI policy: forbids ai.** The project asks for contributions made without AI tools.
-
-> We do not accept contributions from autonomous agents or bots, except for those we set up ourselves.  
-> from [IntellectualSites/.github/CONTRIBUTING.md line 23](https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 63 | hard? (performance work, needs profiling, clear steps to reproduce) | [#4975 EntityEventListener / EntityChangeBlockEvent Memory Leak](https://github.com/IntellectualSites/PlotSquared/issues/4975) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 57 | normal? (clear steps to reproduce) | [#4960 Paper 26.3 (not listed): CaptionUtility fails to initialize (ClickEvent.Action.run_command) - no chat output, Multiverse-Core fails to enable](https://github.com/IntellectualSites/PlotSquared/issues/4960) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
-| 53 | normal? (clear steps to reproduce) | [#4994 Unadded players can place cushions if the block they are right clicking is included in the "use" plot flag](https://github.com/IntellectualSites/PlotSquared/issues/4994) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#4893 Giant Towers in unclaimed territories + if someone does /plot clear](https://github.com/IntellectualSites/PlotSquared/issues/4893) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
-| 53 | normal? (clear steps to reproduce) | [#4865 Could not pass event InventoryCloseEvent](https://github.com/IntellectualSites/PlotSquared/issues/4865) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
-| 51 | normal? (clear steps to reproduce) | [#4812 Plot Alias Bug](https://github.com/IntellectualSites/PlotSquared/issues/4812) | filed with a bug template, has steps to reproduce, has an error log or stack trace, 2 comments |
-| 50 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#4386 Can't change teleportposition für /p visit](https://github.com/IntellectualSites/PlotSquared/issues/4386) | labelled Bug, has steps to reproduce, active in the last 6 months |
-| 49 | normal? (clear steps to reproduce) | [#4938 Players can use WorldEdit outside their plots without plots.worldedit.bypass permission.](https://github.com/IntellectualSites/PlotSquared/issues/4938) | filed with a bug template, has steps to reproduce, active in the last 2 months, 2 comments |
-| 48 | normal? (clear steps to reproduce) | [#4852 Flight gets disabled when entering/leaving plots](https://github.com/IntellectualSites/PlotSquared/issues/4852) | filed with a bug template, has steps to reproduce, other people hit it too, 1 comment |
-| 45 | normal? (clear steps to reproduce) | [#4936 PlotSquared throws error on World generation because getWorld was null](https://github.com/IntellectualSites/PlotSquared/issues/4936) | filed with a bug template, has steps to reproduce, active in the last 6 months, 0 comments |
-
-Hidden: 9 have an open PR, 7 are not bug reports, 1 is locked, 1 is claimed.
-
-## plan-player-analytics/Plan
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> Add "This PR was generated by AI: {Agent name and version}" to the end of the PR description.  
-> from [AGENTS.md line 26](https://github.com/plan-player-analytics/Plan/blob/master/AGENTS.md#L26)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 63 | normal? (a single bug with no special signs) | [#5083 MySQL Column Size Error](https://github.com/plan-player-analytics/Plan/issues/5083) | labelled Bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [#3728 Tebex Stores in Geyser/Offline mode return an offline UUID](https://github.com/plan-player-analytics/Plan/issues/3728) | labelled Bug, active in the last 2 weeks, 1 comment |
-
-Hidden: 32 are not bug reports, 1 has an open PR.
 
 ## SkinsRestorer/SkinsRestorer
 
@@ -235,17 +235,6 @@ Hidden: 32 are not bug reports, 1 has an open PR.
 | 55 | normal? (clear steps to reproduce) | [#2106 Everyones' skins not updated whenever a new player joins. [Fabric]](https://github.com/SkinsRestorer/SkinsRestorer/issues/2106) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 6 months |
 
 Hidden: 12 are not bug reports, 3 have an open PR, 2 are assigned.
-
-## DiscordSRV/DiscordSRV
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 63 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#1889 Exception when sending a .gif sticker](https://github.com/DiscordSRV/DiscordSRV/issues/1889) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
-| 55 | normal? (clear steps to reproduce) | [#1874 DiscordSRV with PremiumVanish not work correctly](https://github.com/DiscordSRV/DiscordSRV/issues/1874) | labelled bug, has steps to reproduce, active in the last 6 months, 0 comments |
-
-Hidden: 37 are not bug reports, 1 is locked.
 
 ## PaperMC/Velocity
 
@@ -287,21 +276,27 @@ Hidden: 17 are not bug reports, 6 have an open PR, 3 are closed off by labels.
 
 Hidden: 11 are not bug reports, 3 have an open PR, 1 is assigned.
 
-## EngineHub/WorldEdit
+## IntellectualSites/PlotSquared
 
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+**AI policy: forbids ai.** The project asks for contributions made without AI tools.
 
-> Disclose meaningful AI involvement as part of your pull request description.  
-> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
-
-> Beyond a certain point, we require that you disclose the level of AI involvement.  
-> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
+> We do not accept contributions from autonomous agents or bots, except for those we set up ourselves.  
+> from [IntellectualSites/.github/CONTRIBUTING.md line 23](https://github.com/IntellectualSites/.github/blob/HEAD/CONTRIBUTING.md#L23)
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 58 | normal? (clear steps to reproduce) | [#3065 AffineTransform's implementation of combine is inconsistent](https://github.com/EngineHub/WorldEdit/issues/3065) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 2 weeks |
+| 59 | hard? (performance work, needs profiling, clear steps to reproduce) | [#4975 EntityEventListener / EntityChangeBlockEvent Memory Leak](https://github.com/IntellectualSites/PlotSquared/issues/4975) | issue type is Bug, has steps to reproduce, active in the last 2 months, 0 comments |
+| 57 | normal? (clear steps to reproduce) | [#4960 Paper 26.3 (not listed): CaptionUtility fails to initialize (ClickEvent.Action.run_command) - no chat output, Multiverse-Core fails to enable](https://github.com/IntellectualSites/PlotSquared/issues/4960) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 months |
+| 55 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#4817 Creative in Survival World Glitch](https://github.com/IntellectualSites/PlotSquared/issues/4817) | labelled Bug, has steps to reproduce, active in the last 6 months, 3 comments |
+| 53 | normal? (clear steps to reproduce) | [#4994 Unadded players can place cushions if the block they are right clicking is included in the "use" plot flag](https://github.com/IntellectualSites/PlotSquared/issues/4994) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#4893 Giant Towers in unclaimed territories + if someone does /plot clear](https://github.com/IntellectualSites/PlotSquared/issues/4893) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
+| 53 | normal? (clear steps to reproduce) | [#4865 Could not pass event InventoryCloseEvent](https://github.com/IntellectualSites/PlotSquared/issues/4865) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
+| 51 | normal? (clear steps to reproduce) | [#4812 Plot Alias Bug](https://github.com/IntellectualSites/PlotSquared/issues/4812) | filed with a bug template, has steps to reproduce, has an error log or stack trace, 2 comments |
+| 50 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#4386 Can't change teleportposition für /p visit](https://github.com/IntellectualSites/PlotSquared/issues/4386) | labelled Bug, has steps to reproduce, active in the last 6 months |
+| 49 | normal? (clear steps to reproduce) | [#4938 Players can use WorldEdit outside their plots without plots.worldedit.bypass permission.](https://github.com/IntellectualSites/PlotSquared/issues/4938) | filed with a bug template, has steps to reproduce, active in the last 2 months, 2 comments |
+| 48 | normal? (clear steps to reproduce) | [#4852 Flight gets disabled when entering/leaving plots](https://github.com/IntellectualSites/PlotSquared/issues/4852) | filed with a bug template, has steps to reproduce, other people hit it too, 1 comment |
 
-Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
+Hidden: 8 have an open PR, 7 are not bug reports, 1 is locked, 1 is claimed.
 
 ## ViaVersion/ViaVersion
 
@@ -320,7 +315,7 @@ Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
 | 45 | normal? (clear steps to reproduce) | [#4933 Issues joining server on 5.9.1](https://github.com/ViaVersion/ViaVersion/issues/4933) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, a maintainer confirmed it in a comment |
 | 45 | normal? (clear steps to reproduce) | [#4800 Can't pickup items above farmland blocks](https://github.com/ViaVersion/ViaVersion/issues/4800) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
 
-Hidden: 5 have an open PR, 2 are not bug reports, 1 is assigned.
+Hidden: 4 have an open PR, 2 are not bug reports, 1 is assigned.
 
 ## PlaceholderAPI/PlaceholderAPI
 
@@ -366,16 +361,14 @@ Hidden: 10 are not bug reports, 3 have an open PR.
 |---|---|---|---|
 | 55 | normal? (clear steps to reproduce, open for 4 years) | [#503 Kicking 1.12.2 clients due to large RGB chat messages](https://github.com/ViaVersion/ViaBackwards/issues/503) | labelled bug, has steps to reproduce, active in the last 6 months, 2 comments |
 | 53 | normal? (clear steps to reproduce) | [#1199 Dialog Bug](https://github.com/ViaVersion/ViaBackwards/issues/1199) | labelled bug, has steps to reproduce, 1 comment |
-| 48 | normal? (clear steps to reproduce) | [#1306 Tropical fish bucket with bucket_entity_data and full variant components disconnects 1.21.11 clients on 26.1.x](https://github.com/ViaVersion/ViaBackwards/issues/1306) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, has an error log or stack trace |
 | 45 | normal? (clear steps to reproduce, open for 4 years) | [#780 Minecraft crash if hover on item STRUCTURE_BLOCK 1.9](https://github.com/ViaVersion/ViaBackwards/issues/780) | filed with a bug template, has steps to reproduce, active in the last 6 months, 2 comments |
-| 44 | normal? (clear steps to reproduce) | [#1392 [26.3 > 1.21.2 and 1.21.3] on teleport kick](https://github.com/ViaVersion/ViaBackwards/issues/1392) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 2 months |
-| 44 | normal? (clear steps to reproduce) | [#1389 [1.21.11 -> 1.21.1] Item cooldown will not show in old client](https://github.com/ViaVersion/ViaBackwards/issues/1389) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 2 months |
 | 44 | normal? (performance work, needs profiling, clear steps to reproduce) | [#1388 [1.21.11 -> 1.21.1] Spear charge attack slow down players](https://github.com/ViaVersion/ViaBackwards/issues/1388) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 2 months |
 | 40 | normal? (clear steps to reproduce) | [#1347 Sneak click for NBT sign 26.2 --> 26.3](https://github.com/ViaVersion/ViaBackwards/issues/1347) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
-| 40 | normal? (clear steps to reproduce) | [#1310 Item Components kick 1.21.x players in 26.2 servers](https://github.com/ViaVersion/ViaBackwards/issues/1310) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
 | 40 | normal? (clear steps to reproduce) | [#1308 When using viabackwards on a proxy to connect to a 26.2 server i get the error clientbound/minecraft:custom_payload](https://github.com/ViaVersion/ViaBackwards/issues/1308) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
+| 40 | normal? (clear steps to reproduce) | [#987 1.21.4 client -> 1.21.5 server error](https://github.com/ViaVersion/ViaBackwards/issues/987) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
+| 33 | normal? (clear steps to reproduce) | [#1255 Item Display Entity (1.21.4 format) is invisible for 1.21.3](https://github.com/ViaVersion/ViaBackwards/issues/1255) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce |
 
-Hidden: 4 are not bug reports, 2 are assigned, 1 is claimed, 1 has an open PR.
+Hidden: 4 are not bug reports, 1 is claimed, 1 is assigned, 1 has an open PR.
 
 ## NEZNAMY/TAB
 
@@ -386,6 +379,22 @@ Hidden: 4 are not bug reports, 2 are assigned, 1 is claimed, 1 has an open PR.
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#1742 Internal placeholder %tps% performance issue on Folia server](https://github.com/NEZNAMY/TAB/issues/1742) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
 
 Hidden: 1 is not a bug report.
+
+## BentoBoxWorld/BentoBox
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> We use them to generate code, review code, debug code, and find problems.  
+> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
+
+> They are part of the BentoBox team, and their work is held to the same standard as anyone else's: it ships when it serves the mission, and not before.  
+> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 53 | normal? (clear steps to reproduce) | [#3168 Keep spawn in memory](https://github.com/BentoBoxWorld/BentoBox/issues/3168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+
+Hidden: 7 are not bug reports.
 
 ## EssentialsX/Essentials
 
@@ -413,6 +422,19 @@ Hidden: 24 are not bug reports, 7 have an open PR, 1 is claimed, 1 is closed off
 | 40 | normal? (a single bug with no special signs) | [#1087 Purge always fails when processing sign](https://github.com/PlayPro/CoreProtect/issues/1087) | title describes a bug, active in the last 2 weeks, 0 comments |
 
 Hidden: 23 are not bug reports, 1 is closed off by labels.
+
+## plan-player-analytics/Plan
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> Add "This PR was generated by AI: {Agent name and version}" to the end of the PR description.  
+> from [AGENTS.md line 26](https://github.com/plan-player-analytics/Plan/blob/master/AGENTS.md#L26)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 51 | normal? (a single bug with no special signs) | [#3728 Tebex Stores in Geyser/Offline mode return an offline UUID](https://github.com/plan-player-analytics/Plan/issues/3728) | labelled Bug, active in the last 2 months, 1 comment |
+
+Hidden: 32 are not bug reports, 1 has an open PR.
 
 ## GriefPrevention/GriefPrevention
 
@@ -503,20 +525,6 @@ Hidden: 11 are not bug reports.
 | 31 | normal? (a single bug with no special signs) | [#3302 Citizens fails to load when using NPC with offset vector applied](https://github.com/CitizensDev/Citizens2/issues/3302) | title describes a bug, active in the last 2 months |
 
 Hidden: 1 is not a bug report.
-
-## BentoBoxWorld/BentoBox
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> We use them to generate code, review code, debug code, and find problems.  
-> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
-
-> They are part of the BentoBox team, and their work is held to the same standard as anyone else's: it ships when it serves the mission, and not before.  
-> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
-
-No open bug looks ready to pick up.
-
-Hidden: 7 are not bug reports.
 
 ## Multiverse/Multiverse-Core
 

@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-22T12:44:17Z",
+  "generated": "2026-12-23T12:21:21Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -22,7 +22,7 @@
       "stars": 130,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-23",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 52,
@@ -864,7 +864,7 @@
       "stars": 47,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-23",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 0,
@@ -954,24 +954,24 @@
           }
         },
         {
-          "ref": "#14164",
-          "number": 14164,
-          "title": "DVD Cover template silently crashes Inkscape on open.",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14164",
+          "ref": "#13901",
+          "number": 13901,
+          "title": "1.5dev: crash on save in macOS",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13901",
           "labels": [
-            "Dialog::Welcome",
+            "OS::macOS",
             "crash",
-            "templates"
+            "needs triaging"
           ],
-          "created": "2026-12-19",
-          "updated": "2026-12-19",
-          "comments": 2,
+          "created": "2026-10-06",
+          "updated": "2026-12-23",
+          "comments": 1,
           "score": 63,
           "reasons": [
             "labelled crash",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -987,19 +987,108 @@
           }
         },
         {
-          "ref": "#11858",
-          "number": 11858,
-          "title": "Constant catchpoint throwing when running Inkscape with GDB",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11858",
-          "labels": [
-            "Debugging"
-          ],
-          "created": "2025-03-12",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 63,
+          "ref": "#14182",
+          "number": 14182,
+          "title": "Inkscape 1.4.4 crashes on exit on MacOS Sequoia",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14182",
+          "labels": [],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 0,
+          "score": 53,
           "reasons": [
-            "labelled Debugging",
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14181",
+          "number": 14181,
+          "title": "Default \"Show dots instead of lines\" preference is ignored when creating rectangular grids",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14181",
+          "labels": [],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14180",
+          "number": 14180,
+          "title": "Toggle behaves like a button in Canvas Snapshot feature",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14180",
+          "labels": [],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14176",
+          "number": 14176,
+          "title": "Floating dock window does not remember its size and position across sessions on a second monitor",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14176",
+          "labels": [
+            "Dialogs",
+            "OS::Windows",
+            "UI",
+            "needs triaging",
+            "preferences"
+          ],
+          "created": "2026-12-22",
+          "updated": "2026-12-22",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
             "1 comment"
@@ -1168,38 +1257,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14162",
-          "number": 14162,
-          "title": "Importing a file using extension-curve adds two pages (Inkscape 1.5)",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14162",
-          "labels": [
-            "extensions",
-            "needs triaging",
-            "open+import"
-          ],
-          "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1467,85 +1524,23 @@
           }
         },
         {
-          "ref": "#11936",
-          "number": 11936,
-          "title": "namedview attributes can't be removed",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11936",
+          "ref": "#14179",
+          "number": 14179,
+          "title": "Stroke Distortion on Non-Uniform Scale when \"Scale stroke width\" is OFF",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14179",
           "labels": [
-            "extensions",
+            "Tool::Stars",
+            "needs testing",
             "needs triaging"
           ],
-          "created": "2025-03-23",
-          "updated": "2026-12-19",
-          "comments": 0,
-          "score": 53,
+          "created": "2025-11-28",
+          "updated": "2026-12-23",
+          "comments": 4,
+          "score": 48,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#10652",
-          "number": 10652,
-          "title": "inkscape not terminating when executed via subprocess in Python",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/10652",
-          "labels": [
-            "Freeze",
-            "needs triaging"
-          ],
-          "created": "2024-07-01",
-          "updated": "2026-12-19",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#9891",
-          "number": 9891,
-          "title": "writing to an open SVG document via 3rd party app causes hot keys to not work",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/9891",
-          "labels": [
-            "Input::Shortcuts",
-            "needs triaging"
-          ],
-          "created": "2024-01-28",
-          "updated": "2026-12-19",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1594,40 +1589,6 @@
           }
         },
         {
-          "ref": "#14159",
-          "number": 14159,
-          "title": "Crash when editing bezier curve shape nodes on Inkscape 1.4.4",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14159",
-          "labels": [
-            "Tool::Bezier",
-            "crash",
-            "needs reproducibility"
-          ],
-          "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "labelled crash",
-            "waiting on the reporter (needs reproducibility)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14156",
           "number": 14156,
           "title": "Emojis are rasterized rather than vector",
@@ -1640,6 +1601,67 @@
           "created": "2026-12-16",
           "updated": "2026-12-22",
           "comments": 4,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#13900",
+          "number": 13900,
+          "title": "Tiny cursors in 1.5 dev",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13900",
+          "labels": [
+            "Gtk 4",
+            "UI",
+            "UX"
+          ],
+          "created": "2026-10-06",
+          "updated": "2026-12-22",
+          "comments": 7,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#13823",
+          "number": 13823,
+          "title": "QR Code extension retains input data for too long",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13823",
+          "labels": [
+            "UX",
+            "needs UX decision"
+          ],
+          "created": "2026-08-30",
+          "updated": "2026-12-22",
+          "comments": 7,
           "score": 48,
           "reasons": [
             "filed with a bug template",
@@ -1760,70 +1782,6 @@
           }
         },
         {
-          "ref": "#11866",
-          "number": 11866,
-          "title": "Tempfilename template not working (low priority)",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/11866",
-          "labels": [
-            "extensions",
-            "needs triaging"
-          ],
-          "created": "2024-09-10",
-          "updated": "2026-12-19",
-          "comments": 0,
-          "score": 40,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "#13874",
-          "number": 13874,
-          "title": "Page Duplication tool is broken and so is Add Page (1.5-dev)",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13874",
-          "labels": [
-            "Project::Multipage",
-            "Tool::Pages",
-            "UI",
-            "canvas"
-          ],
-          "created": "2026-09-25",
-          "updated": "2026-12-18",
-          "comments": 16,
-          "score": 38,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "16 comments, long thread"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "16 comments, long thread"
-            ]
-          }
-        },
-        {
           "ref": "#11894",
           "number": 11894,
           "title": "Printing a path formed as a rectangle - but with one sided open, the print is \"converted\" into a closed rectangle",
@@ -1867,12 +1825,44 @@
             "needs reproducibility"
           ],
           "created": "2026-12-18",
-          "updated": "2026-12-19",
-          "comments": 4,
+          "updated": "2026-12-23",
+          "comments": 7,
           "score": 33,
           "reasons": [
             "filed with a bug template",
             "waiting on the reporter (needs reproducibility)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#13797",
+          "number": 13797,
+          "title": "Inkscape uninstaller for windows just completely wiped my system32",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13797",
+          "labels": [
+            "OS::Windows",
+            "needs info",
+            "needs reproducibility"
+          ],
+          "created": "2026-08-19",
+          "updated": "2026-12-22",
+          "comments": 4,
+          "score": 33,
+          "reasons": [
+            "filed with a bug template",
+            "waiting on the reporter (needs info)",
             "has steps to reproduce",
             "active in the last 2 weeks"
           ],
@@ -1900,15 +1890,15 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5965,
+      "stars": 5971,
       "language": "Go",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 32,
+        "merged_prs_90d": 28,
         "outside_prs_90d": null,
-        "authors": 16,
+        "authors": 12,
         "sampled": 50
       },
       "policy": {
@@ -1960,7 +1950,7 @@
         ]
       },
       "error": null,
-      "open_issues": 1735,
+      "open_issues": 1737,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1983,6 +1973,39 @@
             "has steps to reproduce",
             "active in the last 2 months",
             "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#15769",
+          "number": 15769,
+          "title": "bug: Reviewed files removed from a PR are still counted as viewed",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/15769",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 1,
+          "score": 80,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2049,6 +2072,38 @@
             "labelled good first issue",
             "active in the last 2 months",
             "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#15750",
+          "number": 15750,
+          "title": "bug: Discord webhooks include newlines at commit messages",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/15750",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/interop",
+            "good first issue"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-23",
+          "comments": 4,
+          "score": 75,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2517,7 +2572,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 20,
+        "not a fixable bug": 18,
         "has open PR": 3
       }
     },
@@ -2949,8 +3004,8 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 26,
-      "scanned_issues": 26,
+      "open_issues": 27,
+      "scanned_issues": 27,
       "issues": [
         {
           "ref": "bug 2086098",
@@ -3012,7 +3067,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1377,
+            "days": 1378,
             "maintainer": false
           },
           "skip": null,
@@ -3026,7 +3081,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 17,
+        "not a fixable bug": 18,
         "assigned": 1,
         "has patch": 6
       }
@@ -3131,7 +3186,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 518,
+            "days": 519,
             "maintainer": false
           },
           "skip": null,
@@ -3504,7 +3559,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1809,
+            "days": 1810,
             "maintainer": false
           },
           "skip": null,
@@ -3575,7 +3630,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3195,
+            "days": 3196,
             "maintainer": false
           },
           "skip": null,
@@ -3613,7 +3668,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 634,
+            "days": 635,
             "maintainer": false
           },
           "skip": null,
@@ -3650,7 +3705,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1371,
+            "days": 1372,
             "maintainer": false
           },
           "skip": null,
@@ -3687,7 +3742,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3995,
+            "days": 3996,
             "maintainer": false
           },
           "skip": null,
@@ -3725,7 +3780,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2760,
+            "days": 2761,
             "maintainer": false
           },
           "skip": null,
@@ -3768,37 +3823,6 @@
       "open_issues": 40,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "bug 364598",
-          "number": 364598,
-          "title": "Environment variables are not expanded while debugging the same way as while running",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=364598",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2016-06-21",
-          "updated": "2026-12-08",
-          "comments": 1,
-          "score": 73,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
         {
           "ref": "bug 526784",
           "number": 526784,
@@ -3895,6 +3919,37 @@
           }
         },
         {
+          "ref": "bug 364598",
+          "number": 364598,
+          "title": "Environment variables are not expanded while debugging the same way as while running",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=364598",
+          "labels": [
+            "junior-jobs"
+          ],
+          "created": "2016-06-21",
+          "updated": "2026-12-08",
+          "comments": 1,
+          "score": 69,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked junior-jobs by the project"
+            ]
+          }
+        },
+        {
           "ref": "bug 509066",
           "number": 509066,
           "title": "Flathub screenshot images show background color and a second shadow",
@@ -3926,21 +3981,21 @@
           }
         },
         {
-          "ref": "bug 386103",
-          "number": 386103,
-          "title": "Frame stack depth hard coded to 20",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=386103",
+          "ref": "bug 482242",
+          "number": 482242,
+          "title": "Displayed checksum length should be limited",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=482242",
           "labels": [
             "junior-jobs"
           ],
-          "created": "2017-10-23",
-          "updated": "2026-12-08",
+          "created": "2024-03-02",
+          "updated": "2026-10-28",
           "comments": 2,
-          "score": 65,
+          "score": 61,
           "reasons": [
             "filed as a bug",
             "status is Confirmed",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "2 comments"
           ],
           "flags": [],
@@ -3956,15 +4011,15 @@
           }
         },
         {
-          "ref": "bug 482242",
-          "number": 482242,
-          "title": "Displayed checksum length should be limited",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=482242",
+          "ref": "bug 386103",
+          "number": 386103,
+          "title": "Frame stack depth hard coded to 20",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=386103",
           "labels": [
             "junior-jobs"
           ],
-          "created": "2024-03-02",
-          "updated": "2026-10-28",
+          "created": "2017-10-23",
+          "updated": "2026-12-08",
           "comments": 2,
           "score": 61,
           "reasons": [
@@ -4016,35 +4071,6 @@
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "bug 529949",
-          "number": 529949,
-          "title": "after saving document stamp cannot be moved",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=529949",
-          "labels": [],
-          "created": "2026-12-06",
-          "updated": "2026-12-07",
-          "comments": 3,
-          "score": 73,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "bug 398113",
           "number": 398113,
           "title": "Go to page links work erratically",
@@ -4072,6 +4098,35 @@
             "reasons": [
               "clear steps to reproduce",
               "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "bug 529949",
+          "number": 529949,
+          "title": "after saving document stamp cannot be moved",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=529949",
+          "labels": [],
+          "created": "2026-12-06",
+          "updated": "2026-12-07",
+          "comments": 3,
+          "score": 69,
+          "reasons": [
+            "filed as a bug",
+            "status is Confirmed",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -4687,8 +4742,8 @@
         }
       ],
       "hidden": {
-        "assigned": 5,
         "not a fixable bug": 11,
+        "assigned": 5,
         "has patch": 1
       }
     },
@@ -5024,7 +5079,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2105,
+            "days": 2106,
             "maintainer": false
           },
           "skip": null,
@@ -5138,7 +5193,7 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 688,
+      "open_issues": 671,
       "scanned_issues": 40,
       "issues": [
         {
@@ -5155,34 +5210,6 @@
             "filed as a Bug",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21896",
-          "number": 21896,
-          "title": "Streams group: a heartbeat with owned tasks of removed partitions fails with INVALID_REQUEST after a source topic is recreated with fewer partitions",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21896",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "filed as a Bug",
-            "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
           ],
@@ -5274,6 +5301,34 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21433",
+          "number": 21433,
+          "title": "Group config overrides are validated against the controller's group bounds but clamped against the broker's",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21433",
+          "labels": [],
+          "created": "2026-11-06",
+          "updated": "2026-12-22",
+          "comments": 1,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -5397,114 +5452,6 @@
           }
         },
         {
-          "ref": "KAFKA-21894",
-          "number": 21894,
-          "title": "Streams group: offsets of an empty group expire based on the last commit, not on when the group became empty",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21894",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21893",
-          "number": 21893,
-          "title": "Streams group: a member fenced during unsubscribe() loses its next subscription",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21893",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21892",
-          "number": 21892,
-          "title": "Streams group: GROUP_ID_NOT_FOUND in a heartbeat response is always fatal for the member",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21892",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21891",
-          "number": 21891,
-          "title": "Streams group: a failed older heartbeat completes a leave that is still in flight",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21891",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "KAFKA-20667",
           "number": 20667,
           "title": " O(N) ACL scan in StandardAuthorizerData.checkSection",
@@ -5535,9 +5482,9 @@
         }
       ],
       "hidden": {
-        "assigned": 21,
-        "claimed": 4,
-        "has patch": 1
+        "assigned": 20,
+        "claimed": 8,
+        "has patch": 2
       }
     },
     {
@@ -5988,18 +5935,18 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 174,
+    "candidates": 172,
     "errors": 0,
     "difficulty": {
-      "easy": 77,
-      "normal": 93,
+      "easy": 79,
+      "normal": 89,
       "hard": 4
     },
     "sources": {
       "gitlab": 54,
-      "gitea": 30,
+      "gitea": 32,
       "bugzilla": 52,
-      "jira": 26,
+      "jira": 22,
       "launchpad": 12
     }
   }
