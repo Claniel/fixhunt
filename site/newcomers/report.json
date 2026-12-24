@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-23T12:21:21Z",
+  "generated": "2026-12-24T12:30:26Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -355,7 +355,7 @@
       "stars": 107,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-20",
+      "pushed": "2026-12-23",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 7,
@@ -864,7 +864,7 @@
       "stars": 47,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 0,
@@ -886,6 +886,72 @@
       "open_issues": 40,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#14183",
+          "number": 14183,
+          "title": "Inkscape 1.5 alpha crashes instantly on Ubuntu 24.04 [Inkscape-5ebced1.AppImage]",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14183",
+          "labels": [
+            "OS::Linux",
+            "crash",
+            "needs triaging"
+          ],
+          "created": "2026-12-23",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled crash",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14182",
+          "number": 14182,
+          "title": "Inkscape 1.4.4 crashes on exit on MacOS Sequoia",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14182",
+          "labels": [
+            "OS::macOS",
+            "crash",
+            "needs triaging"
+          ],
+          "created": "2026-12-23",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled crash",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
         {
           "ref": "#14170",
           "number": 14170,
@@ -987,42 +1053,18 @@
           }
         },
         {
-          "ref": "#14182",
-          "number": 14182,
-          "title": "Inkscape 1.4.4 crashes on exit on MacOS Sequoia",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14182",
-          "labels": [],
-          "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14181",
           "number": 14181,
           "title": "Default \"Show dots instead of lines\" preference is ignored when creating rectangular grids",
           "url": "https://gitlab.com/inkscape/inbox/-/work_items/14181",
-          "labels": [],
+          "labels": [
+            "Grids",
+            "OS::macOS",
+            "needs triaging",
+            "rendering"
+          ],
           "created": "2026-12-23",
-          "updated": "2026-12-23",
+          "updated": "2026-12-24",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1030,34 +1072,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14180",
-          "number": 14180,
-          "title": "Toggle behaves like a button in Canvas Snapshot feature",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14180",
-          "labels": [],
-          "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1204,73 +1218,6 @@
           }
         },
         {
-          "ref": "#14167",
-          "number": 14167,
-          "title": "Zoom with Stylus is backwards",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14167",
-          "labels": [
-            "Input::tablet",
-            "Tool::Zoom",
-            "UX",
-            "needs triaging"
-          ],
-          "created": "2026-12-19",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14166",
-          "number": 14166,
-          "title": "Large Canvas size is causing freeze on copy to clipboard",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14166",
-          "labels": [
-            "Clipboard",
-            "canvas",
-            "copy/paste",
-            "needs triaging",
-            "performance"
-          ],
-          "created": "2026-12-19",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#13279",
           "number": 13279,
           "title": "Command Pallete Show untranslated (English) names doesn't do anything",
@@ -1392,6 +1339,38 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12602",
+          "number": 12602,
+          "title": "CMYK Color Picker, K channel at max resets CMY channels to min",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12602",
+          "labels": [
+            "Tool::Color picker",
+            "needs triaging"
+          ],
+          "created": "2025-08-20",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
               "clear steps to reproduce"
             ]
           }
@@ -1599,8 +1578,8 @@
             "text"
           ],
           "created": "2026-12-16",
-          "updated": "2026-12-22",
-          "comments": 4,
+          "updated": "2026-12-24",
+          "comments": 5,
           "score": 48,
           "reasons": [
             "filed with a bug template",
@@ -1826,7 +1805,7 @@
           ],
           "created": "2026-12-18",
           "updated": "2026-12-23",
-          "comments": 7,
+          "comments": 8,
           "score": 33,
           "reasons": [
             "filed with a bug template",
@@ -1880,8 +1859,8 @@
         }
       ],
       "hidden": {
-        "closed off by labels": 2,
-        "not a fixable bug": 7
+        "not a fixable bug": 8,
+        "closed off by labels": 2
       }
     },
     {
@@ -1890,15 +1869,15 @@
       "repo": "forgejo/forgejo",
       "url": "https://codeberg.org/forgejo/forgejo",
       "description": "Beyond coding. We forge.",
-      "stars": 5971,
+      "stars": 5974,
       "language": "Go",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 28,
+        "merged_prs_90d": 37,
         "outside_prs_90d": null,
-        "authors": 12,
+        "authors": 14,
         "sampled": 50
       },
       "policy": {
@@ -1950,9 +1929,43 @@
         ]
       },
       "error": null,
-      "open_issues": 1737,
+      "open_issues": 1739,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#15197",
+          "number": 15197,
+          "title": "bug: private repo units settings overflow on small phones",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/15197",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-11-09",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 88,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
         {
           "ref": "#14742",
           "number": 14742,
@@ -1997,15 +2010,15 @@
             "good first issue"
           ],
           "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 1,
+          "updated": "2026-12-24",
+          "comments": 2,
           "score": 80,
           "reasons": [
             "labelled bug/confirmed",
             "maintainers marked it bug/confirmed",
             "labelled good first issue",
             "active in the last 2 weeks",
-            "1 comment"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2072,38 +2085,6 @@
             "labelled good first issue",
             "active in the last 2 months",
             "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked good first issue by the project"
-            ]
-          }
-        },
-        {
-          "ref": "#15750",
-          "number": 15750,
-          "title": "bug: Discord webhooks include newlines at commit messages",
-          "url": "https://codeberg.org/forgejo/forgejo/issues/15750",
-          "labels": [
-            "bug/confirmed",
-            "forgejo/interop",
-            "good first issue"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-23",
-          "comments": 4,
-          "score": 75,
-          "reasons": [
-            "labelled bug/confirmed",
-            "maintainers marked it bug/confirmed",
-            "labelled good first issue",
-            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2569,11 +2550,44 @@
               "marked good first issue by the project"
             ]
           }
+        },
+        {
+          "ref": "#14200",
+          "number": 14200,
+          "title": "bug: Private member of a team can be revealed from issue assignee candidate",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14200",
+          "labels": [
+            "bug/new-report",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-09-01",
+          "updated": "2026-10-10",
+          "comments": 16,
+          "score": 50,
+          "reasons": [
+            "labelled bug/new-report",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 6 months",
+            "16 comments, long thread"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 18,
-        "has open PR": 3
+        "has open PR": 3,
+        "not a fixable bug": 17
       }
     },
     {
@@ -3067,7 +3081,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1378,
+            "days": 1379,
             "maintainer": false
           },
           "skip": null,
@@ -3186,7 +3200,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 519,
+            "days": 520,
             "maintainer": false
           },
           "skip": null,
@@ -3559,7 +3573,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1810,
+            "days": 1811,
             "maintainer": false
           },
           "skip": null,
@@ -3630,7 +3644,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3196,
+            "days": 3197,
             "maintainer": false
           },
           "skip": null,
@@ -3668,7 +3682,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 635,
+            "days": 636,
             "maintainer": false
           },
           "skip": null,
@@ -3705,7 +3719,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1372,
+            "days": 1373,
             "maintainer": false
           },
           "skip": null,
@@ -3742,7 +3756,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3996,
+            "days": 3997,
             "maintainer": false
           },
           "skip": null,
@@ -3780,7 +3794,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2761,
+            "days": 2762,
             "maintainer": false
           },
           "skip": null,
@@ -4042,8 +4056,8 @@
         }
       ],
       "hidden": {
-        "claimed": 1,
         "not a fixable bug": 23,
+        "claimed": 1,
         "assigned": 9
       }
     },
@@ -4310,35 +4324,6 @@
           }
         },
         {
-          "ref": "bug 520824",
-          "number": 520824,
-          "title": "Mouse edge warping broken on wayland",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=520824",
-          "labels": [],
-          "created": "2026-05-30",
-          "updated": "2026-12-09",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "bug 529822",
           "number": 529822,
           "title": "X11: Okular still serves the previous PRIMARY selection after the text highlight disappears",
@@ -4470,6 +4455,35 @@
             "has steps to reproduce",
             "active in the last 2 months",
             "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 520824",
+          "number": 520824,
+          "title": "Mouse edge warping broken on wayland",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=520824",
+          "labels": [],
+          "created": "2026-05-30",
+          "updated": "2026-12-09",
+          "comments": 0,
+          "score": 54,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4685,34 +4699,6 @@
           }
         },
         {
-          "ref": "bug 466293",
-          "number": 466293,
-          "title": "Cannot scroll beyond the border of the screen using Wayland",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=466293",
-          "labels": [],
-          "created": "2023-02-23",
-          "updated": "2026-12-09",
-          "comments": 4,
-          "score": 50,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "other people hit it too",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "open for 3 years"
-            ]
-          }
-        },
-        {
           "ref": "bug 529813",
           "number": 529813,
           "title": "Okular: Typewriter annotation does not respect custom font settings",
@@ -4737,6 +4723,34 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "bug 466293",
+          "number": 466293,
+          "title": "Cannot scroll beyond the border of the screen using Wayland",
+          "url": "https://bugs.kde.org/show_bug.cgi?id=466293",
+          "labels": [],
+          "created": "2023-02-23",
+          "updated": "2026-12-09",
+          "comments": 4,
+          "score": 46,
+          "reasons": [
+            "filed as a bug",
+            "not triaged yet (status is Unconfirmed)",
+            "other people hit it too",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 3 years"
             ]
           }
         }
@@ -4857,7 +4871,7 @@
             "ossca2026"
           ],
           "created": "2026-08-03",
-          "updated": "2026-12-19",
+          "updated": "2026-12-24",
           "comments": 0,
           "score": 63,
           "reasons": [
@@ -5067,11 +5081,11 @@
           "created": "2021-02-15",
           "updated": "2026-10-24",
           "comments": 5,
-          "score": 46,
+          "score": 42,
           "reasons": [
             "filed as a Bug",
             "old claim with no PR since, ask before starting",
-            "active in the last 2 months"
+            "active in the last 6 months"
           ],
           "flags": [
             "old claim"
@@ -5079,7 +5093,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2106,
+            "days": 2107,
             "maintainer": false
           },
           "skip": null,
@@ -5102,11 +5116,11 @@
           "created": "2017-04-20",
           "updated": "2026-10-24",
           "comments": 11,
-          "score": 46,
+          "score": 42,
           "reasons": [
             "filed as a Bug",
             "old claim with no PR since, ask before starting",
-            "active in the last 2 months"
+            "active in the last 6 months"
           ],
           "flags": [
             "old claim"
@@ -5114,7 +5128,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 3532,
+            "days": 3533,
             "maintainer": false
           },
           "skip": null,
@@ -5156,9 +5170,9 @@
         }
       ],
       "hidden": {
-        "assigned": 9,
+        "claimed": 8,
+        "assigned": 8,
         "has open PR": 8,
-        "claimed": 7,
         "has patch": 4
       }
     },
@@ -5193,7 +5207,7 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 671,
+      "open_issues": 669,
       "scanned_issues": 40,
       "issues": [
         {
@@ -5371,13 +5385,40 @@
           }
         },
         {
+          "ref": "KAFKA-21912",
+          "number": 21912,
+          "title": "Invalid BROKER config values are stored when IncrementalAlterConfigs is sent directly to a controller",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21912",
+          "labels": [],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
           "ref": "KAFKA-21898",
           "number": 21898,
           "title": "Streams group: the stream thread dies if the member is fenced while a restored task fetches its committed offsets",
           "url": "https://issues.apache.org/jira/browse/KAFKA-21898",
           "labels": [],
           "created": "2026-12-22",
-          "updated": "2026-12-22",
+          "updated": "2026-12-24",
           "comments": 0,
           "score": 55,
           "reasons": [
@@ -5482,9 +5523,9 @@
         }
       ],
       "hidden": {
-        "assigned": 20,
-        "claimed": 8,
-        "has patch": 2
+        "assigned": 17,
+        "claimed": 9,
+        "has patch": 3
       }
     },
     {
@@ -5625,7 +5666,7 @@
             "low-hanging-fruit"
           ],
           "created": "2026-03-06",
-          "updated": "2026-12-21",
+          "updated": "2026-12-24",
           "comments": 1,
           "score": 50,
           "reasons": [
@@ -5935,18 +5976,18 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 172,
+    "candidates": 173,
     "errors": 0,
     "difficulty": {
-      "easy": 79,
-      "normal": 89,
+      "easy": 81,
+      "normal": 88,
       "hard": 4
     },
     "sources": {
-      "gitlab": 54,
-      "gitea": 32,
+      "gitlab": 53,
+      "gitea": 33,
       "bugzilla": 52,
-      "jira": 22,
+      "jira": 23,
       "launchpad": 12
     }
   }

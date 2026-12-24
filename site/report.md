@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-23 by fixhunt 0.2.0 for the minecraft preset. 234 issues worth a look in 30 projects.
+Generated 2026-12-24 by fixhunt 0.2.0 for the minecraft preset. 225 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,34 +8,34 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 53 | 1 | 33 | 2 |
-| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 52 | 1 | 29 | 2 |
+| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 11 | 2 |
 | [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | Forbids AI | 27 | 1 | 17 | 0 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 10 | 0 | 11 | 0 |
 | [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
-| [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 14 | 0 | 5 | 0 |
+| [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 14 | 0 | 6 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 0 | 0 | 3 | 0 |
-| [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 2 | 0 |
-| [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 14 | 0 |
+| [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 9 | 2 | 13 | 0 |
+| [TownyAdvanced/Towny](#townyadvancedtowny) | Forbids AI | 13 | 0 | 4 | 0 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 3 | 1 | 16 | 1 |
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 9 | 0 | 9 | 1 |
-| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 4 | 0 | 9 | 0 |
+| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 5 | 0 | 8 | 0 |
 | [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | Forbids AI | 5 | 0 | 21 | 1 |
-| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 34 | 0 | 4 | 0 |
-| [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 1 |
+| [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
+| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 35 | 0 | 3 | 0 |
+| [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 0 |
 | [GeyserMC/Floodgate](#geysermcfloodgate) | AI disclosure required | 1 | 0 | 6 | 0 |
-| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 0 | 8 | 0 |
+| [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 13 | 0 | 4 | 0 |
 | [NEZNAMY/TAB](#neznamytab) | No AI policy found | 4 | 0 | 1 | 0 |
-| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 1 | 0 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 7 | 0 |
-| [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 29 | 0 | 2 | 0 |
+| [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 29 | 0 | 3 | 0 |
 | [plan-player-analytics/Plan](#plan-player-analyticsplan) | AI disclosure required | 19 | 0 | 1 | 0 |
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 10 | 0 |
 | [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 6 | 0 | 1 | 0 |
-| [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
+| [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 0 | 0 | 1 | 0 |
 | [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 30 | 0 | 2 | 0 |
-| [TownyAdvanced/Towny](#townyadvancedtowny) | Forbids AI | 13 | 0 | 2 | 0 |
 | [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 9 | 0 | 2 | 0 |
+| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 4 | 0 | 0 | 0 |
 | [Multiverse/Multiverse-Core](#multiversemultiverse-core) | No AI policy found | 1 | 0 | 0 | 0 |
 | [pop4959/Chunky](#pop4959chunky) | No AI policy found | 7 | 0 | 0 | 0 |
 
@@ -51,15 +51,15 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 81 | normal? (protocol or networking internals, clear steps to reproduce) | [#6893 EncoderException "MessageToMessageCodec$2 must produce at least one message" kicks Bedrock players on Velocity (since 2026-11-06, also on b1288)](https://github.com/GeyserMC/Geyser/issues/6893) | labelled Confirmed Bug, maintainers marked it Confirmed Bug, has steps to reproduce, has an error log or stack trace |
 | 78 | normal? (clear steps to reproduce) | [#6661 BetterView causes chunks to start flickering on bedrock](https://github.com/GeyserMC/Geyser/issues/6661) | issue type is Bug, maintainers marked it Priority: Low, has steps to reproduce, active in the last 2 weeks |
 | 71 | normal? (clear steps to reproduce) | [#7017 [LimboAPI 1.2.0] Geyser Bedrock clients get stuck on “Loading server” when entering Limbo](https://github.com/GeyserMC/Geyser/issues/7017) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 66 | normal? (clear steps to reproduce) | [#6923 NetherNet Doesn't Work on FreeBSD](https://github.com/GeyserMC/Geyser/issues/6923) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 64 | normal? (clear steps to reproduce) | [#6903 Bedrock players experience abnormally fast movement speed after changing worlds or reconnecting](https://github.com/GeyserMC/Geyser/issues/6903) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 months |
 | 64 | hard? (performance work, needs profiling, protocol or networking internals) | [#6485 Minecart Visual Lag/desync](https://github.com/GeyserMC/Geyser/issues/6485) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 months |
-| 63 | normal? (clear steps to reproduce) | [#7049 Players on bedrock can't create paths using a shovel](https://github.com/GeyserMC/Geyser/issues/7049) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#7044 Java player skins appear as Kai on Bedrock 26.71 and fail to update](https://github.com/GeyserMC/Geyser/issues/7044) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#7043 Chunks failing to load upon login](https://github.com/GeyserMC/Geyser/issues/7043) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#7054 i need help...](https://github.com/GeyserMC/Geyser/issues/7054) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#7049 Players on bedrock can't create paths using a shovel](https://github.com/GeyserMC/Geyser/issues/7049) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce) | [#7021 when bedrock players join server some of items on inventory goes invisibility](https://github.com/GeyserMC/Geyser/issues/7021) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#7001 Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim](https://github.com/GeyserMC/Geyser/issues/7001) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 63 | normal? (clear steps to reproduce) | [#6995 fishing_rod_cast predicate not re-evaluated when switching to another custom rod while a bobber is out](https://github.com/GeyserMC/Geyser/issues/6995) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 2 have an open PR, 1 is assigned, 1 is not a bug report.
+Hidden: 4 are assigned, 2 are not bug reports, 2 have an open PR.
 
 ## PaperMC/Paper
 
@@ -72,6 +72,7 @@ Hidden: 2 have an open PR, 1 is assigned, 1 is not a bug report.
 |---|---|---|---|
 | 81 | hard? (concurrency or race condition, clear steps to reproduce) | [#10813 Chat chain breaks when chat thread pool max size = 1](https://github.com/PaperMC/Paper/issues/10813) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, has an error log or stack trace |
 | 78 | normal? (clear steps to reproduce) | [#14603 Chunk/Entity Events skipped when calling Bukkit.unloadWorld()](https://github.com/PaperMC/Paper/issues/14603) | issue type is Bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 weeks |
+| 73 | normal? (clear steps to reproduce) | [#12148 Cancelling the EntityDamageEvent and using setHealth(0) will call PlayerDeathEvent twice](https://github.com/PaperMC/Paper/issues/12148) | issue type is Bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 weeks |
 | 59 | hard? (clear steps to reproduce, 29 comments, long thread) | [#4241 Wither projectiles traveling through bedrock from the end to spawn](https://github.com/PaperMC/Paper/issues/4241) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 months |
 | 58 | normal? (concurrency or race condition, clear steps to reproduce) | [#14632 Watchdog thread busy-spins while the server is frozen (early-warning `continue` skips the 1 s sleep)](https://github.com/PaperMC/Paper/issues/14632) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#14622 CustomArgumentType's source is not instanceof CommandSourceStack](https://github.com/PaperMC/Paper/issues/14622) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
@@ -79,9 +80,8 @@ Hidden: 2 have an open PR, 1 is assigned, 1 is not a bug report.
 | 58 | normal? (clear steps to reproduce) | [#14465 Problems with villager zombification](https://github.com/PaperMC/Paper/issues/14465) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 54 | normal? (clear steps to reproduce) | [#14492 mobs doesn`t despawn in lazy chunks](https://github.com/PaperMC/Paper/issues/14492) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 | 54 | normal? (clear steps to reproduce) | [#14470 Odd issue when entities move across a subchunk border](https://github.com/PaperMC/Paper/issues/14470) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
-| 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#14466 Observer Bug while running server with abit of lags](https://github.com/PaperMC/Paper/issues/14466) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 months |
 
-Hidden: 13 are not bug reports, 11 have an open PR, 4 are closed off by labels.
+Hidden: 12 are not bug reports, 11 have an open PR, 4 are closed off by labels.
 
 ## IntellectualSites/FastAsyncWorldEdit
 
@@ -132,13 +132,13 @@ Hidden: 28 are not bug reports, 1 is locked.
 |---|---|---|---|
 | 71 | normal? (clear steps to reproduce) | [#600 If you cancel a temp spark it throw an error](https://github.com/lucko/spark/issues/600) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#595 I cant use /spark open on flamepaper 1.8.8](https://github.com/lucko/spark/issues/595) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#587 [1.21.1] Segfault on MacOS](https://github.com/lucko/spark/issues/587) | labelled bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 63 | normal? (needs design or discussion first, clear steps to reproduce) | [#580 Spark profiler no longer works on Sponge API-18+ after Sponge SPI refactors](https://github.com/lucko/spark/issues/580) | labelled bug, has steps to reproduce, has an error log or stack trace, active in the last 6 months |
 | 61 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#560 [spark] Exception occurred whilst executing a spark command java.lang.IllegalStateException: Could not find VMThread bridge. Unsupported JVM?](https://github.com/lucko/spark/issues/560) | labelled bug, has steps to reproduce, has an error log or stack trace, 0 comments |
 | 59 | normal? (clear steps to reproduce) | [#601 [Fabric 26.3] Game freeze after quitting to menu](https://github.com/lucko/spark/issues/601) | labelled bug, has steps to reproduce, active in the last 2 months, 1 comment |
 | 59 | normal? (clear steps to reproduce, a crash in one known place) | [#565 Crashes with 1.21.x, Java25 and Linux](https://github.com/lucko/spark/issues/565) | labelled bug, has steps to reproduce, active in the last 2 months, 3 comments |
 | 58 | normal? (clear steps to reproduce) | [#561 spark.lucko.me is not accessible](https://github.com/lucko/spark/issues/561) | labelled bug, has steps to reproduce, active in the last 2 weeks |
 | 55 | normal? (clear steps to reproduce) | [#590 spark The mod generates numbers. Extremely large numbers.](https://github.com/lucko/spark/issues/590) | labelled bug, has steps to reproduce, active in the last 6 months, 0 comments |
-| 55 | normal? (clear steps to reproduce, a crash in one known place) | [#587 [1.21.1] Segfault on MacOS](https://github.com/lucko/spark/issues/587) | labelled bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#579 NeoForge 1.21.11 profiler is missing Mods / Sources View](https://github.com/lucko/spark/issues/579) | labelled bug, has steps to reproduce, active in the last 6 months, 1 comment |
 
 Hidden: 15 are not bug reports.
@@ -157,6 +157,7 @@ Hidden: 15 are not bug reports.
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce) | [#2337 Error on player logout on a Happy Ghast](https://github.com/EngineHub/WorldGuard/issues/2337) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, a maintainer confirmed it in a comment |
 | 61 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#2342 WorldGuardPlayerListener#onPlayerJoin throws RejectedExecutionException during join bursts (>21 joins)](https://github.com/EngineHub/WorldGuard/issues/2342) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#2346 rock-growth and ice-melt do not cover icicles, sulfur spikes and brittle ice](https://github.com/EngineHub/WorldGuard/issues/2346) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 2 weeks |
 | 48 | normal? (clear steps to reproduce) | [#2280 FlagValueCalculator error](https://github.com/EngineHub/WorldGuard/issues/2280) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, 1 comment |
 | 48 | normal? (clear steps to reproduce) | [#2267 Wind Charge (Breeze) knockback blocked in global region (global) on 1.21.x](https://github.com/EngineHub/WorldGuard/issues/2267) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, 0 comments |
 | 45 | normal? (clear steps to reproduce) | [#2302 Enderpearl, chorus fruit and (maybe) some other flags doesn't work on CanvasMC (Folia)](https://github.com/EngineHub/WorldGuard/issues/2302) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 6 months |
@@ -178,23 +179,6 @@ Hidden: 15 are not bug reports, 2 have an open PR, 1 is closed off by labels.
 
 Hidden: 19 are not bug reports.
 
-## EngineHub/WorldEdit
-
-**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
-
-> Disclose meaningful AI involvement as part of your pull request description.  
-> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
-
-> Beyond a certain point, we require that you disclose the level of AI involvement.  
-> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 66 | normal? (clear steps to reproduce) | [#3066 WorldEdit 7.4.7 fails to adapt items on Spigot 26.4 (CraftItemStack WrongMethodTypeException)](https://github.com/EngineHub/WorldEdit/issues/3066) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, has an error log or stack trace |
-| 58 | normal? (clear steps to reproduce) | [#3065 AffineTransform's implementation of combine is inconsistent](https://github.com/EngineHub/WorldEdit/issues/3065) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 2 weeks |
-
-Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
-
 ## AuthMe/AuthMeReloaded
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -202,7 +186,6 @@ Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 64 | normal? (clear steps to reproduce) | [#3090 Premium verification fails with keepOfflineUuidCompatibility: true on Velocity](https://github.com/AuthMe/AuthMeReloaded/issues/3090) | labelled Type: bug, has steps to reproduce, other people hit it too, active in the last 2 months |
-| 63 | normal? (clear steps to reproduce) | [#3211 Ender pearl disappears after /kick command](https://github.com/AuthMe/AuthMeReloaded/issues/3211) | labelled Type: bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
 | 55 | normal? (clear steps to reproduce) | [#3155 E-mail confimation inconsistency](https://github.com/AuthMe/AuthMeReloaded/issues/3155) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | easy? (small text, docs or message change, clear steps to reproduce) | [#3152 Permission-Based Tab Completion for OutMe Subcommands](https://github.com/AuthMe/AuthMeReloaded/issues/3152) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#3129 allow /premium & saved sessions to co-exist.](https://github.com/AuthMe/AuthMeReloaded/issues/3129) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
@@ -211,8 +194,25 @@ Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
 | 55 | normal? (clear steps to reproduce) | [#3114 ForceSingleSession not work](https://github.com/AuthMe/AuthMeReloaded/issues/3114) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#3111 Link in config.yml on line 483 broken](https://github.com/AuthMe/AuthMeReloaded/issues/3111) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 0 comments |
 | 55 | normal? (clear steps to reproduce) | [#3095 Enabling automatic transfer to another sub-server after successful login will prevent returning to the lobby server.](https://github.com/AuthMe/AuthMeReloaded/issues/3095) | labelled Type: bug, has steps to reproduce, active in the last 6 months, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#3088 "captcha" option does not apply to dialog registration](https://github.com/AuthMe/AuthMeReloaded/issues/3088) | labelled Type: bug, has steps to reproduce, 0 comments |
 
 Hidden: 12 are not bug reports, 5 have an open PR, 1 is claimed.
+
+## TownyAdvanced/Towny
+
+**AI policy: forbids ai.** The project asks for contributions made without AI tools.
+
+> In making this pull request, I declare that I have not used an AI toolset to design or code this pull request, and that I am a human who coded this without any influence from an LLM.  
+> from [.github/pull_request_template.md line 24](https://github.com/TownyAdvanced/Towny/blob/master/.github/pull_request_template.md#L24)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (clear steps to reproduce) | [#8383 /t unclaim, /ta unclaim - issue.](https://github.com/TownyAdvanced/Towny/issues/8383) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 58 | normal? (a single bug with no special signs) | [#8379 [Towny v0.103.3.0 ] name may not be null](https://github.com/TownyAdvanced/Towny/issues/8379) | labelled bug, has an error log or stack trace, active in the last 2 weeks |
+| 40 | normal? (clear steps to reproduce) | [#8249 Could not pass event EntityChangeBlockEvent to Towny when using a sand duper](https://github.com/TownyAdvanced/Towny/issues/8249) | labelled bug, waiting on the reporter (Need Feedback), has steps to reproduce, active in the last 6 months |
+| 39 | normal? (clear steps to reproduce) | [#8332 Right click attacking with spear will drop spear durability in non-pvp areas](https://github.com/TownyAdvanced/Towny/issues/8332) | labelled bug, waiting on the reporter (Need Feedback), has steps to reproduce, active in the last 2 months |
+
+Hidden: 12 are not bug reports.
 
 ## SkinsRestorer/SkinsRestorer
 
@@ -266,7 +266,6 @@ Hidden: 17 are not bug reports, 6 have an open PR, 3 are closed off by labels.
 |---|---|---|---|
 | 61 | normal? (clear steps to reproduce) | [#4354 Fabric Permissions API 0.7.1+ causes AbstractMethodError with LuckPerms Fabric](https://github.com/LuckPerms/LuckPerms/issues/4354) | filed with a bug template, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 54 | normal? (clear steps to reproduce) | [#4333 Commands don't work when run from command block](https://github.com/LuckPerms/LuckPerms/issues/4333) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
-| 53 | normal? (clear steps to reproduce) | [#4358 Hytale: removeAllUsersFromGroup and getUsersInGroup do not sync with PlayerVirtualGroupsMap](https://github.com/LuckPerms/LuckPerms/issues/4358) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#4355 Perfixes Not Showing On New Rank Creation](https://github.com/LuckPerms/LuckPerms/issues/4355) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#4346 Editor is not usable on Mobile](https://github.com/LuckPerms/LuckPerms/issues/4346) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 49 | normal? (concurrency or race condition, clear steps to reproduce) | [#4338 Thread starvation or clock leap detected](https://github.com/LuckPerms/LuckPerms/issues/4338) | filed with a bug template, has steps to reproduce, active in the last 2 months, 1 comment |
@@ -298,6 +297,22 @@ Hidden: 11 are not bug reports, 3 have an open PR, 1 is assigned.
 
 Hidden: 8 have an open PR, 7 are not bug reports, 1 is locked, 1 is claimed.
 
+## EngineHub/WorldEdit
+
+**AI policy: ai disclosure required.** AI help is allowed, but you have to say how much of the work it did.
+
+> Disclose meaningful AI involvement as part of your pull request description.  
+> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
+
+> Beyond a certain point, we require that you disclose the level of AI involvement.  
+> from [https://enginehub.org/contributing line 18](https://enginehub.org/contributing)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 58 | normal? (clear steps to reproduce) | [#3065 AffineTransform's implementation of combine is inconsistent](https://github.com/EngineHub/WorldEdit/issues/3065) | labelled type:bug, not triaged yet (status:pending), has steps to reproduce, active in the last 2 weeks |
+
+Hidden: 22 are not bug reports, 1 has an open PR, 1 is closed off by labels.
+
 ## ViaVersion/ViaVersion
 
 **AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
@@ -311,11 +326,10 @@ Hidden: 8 have an open PR, 7 are not bug reports, 1 is locked, 1 is claimed.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 58 | normal? (clear steps to reproduce) | [#4340 On proxies, signs do not prompt player to enter text for 1.19+ clients](https://github.com/ViaVersion/ViaVersion/issues/4340) | labelled Bug, has steps to reproduce, active in the last 2 weeks |
-| 48 | normal? (clear steps to reproduce) | [#5210 Pre-26.4 clients stuck in login ("Took too long to log in") on Paper 26.4.1](https://github.com/ViaVersion/ViaVersion/issues/5210) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 45 | normal? (clear steps to reproduce) | [#4933 Issues joining server on 5.9.1](https://github.com/ViaVersion/ViaVersion/issues/4933) | filed with a bug template, not triaged yet (Unconfirmed), has steps to reproduce, a maintainer confirmed it in a comment |
+| 49 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#5133 1.9+ clients on 1.8 servers: armor bar missing when a plugin sets armor via API (updated)](https://github.com/ViaVersion/ViaVersion/issues/5133) | filed with a bug template, has steps to reproduce, active in the last 2 months, 1 comment |
 | 45 | normal? (clear steps to reproduce) | [#4800 Can't pickup items above farmland blocks](https://github.com/ViaVersion/ViaVersion/issues/4800) | filed with a bug template, has steps to reproduce, active in the last 6 months, 3 comments |
 
-Hidden: 4 have an open PR, 2 are not bug reports, 1 is assigned.
+Hidden: 2 are not bug reports, 2 have an open PR, 1 is assigned.
 
 ## PlaceholderAPI/PlaceholderAPI
 
@@ -324,10 +338,9 @@ Hidden: 4 have an open PR, 2 are not bug reports, 1 is assigned.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 56 | normal? (clear steps to reproduce) | [#1257 Plugin fails to load on startup (Hytale)](https://github.com/PlaceholderAPI/PlaceholderAPI/issues/1257) | filed with a bug template, not triaged yet (Type: Issue (Unconfirmed)), has steps to reproduce, has an error log or stack trace |
-| 48 | hard? (performance work, needs profiling, concurrency or race condition) | [#1260 PlaceholderAPI blocks the server thread during ExpansionSafetyCheck because of slow HTTPS response](https://github.com/PlaceholderAPI/PlaceholderAPI/issues/1260) | filed with a bug template, not triaged yet (Type: Issue (Unconfirmed)), has steps to reproduce, active in the last 2 weeks |
 | 38 | normal? (concurrency or race condition, clear steps to reproduce) | [#1190 Internal Expansion doesn't register in Hytale when registered on another thread](https://github.com/PlaceholderAPI/PlaceholderAPI/issues/1190) | filed with a bug template, not triaged yet (Type: Issue (Unconfirmed)), has steps to reproduce, 0 comments |
 
-Hidden: 3 are not bug reports, 1 has an open PR.
+Hidden: 3 are not bug reports, 2 have an open PR.
 
 ## GeyserMC/Floodgate
 
@@ -362,13 +375,9 @@ Hidden: 10 are not bug reports, 3 have an open PR.
 | 55 | normal? (clear steps to reproduce, open for 4 years) | [#503 Kicking 1.12.2 clients due to large RGB chat messages](https://github.com/ViaVersion/ViaBackwards/issues/503) | labelled bug, has steps to reproduce, active in the last 6 months, 2 comments |
 | 53 | normal? (clear steps to reproduce) | [#1199 Dialog Bug](https://github.com/ViaVersion/ViaBackwards/issues/1199) | labelled bug, has steps to reproduce, 1 comment |
 | 45 | normal? (clear steps to reproduce, open for 4 years) | [#780 Minecraft crash if hover on item STRUCTURE_BLOCK 1.9](https://github.com/ViaVersion/ViaBackwards/issues/780) | filed with a bug template, has steps to reproduce, active in the last 6 months, 2 comments |
-| 44 | normal? (performance work, needs profiling, clear steps to reproduce) | [#1388 [1.21.11 -> 1.21.1] Spear charge attack slow down players](https://github.com/ViaVersion/ViaBackwards/issues/1388) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 2 months |
 | 40 | normal? (clear steps to reproduce) | [#1347 Sneak click for NBT sign 26.2 --> 26.3](https://github.com/ViaVersion/ViaBackwards/issues/1347) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
-| 40 | normal? (clear steps to reproduce) | [#1308 When using viabackwards on a proxy to connect to a 26.2 server i get the error clientbound/minecraft:custom_payload](https://github.com/ViaVersion/ViaBackwards/issues/1308) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
-| 40 | normal? (clear steps to reproduce) | [#987 1.21.4 client -> 1.21.5 server error](https://github.com/ViaVersion/ViaBackwards/issues/987) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce, active in the last 6 months |
-| 33 | normal? (clear steps to reproduce) | [#1255 Item Display Entity (1.21.4 format) is invisible for 1.21.3](https://github.com/ViaVersion/ViaBackwards/issues/1255) | filed with a bug template, not triaged yet (unconfirmed), has steps to reproduce |
 
-Hidden: 4 are not bug reports, 1 is claimed, 1 is assigned, 1 has an open PR.
+Hidden: 4 are not bug reports, 1 is claimed, 1 is assigned.
 
 ## NEZNAMY/TAB
 
@@ -379,22 +388,6 @@ Hidden: 4 are not bug reports, 1 is claimed, 1 is assigned, 1 has an open PR.
 | 54 | normal? (performance work, needs profiling, clear steps to reproduce) | [#1742 Internal placeholder %tps% performance issue on Folia server](https://github.com/NEZNAMY/TAB/issues/1742) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 months |
 
 Hidden: 1 is not a bug report.
-
-## BentoBoxWorld/BentoBox
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> We use them to generate code, review code, debug code, and find problems.  
-> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
-
-> They are part of the BentoBox team, and their work is held to the same standard as anyone else's: it ships when it serves the mission, and not before.  
-> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 53 | normal? (clear steps to reproduce) | [#3168 Keep spawn in memory](https://github.com/BentoBoxWorld/BentoBox/issues/3168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-
-Hidden: 7 are not bug reports.
 
 ## EssentialsX/Essentials
 
@@ -418,10 +411,11 @@ Hidden: 24 are not bug reports, 7 have an open PR, 1 is claimed, 1 is closed off
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
+| 53 | normal? (clear steps to reproduce) | [#1089 Shields lose their banner patterns when rolled back](https://github.com/PlayPro/CoreProtect/issues/1089) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#1080 Dispenser dirt-to-mud conversion is not logged](https://github.com/PlayPro/CoreProtect/issues/1080) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 40 | normal? (a single bug with no special signs) | [#1087 Purge always fails when processing sign](https://github.com/PlayPro/CoreProtect/issues/1087) | title describes a bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 23 are not bug reports, 1 is closed off by labels.
+Hidden: 22 are not bug reports, 1 is closed off by labels.
 
 ## plan-player-analytics/Plan
 
@@ -483,7 +477,7 @@ Hidden: 4 are not bug reports, 1 is claimed.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 48 | normal? (hard to reproduce, clear steps to reproduce) | [#441 The "type: BLOCK" "displays" in DecentHolograms sometimes fail to render.](https://github.com/DecentSoftware-eu/DecentHolograms/issues/441) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 44 | normal? (hard to reproduce, clear steps to reproduce) | [#441 The "type: BLOCK" "displays" in DecentHolograms sometimes fail to render.](https://github.com/DecentSoftware-eu/DecentHolograms/issues/441) | title describes a bug, has steps to reproduce, active in the last 2 months, 0 comments |
 
 Hidden: 5 are not bug reports, 1 has an open PR.
 
@@ -501,20 +495,6 @@ Hidden: 5 are not bug reports, 1 has an open PR.
 
 Hidden: 4 are not bug reports.
 
-## TownyAdvanced/Towny
-
-**AI policy: forbids ai.** The project asks for contributions made without AI tools.
-
-> In making this pull request, I declare that I have not used an AI toolset to design or code this pull request, and that I am a human who coded this without any influence from an LLM.  
-> from [.github/pull_request_template.md line 24](https://github.com/TownyAdvanced/Towny/blob/master/.github/pull_request_template.md#L24)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 40 | normal? (clear steps to reproduce) | [#8249 Could not pass event EntityChangeBlockEvent to Towny when using a sand duper](https://github.com/TownyAdvanced/Towny/issues/8249) | labelled bug, waiting on the reporter (Need Feedback), has steps to reproduce, active in the last 6 months |
-| 39 | normal? (clear steps to reproduce) | [#8332 Right click attacking with spear will drop spear durability in non-pvp areas](https://github.com/TownyAdvanced/Towny/issues/8332) | labelled bug, waiting on the reporter (Need Feedback), has steps to reproduce, active in the last 2 months |
-
-Hidden: 11 are not bug reports.
-
 ## CitizensDev/Citizens2
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -525,6 +505,20 @@ Hidden: 11 are not bug reports.
 | 31 | normal? (a single bug with no special signs) | [#3302 Citizens fails to load when using NPC with offset vector applied](https://github.com/CitizensDev/Citizens2/issues/3302) | title describes a bug, active in the last 2 months |
 
 Hidden: 1 is not a bug report.
+
+## BentoBoxWorld/BentoBox
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> We use them to generate code, review code, debug code, and find problems.  
+> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
+
+> They are part of the BentoBox team, and their work is held to the same standard as anyone else's: it ships when it serves the mission, and not before.  
+> from [BentoBoxWorld/.github/AI_POLICY.md line 17](https://github.com/BentoBoxWorld/.github/blob/HEAD/AI_POLICY.md#L17)
+
+No open bug looks ready to pick up.
+
+Hidden: 7 are not bug reports.
 
 ## Multiverse/Multiverse-Core
 

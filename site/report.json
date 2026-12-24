@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-23T12:20:59Z",
+  "generated": "2026-12-24T12:30:04Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -20,10 +20,10 @@
       "url": "https://github.com/EssentialsX/Essentials",
       "error": null,
       "description": "The modern Essentials suite for Spigot and Paper.",
-      "stars": 2320,
+      "stars": 2321,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 21,
@@ -276,13 +276,13 @@
       "stars": 2333,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 5,
-        "outside_prs_90d": 4,
-        "outside_authors": 4,
-        "sampled": 5
+        "merged_prs_90d": 6,
+        "outside_prs_90d": 5,
+        "outside_authors": 5,
+        "sampled": 6
       },
       "policy": {
         "label": "none",
@@ -293,8 +293,8 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 76,
-      "scanned_issues": 24,
+      "open_issues": 75,
+      "scanned_issues": 23,
       "issues": [
         {
           "ref": "#4354",
@@ -345,34 +345,6 @@
             "other people hit it too",
             "active in the last 2 months",
             "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4358",
-          "number": 4358,
-          "title": "Hytale: removeAllUsersFromGroup and getUsersInGroup do not sync with PlayerVirtualGroupsMap",
-          "url": "https://github.com/LuckPerms/LuckPerms/issues/4358",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -591,16 +563,16 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1671,
+      "stars": 1672,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 73,
-        "outside_prs_90d": 34,
+        "merged_prs_90d": 74,
+        "outside_prs_90d": 35,
         "outside_authors": 16,
-        "sampled": 73
+        "sampled": 74
       },
       "policy": {
         "label": "conditions",
@@ -661,8 +633,8 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 44,
-      "scanned_issues": 11,
+      "open_issues": 36,
+      "scanned_issues": 8,
       "issues": [
         {
           "ref": "#4340",
@@ -694,64 +666,52 @@
           }
         },
         {
-          "ref": "#5210",
-          "number": 5210,
-          "title": "Pre-26.4 clients stuck in login (\"Took too long to log in\") on Paper 26.4.1",
-          "url": "https://github.com/ViaVersion/ViaVersion/issues/5210",
+          "ref": "#5133",
+          "number": 5133,
+          "title": "1.9+ clients on 1.8 servers: armor bar missing when a plugin sets armor via API (updated)",
+          "url": "https://github.com/ViaVersion/ViaVersion/issues/5133",
           "labels": [
-            "Unconfirmed"
+            "Legacy"
           ],
-          "created": "2026-12-21",
-          "updated": "2026-12-21",
+          "created": "2026-10-27",
+          "updated": "2026-10-29",
           "comments": 1,
-          "score": 48,
+          "score": 49,
           "reasons": [
             "filed with a bug template",
-            "not triaged yet (Unconfirmed)",
             "has steps to reproduce",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "1 comment"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 5151,
+              "url": "https://github.com/ViaVersion/ViaVersion/pull/5151",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            },
+            {
+              "number": 5050,
+              "url": "https://github.com/ViaVersion/ViaVersion/pull/5050",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4933",
-          "number": 4933,
-          "title": "Issues joining server on 5.9.1",
-          "url": "https://github.com/ViaVersion/ViaVersion/issues/4933",
-          "labels": [
-            "Unconfirmed"
-          ],
-          "created": "2026-05-06",
-          "updated": "2026-10-11",
-          "comments": 7,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (Unconfirmed)",
-            "has steps to reproduce",
-            "a maintainer confirmed it in a comment",
-            "active in the last 6 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "2 earlier attempt(s) were closed"
             ]
           }
         },
@@ -787,9 +747,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 4,
-        "assigned": 1,
-        "not a fixable bug": 2
+        "not a fixable bug": 2,
+        "has open PR": 2,
+        "assigned": 1
       }
     },
     {
@@ -869,8 +829,8 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 47,
-      "scanned_issues": 15,
+      "open_issues": 40,
+      "scanned_issues": 10,
       "issues": [
         {
           "ref": "#503",
@@ -965,38 +925,6 @@
           }
         },
         {
-          "ref": "#1388",
-          "number": 1388,
-          "title": "[1.21.11 -> 1.21.1] Spear charge attack slow down players",
-          "url": "https://github.com/ViaVersion/ViaBackwards/issues/1388",
-          "labels": [
-            "unconfirmed"
-          ],
-          "created": "2026-11-20",
-          "updated": "2026-11-20",
-          "comments": 1,
-          "score": 44,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#1347",
           "number": 1347,
           "title": "Sneak click for NBT sign 26.2 --> 26.3",
@@ -1026,104 +954,12 @@
               "clear steps to reproduce"
             ]
           }
-        },
-        {
-          "ref": "#1308",
-          "number": 1308,
-          "title": "When using viabackwards on a proxy to connect to a 26.2 server i get the error clientbound/minecraft:custom_payload",
-          "url": "https://github.com/ViaVersion/ViaBackwards/issues/1308",
-          "labels": [
-            "unconfirmed"
-          ],
-          "created": "2026-08-14",
-          "updated": "2026-08-14",
-          "comments": 1,
-          "score": 40,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#987",
-          "number": 987,
-          "title": "1.21.4 client -> 1.21.5 server error",
-          "url": "https://github.com/ViaVersion/ViaBackwards/issues/987",
-          "labels": [
-            "unconfirmed"
-          ],
-          "created": "2025-04-10",
-          "updated": "2026-07-08",
-          "comments": 2,
-          "score": 40,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#1255",
-          "number": 1255,
-          "title": "Item Display Entity (1.21.4 format) is invisible for 1.21.3",
-          "url": "https://github.com/ViaVersion/ViaBackwards/issues/1255",
-          "labels": [
-            "unconfirmed"
-          ],
-          "created": "2026-04-25",
-          "updated": "2026-06-07",
-          "comments": 5,
-          "score": 33,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (unconfirmed)",
-            "has steps to reproduce"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
         }
       ],
       "hidden": {
         "not a fixable bug": 4,
         "claimed": 1,
-        "assigned": 1,
-        "has open PR": 1
+        "assigned": 1
       }
     },
     {
@@ -1133,7 +969,7 @@
       "url": "https://github.com/dmulloy2/ProtocolLib",
       "error": null,
       "description": "Provides read and write access to the Minecraft protocol with Bukkit.",
-      "stars": 1331,
+      "stars": 1332,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-22",
@@ -1244,14 +1080,14 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6022,
+      "stars": 6025,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 116,
-        "outside_prs_90d": 53,
+        "merged_prs_90d": 118,
+        "outside_prs_90d": 52,
         "outside_authors": 21,
         "sampled": 100
       },
@@ -1453,34 +1289,6 @@
           }
         },
         {
-          "ref": "#6923",
-          "number": 6923,
-          "title": "NetherNet Doesn't Work on FreeBSD",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6923",
-          "labels": [],
-          "created": "2026-11-17",
-          "updated": "2026-12-13",
-          "comments": 4,
-          "score": 66,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6903",
           "number": 6903,
           "title": "Bedrock players experience abnormally fast movement speed after changing worlds or reconnecting",
@@ -1541,76 +1349,48 @@
           }
         },
         {
+          "ref": "#7054",
+          "number": 7054,
+          "title": "i need help...",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7054",
+          "labels": [],
+          "created": "2026-12-24",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#7049",
           "number": 7049,
           "title": "Players on bedrock can't create paths using a shovel",
           "url": "https://github.com/GeyserMC/Geyser/issues/7049",
           "labels": [],
           "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
+          "updated": "2026-12-24",
+          "comments": 3,
           "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7044",
-          "number": 7044,
-          "title": "Java player skins appear as Kai on Bedrock 26.71 and fail to update",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7044",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7043",
-          "number": 7043,
-          "title": "Chunks failing to load upon login",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7043",
-          "labels": [],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1738,34 +1518,6 @@
           }
         },
         {
-          "ref": "#6985",
-          "number": 6985,
-          "title": "NetherNet join refused on Bedrock 1.26.66: 401 \"identity token is not trusted here\"",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6985",
-          "labels": [],
-          "created": "2026-12-09",
-          "updated": "2026-12-09",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6980",
           "number": 6980,
           "title": "custom skull mappings display backwards in bedrock shelfs, and wearing skulls delayed",
@@ -1780,34 +1532,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6973",
-          "number": 6973,
-          "title": "[26.70] Console can't join via IP: client only repeats GET /v1/join, never starts signaling/WebRTC (no log output)",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6973",
-          "labels": [],
-          "created": "2026-12-08",
-          "updated": "2026-12-11",
-          "comments": 4,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1904,6 +1628,34 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6985",
+          "number": 6985,
+          "title": "NetherNet join refused on Bedrock 1.26.66: 401 \"identity token is not trusted here\"",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6985",
+          "labels": [],
+          "created": "2026-12-09",
+          "updated": "2026-12-09",
+          "comments": 0,
+          "score": 59,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2373,34 +2125,6 @@
           }
         },
         {
-          "ref": "#6940",
-          "number": 6940,
-          "title": "Geyser is not correctly interpreting IPs delivered via TCP+UDP tunnels using Proxy Protocol V2.",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6940",
-          "labels": [],
-          "created": "2026-11-24",
-          "updated": "2026-11-27",
-          "comments": 7,
-          "score": 44,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#7005",
           "number": 7005,
           "title": "Black particles on ItemsAdder custom entities (entity_effect color mapping)",
@@ -2434,9 +2158,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 2,
         "has open PR": 2,
-        "assigned": 1,
-        "not a fixable bug": 1
+        "assigned": 4
       }
     },
     {
@@ -2446,7 +2170,7 @@
       "url": "https://github.com/GeyserMC/Floodgate",
       "error": null,
       "description": "Hybrid mode plugin to allow for connections from Geyser to join online mode servers.",
-      "stars": 712,
+      "stars": 713,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -2735,9 +2459,37 @@
           "https://www.contributor-covenant.org/version/2/0/code_of_conduct.html"
         ]
       },
-      "open_issues": 108,
+      "open_issues": 109,
       "scanned_issues": 26,
       "issues": [
+        {
+          "ref": "#1089",
+          "number": 1089,
+          "title": "Shields lose their banner patterns when rolled back",
+          "url": "https://github.com/PlayPro/CoreProtect/issues/1089",
+          "labels": [],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#1080",
           "number": 1080,
@@ -2795,7 +2547,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 23,
+        "not a fixable bug": 22,
         "closed off by labels": 1
       }
     },
@@ -2809,7 +2561,7 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 44,
@@ -2835,9 +2587,68 @@
           ".github/pull_request_template.md"
         ]
       },
-      "open_issues": 28,
-      "scanned_issues": 13,
+      "open_issues": 31,
+      "scanned_issues": 16,
       "issues": [
+        {
+          "ref": "#8383",
+          "number": 8383,
+          "title": "/t unclaim, /ta unclaim - issue.",
+          "url": "https://github.com/TownyAdvanced/Towny/issues/8383",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-12-24",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#8379",
+          "number": 8379,
+          "title": "[Towny v0.103.3.0 ] name may not be null",
+          "url": "https://github.com/TownyAdvanced/Towny/issues/8379",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-12-23",
+          "updated": "2026-12-23",
+          "comments": 4,
+          "score": 58,
+          "reasons": [
+            "labelled bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
         {
           "ref": "#8249",
           "number": 8249,
@@ -2903,7 +2714,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 11
+        "not a fixable bug": 12
       }
     },
     {
@@ -3317,7 +3128,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 237,
+            "days": 238,
             "maintainer": true
           },
           "skip": null,
@@ -3389,7 +3200,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 412,
+            "days": 413,
             "maintainer": false
           },
           "skip": null,
@@ -3439,7 +3250,7 @@
       "url": "https://github.com/AuthMe/AuthMeReloaded",
       "error": null,
       "description": "The best authentication plugin for the Bukkit/Spigot API!",
-      "stars": 905,
+      "stars": 907,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-22",
@@ -3457,8 +3268,8 @@
         "evidence": [],
         "files_checked": []
       },
-      "open_issues": 34,
-      "scanned_issues": 34,
+      "open_issues": 33,
+      "scanned_issues": 33,
       "issues": [
         {
           "ref": "#3090",
@@ -3477,36 +3288,6 @@
             "has steps to reproduce",
             "other people hit it too",
             "active in the last 2 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#3211",
-          "number": 3211,
-          "title": "Ender pearl disappears after /kick command",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3211",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-12-17",
-          "updated": "2026-12-22",
-          "comments": 2,
-          "score": 63,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
             "2 comments"
           ],
           "flags": [],
@@ -3953,7 +3734,7 @@
       "stars": 1044,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 158,
@@ -4033,10 +3814,10 @@
       "url": "https://github.com/lucko/spark",
       "error": null,
       "description": "A performance profiler for Minecraft clients, servers, and proxies.",
-      "stars": 1356,
+      "stars": 1357,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 5,
@@ -4113,6 +3894,37 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#587",
+          "number": 587,
+          "title": "[1.21.1] Segfault on MacOS",
+          "url": "https://github.com/lucko/spark/issues/587",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-09-22",
+          "updated": "2026-12-23",
+          "comments": 1,
+          "score": 63,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
             ]
           }
         },
@@ -4296,37 +4108,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#587",
-          "number": 587,
-          "title": "[1.21.1] Segfault on MacOS",
-          "url": "https://github.com/lucko/spark/issues/587",
-          "labels": [
-            "bug"
-          ],
-          "created": "2026-09-22",
-          "updated": "2026-09-22",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
             ]
           }
         },
@@ -5070,10 +4851,10 @@
       "pushed": "2026-12-19",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 8,
-        "outside_prs_90d": 1,
-        "outside_authors": 1,
-        "sampled": 8
+        "merged_prs_90d": 7,
+        "outside_prs_90d": 0,
+        "outside_authors": 0,
+        "sampled": 7
       },
       "policy": {
         "label": "none",
@@ -5094,11 +4875,11 @@
           "created": "2026-12-08",
           "updated": "2026-12-08",
           "comments": 0,
-          "score": 48,
+          "score": 44,
           "reasons": [
             "title describes a bug",
             "has steps to reproduce",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "0 comments"
           ],
           "flags": [],
@@ -5127,7 +4908,7 @@
       "url": "https://github.com/SkinsRestorer/SkinsRestorer",
       "error": null,
       "description": "🎨 The most popular skin plugin for Minecraft",
-      "stars": 720,
+      "stars": 721,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -5746,7 +5527,7 @@
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
       "error": null,
       "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-      "stars": 2893,
+      "stars": 2894,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
@@ -5825,7 +5606,7 @@
       "url": "https://github.com/pop4959/Chunky",
       "error": null,
       "description": "Pre-generates chunks, quickly, efficiently, and safely.",
-      "stars": 765,
+      "stars": 766,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
@@ -5891,7 +5672,7 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 72,
@@ -5982,38 +5763,9 @@
           "CLAUDE.md"
         ]
       },
-      "open_issues": 8,
-      "scanned_issues": 8,
-      "issues": [
-        {
-          "ref": "#3168",
-          "number": 3168,
-          "title": "Keep spawn in memory",
-          "url": "https://github.com/BentoBoxWorld/BentoBox/issues/3168",
-          "labels": [],
-          "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        }
-      ],
+      "open_issues": 7,
+      "scanned_issues": 7,
+      "issues": [],
       "hidden": {
         "not a fixable bug": 7
       }
@@ -6028,7 +5780,7 @@
       "stars": 979,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 3,
@@ -6082,39 +5834,6 @@
           }
         },
         {
-          "ref": "#1260",
-          "number": 1260,
-          "title": "PlaceholderAPI blocks the server thread during ExpansionSafetyCheck because of slow HTTPS response",
-          "url": "https://github.com/PlaceholderAPI/PlaceholderAPI/issues/1260",
-          "labels": [
-            "Type: Issue (Unconfirmed)"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "filed with a bug template",
-            "not triaged yet (Type: Issue (Unconfirmed))",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "concurrency or race condition",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#1190",
           "number": 1190,
           "title": "Internal Expansion doesn't register in Hytale when registered on another thread",
@@ -6148,8 +5867,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 3,
-        "has open PR": 1
+        "has open PR": 2,
+        "not a fixable bug": 3
       }
     },
     {
@@ -6162,7 +5881,7 @@
       "stars": 817,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 63,
@@ -6850,7 +6569,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 221,
+            "days": 222,
             "maintainer": false
           },
           "skip": null,
@@ -6877,10 +6596,10 @@
       "url": "https://github.com/IntellectualSites/PlotSquared",
       "error": null,
       "description": "PlotSquared - Reinventing the plotworld",
-      "stars": 660,
+      "stars": 659,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 29,
@@ -7667,9 +7386,9 @@
         }
       ],
       "hidden": {
+        "locked": 1,
         "not a fixable bug": 7,
         "has open PR": 8,
-        "locked": 1,
         "claimed": 1
       }
     },
@@ -7680,10 +7399,10 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3560,
+      "stars": 3561,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 28,
@@ -7773,42 +7492,9 @@
           "https://enginehub.org/contributing"
         ]
       },
-      "open_issues": 147,
-      "scanned_issues": 26,
+      "open_issues": 146,
+      "scanned_issues": 25,
       "issues": [
-        {
-          "ref": "#3066",
-          "number": 3066,
-          "title": "WorldEdit 7.4.7 fails to adapt items on Spigot 26.4 (CraftItemStack WrongMethodTypeException)",
-          "url": "https://github.com/EngineHub/WorldEdit/issues/3066",
-          "labels": [
-            "type:bug",
-            "status:pending"
-          ],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
-          "comments": 0,
-          "score": 66,
-          "reasons": [
-            "labelled type:bug",
-            "not triaged yet (status:pending)",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#3065",
           "number": 3065,
@@ -7855,7 +7541,7 @@
       "url": "https://github.com/EngineHub/WorldGuard",
       "error": null,
       "description": "🛡️ Protect your Minecraft server and lets players claim areas",
-      "stars": 946,
+      "stars": 947,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7948,8 +7634,8 @@
           "https://enginehub.org/contributing"
         ]
       },
-      "open_issues": 138,
-      "scanned_issues": 23,
+      "open_issues": 139,
+      "scanned_issues": 24,
       "issues": [
         {
           "ref": "#2337",
@@ -8030,6 +7716,38 @@
             "reasons": [
               "clear steps to reproduce",
               "2 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#2346",
+          "number": 2346,
+          "title": "rock-growth and ice-melt do not cover icicles, sulfur spikes and brittle ice",
+          "url": "https://github.com/EngineHub/WorldGuard/issues/2346",
+          "labels": [
+            "status:pending",
+            "type:bug"
+          ],
+          "created": "2026-12-24",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled type:bug",
+            "not triaged yet (status:pending)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8140,13 +7858,13 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12915,
+      "stars": 12910,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 171,
+        "merged_prs_90d": 170,
         "outside_prs_90d": 46,
         "outside_authors": 34,
         "sampled": 100
@@ -8233,7 +7951,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 465,
+      "open_issues": 464,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8299,6 +8017,37 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#12148",
+          "number": 12148,
+          "title": "Cancelling the EntityDamageEvent and using setHealth(0) will call PlayerDeathEvent twice",
+          "url": "https://github.com/PaperMC/Paper/issues/12148",
+          "labels": [
+            "status: accepted",
+            "version: 1.21.4"
+          ],
+          "created": "2025-02-18",
+          "updated": "2026-12-23",
+          "comments": 5,
+          "score": 73,
+          "reasons": [
+            "issue type is Bug",
+            "maintainers marked it status: accepted",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8668,7 +8417,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 13,
+        "not a fixable bug": 12,
         "closed off by labels": 4,
         "has open PR": 11
       }
@@ -8680,7 +8429,7 @@
       "url": "https://github.com/PaperMC/Velocity",
       "error": null,
       "description": "The modern, next-generation Minecraft server proxy.",
-      "stars": 2309,
+      "stars": 2308,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-19",
@@ -9319,15 +9068,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 234,
+    "candidates": 225,
     "errors": 0,
     "difficulty": {
       "easy": 5,
-      "normal": 221,
-      "hard": 8
+      "normal": 213,
+      "hard": 7
     },
     "sources": {
-      "github": 234
+      "github": 225
     }
   }
 }
