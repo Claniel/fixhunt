@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-24T12:30:04Z",
+  "generated": "2026-12-25T12:15:42Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -178,12 +178,11 @@
           "created": "2026-06-27",
           "updated": "2026-06-27",
           "comments": 1,
-          "score": 50,
+          "score": 48,
           "reasons": [
             "labelled bug: unconfirmed",
             "not triaged yet (bug: unconfirmed)",
             "has steps to reproduce",
-            "active in the last 6 months",
             "1 comment"
           ],
           "flags": [],
@@ -273,7 +272,7 @@
       "url": "https://github.com/LuckPerms/LuckPerms",
       "error": null,
       "description": "A permissions plugin for Minecraft servers.",
-      "stars": 2333,
+      "stars": 2334,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
@@ -563,10 +562,10 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1672,
+      "stars": 1673,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 74,
@@ -762,7 +761,7 @@
       "stars": 617,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 29,
@@ -975,10 +974,10 @@
       "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 33,
-        "outside_prs_90d": 30,
-        "outside_authors": 13,
-        "sampled": 33
+        "merged_prs_90d": 32,
+        "outside_prs_90d": 29,
+        "outside_authors": 12,
+        "sampled": 32
       },
       "policy": {
         "label": "agents",
@@ -1080,14 +1079,14 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6025,
+      "stars": 6027,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 118,
-        "outside_prs_90d": 52,
+        "merged_prs_90d": 120,
+        "outside_prs_90d": 50,
         "outside_authors": 21,
         "sampled": 100
       },
@@ -1349,13 +1348,13 @@
           }
         },
         {
-          "ref": "#7054",
-          "number": 7054,
-          "title": "i need help...",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7054",
+          "ref": "#7059",
+          "number": 7059,
+          "title": "Chest on top of a jukebox not opening",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7059",
           "labels": [],
-          "created": "2026-12-24",
-          "updated": "2026-12-24",
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
           "comments": 0,
           "score": 63,
           "reasons": [
@@ -1363,6 +1362,62 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7058",
+          "number": 7058,
+          "title": "Bedrock mobile players crafted items do not stack directly to its matching item",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7058",
+          "labels": [],
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7056",
+          "number": 7056,
+          "title": "bug on bedrock unable to mine blocks",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7056",
+          "labels": [],
+          "created": "2026-12-24",
+          "updated": "2026-12-24",
+          "comments": 2,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1753,74 +1808,6 @@
           }
         },
         {
-          "ref": "#6899",
-          "number": 6899,
-          "title": "Bedrock players are joining via ipv6 addresses",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6899",
-          "labels": [
-            "Confirmed Bug"
-          ],
-          "created": "2026-11-08",
-          "updated": "2026-12-10",
-          "comments": 17,
-          "score": 55,
-          "reasons": [
-            "labelled Confirmed Bug",
-            "maintainers marked it Confirmed Bug",
-            "active in the last 2 weeks",
-            "17 comments, long thread"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 109,
-              "url": "https://github.com/CloudburstMC/Network/pull/109",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "17 comments, long thread",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#6224",
-          "number": 6224,
-          "title": "signing writable books if they have NBT does not work",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6224",
-          "labels": [],
-          "created": "2026-03-08",
-          "updated": "2026-12-10",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "issue type is Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "#7050",
           "number": 7050,
           "title": "Enchant particles drift sideways on Bedrock since the particle mapping rework (#6878)",
@@ -1929,20 +1916,60 @@
           }
         },
         {
-          "ref": "#7006",
-          "number": 7006,
-          "title": "[26.70] NetherNet client joins (signaling 200, identity valid) but aborts right after ClientCacheStatusPacket (\"still has 1 bytes to read\") — on both Wi-Fi and mobile data",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7006",
-          "labels": [],
-          "created": "2026-12-15",
-          "updated": "2026-12-15",
-          "comments": 1,
-          "score": 50,
+          "ref": "#6899",
+          "number": 6899,
+          "title": "Bedrock players are joining via ipv6 addresses",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6899",
+          "labels": [
+            "Confirmed Bug"
+          ],
+          "created": "2026-11-08",
+          "updated": "2026-12-10",
+          "comments": 17,
+          "score": 51,
           "reasons": [
-            "filed with a bug template",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
+            "labelled Confirmed Bug",
+            "maintainers marked it Confirmed Bug",
+            "active in the last 2 months",
+            "17 comments, long thread"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 109,
+              "url": "https://github.com/CloudburstMC/Network/pull/109",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "17 comments, long thread",
+              "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#6224",
+          "number": 6224,
+          "title": "signing writable books if they have NBT does not work",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6224",
+          "labels": [],
+          "created": "2026-03-08",
+          "updated": "2026-12-10",
+          "comments": 0,
+          "score": 51,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 months",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1957,18 +1984,20 @@
           }
         },
         {
-          "ref": "#6639",
-          "number": 6639,
-          "title": "Sprites in quick actions components cause error",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6639",
+          "ref": "#7006",
+          "number": 7006,
+          "title": "[26.70] NetherNet client joins (signaling 200, identity valid) but aborts right after ClientCacheStatusPacket (\"still has 1 bytes to read\") — on both Wi-Fi and mobile data",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7006",
           "labels": [],
-          "created": "2026-08-14",
-          "updated": "2026-12-10",
-          "comments": 9,
+          "created": "2026-12-15",
+          "updated": "2026-12-15",
+          "comments": 1,
           "score": 50,
           "reasons": [
-            "issue type is Bug",
-            "active in the last 2 weeks"
+            "filed with a bug template",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2040,20 +2069,23 @@
           }
         },
         {
-          "ref": "#6952",
-          "number": 6952,
-          "title": "Crafting table geyser problem",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6952",
-          "labels": [],
-          "created": "2026-11-30",
-          "updated": "2026-11-30",
-          "comments": 1,
-          "score": 49,
+          "ref": "#6342",
+          "number": 6342,
+          "title": "Bedrock mobile players crafted items do not stack in inventory",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6342",
+          "labels": [
+            "Waiting On Response"
+          ],
+          "created": "2026-05-02",
+          "updated": "2026-12-25",
+          "comments": 4,
+          "score": 48,
           "reasons": [
-            "filed with a bug template",
+            "issue type is Bug",
+            "waiting on the reporter (Waiting On Response)",
             "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
+            "other people hit it too",
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2068,20 +2100,18 @@
           }
         },
         {
-          "ref": "#6950",
-          "number": 6950,
-          "title": "Base components on Vanilla items cannot be removed",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6950",
+          "ref": "#6639",
+          "number": 6639,
+          "title": "Sprites in quick actions components cause error",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6639",
           "labels": [],
-          "created": "2026-11-29",
-          "updated": "2026-11-29",
-          "comments": 0,
-          "score": 49,
+          "created": "2026-08-14",
+          "updated": "2026-12-10",
+          "comments": 9,
+          "score": 46,
           "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
+            "issue type is Bug",
+            "active in the last 2 months"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2091,36 +2121,7 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6948",
-          "number": 6948,
-          "title": "boat desynchronization",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6948",
-          "labels": [],
-          "created": "2026-11-27",
-          "updated": "2026-11-27",
-          "comments": 0,
-          "score": 49,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals",
-              "clear steps to reproduce"
+              "a single bug with no special signs"
             ]
           }
         },
@@ -2170,7 +2171,7 @@
       "url": "https://github.com/GeyserMC/Floodgate",
       "error": null,
       "description": "Hybrid mode plugin to allow for connections from Geyser to join online mode servers.",
-      "stars": 713,
+      "stars": 714,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -2443,10 +2444,10 @@
       "pushed": "2026-12-22",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 29,
-        "outside_prs_90d": 29,
+        "merged_prs_90d": 22,
+        "outside_prs_90d": 22,
         "outside_authors": 10,
-        "sampled": 29
+        "sampled": 22
       },
       "policy": {
         "label": "none",
@@ -2561,7 +2562,7 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 44,
@@ -3128,7 +3129,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 238,
+            "days": 239,
             "maintainer": true
           },
           "skip": null,
@@ -3154,7 +3155,7 @@
       "url": "https://github.com/CitizensDev/Citizens2",
       "error": null,
       "description": "Citizens - the premier plugin and API for creating server-side NPCs in Minecraft.",
-      "stars": 732,
+      "stars": 733,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-18",
@@ -3200,7 +3201,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 413,
+            "days": 414,
             "maintainer": false
           },
           "skip": null,
@@ -3734,7 +3735,7 @@
       "stars": 1044,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 158,
@@ -4475,13 +4476,13 @@
       "stars": 1164,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 11,
-        "outside_prs_90d": 10,
-        "outside_authors": 7,
-        "sampled": 11
+        "merged_prs_90d": 12,
+        "outside_prs_90d": 11,
+        "outside_authors": 8,
+        "sampled": 12
       },
       "policy": {
         "label": "none",
@@ -4908,7 +4909,7 @@
       "url": "https://github.com/SkinsRestorer/SkinsRestorer",
       "error": null,
       "description": "🎨 The most popular skin plugin for Minecraft",
-      "stars": 721,
+      "stars": 723,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-20",
@@ -4941,36 +4942,6 @@
       "open_issues": 98,
       "scanned_issues": 35,
       "issues": [
-        {
-          "ref": "#2171",
-          "number": 2171,
-          "title": "Some Exploit",
-          "url": "https://github.com/SkinsRestorer/SkinsRestorer/issues/2171",
-          "labels": [],
-          "created": "2026-10-12",
-          "updated": "2026-10-12",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "security sensitive",
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#2139",
           "number": 2139,
@@ -5449,7 +5420,7 @@
       ],
       "hidden": {
         "not a fixable bug": 12,
-        "has open PR": 3,
+        "has open PR": 4,
         "assigned": 2
       }
     },
@@ -5672,13 +5643,13 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 72,
-        "outside_prs_90d": 4,
+        "merged_prs_90d": 67,
+        "outside_prs_90d": 3,
         "outside_authors": 3,
-        "sampled": 72
+        "sampled": 67
       },
       "policy": {
         "label": "conditions",
@@ -6569,7 +6540,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 222,
+            "days": 223,
             "maintainer": false
           },
           "skip": null,
@@ -6599,13 +6570,13 @@
       "stars": 659,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 29,
-        "outside_prs_90d": 5,
-        "outside_authors": 5,
-        "sampled": 29
+        "merged_prs_90d": 39,
+        "outside_prs_90d": 7,
+        "outside_authors": 7,
+        "sampled": 39
       },
       "policy": {
         "label": "forbids",
@@ -6688,8 +6659,8 @@
           "IntellectualSites/.github/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 189,
-      "scanned_issues": 39,
+      "open_issues": 171,
+      "scanned_issues": 35,
       "issues": [
         {
           "ref": "#4975",
@@ -6867,37 +6838,6 @@
           }
         },
         {
-          "ref": "#4865",
-          "number": 4865,
-          "title": "Could not pass event InventoryCloseEvent",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4865",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-05-22",
-          "updated": "2026-08-13",
-          "comments": 3,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 6 months",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4812",
           "number": 4812,
           "title": "Plot Alias Bug",
@@ -7045,36 +6985,6 @@
             "has steps to reproduce",
             "active in the last 6 months",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4935",
-          "number": 4935,
-          "title": "`%plotsquared_plot_count%` does not show global plot count",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4935",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-09-12",
-          "updated": "2026-09-12",
-          "comments": 1,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -7241,36 +7151,6 @@
           }
         },
         {
-          "ref": "#4825",
-          "number": 4825,
-          "title": "No resource for locale 'xx' even when it is uploaded",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4825",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-01-29",
-          "updated": "2026-10-04",
-          "comments": 1,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4822",
           "number": 4822,
           "title": "/plot regenallroads <world> -> Failed to regenerate the road in chunk",
@@ -7329,34 +7209,6 @@
           }
         },
         {
-          "ref": "#4761",
-          "number": 4761,
-          "title": "When I try to have players claim the land, the system cannot deduct money.",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4761",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2025-09-22",
-          "updated": "2025-12-31",
-          "comments": 5,
-          "score": 38,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4575",
           "number": 4575,
           "title": "multi automatic Plot schematic is not working",
@@ -7386,9 +7238,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 8,
         "locked": 1,
-        "not a fixable bug": 7,
-        "has open PR": 8,
+        "has open PR": 7,
         "claimed": 1
       }
     },
@@ -7399,7 +7251,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3561,
+      "stars": 3562,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
@@ -7492,8 +7344,8 @@
           "https://enginehub.org/contributing"
         ]
       },
-      "open_issues": 146,
-      "scanned_issues": 25,
+      "open_issues": 147,
+      "scanned_issues": 26,
       "issues": [
         {
           "ref": "#3065",
@@ -7529,9 +7381,9 @@
         }
       ],
       "hidden": {
+        "closed off by labels": 2,
         "not a fixable bug": 22,
-        "has open PR": 1,
-        "closed off by labels": 1
+        "has open PR": 1
       }
     },
     {
@@ -7541,7 +7393,7 @@
       "url": "https://github.com/EngineHub/WorldGuard",
       "error": null,
       "description": "🛡️ Protect your Minecraft server and lets players claim areas",
-      "stars": 947,
+      "stars": 948,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7858,15 +7710,15 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12910,
+      "stars": 12913,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 170,
-        "outside_prs_90d": 46,
-        "outside_authors": 34,
+        "merged_prs_90d": 173,
+        "outside_prs_90d": 47,
+        "outside_authors": 36,
         "sampled": 100
       },
       "policy": {
@@ -7951,53 +7803,9 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 464,
+      "open_issues": 465,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#10813",
-          "number": 10813,
-          "title": "Chat chain breaks when chat thread pool max size = 1",
-          "url": "https://github.com/PaperMC/Paper/issues/10813",
-          "labels": [
-            "type: bug",
-            "status: accepted"
-          ],
-          "created": "2024-05-29",
-          "updated": "2026-12-09",
-          "comments": 12,
-          "score": 81,
-          "reasons": [
-            "labelled type: bug",
-            "maintainers marked it status: accepted",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 14569,
-              "url": "https://github.com/PaperMC/Paper/pull/14569",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "concurrency or race condition",
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
         {
           "ref": "#14603",
           "number": 14603,
@@ -8027,6 +7835,50 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#10813",
+          "number": 10813,
+          "title": "Chat chain breaks when chat thread pool max size = 1",
+          "url": "https://github.com/PaperMC/Paper/issues/10813",
+          "labels": [
+            "type: bug",
+            "status: accepted"
+          ],
+          "created": "2024-05-29",
+          "updated": "2026-12-09",
+          "comments": 12,
+          "score": 77,
+          "reasons": [
+            "labelled type: bug",
+            "maintainers marked it status: accepted",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 14569,
+              "url": "https://github.com/PaperMC/Paper/pull/14569",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition",
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -8104,6 +7956,38 @@
               "clear steps to reproduce",
               "29 comments, long thread",
               "open for 6 years and 1 closed attempt(s)"
+            ]
+          }
+        },
+        {
+          "ref": "#14644",
+          "number": 14644,
+          "title": "Entity#setVelocity doesn't work on a boat with a player passenger in 26.4.1 (worked in 26.3 before updating)",
+          "url": "https://github.com/PaperMC/Paper/issues/14644",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4.1"
+          ],
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8299,127 +8183,12 @@
               "clear steps to reproduce"
             ]
           }
-        },
-        {
-          "ref": "#14466",
-          "number": 14466,
-          "title": "Observer Bug while running server with abit of lags",
-          "url": "https://github.com/PaperMC/Paper/issues/14466",
-          "labels": [
-            "status: needs triage",
-            "version: 26.3"
-          ],
-          "created": "2026-11-06",
-          "updated": "2026-11-06",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12239",
-          "number": 12239,
-          "title": "PlayerBucketEmptyEvent event is only called for fluid buckets but not for powder snow bucket",
-          "url": "https://github.com/PaperMC/Paper/issues/12239",
-          "labels": [
-            "status: needs triage"
-          ],
-          "created": "2025-03-07",
-          "updated": "2026-11-30",
-          "comments": 6,
-          "score": 49,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 13003,
-              "url": "https://github.com/PaperMC/Paper/pull/13003",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            },
-            {
-              "number": 4887,
-              "url": "https://github.com/IntellectualSites/PlotSquared/pull/4887",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#14208",
-          "number": 14208,
-          "title": "[ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Entity uuid already exists:",
-          "url": "https://github.com/PaperMC/Paper/issues/14208",
-          "labels": [
-            "scope: performance",
-            "status: needs triage",
-            "version: 26.2"
-          ],
-          "created": "2026-08-23",
-          "updated": "2026-10-29",
-          "comments": 2,
-          "score": 46,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "active in the last 2 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 12,
-        "closed off by labels": 4,
-        "has open PR": 11
+        "has open PR": 9,
+        "not a fixable bug": 13,
+        "closed off by labels": 7
       }
     },
     {
@@ -8432,13 +8201,13 @@
       "stars": 2308,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 19,
+        "merged_prs_90d": 20,
         "outside_prs_90d": 9,
         "outside_authors": 8,
-        "sampled": 19
+        "sampled": 20
       },
       "policy": {
         "label": "disclosure",
@@ -8794,11 +8563,10 @@
           "created": "2026-06-26",
           "updated": "2026-06-26",
           "comments": 5,
-          "score": 50,
+          "score": 48,
           "reasons": [
             "labelled type: bug",
-            "has steps to reproduce",
-            "active in the last 6 months"
+            "has steps to reproduce"
           ],
           "flags": [],
           "pull_requests": [
@@ -9068,15 +8836,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 225,
+    "candidates": 218,
     "errors": 0,
     "difficulty": {
       "easy": 5,
-      "normal": 213,
-      "hard": 7
+      "normal": 207,
+      "hard": 6
     },
     "sources": {
-      "github": 225
+      "github": 218
     }
   }
 }

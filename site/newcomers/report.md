@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-24 by fixhunt 0.2.0 for the newcomers preset. 173 issues worth a look in 13 projects.
+Generated 2026-12-25 by fixhunt 0.2.0 for the newcomers preset. 122 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,60 +8,19 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 37 (all) | 20 | 0 | 0 |
-| [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 21 | 1 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 10 | 1 |
-| [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 12 | 0 | 0 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 11 | 1 |
+| [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 11 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
-| [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 5 | 1 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 6 | 0 | 0 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 20 | 0 | 0 |
-| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 1 | 29 | 0 |
+| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 1 | 28 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
-| [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 52 (all) | 7 | 0 | 0 |
+| [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 48 (all) | 7 | 0 | 0 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
-
-## forgejo/forgejo (codeberg.org)
-
-**AI policy: forbids ai.** The project asks for contributions made without AI tools.
-
-> Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on large language models (LLM), diffusion models, or similar technology (often called "AI").  
-> from [CONTRIBUTING.md line 7](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L7)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 88 | easy (marked good first issue by the project) | [#15197 bug: private repo units settings overflow on small phones](https://codeberg.org/forgejo/forgejo/issues/15197) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 84 | easy (marked good first issue by the project) | [#14742 bug: nil pointer panic in viewPullFiles when the client disconnects on a merged PR's commit page](https://codeberg.org/forgejo/forgejo/issues/14742) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 80 | easy (marked good first issue by the project) | [#15769 bug: Reviewed files removed from a PR are still counted as viewed](https://codeberg.org/forgejo/forgejo/issues/15769) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 weeks |
-| 80 | easy (marked good first issue by the project) | [#10215 bug: Rootless Docker image does not respect FORGEJO_WORK_DIR](https://codeberg.org/forgejo/forgejo/issues/10215) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 76 | easy (marked good first issue by the project) | [#14242 bug: When deleting a repository, if the value entered in the confirmation string is incorrect, the name up at the top of the settings page is incorrectly highlighted as the problem](https://codeberg.org/forgejo/forgejo/issues/14242) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 months |
-| 72 | easy (marked good first issue by the project) | [#14727 bug: ACCOUNT_LINKING auto not possible with 2FA on login](https://codeberg.org/forgejo/forgejo/issues/14727) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 6 months |
-| 72 | easy (marked good first issue by the project) | [#14402 bug: log_test.go tests complain about Colorize flag when go test is run from the terminal](https://codeberg.org/forgejo/forgejo/issues/14402) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 6 months |
-| 72 | easy (marked good first issue by the project) | [#12198 bug: "Search runners" filter is reset when runner is deleted](https://codeberg.org/forgejo/forgejo/issues/12198) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 6 months |
-| 71 | easy (marked good first issue by the project) | [#13969 bug: invalid user mapping in commit filter](https://codeberg.org/forgejo/forgejo/issues/13969) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 months |
-| 70 | easy (marked good first issue by the project) | [#12017 bug: Checkbox gets over Arabic Text in Issues Description](https://codeberg.org/forgejo/forgejo/issues/12017) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, 2 comments |
-
-Hidden: 17 are not bug reports, 3 have an open PR.
-
-## okular (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 73 | normal? (clear steps to reproduce, open for 8 years) | [bug 398113 Go to page links work erratically](https://bugs.kde.org/show_bug.cgi?id=398113) | filed as a bug, maintainers marked it triaged, has steps to reproduce, active in the last 2 weeks |
-| 69 | normal? (clear steps to reproduce) | [bug 529949 after saving document stamp cannot be moved](https://bugs.kde.org/show_bug.cgi?id=529949) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 months |
-| 59 | normal? (clear steps to reproduce) | [bug 529112 Okular repeatedly reloads unchanged PDF files on NFS4 home directory](https://bugs.kde.org/show_bug.cgi?id=529112) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
-| 58 | normal? (clear steps to reproduce) | [bug 530415 Annotation Toolbar scales badly when put on the sides.](https://bugs.kde.org/show_bug.cgi?id=530415) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 530318 Annotations are super tiny and modifying config font sizes has no effect](https://bugs.kde.org/show_bug.cgi?id=530318) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [bug 530191 PDF viewer - gif animation slow](https://bugs.kde.org/show_bug.cgi?id=530191) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce, a crash in one known place) | [bug 530148 Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)](https://bugs.kde.org/show_bug.cgi?id=530148) | labelled crash, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [bug 529801 Text markup automatically fills the highlighted text into the text box](https://bugs.kde.org/show_bug.cgi?id=529801) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 54 | normal? (clear steps to reproduce) | [bug 529822 X11: Okular still serves the previous PRIMARY selection after the text highlight disappears](https://bugs.kde.org/show_bug.cgi?id=529822) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 months |
-| 54 | normal? (clear steps to reproduce) | [bug 529796 PDF file rendered differently depending on zoom level](https://bugs.kde.org/show_bug.cgi?id=529796) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 months |
-
-Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
+| [forgejo/forgejo](https://codeberg.org) | could not scan | | | | |
+| [KDE junior jobs](https://bugs.kde.org) | could not scan | | | | |
+| [okular](https://bugs.kde.org) | could not scan | | | | |
 
 ## KAFKA (issues.apache.org/jira)
 
@@ -81,9 +40,9 @@ Hidden: 11 are not bug reports, 5 are assigned, 1 has a patch or linked fix.
 | 55 | normal? (a single bug with no special signs) | [KAFKA-21912 Invalid BROKER config values are stored when IncrementalAlterConfigs is sent directly to a controller](https://issues.apache.org/jira/browse/KAFKA-21912) | filed as a Bug, active in the last 2 weeks, 0 comments |
 | 55 | hard? (concurrency or race condition) | [KAFKA-21898 Streams group: the stream thread dies if the member is fenced while a restored task fetches its committed offsets](https://issues.apache.org/jira/browse/KAFKA-21898) | filed as a Bug, active in the last 2 weeks, 0 comments |
 | 55 | normal? (a single bug with no special signs) | [KAFKA-21897 Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it](https://issues.apache.org/jira/browse/KAFKA-21897) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21895 Streams group: a task can lose its recorded owner if the log cleaner runs during a coordinator load](https://issues.apache.org/jira/browse/KAFKA-21895) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21895 Streams group: a task can lose its recorded owner if the log cleaner runs during a coordinator load](https://issues.apache.org/jira/browse/KAFKA-21895) | filed as a Bug, active in the last 2 weeks, 1 comment |
 
-Hidden: 17 are assigned, 9 are claimed, 3 have a patch or linked fix.
+Hidden: 16 are assigned, 9 are claimed, 3 have a patch or linked fix.
 
 ## Apache newcomer bugs (issues.apache.org/jira)
 
@@ -100,12 +59,12 @@ Hidden: 17 are assigned, 9 are claimed, 3 have a patch or linked fix.
 | 54 | easy (marked newbie by the project) | [PHOENIX-1938 Like operator should throw proper exception when it is used with data type other then Varcahr and Char](https://issues.apache.org/jira/browse/PHOENIX-1938) | filed as a Bug, has an error log or stack trace, active in the last 2 months |
 | 52 | easy (marked beginner by the project) | [FINERACT-2639 Implement office-hierarchy access checks for monetary transactions](https://issues.apache.org/jira/browse/FINERACT-2639) | filed as a Bug, labelled beginner, active in the last 6 months |
 | 51 | easy (marked starter by the project) | [FLINK-41477 Overload resolution for overlapping signatures changes between JVM runs](https://issues.apache.org/jira/browse/FLINK-41477) | filed as a Bug, active in the last 2 months, 0 comments |
-| 51 | easy (marked starter by the project) | [FLINK-35561 Flink REST API incorrect documentation](https://issues.apache.org/jira/browse/FLINK-35561) | filed as a Bug, active in the last 2 months, 0 comments |
 | 51 | easy (marked newbie by the project) | [IMPALA-15812 statestored, catalogd and admissiond fail to start with --tcmalloc_aggressive_memory_decommit=false](https://issues.apache.org/jira/browse/IMPALA-15812) | filed as a Bug, active in the last 2 months, 0 comments |
 | 51 | easy (marked newbie by the project) | [IMPALA-15610 [tools] Devcontainer Aliases Hide Return Code](https://issues.apache.org/jira/browse/IMPALA-15610) | filed as a Bug, active in the last 2 months, 0 comments |
 | 42 | easy (marked newbie by the project) | [IGNITE-14179 The GridDhtTxFinishFuture  has the redundant interface declaration 'GridCacheFuture<IgniteInternalTx>'](https://issues.apache.org/jira/browse/IGNITE-14179) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
+| 42 | easy (marked newbie by the project) | [IGNITE-5046 TcpDiscoverySpi.toString() method miss some fields.](https://issues.apache.org/jira/browse/IGNITE-5046) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
 
-Hidden: 8 are claimed, 8 are assigned, 8 have an open PR, 4 have a patch or linked fix.
+Hidden: 9 are claimed, 8 are assigned, 8 have an open PR, 4 have a patch or linked fix.
 
 ## Firefox (bugzilla.mozilla.org)
 
@@ -122,23 +81,7 @@ Hidden: 8 are claimed, 8 are assigned, 8 have an open PR, 4 have a patch or link
 | 69 | easy (marked good-first-bug by the project) | [bug 2086098 [Rollout] The microsurvey's radio buttons are vertically misaligned with their corresponding labels, causing the text to appear slightly lower or higher than the centerline of the radio buttons](https://bugzilla.mozilla.org/show_bug.cgi?id=2086098) | filed as a defect, status is Confirmed, has steps to reproduce, active in the last 2 months |
 | 50 | easy (marked good-first-bug by the project) | [bug 257780 title attributes added by setAttributeNS are displayed as XHTML-title whatever is there namespace](https://bugzilla.mozilla.org/show_bug.cgi?id=257780) | old claim, filed as a defect, status is Confirmed, has steps to reproduce, old claim with no PR since, ask before starting |
 
-Hidden: 18 are not bug reports, 6 have a patch or linked fix, 1 is assigned.
-
-## KDE junior jobs (bugs.kde.org)
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 69 | easy (marked junior-jobs by the project) | [bug 526784 Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened](https://bugs.kde.org/show_bug.cgi?id=526784) | labelled regression, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 522959 Applets/widgets can unexpectedly be moved across displays using a global shortcut](https://bugs.kde.org/show_bug.cgi?id=522959) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 505714 Way to delete an environment variable is unclear](https://bugs.kde.org/show_bug.cgi?id=505714) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 69 | easy (marked junior-jobs by the project) | [bug 364598 Environment variables are not expanded while debugging the same way as while running](https://bugs.kde.org/show_bug.cgi?id=364598) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 months |
-| 65 | easy (marked junior-jobs by the project) | [bug 509066 Flathub screenshot images show background color and a second shadow](https://bugs.kde.org/show_bug.cgi?id=509066) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 61 | easy (marked junior-jobs by the project) | [bug 482242 Displayed checksum length should be limited](https://bugs.kde.org/show_bug.cgi?id=482242) | filed as a bug, status is Confirmed, active in the last 2 months, 2 comments |
-| 61 | easy (marked junior-jobs by the project) | [bug 386103 Frame stack depth hard coded to 20](https://bugs.kde.org/show_bug.cgi?id=386103) | filed as a bug, status is Confirmed, active in the last 2 months, 2 comments |
-
-Hidden: 23 are not bug reports, 9 are assigned, 1 is claimed.
+Hidden: 17 are not bug reports, 6 have a patch or linked fix, 1 is assigned.
 
 ## horizon (launchpad.net)
 
@@ -168,8 +111,8 @@ Hidden: 33 are assigned, 1 is not a bug report.
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 68 | easy (marked low-hanging-fruit by the project) | [bug 1863579 Unhandled error - WSREP has not yet prepared node for application use](https://bugs.launchpad.net/neutron/+bug/1863579) | reported as a bug, status is Confirmed, has an error log or stack trace, active in the last 2 weeks |
-| 65 | easy (marked low-hanging-fruit by the project) | [bug 2191499 Openstack projects still use python-neutronclient code even though it has been deprecated](https://bugs.launchpad.net/neutron/+bug/2191499) | reported as a bug, status is Triaged, active in the last 2 weeks, 0 comments |
 | 63 | easy (marked low-hanging-fruit by the project) | [bug 2076181 Accidentally no-allocation-pool for subnet leads to poor diagnosis of build-in dhcp service issues](https://bugs.launchpad.net/neutron/+bug/2076181) | reported as a bug, status is Confirmed, has an error log or stack trace, 2 comments |
+| 61 | easy (marked low-hanging-fruit by the project) | [bug 2191499 Openstack projects still use python-neutronclient code even though it has been deprecated](https://bugs.launchpad.net/neutron/+bug/2191499) | reported as a bug, status is Triaged, active in the last 2 months, 0 comments |
 | 50 | easy (marked low-hanging-fruit by the project) | [bug 2143560 Optimization: create a bulk operation for ``_create_port_security_group_binding``](https://bugs.launchpad.net/neutron/+bug/2143560) | reported as a bug, not triaged yet (status is Unconfirmed), active in the last 2 weeks, 1 comment |
 | 30 | easy (marked low-hanging-fruit by the project) | [bug 2132004 [FT] Remove ``oslo_config.cfg.NotInitializedError`` error message from the output](https://bugs.launchpad.net/neutron/+bug/2132004) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 0 comments |
 | 30 | easy (marked low-hanging-fruit by the project) | [bug 2030735 HA router state may be set incorrectly in the Neutron DB in some cases](https://bugs.launchpad.net/neutron/+bug/2030735) | reported as a bug, not triaged yet (status is Unconfirmed), quiet for over a year, 3 comments |
@@ -209,16 +152,16 @@ Hidden: 57 are not bug reports, 16 have a patch or linked fix, 5 are claimed, 2 
 |---|---|---|---|
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14183 Inkscape 1.5 alpha crashes instantly on Ubuntu 24.04 [Inkscape-5ebced1.AppImage]](https://gitlab.com/inkscape/inbox/-/work_items/14183) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14182 Inkscape 1.4.4 crashes on exit on MacOS Sequoia](https://gitlab.com/inkscape/inbox/-/work_items/14182) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14170 Gradient tool crashes on double-click on pasted rectangle](https://gitlab.com/inkscape/inbox/-/work_items/14170) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14169 Inkscape regresses on odd files: panic in libglycin](https://gitlab.com/inkscape/inbox/-/work_items/14169) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
 | 63 | normal? (clear steps to reproduce, a crash in one known place) | [#13901 1.5dev: crash on save in macOS](https://gitlab.com/inkscape/inbox/-/work_items/13901) | labelled crash, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#14189 Inkscape 1.5 alpha build doesn't change text's gradient actively when colours are selected.](https://gitlab.com/inkscape/inbox/-/work_items/14189) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14188 Trace Bitmap → Pixel art (Voronoi) — UI unresponsive for 50+ hours during path insertion](https://gitlab.com/inkscape/inbox/-/work_items/14188) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14187 Regression: Some emoji no longer render in 1.5 w/ Noto Color Emoji](https://gitlab.com/inkscape/inbox/-/work_items/14187) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce, a crash in one known place) | [#14186 Mirror line remains visible after path is undone and causes a crash](https://gitlab.com/inkscape/inbox/-/work_items/14186) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14185 Paste Style does not remove markers](https://gitlab.com/inkscape/inbox/-/work_items/14185) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14181 Default "Show dots instead of lines" preference is ignored when creating rectangular grids](https://gitlab.com/inkscape/inbox/-/work_items/14181) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#14176 Floating dock window does not remember its size and position across sessions on a second monitor](https://gitlab.com/inkscape/inbox/-/work_items/14176) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#14174 Document properties tab not visible after changing number of screens](https://gitlab.com/inkscape/inbox/-/work_items/14174) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14173 Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5](https://gitlab.com/inkscape/inbox/-/work_items/14173) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#14168 Elements moved to a layer should inherit its style](https://gitlab.com/inkscape/inbox/-/work_items/14168) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 8 are not bug reports, 2 are closed off by labels.
+Hidden: 9 are not bug reports, 2 are closed off by labels.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 
@@ -239,7 +182,7 @@ Note: comments were not read (this GitLab shows them only with a token), so clai
 | 43 | easy (marked 4. Newcomers by the project) | [#455 --ignore-session has no effect, including when implied by --standalone](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/455) | filed with a bug template, has steps to reproduce, 0 comments |
 | 40 | easy (marked 4. Newcomers by the project) | [#330 Text Editor is not offering to save file using admin:// when access::can-write is FALSE](https://gitlab.gnome.org/GNOME/gnome-text-editor/-/work_items/330) | labelled 1. Bug, labelled 4. Help Wanted, quiet for over a year |
 
-Hidden: 12 are not bug reports, 2 have an open PR.
+Hidden: 14 are not bug reports, 3 have an open PR.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 

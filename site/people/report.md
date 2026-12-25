@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-24 by fixhunt 0.2.0 for the people preset. 108 issues worth a look in 20 projects.
+Generated 2026-12-25 by fixhunt 0.2.0 for the people preset. 101 issues worth a look in 20 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,21 +8,21 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [llvm/llvm-project](#llvmllvm-project) | Mentions AI | 69 | 1 | 11 | 0 |
-| [mattpocock/skills](#mattpocockskills) | AI allowed with rules | 0 | 0 | 7 | 1 |
+| [llvm/llvm-project](#llvmllvm-project) | Mentions AI | 66 | 0 | 6 | 0 |
+| [mattpocock/skills](#mattpocockskills) | AI allowed with rules | 0 | 0 | 6 | 1 |
 | [earendil-works/pi](#earendil-workspi) | AI allowed with rules | 71 | 0 | 9 | 0 |
-| [octanejs/octane](#octanejsoctane) | AI allowed with rules | 85 | 0 | 3 | 0 |
-| [pingdotgg/t3code](#pingdotggt3code) | Has agent instructions | 35 | 1 | 8 | 1 |
-| [python/cpython](#pythoncpython) | Has agent instructions | 76 | 0 | 3 | 4 |
+| [pingdotgg/t3code](#pingdotggt3code) | Has agent instructions | 6 | 0 | 8 | 2 |
+| [octanejs/octane](#octanejsoctane) | AI allowed with rules | 88 | 0 | 3 | 0 |
+| [python/cpython](#pythoncpython) | Has agent instructions | 76 | 0 | 1 | 1 |
+| [honojs/hono](#honojshono) | AI allowed with rules | 0 | 1 | 16 | 2 |
 | [pierrecomputer/pierre](#pierrecomputerpierre) | AI disclosure required | 15 | 0 | 3 | 0 |
-| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 84 | 0 | 9 | 0 |
-| [honojs/hono](#honojshono) | AI allowed with rules | 0 | 0 | 14 | 2 |
+| [ggml-org/llama.cpp](#ggml-orgllamacpp) | AI disclosure required | 84 | 1 | 8 | 1 |
 | [ghostty-org/ghostty](#ghostty-orgghostty) | AI disclosure required | 33 | 1 | 5 | 1 |
-| [nodejs/node](#nodejsnode) | Forbids AI | 53 | 0 | 7 | 0 |
+| [nodejs/node](#nodejsnode) | Forbids AI | 51 | 0 | 7 | 1 |
 | [statelyai/xstate](#statelyaixstate) | Has agent instructions | 29 | 0 | 8 | 0 |
 | [DefinitelyTyped/DefinitelyTyped](#definitelytypeddefinitelytyped) | Has agent instructions | 87 | 0 | 8 | 0 |
 | [AtsushiSakai/PythonRobotics](#atsushisakaipythonrobotics) | No AI policy found | 2 | 0 | 1 | 0 |
-| [eslint/eslint](#eslinteslint) | AI disclosure required | 65 | 0 | 0 | 0 |
+| [eslint/eslint](#eslinteslint) | AI disclosure required | 67 | 0 | 0 | 0 |
 | [microsoft/TypeScript](#microsofttypescript) | AI disclosure required | 18 | 0 | 0 | 0 |
 | [curl/curl](#curlcurl) | AI allowed with rules | 3 | 0 | 0 | 0 |
 | [kody-hq/kody](#kody-hqkody) | Has agent instructions | 0 | 0 | 0 | 0 |
@@ -40,18 +40,14 @@ Found through @joyeecheung.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 73 | normal? (clear steps to reproduce, open for 3 years) | [#62141 [Clang] Class Template Argument Deduction ignores requires clause](https://github.com/llvm/llvm-project/issues/62141) | issue type is Bug, maintainers marked it rejects-valid, has steps to reproduce, active in the last 2 weeks |
-| 70 | normal? (a single bug with no special signs) | [#256021 [SimplifyCFG] Speculating a callbr with no indirect destinations breaks dominance](https://github.com/llvm/llvm-project/issues/256021) | labelled crash-on-valid, maintainers marked it crash-on-valid, active in the last 2 weeks, 0 comments |
-| 70 | normal? (a single bug with no special signs) | [#78715 clang bug: a local class in a nested generic lambda of a template function cannot access to static constexpr local variable and the reference to that local variable](https://github.com/llvm/llvm-project/issues/78715) | labelled crash-on-valid, maintainers marked it rejects-valid, active in the last 2 weeks, 1 comment |
-| 63 | easy? (small text, docs or message change, clear steps to reproduce) | [#256016 [MLIR] ROCDL WMMA and SWMMAC wrappers allow invalid types and crash during LLVM translation](https://github.com/llvm/llvm-project/issues/256016) | labelled crash, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 55 | normal? (a single bug with no special signs) | [#256020 [AArch64] Machine combiner's gather-lane pattern moves loads across basic blocks and past calls that overwrite the memory (wrong values, since LLVM 22)](https://github.com/llvm/llvm-project/issues/256020) | issue type is Bug, active in the last 2 weeks, 1 comment |
-| 55 | normal? (a single bug with no special signs) | [#256015 [fuzzer-found][AArch64] Machine combiner's gather-lane pattern changes the order of volatile loads, since LLVM 22](https://github.com/llvm/llvm-project/issues/256015) | issue type is Bug, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#256030 [clang/lldb] DW_AT_const_value for a folded _Complex double is only 64 bits wide; LLDB shows garbage imaginary part](https://github.com/llvm/llvm-project/issues/256030) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 50 | normal? (a single bug with no special signs) | [#213548 [CFGuard] setjmp call site missing from longjmp table when IAT load is hoisted out of a loop](https://github.com/llvm/llvm-project/issues/213548) | issue type is Bug, active in the last 2 weeks |
-| 50 | normal? (open for 8 years) | [#35381 __builtin_choose_expr vs. ?:, not a constant expression for _Static_assert](https://github.com/llvm/llvm-project/issues/35381) | labelled need-regression-test, active in the last 2 weeks |
-| 48 | normal? (clear steps to reproduce) | [#120453 Insufficient Optimization of memcpy-Like Loop with Non-Null Pointers](https://github.com/llvm/llvm-project/issues/120453) | filed with a bug template, has steps to reproduce, active in the last 2 weeks |
+| 78 | normal? (clear steps to reproduce) | [#256252 [Xtensa] llc aborts selecting a v1i1 store for a two-lane comparison on ESP32-S3](https://github.com/llvm/llvm-project/issues/256252) | labelled crash-on-valid, maintainers marked it crash-on-valid, has steps to reproduce, active in the last 2 weeks |
+| 63 | normal? (clear steps to reproduce) | [#256183 [fuzzer-found] [LoopDistribute] The new loops lose the lifetime markers of allocas, StackColoring then merges live slots; C program with distribute(enable) miscompiled](https://github.com/llvm/llvm-project/issues/256183) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce) | [#256180 [fuzzer-found] [DSE] dead_on_unwind without writable is taken as enough to delete a store before an invoke with initializes](https://github.com/llvm/llvm-project/issues/256180) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [#108823 [clang-tidy] false positive report of possible memory leak when capturing std::function in lambda multiple times](https://github.com/llvm/llvm-project/issues/108823) | issue type is Bug, has steps to reproduce, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#256266 [clang][modules][windows] \import std;\ + \std::make_exception_ptr\ emits \CatchableType.copyfn = 0\ (0xC0000374 double-free)](https://github.com/llvm/llvm-project/issues/256266) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 45 | normal? (a single bug with no special signs) | [#255993 [flang] -fsafe-trampoline fails to hoist TrampolineInit with an allocatable INTENT(OUT) argument and an internal callback](https://github.com/llvm/llvm-project/issues/255993) | title describes a bug, other people hit it too, active in the last 2 weeks, 2 comments |
 
-Hidden: 17 are not bug reports, 7 have an open PR, 2 are closed off by labels, 1 is claimed, 1 is assigned.
+Hidden: 21 are not bug reports, 6 are claimed, 6 have an open PR, 1 is assigned.
 
 ## mattpocock/skills
 
@@ -69,14 +65,13 @@ Found through @mattpocock.
 |---|---|---|---|
 | 70 | hard? (needs design or discussion first) | [#1394 improve-codebase-architecture: Mermaid node labels with \| or () fail to parse](https://github.com/mattpocock/skills/issues/1394) | labelled bug, maintainers marked it ready-for-agent, active in the last 2 weeks, 3 comments |
 | 65 | normal? (a single bug with no special signs) | [#966 Conflicting statements in `/to-spec`](https://github.com/mattpocock/skills/issues/966) | labelled bug, maintainers marked it ready-for-human, active in the last 2 weeks |
-| 64 | normal? (clear steps to reproduce) | [#1399 implement-spec: resolved tickets keep ready-for-agent labels and ticket debris after the run](https://github.com/mattpocock/skills/issues/1399) | filed with a bug template, maintainers marked it ready-for-human, has steps to reproduce, active in the last 2 months |
 | 63 | normal? (clear steps to reproduce) | [#1644 grilling leaves subagent sources unspecified, triggering Snyk W011 for grill-me users](https://github.com/mattpocock/skills/issues/1644) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 55 | normal? (a single bug with no special signs) | [#1637 wizard: write_env stores values containing ' in a form node and python-dotenv misread](https://github.com/mattpocock/skills/issues/1637) | labelled bug, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#1618 triage: "Verify the claim" runs outsider PR code and reporter repro steps in the maintainer's own shell](https://github.com/mattpocock/skills/issues/1618) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 48 | normal? (clear steps to reproduce) | [#1592 diagnosing-bugs: a green local loop on a bug reported from a deployed copy is read as 'no bug' instead of an environment difference](https://github.com/mattpocock/skills/issues/1592) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
 | 40 | normal? (a single bug with no special signs) | [#589 Update "tdd" skill description to match documented workflow](https://github.com/mattpocock/skills/issues/589) | maybe fixed, labelled bug, merged PR #761 mentions it, it may be fixed already, active in the last 2 weeks, 3 comments |
 
-Hidden: 32 are not bug reports.
+Hidden: 33 are not bug reports.
 
 ## earendil-works/pi
 
@@ -91,15 +86,42 @@ Found through @mitsuhiko, starred by @disler.
 |---|---|---|---|
 | 68 | normal? (clear steps to reproduce) | [#13448 pi-roam's install.sh falsely detects glibc Linux as musl when musl-tools is installed](https://github.com/earendil-works/pi/issues/13448) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 68 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#13428 Auto-compaction repeatedly retries failed summaries after each tool call](https://github.com/earendil-works/pi/issues/13428) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 63 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#12770 Disposing a session that shares a ModelRuntime breaks virtual models it re-registered ("extension ctx is stale")](https://github.com/earendil-works/pi/issues/12770) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#12483 Failed auto-compaction resumes work and retries indefinitely](https://github.com/earendil-works/pi/issues/12483) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#12242 Compaction summary grows on every update (17k to 164k chars over nine compactions)](https://github.com/earendil-works/pi/issues/12242) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 63 | normal? (clear steps to reproduce) | [#9566 context size defaults to 128k despite the real size being available](https://github.com/earendil-works/pi/issues/9566) | labelled bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#13467 Pi Roam on macOS: cannot type Vietnamese in the chatbox](https://github.com/earendil-works/pi/issues/13467) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#10022 OpenRouter compaction/summary requests drop x-session-id when cacheRetention is none](https://github.com/earendil-works/pi/issues/10022) | old claim, filed with a bug template, has steps to reproduce, other people hit it too, old claim by @holny with no PR since, ask before starting |
 | 53 | normal? (clear steps to reproduce, 17 comments, long thread) | [#9656 Mouse wheel scrolls prompt history instead of transcript in fullscreen on Windows + Zellij](https://github.com/earendil-works/pi/issues/9656) | old claim, labelled bug, has steps to reproduce, other people hit it too, old claim with no PR since, ask before starting |
+| 48 | normal? (clear steps to reproduce) | [#13467 Pi Roam on macOS: cannot type Vietnamese in the chatbox](https://github.com/earendil-works/pi/issues/13467) | filed with a bug template, has steps to reproduce, active in the last 2 weeks |
 | 48 | normal? (clear steps to reproduce) | [#12827 Startup compiles and evaluates the whole 4.9 MB bundle in one 161 ms block before argv is parsed](https://github.com/earendil-works/pi/issues/12827) | filed with a bug template, not triaged yet (untriaged), has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 20 are not bug reports, 8 are claimed, 3 are assigned.
+Hidden: 21 are not bug reports, 5 are claimed, 4 are assigned, 1 has an open PR.
+
+## pingdotgg/t3code
+
+Starred by @Brooooooklyn, @kdy1, @nikomatsakis.
+
+**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
+
+> AGENTS.md gives instructions to coding agents  
+> from [AGENTS.md](https://github.com/pingdotgg/t3code/blob/main/AGENTS.md)
+
+> CLAUDE.md gives instructions to coding agents  
+> from [CLAUDE.md](https://github.com/pingdotgg/t3code/blob/main/CLAUDE.md)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 66 | normal? (clear steps to reproduce, 5 earlier attempt(s) were closed) | [#21857 T3 Connect fails with “Relay has no active link” when the server is linked to a previous account](https://github.com/pingdotgg/t3code/issues/21857) | maybe fixed, labelled bug, maintainers marked it accepted, has steps to reproduce, has an error log or stack trace |
+| 58 | hard? (concurrency or race condition, clear steps to reproduce) | [#43474 t3_thread_read passes DEL characters through and breaks the Claude thread that reads them](https://github.com/pingdotgg/t3code/issues/43474) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#65566 [Bug]: Usage-limit banner "Wake now" only unsnoozes and offers no "Resume now" action before resetAt](https://github.com/pingdotgg/t3code/issues/65566) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#65410 [Bug]: On macOS, Settle leaves a detached job running when it runs an Apple binary (`/bin/sleep`, a shell loop)](https://github.com/pingdotgg/t3code/issues/65410) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#65407 Persist suggested next prompts across application restarts and updates](https://github.com/pingdotgg/t3code/issues/65407) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (hard to reproduce, clear steps to reproduce) | [#65394 [Bug]: iPad voice recordings intermittently send near-silent WAV attachments between clear takes](https://github.com/pingdotgg/t3code/issues/65394) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#65352 [Bug]: macOS chat transcript smears while scrolling after a GPU process restart](https://github.com/pingdotgg/t3code/issues/65352) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#65221 [Bug]: OpenCode $skill invocation silently bypassed from T3 iOS app](https://github.com/pingdotgg/t3code/issues/65221) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 53 | hard? (concurrency or race condition, clear steps to reproduce) | [#47837 [Bug]: A thread that only waits shows as Working and stays on the Working shelf](https://github.com/pingdotgg/t3code/issues/47837) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#38568 [Bug]: Linux AppImage child processes still receive SIGBUS after mount teardown](https://github.com/pingdotgg/t3code/issues/38568) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+
+Hidden: 29 have an open PR, 1 is not a bug report.
 
 ## octanejs/octane
 
@@ -121,33 +143,6 @@ Found through @trueadm, starred by @tannerlinsley.
 
 Hidden: 34 have an open PR, 3 are not bug reports.
 
-## pingdotgg/t3code
-
-Starred by @Brooooooklyn, @kdy1, @nikomatsakis.
-
-**AI policy: has agent instructions.** The project ships instructions for coding agents, so AI help is expected there.
-
-> AGENTS.md gives instructions to coding agents  
-> from [AGENTS.md](https://github.com/pingdotgg/t3code/blob/main/AGENTS.md)
-
-> CLAUDE.md gives instructions to coding agents  
-> from [CLAUDE.md](https://github.com/pingdotgg/t3code/blob/main/CLAUDE.md)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 63 | normal? (clear steps to reproduce) | [#64731 [Bug]: WSL sessions don't show if Zscaler enabled](https://github.com/pingdotgg/t3code/issues/64731) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#64696 [Bug]: Linux Wayland: "Open in" doesn't bring an already-open window to the front](https://github.com/pingdotgg/t3code/issues/64696) | labelled bug, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 63 | easy? (small text, docs or message change, clear steps to reproduce) | [#64692 [Bug]: Native Codex subagent model label does not distinguish requested model from gateway-served model](https://github.com/pingdotgg/t3code/issues/64692) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 58 | hard? (concurrency or race condition, clear steps to reproduce) | [#47837 [Bug]: A thread that only waits shows as Working and stays on the Working shelf](https://github.com/pingdotgg/t3code/issues/47837) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#64776 [Bug]: Mobile voice notes over about 27 minutes are deleted when they exceed the 50 MB attachment limit](https://github.com/pingdotgg/t3code/issues/64776) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (concurrency or race condition, clear steps to reproduce) | [#64748 [Bug]: Codex thread retains stale MCP tools after a Streamable HTTP server changes its tool list](https://github.com/pingdotgg/t3code/issues/64748) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce) | [#64695 [Bug]: Android: Cite is missing from the selection menu for part of an assistant message](https://github.com/pingdotgg/t3code/issues/64695) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, 2 earlier attempt(s) were closed) | [#33849 Azure DevOps: on-prem servers not supported — auth probe assumes cloud subscription](https://github.com/pingdotgg/t3code/issues/33849) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 53 | normal? (clear steps to reproduce, 3 earlier attempt(s) were closed) | [#25552 [Bug]: Settings dialog vanishes for one frame while scrolling on macOS (captured in screen recording)](https://github.com/pingdotgg/t3code/issues/25552) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 30 | normal? (1 earlier attempt(s) were closed) | [#42390 [Bug]: Approval prompts for file edits do not show the change being approved](https://github.com/pingdotgg/t3code/issues/42390) | maybe fixed, title describes a bug, other people hit it too, merged PR #46471 mentions it, it may be fixed already, active in the last 2 weeks |
-
-Hidden: 27 have an open PR, 2 are not bug reports, 1 is claimed.
-
 ## python/cpython
 
 Found through @sobolevn.
@@ -159,15 +154,34 @@ Found through @sobolevn.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 63 | hard? (concurrency or race condition) | [#164480 Free-threading list[n] extensions can expose stale values after a pop](https://github.com/python/cpython/issues/164480) | labelled type-bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
-| 63 | normal? (2 earlier attempt(s) were closed) | [#164103 typing.TypedDict: _TypedDictMeta.__new__ omits owner=tp_dict in generated __annotate__, causing NameError for PEP 695 generic TypedDict](https://github.com/python/cpython/issues/164103) | labelled type-bug, has an error log or stack trace, active in the last 2 weeks, 0 comments |
-| 60 | normal? (a single bug with no special signs) | [#164437 urllib: IPv6 entries in the Windows proxy bypass list never match](https://github.com/python/cpython/issues/164437) | labelled type-bug, other people hit it too, active in the last 2 weeks, 1 comment |
-| 55 | normal? (2 earlier attempt(s) were closed) | [#164104 copy.deepcopy() breaks cyclic object graph identity for self-referential namedtuple, Template/Interpolation, and bound methods](https://github.com/python/cpython/issues/164104) | labelled type-bug, active in the last 2 weeks, 0 comments |
-| 55 | hard? (open for 6 years and 1 closed attempt(s)) | [#84352 Attempting to import inaccessible package imports an empty package](https://github.com/python/cpython/issues/84352) | labelled type-bug, active in the last 2 weeks, 3 comments |
-| 50 | hard? (protocol or networking internals, 1 earlier attempt(s) were closed) | [#164353 http.server: a stalled TLS client blocks the whole HTTPS server](https://github.com/python/cpython/issues/164353) | labelled type-bug, not triaged yet (pending), active in the last 2 weeks, 2 comments |
-| 35 | hard? (concurrency or race condition) | [#163380 Race condition with _wmi timeout](https://github.com/python/cpython/issues/163380) | maybe fixed, labelled type-bug, merged PR #163387 mentions it, it may be fixed already, active in the last 2 weeks |
+| 63 | normal? (concurrency or race condition, clear steps to reproduce) | [#164139 [free-threading] Per-interpreter GC serializes subinterpreters on global HEAD_LOCK (&_PyRuntime.interpreters.mutex)](https://github.com/python/cpython/issues/164139) | labelled type-bug, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 50 | hard? (performance work, needs profiling) | [#164547 multiprocessing.Pool.imap hang when the consumer finishes before the task iterable is exhausted (slow generator)](https://github.com/python/cpython/issues/164547) | labelled type-bug, not triaged yet (pending), active in the last 2 weeks, 2 comments |
 
-Hidden: 22 have an open PR, 7 are not bug reports, 4 are claimed.
+Hidden: 27 have an open PR, 9 are not bug reports, 1 is assigned, 1 is claimed.
+
+## honojs/hono
+
+Found through @yusukebe.
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> You may use AI to contribute, but it must never waste a maintainer's time or make their work unpleasant.  
+> from [docs/CONTRIBUTING.md line 23](https://github.com/honojs/hono/blob/main/docs/CONTRIBUTING.md#L23)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 60 | normal? (a single bug with no special signs) | [#5799 LinearRouter accepts `/admin/:id?/*` and never matches it, so hono/quick skips the middleware](https://github.com/honojs/hono/issues/5799) | labelled bug, other people hit it too, active in the last 2 weeks, 2 comments |
+| 58 | normal? (a single bug with no special signs) | [#5775 JSX: `renderToReadableStream` leaves a nested callback rejection unhandled while a sibling is pending](https://github.com/honojs/hono/issues/5775) | filed with a bug template, has an error log or stack trace, other people hit it too, active in the last 2 weeks |
+| 58 | hard? (concurrency or race condition) | [#5773 JSX: `ErrorBoundary` renders the fallback for an async component from another realm and misses its rejection](https://github.com/honojs/hono/issues/5773) | filed with a bug template, has an error log or stack trace, other people hit it too, active in the last 2 weeks |
+| 55 | normal? (a single bug with no special signs) | [#5792 toSSG fails with "Path traversal detected" when dir is / (joinPaths drops the root slash)](https://github.com/honojs/hono/issues/5792) | labelled bug, active in the last 2 weeks, 2 comments |
+| 55 | normal? (a single bug with no special signs) | [#5763 SSG: routes with a regexp param are skipped even with `ssgParams`](https://github.com/honojs/hono/issues/5763) | labelled bug, active in the last 2 weeks, 3 comments |
+| 55 | normal? (1 earlier attempt(s) were closed) | [#5759 HTTPException created with `res` can only produce a response once (reused instance returns 500)](https://github.com/honojs/hono/issues/5759) | labelled bug, active in the last 2 weeks, 3 comments |
+| 53 | normal? (clear steps to reproduce) | [#5774 `hono/jsx/dom`: an inner `Suspense` stays on its fallback after an outer `Suspense` takes over](https://github.com/honojs/hono/issues/5774) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 53 | normal? (clear steps to reproduce) | [#5771 `stream` and `streamSSE` leave a rejection unhandled when `onError` fails](https://github.com/honojs/hono/issues/5771) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
+| 50 | normal? (described as a small change) | [#5802 `trimTrailingSlash` redirects one slash at a time, so `/foo//` takes two 301 hops](https://github.com/honojs/hono/issues/5802) | filed with a bug template, other people hit it too, active in the last 2 weeks, 1 comment |
+| 50 | normal? (a single bug with no special signs) | [#5682 `c.json()` in an exported generic function fails declaration emit with TS7056 since 4.13.19](https://github.com/honojs/hono/issues/5682) | filed with a bug template, other people hit it too, active in the last 2 weeks, 3 comments |
+
+Hidden: 12 are not bug reports, 9 are claimed.
 
 ## pierrecomputer/pierre
 
@@ -203,41 +217,18 @@ Found through @ggerganov.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 58 | normal? (regression, may need bisecting, clear steps to reproduce) | [#35775 Misc. bug: MCP tools visible and called correctly in WebUI, but dispatch fails with "Unknown tool" (regression v1.1.1 → b13683)](https://github.com/ggml-org/llama.cpp/issues/35775) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#35732 Misc. bug: MiniMax-M3.1 GGUFs fail to load when indexer metadata is absent](https://github.com/ggml-org/llama.cpp/issues/35732) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce) | [#35725 Tensor Split Failure and End of Graph Abort](https://github.com/ggml-org/llama.cpp/issues/35725) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [#34271 llama-server --list-devices has diffrent names that nvitop and basalt returning out of memory on emty card](https://github.com/ggml-org/llama.cpp/issues/34271) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (hard to reproduce, clear steps to reproduce) | [#31509 Eval bug: vulkan: random all-NaN logits on Radeon 680M, gone with integer dot product disabled](https://github.com/ggml-org/llama.cpp/issues/31509) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
+| 58 | hard? (security sensitive, clear steps to reproduce) | [#35857 Misc. bug: timing side channel between slots of llama-server with mixture-of-experts models](https://github.com/ggml-org/llama.cpp/issues/35857) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#35848 Vulkan: flash attention device-lost on Intel Gen9.5 (Iris Plus 650) at KV >= ~6k with -ub 512; smaller micro-batches and --flash-attn off are stable](https://github.com/ggml-org/llama.cpp/issues/35848) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (performance work, needs profiling, clear steps to reproduce) | [#35019 Eval bug: Per-step host RAM ([heap]) and RssShmem memory leak in --split-mode tensor on ROCm](https://github.com/ggml-org/llama.cpp/issues/35019) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 53 | normal? (clear steps to reproduce) | [#35829 Misc. bug: SYCL: MoE cache direct I/O fails with EFAULT and falls back to mmap](https://github.com/ggml-org/llama.cpp/issues/35829) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 53 | normal? (clear steps to reproduce) | [#35715 Misc. bug: Vulkan: Qwen4-35B-A3B decode 2.5x slower on Intel Raptor Lake iGPU since b13151, GGML_VK_DISABLE_FUSION=1 restores it](https://github.com/ggml-org/llama.cpp/issues/35715) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, active in the last 2 weeks |
-| 53 | normal? (clear steps to reproduce) | [#34272 SYCL flash attention on Arc Pro B70 (BMG-G31): the MKL fallback aborts on a 14k prompt when GGML_SYCL_FA_ONEDNN_MAX_KV > 0](https://github.com/ggml-org/llama.cpp/issues/34272) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
-| 50 | normal? (a single bug with no special signs) | [#35662 gemma-4-E4B (MatFormer early-exit): greedy output diverges at the first generated token when KV state is saved/restored vs freshly prefilled](https://github.com/ggml-org/llama.cpp/issues/35662) | filed with a bug template, other people hit it too, active in the last 2 weeks, 1 comment |
-| 43 | normal? (regression, may need bisecting, clear steps to reproduce) | [#30698 Eval bug: Regression in #30257: Gemma 4 with --mmproj and MTP (-md) aborts on startup with GGML_ASSERT(ubatch->embd_state)](https://github.com/ggml-org/llama.cpp/issues/30698) | maybe fixed, labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
+| 53 | easy? (small text, docs or message change, clear steps to reproduce) | [#35393 Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder "x"), never without the drafter](https://github.com/ggml-org/llama.cpp/issues/35393) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#34604 Eval bug: CUDA decode on Pascal (sm_61) is 4x slower than Vulkan and near CPU speed (zaya1)](https://github.com/ggml-org/llama.cpp/issues/34604) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce, 1 earlier attempt(s) were closed) | [#33751 Misc. bug: Qwen4-35B-A3B: greedy output depends on prompt batch split (-ub / chat checkpoint split), so /v1/chat/completions differs from /completion; identical with --skip-chat-parsing [update: not the chat parser]](https://github.com/ggml-org/llama.cpp/issues/33751) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
+| 48 | normal? (clear steps to reproduce, 25 comments, long thread) | [#24055 Misc. bug: Context checkpoints always invalidated on hybrid/recurrent models ](https://github.com/ggml-org/llama.cpp/issues/24055) | labelled bug-unconfirmed, not triaged yet (bug-unconfirmed), has steps to reproduce, other people hit it too |
+| 40 | normal? (1 earlier attempt(s) were closed) | [#35059 hy_v4_flash model load fails: per_layer_token_embd.weight (f8_e4m3) has no scale](https://github.com/ggml-org/llama.cpp/issues/35059) | title describes a bug, active in the last 2 weeks, 2 comments |
 
-Hidden: 12 are not bug reports, 11 have an open PR, 6 are closed off by labels, 2 are claimed.
-
-## honojs/hono
-
-Found through @yusukebe.
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> You may use AI to contribute, but it must never waste a maintainer's time or make their work unpleasant.  
-> from [docs/CONTRIBUTING.md line 23](https://github.com/honojs/hono/blob/main/docs/CONTRIBUTING.md#L23)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 58 | normal? (a single bug with no special signs) | [#5775 JSX: `renderToReadableStream` leaves a nested callback rejection unhandled while a sibling is pending](https://github.com/honojs/hono/issues/5775) | filed with a bug template, has an error log or stack trace, other people hit it too, active in the last 2 weeks |
-| 55 | normal? (a single bug with no special signs) | [#5799 LinearRouter accepts `/admin/:id?/*` and never matches it, so hono/quick skips the middleware](https://github.com/honojs/hono/issues/5799) | labelled bug, active in the last 2 weeks, 1 comment |
-| 55 | normal? (a single bug with no special signs) | [#5792 toSSG fails with "Path traversal detected" when dir is / (joinPaths drops the root slash)](https://github.com/honojs/hono/issues/5792) | labelled bug, active in the last 2 weeks, 2 comments |
-| 55 | normal? (a single bug with no special signs) | [#5763 SSG: routes with a regexp param are skipped even with `ssgParams`](https://github.com/honojs/hono/issues/5763) | labelled bug, active in the last 2 weeks, 3 comments |
-| 55 | normal? (1 earlier attempt(s) were closed) | [#5759 HTTPException created with `res` can only produce a response once (reused instance returns 500)](https://github.com/honojs/hono/issues/5759) | labelled bug, active in the last 2 weeks, 3 comments |
-| 53 | normal? (clear steps to reproduce) | [#5774 `hono/jsx/dom`: an inner `Suspense` stays on its fallback after an outer `Suspense` takes over](https://github.com/honojs/hono/issues/5774) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 53 | hard? (concurrency or race condition) | [#5773 JSX: `ErrorBoundary` renders the fallback for an async component from another realm and misses its rejection](https://github.com/honojs/hono/issues/5773) | filed with a bug template, has an error log or stack trace, active in the last 2 weeks, 1 comment |
-| 53 | normal? (clear steps to reproduce) | [#5771 `stream` and `streamSSE` leave a rejection unhandled when `onError` fails](https://github.com/honojs/hono/issues/5771) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 50 | normal? (described as a small change) | [#5802 `trimTrailingSlash` redirects one slash at a time, so `/foo//` takes two 301 hops](https://github.com/honojs/hono/issues/5802) | filed with a bug template, other people hit it too, active in the last 2 weeks, 1 comment |
-| 50 | normal? (a single bug with no special signs) | [#5682 `c.json()` in an exported generic function fails declaration emit with TS7056 since 4.13.19](https://github.com/honojs/hono/issues/5682) | filed with a bug template, other people hit it too, active in the last 2 weeks, 3 comments |
-
-Hidden: 12 are not bug reports, 9 are claimed, 3 have an open PR.
+Hidden: 12 are closed off by labels, 9 have an open PR, 4 are not bug reports, 4 are claimed, 1 is assigned.
 
 ## ghostty-org/ghostty
 
@@ -261,7 +252,7 @@ Found through @mitchellh, starred by @codediodeio, @davecheney.
 | 33 | normal? (clear steps to reproduce) | [#15296 macOS: touch swipes on a touchscreen MacBook Pro are reported as clicks, not wheel events, when mouse reporting is on](https://github.com/ghostty-org/ghostty/issues/15296) | maybe fixed, filed with a bug template, has steps to reproduce, commit 40279a4 mentions it, it may be fixed on a branch already, active in the last 2 weeks |
 | 33 | normal? (clear steps to reproduce, 36 comments, much history to read) | [#4504 macOS: Font rendering inconsistencies depending on monitor DPI](https://github.com/ghostty-org/ghostty/issues/4504) | maybe fixed, issue type is Bug, has steps to reproduce, merged PR #9432 mentions it, it may be fixed already, active in the last 2 weeks |
 
-Hidden: 18 are not bug reports, 13 have an open PR, 2 are claimed.
+Hidden: 18 are not bug reports, 12 have an open PR, 2 are claimed, 1 is assigned.
 
 ## nodejs/node
 
@@ -277,12 +268,13 @@ Found through @joyeecheung, @ljharb, @robpalme.
 | 53 | normal? (crash with a stack trace to start from, 2 earlier attempt(s) were closed) | [#63551 Using 'import' crashes the REPL](https://github.com/nodejs/node/issues/63551) | filed with a bug template, has an error log or stack trace, active in the last 2 weeks, 3 comments |
 | 53 | normal? (clear steps to reproduce) | [#63005 Node.js MSI install fails on Windows 11 due to Smart App Control blocking custom action DLL (Error 1723)](https://github.com/nodejs/node/issues/63005) | filed with a bug template, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 48 | normal? (clear steps to reproduce, open for 4 years) | [#44856 --preserve-symlinks-main not respected when using --require and --inspect-brk together](https://github.com/nodejs/node/issues/44856) | filed with a bug template, has steps to reproduce, active in the last 2 weeks |
+| 45 | normal? (protocol or networking internals) | [#68595 https.Agent and tls.connect silently ignore the blockList option](https://github.com/nodejs/node/issues/68595) | filed with a bug template, active in the last 2 weeks, 0 comments |
+| 45 | normal? (a single bug with no special signs) | [#68592 build: V8's x64 SIMD code is not compiled in because `-msse3` is missing](https://github.com/nodejs/node/issues/68592) | filed with a bug template, active in the last 2 weeks, 0 comments |
 | 45 | normal? (a single bug with no special signs) | [#68579 Intl.DateTimeFormat formatToParts aborts the process ("unreachable code") for gd and te-u-ca-hebrew](https://github.com/nodejs/node/issues/68579) | filed with a bug template, active in the last 2 weeks, 0 comments |
 | 45 | normal? (a single bug with no special signs) | [#68575 Maglev: loop over String.fromCodePoint(s.codePointAt(i)) exits early, wrong result (v26.13.1, v26.15.1)](https://github.com/nodejs/node/issues/68575) | filed with a bug template, active in the last 2 weeks, 0 comments |
-| 45 | normal? (a single bug with no special signs) | [#68561 v24.x: `ArrayBuffer.isView()` returns false for a DataView once optimized by TurboFan (please cherry-pick V8 0a1b49ff47fd)](https://github.com/nodejs/node/issues/68561) | filed with a bug template, active in the last 2 weeks, 0 comments |
-| 45 | normal? (1 earlier attempt(s) were closed) | [#68499 fs: glob ClassMatches applies De Morgan's law incorrectly to negated mixed character classes (e.g. [![:graph:] ] matches everything)](https://github.com/nodejs/node/issues/68499) | filed with a bug template, active in the last 2 weeks, 1 comment |
+| 45 | hard? (performance work, needs profiling, 3 earlier attempt(s) were closed) | [#61998 os.cpus().length performance on modern AMD CPUs inside containers](https://github.com/nodejs/node/issues/61998) | filed with a bug template, other people hit it too, active in the last 2 weeks |
 
-Hidden: 10 have an open PR, 9 are not bug reports, 9 are closed off by labels, 5 are claimed.
+Hidden: 11 have an open PR, 10 are not bug reports, 10 are closed off by labels, 1 is claimed.
 
 ## statelyai/xstate
 
@@ -307,7 +299,7 @@ Found through @davidkpiano.
 | 29 | normal? (clear steps to reproduce) | [#5892 [v6] Bug: restoring an Effect actor can lose a completed child's reply](https://github.com/statelyai/xstate/issues/5892) | maybe fixed, title describes a bug, has steps to reproduce, merged PR #5891 mentions it, it may be fixed already, active in the last 2 months |
 | 25 | normal? (clear steps to reproduce) | [#5725 @xstate/effect: alpha.2 publish failed (E404), join on a machine types its error as unknown, typed oxlint plugin port](https://github.com/statelyai/xstate/issues/5725) | maybe fixed, title describes a bug, has steps to reproduce, merged PR #5726 mentions it, it may be fixed already, active in the last 6 months |
 
-Hidden: 12 have an open PR, 10 are not bug reports.
+Hidden: 13 have an open PR, 10 are not bug reports.
 
 ## DefinitelyTyped/DefinitelyTyped
 
@@ -339,7 +331,7 @@ Found through @AtsushiSakai.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 45 | normal? (a single bug with no special signs) | [#1534 bet](https://github.com/AtsushiSakai/PythonRobotics/issues/1534) | filed with a bug template, active in the last 2 weeks, 0 comments |
+| 41 | normal? (a single bug with no special signs) | [#1534 bet](https://github.com/AtsushiSakai/PythonRobotics/issues/1534) | filed with a bug template, active in the last 2 months, 0 comments |
 
 Hidden: 16 are not bug reports, 5 have an open PR.
 
@@ -357,7 +349,7 @@ Found through @nzakas.
 
 No open bug looks ready to pick up.
 
-Hidden: 21 are not bug reports, 11 have an open PR, 5 are assigned, 2 are closed off by labels, 1 is claimed.
+Hidden: 22 are not bug reports, 11 have an open PR, 4 are assigned, 2 are closed off by labels, 1 is claimed.
 
 ## microsoft/TypeScript
 
@@ -370,7 +362,7 @@ Found through @andrewbranch.
 
 No open bug looks ready to pick up.
 
-Hidden: 14 are in a project that takes no outside pull requests, 12 are not bug reports, 8 have an open PR, 4 are assigned, 1 is closed off by labels, 1 is claimed.
+Hidden: 14 are in a project that takes no outside pull requests, 11 are not bug reports, 10 have an open PR, 4 are assigned, 1 is claimed.
 
 ## curl/curl
 
@@ -386,7 +378,7 @@ Found through @bagder.
 
 No open bug looks ready to pick up.
 
-Hidden: 13 are not bug reports, 4 have an open PR.
+Hidden: 13 are not bug reports, 5 have an open PR.
 
 ## kody-hq/kody
 
@@ -409,7 +401,7 @@ Found through @joyeecheung, @ljharb.
 
 No open bug looks ready to pick up.
 
-Hidden: 12 are not bug reports, 2 are closed off by labels, 2 have an open PR.
+Hidden: 13 are not bug reports, 2 are closed off by labels, 2 have an open PR.
 
 ## simonw/files-to-prompt
 
