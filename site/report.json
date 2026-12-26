@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-25T12:15:42Z",
+  "generated": "2026-12-26T11:42:17Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -20,16 +20,16 @@
       "url": "https://github.com/EssentialsX/Essentials",
       "error": null,
       "description": "The modern Essentials suite for Spigot and Paper.",
-      "stars": 2321,
+      "stars": 2322,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 21,
+        "merged_prs_90d": 20,
         "outside_prs_90d": 12,
         "outside_authors": 9,
-        "sampled": 21
+        "sampled": 20
       },
       "policy": {
         "label": "none",
@@ -43,7 +43,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 158,
+      "open_issues": 159,
       "scanned_issues": 40,
       "issues": [
         {
@@ -196,71 +196,11 @@
               "clear steps to reproduce"
             ]
           }
-        },
-        {
-          "ref": "#6524",
-          "number": 6524,
-          "title": "Essentials DiscordLink 429 request user Timeout",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6524",
-          "labels": [
-            "bug: unconfirmed"
-          ],
-          "created": "2026-04-21",
-          "updated": "2026-04-21",
-          "comments": 0,
-          "score": 48,
-          "reasons": [
-            "labelled bug: unconfirmed",
-            "not triaged yet (bug: unconfirmed)",
-            "has steps to reproduce",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6420",
-          "number": 6420,
-          "title": "Citizens bug",
-          "url": "https://github.com/EssentialsX/Essentials/issues/6420",
-          "labels": [
-            "bug: unconfirmed"
-          ],
-          "created": "2026-02-01",
-          "updated": "2026-02-20",
-          "comments": 1,
-          "score": 48,
-          "reasons": [
-            "labelled bug: unconfirmed",
-            "not triaged yet (bug: unconfirmed)",
-            "has steps to reproduce",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
         }
       ],
       "hidden": {
+        "has open PR": 9,
         "not a fixable bug": 24,
-        "has open PR": 7,
         "claimed": 1,
         "closed off by labels": 1
       }
@@ -272,7 +212,7 @@
       "url": "https://github.com/LuckPerms/LuckPerms",
       "error": null,
       "description": "A permissions plugin for Minecraft servers.",
-      "stars": 2334,
+      "stars": 2335,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
@@ -565,7 +505,7 @@
       "stars": 1673,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 74,
@@ -761,7 +701,7 @@
       "stars": 617,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 29,
@@ -1082,11 +1022,11 @@
       "stars": 6027,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 120,
-        "outside_prs_90d": 50,
+        "merged_prs_90d": 123,
+        "outside_prs_90d": 49,
         "outside_authors": 21,
         "sampled": 100
       },
@@ -1172,7 +1112,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 299,
+      "open_issues": 294,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1203,6 +1143,37 @@
             "explicit": false,
             "reasons": [
               "protocol or networking internals",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7044",
+          "number": 7044,
+          "title": "Java player skins appear as Kai on Bedrock 26.71 and fail to update",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7044",
+          "labels": [
+            "Confirmed Bug"
+          ],
+          "created": "2026-12-20",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 78,
+          "reasons": [
+            "labelled Confirmed Bug",
+            "maintainers marked it Confirmed Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
               "clear steps to reproduce"
             ]
           }
@@ -1288,6 +1259,34 @@
           }
         },
         {
+          "ref": "#6923",
+          "number": 6923,
+          "title": "NetherNet Doesn't Work on FreeBSD",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6923",
+          "labels": [],
+          "created": "2026-11-17",
+          "updated": "2026-12-26",
+          "comments": 4,
+          "score": 66,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#6903",
           "number": 6903,
           "title": "Bedrock players experience abnormally fast movement speed after changing worlds or reconnecting",
@@ -1343,62 +1342,6 @@
             "reasons": [
               "performance work, needs profiling",
               "protocol or networking internals",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7059",
-          "number": 7059,
-          "title": "Chest on top of a jukebox not opening",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7059",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7058",
-          "number": 7058,
-          "title": "Bedrock mobile players crafted items do not stack directly to its matching item",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7058",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
               "clear steps to reproduce"
             ]
           }
@@ -1544,35 +1487,6 @@
           }
         },
         {
-          "ref": "#6992",
-          "number": 6992,
-          "title": "Nintendo Switch client crashes on join when gameplay.server-name contains MiniMessage tags",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6992",
-          "labels": [],
-          "created": "2026-12-10",
-          "updated": "2026-12-10",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#6980",
           "number": 6980,
           "title": "custom skull mappings display backwards in bedrock shelfs, and wearing skulls delayed",
@@ -1669,6 +1583,34 @@
           }
         },
         {
+          "ref": "#6640",
+          "number": 6640,
+          "title": "Buggy inventory and crafting",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6640",
+          "labels": [],
+          "created": "2026-08-15",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#6574",
           "number": 6574,
           "title": "Bedrock chat not visible to Java players & Bedrock skins show as Steve/Alex",
@@ -1693,6 +1635,35 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6992",
+          "number": 6992,
+          "title": "Nintendo Switch client crashes on join when gameplay.server-name contains MiniMessage tags",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6992",
+          "labels": [],
+          "created": "2026-12-10",
+          "updated": "2026-12-10",
+          "comments": 0,
+          "score": 59,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
             ]
           }
         },
@@ -1808,13 +1779,13 @@
           }
         },
         {
-          "ref": "#7050",
-          "number": 7050,
-          "title": "Enchant particles drift sideways on Bedrock since the particle mapping rework (#6878)",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7050",
+          "ref": "#7065",
+          "number": 7065,
+          "title": "Bedrock logins end immediately after Floodgate join on Velocity-CTD with Geyser b1353 and b1357, b1352 works",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7065",
           "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-22",
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1822,6 +1793,44 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 3,
+              "url": "https://github.com/soundcatchers/minecraft-server/pull/3",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7050",
+          "number": 7050,
+          "title": "Enchant particles drift sideways on Bedrock since the particle mapping rework (#6878)",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7050",
+          "labels": [],
+          "created": "2026-12-22",
+          "updated": "2026-12-25",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2069,15 +2078,15 @@
           }
         },
         {
-          "ref": "#6342",
-          "number": 6342,
-          "title": "Bedrock mobile players crafted items do not stack in inventory",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6342",
+          "ref": "#6563",
+          "number": 6563,
+          "title": "Recipe book auto-craft reverts inventory / returns ingredients instead of crafted item",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6563",
           "labels": [
             "Waiting On Response"
           ],
-          "created": "2026-05-02",
-          "updated": "2026-12-25",
+          "created": "2026-07-21",
+          "updated": "2026-12-26",
           "comments": 4,
           "score": 48,
           "reasons": [
@@ -2161,7 +2170,7 @@
       "hidden": {
         "not a fixable bug": 2,
         "has open PR": 2,
-        "assigned": 4
+        "assigned": 2
       }
     },
     {
@@ -3129,7 +3138,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 239,
+            "days": 240,
             "maintainer": true
           },
           "skip": null,
@@ -3161,10 +3170,10 @@
       "pushed": "2026-12-18",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 9,
-        "outside_prs_90d": 9,
+        "merged_prs_90d": 8,
+        "outside_prs_90d": 8,
         "outside_authors": 8,
-        "sampled": 9
+        "sampled": 8
       },
       "policy": {
         "label": "none",
@@ -3201,7 +3210,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 414,
+            "days": 415,
             "maintainer": false
           },
           "skip": null,
@@ -3329,37 +3338,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#3152",
-          "number": 3152,
-          "title": "Permission-Based Tab Completion for OutMe Subcommands",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3152",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-09-23",
-          "updated": "2026-09-23",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
               "clear steps to reproduce"
             ]
           }
@@ -3722,7 +3700,7 @@
       "hidden": {
         "claimed": 1,
         "not a fixable bug": 12,
-        "has open PR": 5
+        "has open PR": 6
       }
     },
     {
@@ -3769,9 +3747,39 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 113,
-      "scanned_issues": 34,
+      "open_issues": 114,
+      "scanned_issues": 35,
       "issues": [
+        {
+          "ref": "#5097",
+          "number": 5097,
+          "title": "\"Subquery returns more than 1 row\" in StoreGraphPointProviderTransaction (duplicate rows in plan_extension_graph_format)",
+          "url": "https://github.com/plan-player-analytics/Plan/issues/5097",
+          "labels": [
+            "Bug"
+          ],
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
         {
           "ref": "#3728",
           "number": 3728,
@@ -3868,6 +3876,38 @@
           }
         },
         {
+          "ref": "#587",
+          "number": 587,
+          "title": "[1.21.1] Segfault on MacOS",
+          "url": "https://github.com/lucko/spark/issues/587",
+          "labels": [
+            "bug"
+          ],
+          "created": "2026-09-22",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 68,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
           "ref": "#595",
           "number": 595,
           "title": "I cant use /spark open on flamepaper 1.8.8",
@@ -3895,37 +3935,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#587",
-          "number": 587,
-          "title": "[1.21.1] Segfault on MacOS",
-          "url": "https://github.com/lucko/spark/issues/587",
-          "labels": [
-            "bug"
-          ],
-          "created": "2026-09-22",
-          "updated": "2026-12-23",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
             ]
           }
         },
@@ -5431,16 +5440,16 @@
       "url": "https://github.com/NEZNAMY/TAB",
       "error": null,
       "description": "\"That\" TAB plugin.",
-      "stars": 1104,
+      "stars": 1103,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-17",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 4,
-        "outside_prs_90d": 4,
-        "outside_authors": 4,
-        "sampled": 4
+        "merged_prs_90d": 5,
+        "outside_prs_90d": 5,
+        "outside_authors": 5,
+        "sampled": 5
       },
       "policy": {
         "label": "none",
@@ -5504,10 +5513,10 @@
       "pushed": "2026-12-23",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 45,
-        "outside_prs_90d": 6,
-        "outside_authors": 4,
-        "sampled": 45
+        "merged_prs_90d": 44,
+        "outside_prs_90d": 5,
+        "outside_authors": 3,
+        "sampled": 44
       },
       "policy": {
         "label": "conditions",
@@ -5580,7 +5589,7 @@
       "stars": 766,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 11,
@@ -5643,13 +5652,13 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 67,
+        "merged_prs_90d": 69,
         "outside_prs_90d": 3,
         "outside_authors": 3,
-        "sampled": 67
+        "sampled": 69
       },
       "policy": {
         "label": "conditions",
@@ -5852,13 +5861,13 @@
       "stars": 817,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 63,
-        "outside_prs_90d": 27,
-        "outside_authors": 13,
-        "sampled": 63
+        "merged_prs_90d": 60,
+        "outside_prs_90d": 25,
+        "outside_authors": 12,
+        "sampled": 60
       },
       "policy": {
         "label": "forbids",
@@ -6540,7 +6549,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 223,
+            "days": 224,
             "maintainer": false
           },
           "skip": null,
@@ -6567,16 +6576,16 @@
       "url": "https://github.com/IntellectualSites/PlotSquared",
       "error": null,
       "description": "PlotSquared - Reinventing the plotworld",
-      "stars": 659,
+      "stars": 660,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 39,
-        "outside_prs_90d": 7,
+        "merged_prs_90d": 58,
+        "outside_prs_90d": 9,
         "outside_authors": 7,
-        "sampled": 39
+        "sampled": 58
       },
       "policy": {
         "label": "forbids",
@@ -6659,8 +6668,8 @@
           "IntellectualSites/.github/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 171,
-      "scanned_issues": 35,
+      "open_issues": 160,
+      "scanned_issues": 33,
       "issues": [
         {
           "ref": "#4975",
@@ -6807,37 +6816,6 @@
           }
         },
         {
-          "ref": "#4893",
-          "number": 4893,
-          "title": "Giant Towers in unclaimed territories + if someone does /plot clear",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4893",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-07-02",
-          "updated": "2026-07-26",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "active in the last 6 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4812",
           "number": 4812,
           "title": "Plot Alias Bug",
@@ -6909,36 +6887,6 @@
           }
         },
         {
-          "ref": "#4938",
-          "number": 4938,
-          "title": "Players can use WorldEdit outside their plots without plots.worldedit.bypass permission.",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4938",
-          "labels": [
-            "Cannot Replicate"
-          ],
-          "created": "2026-09-17",
-          "updated": "2026-11-14",
-          "comments": 2,
-          "score": 49,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4852",
           "number": 4852,
           "title": "Flight gets disabled when entering/leaving plots",
@@ -6969,67 +6917,6 @@
           }
         },
         {
-          "ref": "#4936",
-          "number": 4936,
-          "title": "PlotSquared throws error on World generation because getWorld was null",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4936",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-09-14",
-          "updated": "2026-09-14",
-          "comments": 0,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4934",
-          "number": 4934,
-          "title": "bug: random wood blocks (chosen road block) generating in custom road areas",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4934",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-09-12",
-          "updated": "2026-09-12",
-          "comments": 2,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "hard to reproduce",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#4931",
           "number": 4931,
           "title": "Fireworks/rockets for Elytra flight are blocked on roads and unclaimed plots",
@@ -7046,97 +6933,6 @@
             "has steps to reproduce",
             "active in the last 6 months",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4925",
-          "number": 4925,
-          "title": "/plot set border water makes water leak onto roads",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4925",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-08-19",
-          "updated": "2026-08-19",
-          "comments": 0,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4894",
-          "number": 4894,
-          "title": "Road schematics lose Player Head textures and Banner patterns during road generation",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4894",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-07-05",
-          "updated": "2026-08-15",
-          "comments": 1,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#4826",
-          "number": 4826,
-          "title": "Player not found: Everyone (on plot add *)",
-          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4826",
-          "labels": [
-            "Requires Testing"
-          ],
-          "created": "2026-01-31",
-          "updated": "2026-08-15",
-          "comments": 1,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 6 months",
-            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -7238,9 +7034,9 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 8,
+        "not a fixable bug": 11,
         "locked": 1,
-        "has open PR": 7,
+        "has open PR": 9,
         "claimed": 1
       }
     },
@@ -7251,7 +7047,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3562,
+      "stars": 3561,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
@@ -7345,7 +7141,7 @@
         ]
       },
       "open_issues": 147,
-      "scanned_issues": 26,
+      "scanned_issues": 25,
       "issues": [
         {
           "ref": "#3065",
@@ -7382,7 +7178,7 @@
       ],
       "hidden": {
         "closed off by labels": 2,
-        "not a fixable bug": 22,
+        "not a fixable bug": 21,
         "has open PR": 1
       }
     },
@@ -7523,6 +7319,38 @@
           }
         },
         {
+          "ref": "#2346",
+          "number": 2346,
+          "title": "rock-growth and ice-melt do not cover icicles, sulfur spikes and brittle ice",
+          "url": "https://github.com/EngineHub/WorldGuard/issues/2346",
+          "labels": [
+            "status:pending",
+            "type:bug"
+          ],
+          "created": "2026-12-24",
+          "updated": "2026-12-24",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "labelled type:bug",
+            "not triaged yet (status:pending)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#2342",
           "number": 2342,
           "title": "WorldGuardPlayerListener#onPlayerJoin throws RejectedExecutionException during join bursts (>21 joins)",
@@ -7531,12 +7359,12 @@
           "created": "2026-12-11",
           "updated": "2026-12-11",
           "comments": 0,
-          "score": 61,
+          "score": 57,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "0 comments"
           ],
           "flags": [],
@@ -7568,38 +7396,6 @@
             "reasons": [
               "clear steps to reproduce",
               "2 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#2346",
-          "number": 2346,
-          "title": "rock-growth and ice-melt do not cover icicles, sulfur spikes and brittle ice",
-          "url": "https://github.com/EngineHub/WorldGuard/issues/2346",
-          "labels": [
-            "status:pending",
-            "type:bug"
-          ],
-          "created": "2026-12-24",
-          "updated": "2026-12-24",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "labelled type:bug",
-            "not triaged yet (status:pending)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -7710,13 +7506,13 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12913,
+      "stars": 12915,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 173,
+        "merged_prs_90d": 170,
         "outside_prs_90d": 47,
         "outside_authors": 36,
         "sampled": 100
@@ -7803,7 +7599,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 465,
+      "open_issues": 467,
       "scanned_issues": 40,
       "issues": [
         {
@@ -7816,15 +7612,15 @@
             "version: 26.4"
           ],
           "created": "2026-12-14",
-          "updated": "2026-12-20",
-          "comments": 2,
+          "updated": "2026-12-26",
+          "comments": 3,
           "score": 78,
           "reasons": [
             "issue type is Bug",
             "maintainers marked it status: accepted",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -7960,6 +7756,39 @@
           }
         },
         {
+          "ref": "#14645",
+          "number": 14645,
+          "title": "World Gen API regression",
+          "url": "https://github.com/PaperMC/Paper/issues/14645",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4.1"
+          ],
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
+          "comments": 0,
+          "score": 58,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#14644",
           "number": 14644,
           "title": "Entity#setVelocity doesn't work on a boat with a player passenger in 26.4.1 (worked in 26.3 before updating)",
@@ -8001,15 +7830,15 @@
             "version: 26.4.1"
           ],
           "created": "2026-12-20",
-          "updated": "2026-12-20",
-          "comments": 0,
+          "updated": "2026-12-25",
+          "comments": 2,
           "score": 58,
           "reasons": [
             "issue type is Bug",
             "not triaged yet (status: needs triage)",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8034,15 +7863,15 @@
             "version: 26.4.1"
           ],
           "created": "2026-12-18",
-          "updated": "2026-12-21",
-          "comments": 2,
+          "updated": "2026-12-25",
+          "comments": 3,
           "score": 58,
           "reasons": [
             "issue type is Bug",
             "not triaged yet (status: needs triage)",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8151,43 +7980,11 @@
               "clear steps to reproduce"
             ]
           }
-        },
-        {
-          "ref": "#14470",
-          "number": 14470,
-          "title": "Odd issue when entities move across a subchunk border",
-          "url": "https://github.com/PaperMC/Paper/issues/14470",
-          "labels": [
-            "status: needs triage",
-            "version: 26.3"
-          ],
-          "created": "2026-11-08",
-          "updated": "2026-11-08",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
         }
       ],
       "hidden": {
-        "has open PR": 9,
-        "not a fixable bug": 13,
+        "not a fixable bug": 14,
+        "has open PR": 8,
         "closed off by labels": 7
       }
     },
@@ -8705,7 +8502,7 @@
       "url": "https://github.com/mcMMO-Dev/mcMMO",
       "error": null,
       "description": "The RPG Lover's Mod!",
-      "stars": 1121,
+      "stars": 1122,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8836,15 +8633,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 218,
+    "candidates": 211,
     "errors": 0,
     "difficulty": {
-      "easy": 5,
-      "normal": 207,
+      "easy": 4,
+      "normal": 201,
       "hard": 6
     },
     "sources": {
-      "github": 218
+      "github": 211
     }
   }
 }

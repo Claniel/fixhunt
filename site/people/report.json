@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-25T12:18:37Z",
+  "generated": "2026-12-26T11:44:14Z",
   "source": "the people preset",
   "preset": "people",
   "settings": {
@@ -20,15 +20,15 @@
       "url": "https://github.com/nodejs/node",
       "error": null,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 122621,
+      "stars": 122657,
       "language": "JavaScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 1060,
-        "outside_prs_90d": 51,
-        "outside_authors": 27,
+        "merged_prs_90d": 1043,
+        "outside_prs_90d": 50,
+        "outside_authors": 26,
         "sampled": 100
       },
       "policy": {
@@ -113,7 +113,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 636,
+      "open_issues": 634,
       "scanned_issues": 40,
       "issues": [
         {
@@ -198,6 +198,98 @@
           }
         },
         {
+          "ref": "#65646",
+          "number": 65646,
+          "title": "child_process: parent disconnect() suppresses 'close' after exit on v22, v24, and v26",
+          "url": "https://github.com/nodejs/node/issues/65646",
+          "labels": [],
+          "created": "2026-08-29",
+          "updated": "2026-12-26",
+          "comments": 4,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 66069,
+              "url": "https://github.com/nodejs/node/pull/66069",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            },
+            {
+              "number": 65665,
+              "url": "https://github.com/nodejs/node/pull/65665",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 45,
+              "url": "https://github.com/Millionluna/Codex-Game-Studios/pull/45",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 187473,
+              "url": "https://github.com/openclaw/openclaw/pull/187473",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 187983,
+              "url": "https://github.com/openclaw/openclaw/pull/187983",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 11536,
+              "url": "https://github.com/makecindy/cindy/pull/11536",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 11629,
+              "url": "https://github.com/makecindy/cindy/pull/11629",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "3 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
           "ref": "#44856",
           "number": 44856,
           "title": "--preserve-symlinks-main not respected when using --require and --inspect-brk together",
@@ -266,33 +358,6 @@
           }
         },
         {
-          "ref": "#68595",
-          "number": 68595,
-          "title": "https.Agent and tls.connect silently ignore the blockList option",
-          "url": "https://github.com/nodejs/node/issues/68595",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals"
-            ]
-          }
-        },
-        {
           "ref": "#68592",
           "number": 68592,
           "title": "build: V8's x64 SIMD code is not compiled in because `-msse3` is missing",
@@ -300,12 +365,12 @@
           "labels": [],
           "created": "2026-12-25",
           "updated": "2026-12-25",
-          "comments": 0,
+          "comments": 1,
           "score": 45,
           "reasons": [
             "filed with a bug template",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -440,10 +505,10 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 10,
-        "closed off by labels": 10,
-        "has open PR": 11,
-        "claimed": 1
+        "closed off by labels": 15,
+        "not a fixable bug": 6,
+        "claimed": 1,
+        "has open PR": 10
       },
       "via": [
         "joyeecheung",
@@ -458,14 +523,14 @@
       "url": "https://github.com/nodejs/nodejs.org",
       "error": null,
       "description": "The Node.js® Website",
-      "stars": 6889,
+      "stars": 6890,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 191,
-        "outside_prs_90d": 22,
+        "merged_prs_90d": 195,
+        "outside_prs_90d": 23,
         "outside_authors": 12,
         "sampled": 100
       },
@@ -483,9 +548,9 @@
       "scanned_issues": 17,
       "issues": [],
       "hidden": {
-        "not a fixable bug": 13,
-        "closed off by labels": 2,
-        "has open PR": 2
+        "has open PR": 3,
+        "not a fixable bug": 12,
+        "closed off by labels": 2
       },
       "via": [
         "joyeecheung",
@@ -499,13 +564,13 @@
       "url": "https://github.com/kody-hq/kody",
       "error": null,
       "description": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.",
-      "stars": 1127,
+      "stars": 1131,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3321,
+        "merged_prs_90d": 3396,
         "outside_prs_90d": 0,
         "outside_authors": 0,
         "sampled": 100
@@ -547,7 +612,7 @@
       "url": "https://github.com/ghostty-org/ghostty",
       "error": null,
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "stars": 65457,
+      "stars": 65478,
       "language": "Zig",
       "archived": false,
       "pushed": "2026-12-24",
@@ -703,6 +768,54 @@
             "reasons": [
               "security sensitive",
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14412",
+          "number": 14412,
+          "title": "macOS: \"New Ghostty Window Here\" service opens two windows when Ghostty isn't running",
+          "url": "https://github.com/ghostty-org/ghostty/issues/14412",
+          "labels": [
+            "needs-confirmation"
+          ],
+          "created": "2026-09-26",
+          "updated": "2026-12-19",
+          "comments": 2,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "old claim with no PR since, ask before starting",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [
+            "old claim"
+          ],
+          "pull_requests": [
+            {
+              "number": 14485,
+              "url": "https://github.com/ghostty-org/ghostty/pull/14485",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": {
+            "by": null,
+            "days": 91,
+            "maintainer": false
+          },
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -901,7 +1014,7 @@
         "not a fixable bug": 18,
         "assigned": 1,
         "has open PR": 12,
-        "claimed": 2
+        "claimed": 1
       },
       "via": [
         "mitchellh"
@@ -918,13 +1031,13 @@
       "url": "https://github.com/earendil-works/pi",
       "error": null,
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 129604,
+      "stars": 129766,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 596,
+        "merged_prs_90d": 595,
         "outside_prs_90d": 71,
         "outside_authors": 4,
         "sampled": 100
@@ -1060,57 +1173,16 @@
           }
         },
         {
-          "ref": "#12483",
-          "number": 12483,
-          "title": "Failed auto-compaction resumes work and retries indefinitely",
-          "url": "https://github.com/earendil-works/pi/issues/12483",
-          "labels": [
-            "bug",
-            "prio:p0"
-          ],
-          "created": "2026-11-24",
-          "updated": "2026-12-21",
-          "comments": 7,
-          "score": 63,
-          "reasons": [
-            "labelled bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 40375,
-              "url": "https://github.com/openbot-hub/openbot/pull/40375",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12242",
-          "number": 12242,
-          "title": "Compaction summary grows on every update (17k to 164k chars over nine compactions)",
-          "url": "https://github.com/earendil-works/pi/issues/12242",
+          "ref": "#10605",
+          "number": 10605,
+          "title": "ChatGPT/OpenAI OAuth 403 issue",
+          "url": "https://github.com/earendil-works/pi/issues/10605",
           "labels": [
             "bug"
           ],
-          "created": "2026-11-17",
-          "updated": "2026-12-20",
-          "comments": 11,
+          "created": "2026-10-07",
+          "updated": "2026-12-26",
+          "comments": 15,
           "score": 63,
           "reasons": [
             "labelled bug",
@@ -1119,17 +1191,7 @@
             "active in the last 2 weeks"
           ],
           "flags": [],
-          "pull_requests": [
-            {
-              "number": 40375,
-              "url": "https://github.com/openbot-hub/openbot/pull/40375",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -1212,7 +1274,7 @@
           ],
           "claim": {
             "by": "holny",
-            "days": 91,
+            "days": 92,
             "maintainer": false
           },
           "skip": null,
@@ -1251,7 +1313,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 100,
+            "days": 101,
             "maintainer": false
           },
           "skip": null,
@@ -1274,7 +1336,7 @@
           ],
           "created": "2026-12-22",
           "updated": "2026-12-25",
-          "comments": 8,
+          "comments": 9,
           "score": 48,
           "reasons": [
             "filed with a bug template",
@@ -1323,12 +1385,39 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#12466",
+          "number": 12466,
+          "title": "openai: ChatGPT sign-in lists unsupported models and wrong context windows",
+          "url": "https://github.com/earendil-works/pi/issues/12466",
+          "labels": [],
+          "created": "2026-11-24",
+          "updated": "2026-12-26",
+          "comments": 4,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
         }
       ],
       "hidden": {
-        "claimed": 5,
+        "claimed": 6,
+        "not a fixable bug": 20,
         "assigned": 4,
-        "not a fixable bug": 21,
         "has open PR": 1
       },
       "via": [
@@ -1345,7 +1434,7 @@
       "url": "https://github.com/pierrecomputer/pierre",
       "error": null,
       "description": "pierre’s open source code",
-      "stars": 6786,
+      "stars": 6788,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-24",
@@ -1591,15 +1680,15 @@
       "url": "https://github.com/octanejs/octane",
       "error": null,
       "description": "React’s programming model, compiled. The successor to Inferno.",
-      "stars": 1527,
+      "stars": 1529,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 2007,
-        "outside_prs_90d": 88,
-        "outside_authors": 14,
+        "outside_prs_90d": 87,
+        "outside_authors": 15,
         "sampled": 100
       },
       "policy": {
@@ -1784,8 +1873,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 3,
-        "has open PR": 34
+        "not a fixable bug": 4,
+        "has open PR": 33
       },
       "via": [
         "trueadm"
@@ -1801,15 +1890,15 @@
       "url": "https://github.com/pingdotgg/t3code",
       "error": null,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 111608,
+      "stars": 112808,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 19333,
-        "outside_prs_90d": 6,
-        "outside_authors": 5,
+        "merged_prs_90d": 19533,
+        "outside_prs_90d": 8,
+        "outside_authors": 8,
         "sampled": 100
       },
       "policy": {
@@ -1874,29 +1963,234 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 763,
+      "open_issues": 825,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#21857",
-          "number": 21857,
-          "title": "T3 Connect fails with “Relay has no active link” when the server is linked to a previous account",
-          "url": "https://github.com/pingdotgg/t3code/issues/21857",
-          "labels": [
-            "bug",
-            "accepted",
-            "via-triage"
-          ],
-          "created": "2026-10-19",
-          "updated": "2026-12-25",
-          "comments": 5,
-          "score": 66,
+          "ref": "#66379",
+          "number": 66379,
+          "title": "[Bug]: Managed Codex omits native web search on Responses Lite and ChatPass rejects it when enabled",
+          "url": "https://github.com/pingdotgg/t3code/issues/66379",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
           "reasons": [
-            "labelled bug",
-            "maintainers marked it accepted",
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66350",
+          "number": 66350,
+          "title": "[Bug]: iOS \"Open on this device\" browser puts fixed bottom bars and sheets below the screen while the page is at its top",
+          "url": "https://github.com/pingdotgg/t3code/issues/66350",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66349",
+          "number": 66349,
+          "title": "iOS usage widget clips the update timestamp",
+          "url": "https://github.com/pingdotgg/t3code/issues/66349",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66345",
+          "number": 66345,
+          "title": "[Bug]: Clearing the sidebar search no longer brings the thread list back",
+          "url": "https://github.com/pingdotgg/t3code/issues/66345",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 1,
+              "url": "https://github.com/alecramos-sudo/t3code/pull/1",
+              "state": "OPEN",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66340",
+          "number": 66340,
+          "title": "[Bug]: iOS math blocks break when a standalone '=' line is parsed as a Markdown Setext heading",
+          "url": "https://github.com/pingdotgg/t3code/issues/66340",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66309",
+          "number": 66309,
+          "title": "[Bug]: Update everything offers a server update the server already knows it will refuse",
+          "url": "https://github.com/pingdotgg/t3code/issues/66309",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#66223",
+          "number": 66223,
+          "title": "[Bug]: A start/restart effect that fails past maxAttempts retries forever and wedges the thread's whole effect queue (poison message)",
+          "url": "https://github.com/pingdotgg/t3code/issues/66223",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "title describes a bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#34267",
+          "number": 34267,
+          "title": "[Bug]: ACP providers offer Steer but always fail with \"does not support active-run steering\"",
+          "url": "https://github.com/pingdotgg/t3code/issues/34267",
+          "labels": [],
+          "created": "2026-11-11",
+          "updated": "2026-12-26",
+          "comments": 11,
+          "score": 46,
+          "reasons": [
+            "filed with a bug template",
             "has steps to reproduce",
             "has an error log or stack trace",
-            "merged PR #34194 mentions it, it may be fixed already",
+            "other people hit it too",
+            "merged PR #39165 mentions it, it may be fixed already",
             "active in the last 2 weeks"
           ],
           "flags": [
@@ -1904,35 +2198,8 @@
           ],
           "pull_requests": [
             {
-              "number": 21919,
-              "url": "https://github.com/pingdotgg/t3code/pull/21919",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            },
-            {
-              "number": 24814,
-              "url": "https://github.com/pingdotgg/t3code/pull/24814",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 23014,
-              "url": "https://github.com/pingdotgg/t3code/pull/23014",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 34194,
-              "url": "https://github.com/pingdotgg/t3code/pull/34194",
+              "number": 39165,
+              "url": "https://github.com/pingdotgg/t3code/pull/39165",
               "state": "MERGED",
               "draft": false,
               "same_repo": true,
@@ -1940,8 +2207,8 @@
               "what": "PR"
             },
             {
-              "number": 37820,
-              "url": "https://github.com/pingdotgg/t3code/pull/37820",
+              "number": 40767,
+              "url": "https://github.com/pingdotgg/t3code/pull/40767",
               "state": "MERGED",
               "draft": false,
               "same_repo": true,
@@ -1949,8 +2216,8 @@
               "what": "PR"
             },
             {
-              "number": 47196,
-              "url": "https://github.com/pingdotgg/t3code/pull/47196",
+              "number": 56005,
+              "url": "https://github.com/pingdotgg/t3code/pull/56005",
               "state": "CLOSED",
               "draft": false,
               "same_repo": true,
@@ -1958,8 +2225,8 @@
               "what": "PR"
             },
             {
-              "number": 51531,
-              "url": "https://github.com/pingdotgg/t3code/pull/51531",
+              "number": 59515,
+              "url": "https://github.com/pingdotgg/t3code/pull/59515",
               "state": "CLOSED",
               "draft": false,
               "same_repo": true,
@@ -1974,276 +2241,135 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce",
-              "5 earlier attempt(s) were closed"
+              "2 earlier attempt(s) were closed"
             ]
           }
         },
         {
-          "ref": "#43474",
-          "number": 43474,
-          "title": "t3_thread_read passes DEL characters through and breaks the Claude thread that reads them",
-          "url": "https://github.com/pingdotgg/t3code/issues/43474",
-          "labels": [
-            "via-triage"
+          "ref": "#66217",
+          "number": 66217,
+          "title": "SSH environment stays on Reconnecting when runtime download times out",
+          "url": "https://github.com/pingdotgg/t3code/issues/66217",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 45,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
-          "created": "2026-11-26",
-          "updated": "2026-12-25",
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#66243",
+          "number": 66243,
+          "title": "[Bug]: The Stop-race ownership recheck defaults a failed read to \"owned\", so a stopped turn can run to completion and store ghost rows",
+          "url": "https://github.com/pingdotgg/t3code/issues/66243",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 40,
+          "reasons": [
+            "title describes a bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition"
+            ]
+          }
+        },
+        {
+          "ref": "#66310",
+          "number": 66310,
+          "title": "[Bug]: Publish-only environment shows as a red error with an \"Add route\" button that cannot work",
+          "url": "https://github.com/pingdotgg/t3code/issues/66310",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
           "comments": 1,
-          "score": 58,
+          "score": 38,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "other people hit it too",
+            "merged PR #66303 mentions it, it may be fixed already",
             "active in the last 2 weeks",
             "1 comment"
           ],
-          "flags": [],
+          "flags": [
+            "maybe fixed"
+          ],
           "pull_requests": [
             {
-              "number": 43489,
-              "url": "https://github.com/pingdotgg/t3code/pull/43489",
-              "state": "CLOSED",
+              "number": 66303,
+              "url": "https://github.com/pingdotgg/t3code/pull/66303",
+              "state": "MERGED",
               "draft": false,
               "same_repo": true,
-              "how": "linked",
+              "how": "mentioned",
               "what": "PR"
             }
           ],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "hard",
+            "level": "easy",
             "explicit": false,
             "reasons": [
-              "concurrency or race condition",
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#65566",
-          "number": 65566,
-          "title": "[Bug]: Usage-limit banner \"Wake now\" only unsnoozes and offers no \"Resume now\" action before resetAt",
-          "url": "https://github.com/pingdotgg/t3code/issues/65566",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
+              "described as a small change",
               "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#65410",
-          "number": 65410,
-          "title": "[Bug]: On macOS, Settle leaves a detached job running when it runs an Apple binary (`/bin/sleep`, a shell loop)",
-          "url": "https://github.com/pingdotgg/t3code/issues/65410",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#65407",
-          "number": 65407,
-          "title": "Persist suggested next prompts across application restarts and updates",
-          "url": "https://github.com/pingdotgg/t3code/issues/65407",
+          "ref": "#65708",
+          "number": 65708,
+          "title": "Removed MCP server stays stuck under \"Needs attention\" when a running Claude thread reports it again",
+          "url": "https://github.com/pingdotgg/t3code/issues/65708",
           "labels": [
+            "needs more info",
             "via-triage"
           ],
           "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 53,
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 38,
           "reasons": [
             "filed with a bug template",
+            "waiting on the reporter (needs more info)",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#65394",
-          "number": 65394,
-          "title": "[Bug]: iPad voice recordings intermittently send near-silent WAV attachments between clear takes",
-          "url": "https://github.com/pingdotgg/t3code/issues/65394",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "hard to reproduce",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#65352",
-          "number": 65352,
-          "title": "[Bug]: macOS chat transcript smears while scrolling after a GPU process restart",
-          "url": "https://github.com/pingdotgg/t3code/issues/65352",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#65221",
-          "number": 65221,
-          "title": "[Bug]: OpenCode $skill invocation silently bypassed from T3 iOS app",
-          "url": "https://github.com/pingdotgg/t3code/issues/65221",
-          "labels": [],
-          "created": "2026-12-24",
-          "updated": "2026-12-25",
-          "comments": 4,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#47837",
-          "number": 47837,
-          "title": "[Bug]: A thread that only waits shows as Working and stays on the Working shelf",
-          "url": "https://github.com/pingdotgg/t3code/issues/47837",
-          "labels": [],
-          "created": "2026-12-02",
-          "updated": "2026-12-25",
-          "comments": 4,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [
             {
-              "number": 47964,
-              "url": "https://github.com/pingdotgg/t3code/pull/47964",
+              "number": 65715,
+              "url": "https://github.com/pingdotgg/t3code/pull/65715",
               "state": "CLOSED",
               "draft": false,
               "same_repo": true,
               "how": "linked",
-              "what": "PR"
-            },
-            {
-              "number": 74,
-              "url": "https://github.com/therockstorm/dotfiles/pull/74",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 53811,
-              "url": "https://github.com/pingdotgg/t3code/pull/53811",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 49621,
-              "url": "https://github.com/pingdotgg/t3code/pull/49621",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
               "what": "PR"
             }
           ],
@@ -2255,53 +2381,46 @@
             "reasons": [
               "concurrency or race condition",
               "clear steps to reproduce",
-              "3 earlier attempt(s) were closed"
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
         {
-          "ref": "#38568",
-          "number": 38568,
-          "title": "[Bug]: Linux AppImage child processes still receive SIGBUS after mount teardown",
-          "url": "https://github.com/pingdotgg/t3code/issues/38568",
+          "ref": "#66245",
+          "number": 66245,
+          "title": "[Bug]: A failed terminal never resolves a pending Stop interrupt-request — the request/result pairing only holds on interrupted paths",
+          "url": "https://github.com/pingdotgg/t3code/issues/66245",
           "labels": [],
-          "created": "2026-11-18",
-          "updated": "2026-12-25",
-          "comments": 7,
-          "score": 53,
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 28,
           "reasons": [
-            "filed with a bug template",
+            "title describes a bug",
             "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
+            "commit 1d78652 mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 38580,
-              "url": "https://github.com/pingdotgg/t3code/pull/38580",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
+          "flags": [
+            "maybe fixed"
           ],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "normal",
+            "level": "easy",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
+              "described as a small change",
+              "clear steps to reproduce"
             ]
           }
         }
       ],
       "hidden": {
-        "has open PR": 29,
-        "not a fixable bug": 1
+        "not a fixable bug": 9,
+        "has open PR": 18
       },
       "starred_by": [
         "Brooooooklyn",
@@ -2316,7 +2435,7 @@
       "url": "https://github.com/mattpocock/skills",
       "error": null,
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 357240,
+      "stars": 357772,
       "language": "Shell",
       "archived": false,
       "pushed": "2026-12-23",
@@ -2394,7 +2513,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 197,
+      "open_issues": 198,
       "scanned_issues": 40,
       "issues": [
         {
@@ -2496,6 +2615,36 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#1648",
+          "number": 1648,
+          "title": "Potential security gap",
+          "url": "https://github.com/mattpocock/skills/issues/1648",
+          "labels": [
+            "bug",
+            "needs-triage"
+          ],
+          "created": "2026-12-25",
+          "updated": "2026-12-25",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "labelled bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "security sensitive"
             ]
           }
         },
@@ -2634,7 +2783,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 33
+        "not a fixable bug": 32
       },
       "via": [
         "mattpocock"
@@ -2647,15 +2796,15 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "error": null,
       "description": "LLM inference in C/C++",
-      "stars": 140650,
+      "stars": 140766,
       "language": "C++",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 2507,
-        "outside_prs_90d": 84,
-        "outside_authors": 41,
+        "merged_prs_90d": 2505,
+        "outside_prs_90d": 85,
+        "outside_authors": 42,
         "sampled": 100
       },
       "policy": {
@@ -2734,324 +2883,55 @@
           "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
         ]
       },
-      "open_issues": 900,
+      "open_issues": 912,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#35857",
-          "number": 35857,
-          "title": "Misc. bug: timing side channel between slots of llama-server with mixture-of-experts models",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35857",
+          "ref": "#33862",
+          "number": 33862,
+          "title": "Eval bug: vulkan: Qwen4-35B-A3B (qwen4exp) outputs slash (////) spam on multi-GPU Polaris10 (7x RX 580) with split-mode=layer",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/33862",
           "labels": [
             "bug-unconfirmed"
           ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
+          "created": "2026-12-06",
+          "updated": "2026-12-26",
+          "comments": 5,
           "score": 58,
           "reasons": [
             "labelled bug-unconfirmed",
             "not triaged yet (bug-unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "security sensitive",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35848",
-          "number": 35848,
-          "title": "Vulkan: flash attention device-lost on Intel Gen9.5 (Iris Plus 650) at KV >= ~6k with -ub 512; smaller micro-batches and --flash-attn off are stable",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35848",
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "labelled bug-unconfirmed",
-            "not triaged yet (bug-unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35019",
-          "number": 35019,
-          "title": "Eval bug: Per-step host RAM ([heap]) and RssShmem memory leak in --split-mode tensor on ROCm",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35019",
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "created": "2026-12-17",
-          "updated": "2026-12-24",
-          "comments": 1,
-          "score": 58,
-          "reasons": [
-            "labelled bug-unconfirmed",
-            "not triaged yet (bug-unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35829",
-          "number": 35829,
-          "title": "Misc. bug: SYCL: MoE cache direct I/O fails with EFAULT and falls back to mmap",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35829",
-          "labels": [],
-          "created": "2026-12-24",
-          "updated": "2026-12-24",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35715",
-          "number": 35715,
-          "title": "Misc. bug: Vulkan: Qwen4-35B-A3B decode 2.5x slower on Intel Raptor Lake iGPU since b13151, GGML_VK_DISABLE_FUSION=1 restores it",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35715",
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "created": "2026-12-23",
-          "updated": "2026-12-25",
-          "comments": 11,
-          "score": 53,
-          "reasons": [
-            "labelled bug-unconfirmed",
-            "not triaged yet (bug-unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#35393",
-          "number": 35393,
-          "title": "Muse Glimmer 1.5 + draft-dflash2 on Metal: occasional garbage tool-call arguments (placeholder \"x\"), never without the drafter",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35393",
-          "labels": [],
-          "created": "2026-12-21",
-          "updated": "2026-12-25",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 120,
-              "url": "https://github.com/jimenezcarrero/local-agent-arena/pull/120",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 10,
-              "url": "https://github.com/PixelShober/Ember/pull/10",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#34604",
-          "number": 34604,
-          "title": "Eval bug: CUDA decode on Pascal (sm_61) is 4x slower than Vulkan and near CPU speed (zaya1)",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/34604",
-          "labels": [],
-          "created": "2026-12-13",
-          "updated": "2026-12-25",
-          "comments": 2,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 127,
-              "url": "https://github.com/raytone-lab/awesome-local-inference-recipes/pull/127",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#33751",
-          "number": 33751,
-          "title": "Misc. bug: Qwen4-35B-A3B: greedy output depends on prompt batch split (-ub / chat checkpoint split), so /v1/chat/completions differs from /completion; identical with --skip-chat-parsing [update: not the chat parser]",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/33751",
-          "labels": [],
-          "created": "2026-12-04",
-          "updated": "2026-12-24",
-          "comments": 10,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
             "has steps to reproduce",
             "other people hit it too",
             "active in the last 2 weeks"
           ],
           "flags": [],
-          "pull_requests": [
-            {
-              "number": 36,
-              "url": "https://github.com/benjigill/llama.cpp/pull/36",
-              "state": "MERGED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 33949,
-              "url": "https://github.com/ggml-org/llama.cpp/pull/33949",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "mentioned",
-              "what": "PR"
-            },
-            {
-              "number": 15,
-              "url": "https://github.com/tmasabari/citron-rdna4/pull/15",
-              "state": "OPEN",
-              "draft": true,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
+          "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "1 earlier attempt(s) were closed"
+              "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#24055",
-          "number": 24055,
-          "title": "Misc. bug: Context checkpoints always invalidated on hybrid/recurrent models ",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/24055",
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "created": "2026-06-03",
-          "updated": "2026-12-25",
-          "comments": 25,
-          "score": 48,
+          "ref": "#35940",
+          "number": 35940,
+          "title": "Eval bug: T5 v1.0 models with tied embeddings omit `d_model ** -0.5` decoder output scaling, magnifying logits by `sqrt(d_model)` (22.63x on t5-small)",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/35940",
+          "labels": [],
+          "created": "2026-12-26",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 53,
           "reasons": [
-            "labelled bug-unconfirmed",
-            "not triaged yet (bug-unconfirmed)",
+            "filed with a bug template",
             "has steps to reproduce",
-            "other people hit it too",
             "active in the last 2 weeks",
-            "25 comments, long thread"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3061,55 +2941,17 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "25 comments, long thread"
-            ]
-          }
-        },
-        {
-          "ref": "#35059",
-          "number": 35059,
-          "title": "hy_v4_flash model load fails: per_layer_token_embd.weight (f8_e4m3) has no scale",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/35059",
-          "labels": [],
-          "created": "2026-12-18",
-          "updated": "2026-12-25",
-          "comments": 2,
-          "score": 40,
-          "reasons": [
-            "title describes a bug",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 35069,
-              "url": "https://github.com/ggml-org/llama.cpp/pull/35069",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": true,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "1 earlier attempt(s) were closed"
+              "protocol or networking internals",
+              "clear steps to reproduce"
             ]
           }
         }
       ],
       "hidden": {
+        "not a fixable bug": 10,
         "has open PR": 9,
-        "not a fixable bug": 4,
-        "claimed": 4,
-        "closed off by labels": 12,
-        "assigned": 1
+        "claimed": 6,
+        "closed off by labels": 13
       },
       "via": [
         "ggerganov"
@@ -3122,7 +2964,7 @@
       "url": "https://github.com/microsoft/TypeScript",
       "error": null,
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 112185,
+      "stars": 112200,
       "language": "Go",
       "archived": false,
       "pushed": "2026-12-23",
@@ -3222,15 +3064,15 @@
           "url": "https://github.com/microsoft/TypeScript/blob/main/CONTRIBUTING.md#L15"
         }
       },
-      "open_issues": 5046,
+      "open_issues": 5050,
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "has open PR": 10,
-        "not a fixable bug": 11,
+        "has open PR": 11,
+        "not a fixable bug": 8,
+        "claimed": 2,
         "assigned": 4,
-        "claimed": 1,
-        "project takes no outside pull requests": 14
+        "project takes no outside pull requests": 15
       },
       "via": [
         "andrewbranch"
@@ -3243,14 +3085,14 @@
       "url": "https://github.com/python/cpython",
       "error": null,
       "description": "The Python programming language",
-      "stars": 76866,
+      "stars": 76905,
       "language": "Python",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3779,
-        "outside_prs_90d": 76,
+        "merged_prs_90d": 3773,
+        "outside_prs_90d": 79,
         "outside_authors": 11,
         "sampled": 100
       },
@@ -3301,83 +3143,251 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 6674,
+      "open_issues": 6668,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#164139",
-          "number": 164139,
-          "title": "[free-threading] Per-interpreter GC serializes subinterpreters on global HEAD_LOCK (&_PyRuntime.interpreters.mutex)",
-          "url": "https://github.com/python/cpython/issues/164139",
+          "ref": "#161837",
+          "number": 161837,
+          "title": "sqlite3: exception from a collation callback is replaced by SystemError",
+          "url": "https://github.com/python/cpython/issues/161837",
           "labels": [
             "type-bug",
-            "performance",
-            "interpreter-core",
-            "topic-subinterpreters",
-            "topic-free-threading",
-            "AI-needs-explanation"
+            "extension-modules",
+            "topic-sqlite3"
           ],
-          "created": "2026-12-21",
-          "updated": "2026-12-25",
-          "comments": 3,
+          "created": "2026-11-12",
+          "updated": "2026-12-26",
+          "comments": 1,
           "score": 63,
           "reasons": [
             "labelled type-bug",
-            "has steps to reproduce",
+            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "3 comments"
+            "1 comment"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 161845,
+              "url": "https://github.com/python/cpython/pull/161845",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "concurrency or race condition",
-              "clear steps to reproduce"
+              "crash with a stack trace to start from",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
         {
-          "ref": "#164547",
-          "number": 164547,
-          "title": "multiprocessing.Pool.imap hang when the consumer finishes before the task iterable is exhausted (slow generator)",
-          "url": "https://github.com/python/cpython/issues/164547",
+          "ref": "#136731",
+          "number": 136731,
+          "title": "typing._GenericAlias objects allow arbitrary dunder attribute creation",
+          "url": "https://github.com/python/cpython/issues/136731",
           "labels": [
             "type-bug",
-            "pending",
-            "topic-multiprocessing"
+            "stdlib",
+            "topic-typing"
           ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 2,
-          "score": 50,
+          "created": "2025-07-16",
+          "updated": "2026-12-26",
+          "comments": 10,
+          "score": 60,
           "reasons": [
             "labelled type-bug",
-            "not triaged yet (pending)",
-            "active in the last 2 weeks",
-            "2 comments"
+            "a maintainer confirmed it in a comment",
+            "active in the last 2 weeks"
           ],
           "flags": [],
-          "pull_requests": [],
+          "pull_requests": [
+            {
+              "number": 164606,
+              "url": "https://github.com/python/cpython/pull/164606",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#91710",
+          "number": 91710,
+          "title": "mock.seal has infinite recursion with mutually recursive class references",
+          "url": "https://github.com/python/cpython/issues/91710",
+          "labels": [
+            "type-bug",
+            "stdlib"
+          ],
+          "created": "2022-04-19",
+          "updated": "2026-12-26",
+          "comments": 6,
+          "score": 58,
+          "reasons": [
+            "labelled type-bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 164607,
+              "url": "https://github.com/python/cpython/pull/164607",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
             "level": "hard",
             "explicit": false,
             "reasons": [
-              "performance work, needs profiling"
+              "open for 4 years and 1 closed attempt(s)"
+            ]
+          }
+        },
+        {
+          "ref": "#164539",
+          "number": 164539,
+          "title": "Perf trampoline `_Py_trampoline_func_end` aliases the following function, breaking post-link function reordering (e.g. BOLT) with `-X perf`",
+          "url": "https://github.com/python/cpython/issues/164539",
+          "labels": [
+            "type-bug",
+            "interpreter-core"
+          ],
+          "created": "2026-12-25",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "labelled type-bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 164543,
+              "url": "https://github.com/python/cpython/pull/164543",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#161912",
+          "number": 161912,
+          "title": "Class creation with many annotated classes in one module is superlinear on 3.14 (annotationlib FORWARDREF path, suspected: module globals copied per call)",
+          "url": "https://github.com/python/cpython/issues/161912",
+          "labels": [
+            "type-bug",
+            "performance",
+            "stdlib"
+          ],
+          "created": "2026-11-12",
+          "updated": "2026-12-26",
+          "comments": 8,
+          "score": 48,
+          "reasons": [
+            "labelled type-bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "merged PR #162152 mentions it, it may be fixed already",
+            "active in the last 2 weeks"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 162152,
+              "url": "https://github.com/python/cpython/pull/162152",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 163852,
+              "url": "https://github.com/python/cpython/pull/163852",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 163853,
+              "url": "https://github.com/python/cpython/pull/163853",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            },
+            {
+              "number": 164608,
+              "url": "https://github.com/python/cpython/pull/164608",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         }
       ],
       "hidden": {
-        "has open PR": 27,
-        "not a fixable bug": 9,
-        "assigned": 1,
-        "claimed": 1
+        "has open PR": 21,
+        "not a fixable bug": 13,
+        "assigned": 1
       },
       "via": [
         "sobolevn"
@@ -3390,13 +3400,13 @@
       "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
       "error": null,
       "description": "The repository for high quality TypeScript type definitions.",
-      "stars": 51542,
+      "stars": 51547,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 444,
+        "merged_prs_90d": 445,
         "outside_prs_90d": 87,
         "outside_authors": 66,
         "sampled": 100
@@ -3673,10 +3683,10 @@
       "url": "https://github.com/curl/curl",
       "error": null,
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "stars": 43878,
+      "stars": 43891,
       "language": "C",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 4,
@@ -3726,12 +3736,12 @@
           "https://curl.se/dev/contribute.html"
         ]
       },
-      "open_issues": 18,
-      "scanned_issues": 18,
+      "open_issues": 17,
+      "scanned_issues": 17,
       "issues": [],
       "hidden": {
         "has open PR": 5,
-        "not a fixable bug": 13
+        "not a fixable bug": 12
       },
       "via": [
         "bagder"
@@ -3744,14 +3754,14 @@
       "url": "https://github.com/llvm/llvm-project",
       "error": null,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
-      "stars": 41975,
+      "stars": 41992,
       "language": "LLVM",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 17509,
-        "outside_prs_90d": 66,
+        "merged_prs_90d": 17484,
+        "outside_prs_90d": 68,
         "outside_authors": 37,
         "sampled": 100
       },
@@ -3773,118 +3783,52 @@
           "https://llvm.org/docs/Contributing.html"
         ]
       },
-      "open_issues": 31797,
+      "open_issues": 31854,
       "scanned_issues": 40,
       "issues": [
         {
-          "ref": "#256252",
-          "number": 256252,
-          "title": "[Xtensa] llc aborts selecting a v1i1 store for a two-lane comparison on ESP32-S3",
-          "url": "https://github.com/llvm/llvm-project/issues/256252",
+          "ref": "#40504",
+          "number": 40504,
+          "title": "clang-format over-indents with AlignAfterOpenBracket and AlignAfterOpenBracket=DontAlign",
+          "url": "https://github.com/llvm/llvm-project/issues/40504",
           "labels": [
-            "crash-on-valid",
-            "backend:Xtensa",
-            "generated by fuzzer"
+            "clang-format",
+            "bugzilla",
+            "confirmed"
           ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 2,
-          "score": 78,
-          "reasons": [
-            "labelled crash-on-valid",
-            "maintainers marked it crash-on-valid",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#256183",
-          "number": 256183,
-          "title": "[fuzzer-found] [LoopDistribute] The new loops lose the lifetime markers of allocas, StackColoring then merges live slots; C program with distribute(enable) miscompiled",
-          "url": "https://github.com/llvm/llvm-project/issues/256183",
-          "labels": [
-            "miscompilation",
-            "loopoptim",
-            "generated by fuzzer"
-          ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#256180",
-          "number": 256180,
-          "title": "[fuzzer-found] [DSE] dead_on_unwind without writable is taken as enough to delete a store before an invoke with initializes",
-          "url": "https://github.com/llvm/llvm-project/issues/256180",
-          "labels": [
-            "miscompilation",
-            "llvm:transforms",
-            "generated by fuzzer"
-          ],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#108823",
-          "number": 108823,
-          "title": "[clang-tidy] false positive report of possible memory leak when capturing std::function in lambda multiple times",
-          "url": "https://github.com/llvm/llvm-project/issues/108823",
-          "labels": [
-            "clang:static analyzer",
-            "false-positive"
-          ],
-          "created": "2024-09-16",
-          "updated": "2026-12-25",
+          "created": "2019-03-20",
+          "updated": "2026-12-26",
           "comments": 6,
+          "score": 65,
+          "reasons": [
+            "issue type is Bug",
+            "maintainers marked it confirmed",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "described as a small change",
+              "open for 7 years"
+            ]
+          }
+        },
+        {
+          "ref": "#59809",
+          "number": 59809,
+          "title": "Wrong indentation for designate initializer since clang-format-13",
+          "url": "https://github.com/llvm/llvm-project/issues/59809",
+          "labels": [
+            "clang-format"
+          ],
+          "created": "2023-01-03",
+          "updated": "2026-12-26",
+          "comments": 7,
           "score": 58,
           "reasons": [
             "issue type is Bug",
@@ -3899,58 +3843,30 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "open for 3 years"
             ]
           }
         },
         {
-          "ref": "#256266",
-          "number": 256266,
-          "title": "[clang][modules][windows] \\import std;\\ + \\std::make_exception_ptr\\ emits \\CatchableType.copyfn = 0\\ (0xC0000374 double-free)",
-          "url": "https://github.com/llvm/llvm-project/issues/256266",
+          "ref": "#256341",
+          "number": 256341,
+          "title": "[fuzzer-found][InstCombine] 64-bit addition in a loop is done in 32 bits, miscompile with -O1+",
+          "url": "https://github.com/llvm/llvm-project/issues/256341",
           "labels": [
-            "clang:modules"
+            "miscompilation",
+            "llvm:instcombine",
+            "generated by fuzzer",
+            "regression:18"
           ],
           "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 1,
-          "score": 53,
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 55,
           "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
+            "labelled regression:18",
             "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#255993",
-          "number": 255993,
-          "title": "[flang] -fsafe-trampoline fails to hoist TrampolineInit with an allocatable INTENT(OUT) argument and an internal callback",
-          "url": "https://github.com/llvm/llvm-project/issues/255993",
-          "labels": [
-            "flang"
-          ],
-          "created": "2026-12-24",
-          "updated": "2026-12-25",
-          "comments": 2,
-          "score": 45,
-          "reasons": [
-            "title describes a bug",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "2 comments"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3963,13 +3879,564 @@
               "a single bug with no special signs"
             ]
           }
+        },
+        {
+          "ref": "#178145",
+          "number": 178145,
+          "title": "[bug][clang-format][21.1.8] Cannot correctly format rvalue-ref declarator && in requires clause.",
+          "url": "https://github.com/llvm/llvm-project/issues/178145",
+          "labels": [
+            "clang-format"
+          ],
+          "created": "2026-01-27",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#61632",
+          "number": 61632,
+          "title": "[clang-format] Bad ObjC++ @selector || formatting",
+          "url": "https://github.com/llvm/llvm-project/issues/61632",
+          "labels": [
+            "clang-format",
+            "objective-c"
+          ],
+          "created": "2023-03-22",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 3 years"
+            ]
+          }
+        },
+        {
+          "ref": "#59472",
+          "number": 59472,
+          "title": "clang-format: in some cases, comments in brace-init'd initializer list prevent any formatting",
+          "url": "https://github.com/llvm/llvm-project/issues/59472",
+          "labels": [
+            "clang-format"
+          ],
+          "created": "2022-12-12",
+          "updated": "2026-12-26",
+          "comments": 5,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "#58549",
+          "number": 58549,
+          "title": "clang-format: incorrect detection of the lexer hack in macros",
+          "url": "https://github.com/llvm/llvm-project/issues/58549",
+          "labels": [
+            "clang-format"
+          ],
+          "created": "2022-10-22",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "#55657",
+          "number": 55657,
+          "title": "`__attribute__((availability))` does not suppress availability warnings in template functions",
+          "url": "https://github.com/llvm/llvm-project/issues/55657",
+          "labels": [
+            "clang:frontend",
+            "clang:attributes"
+          ],
+          "created": "2022-05-23",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "#54428",
+          "number": 54428,
+          "title": "[Format] Sibling requires-expressions in requires-clause should not indent like a continuation",
+          "url": "https://github.com/llvm/llvm-project/issues/54428",
+          "labels": [
+            "clang-format"
+          ],
+          "created": "2022-03-18",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "#38608",
+          "number": 38608,
+          "title": "clang-format does not use indent width for nested structure",
+          "url": "https://github.com/llvm/llvm-project/issues/38608",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2018-10-12",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 62782,
+              "url": "https://github.com/zephyrproject-rtos/zephyr/pull/62782",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": false,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "#37447",
+          "number": 37447,
+          "title": "Column Limit = 0 and Comment Alignement not working",
+          "url": "https://github.com/llvm/llvm-project/issues/37447",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2018-07-09",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "#35969",
+          "number": 35969,
+          "title": "Lost visibility attr on template friend class",
+          "url": "https://github.com/llvm/llvm-project/issues/35969",
+          "labels": [
+            "c++",
+            "clang:frontend",
+            "bugzilla"
+          ],
+          "created": "2018-03-06",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "described as a small change",
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "#35578",
+          "number": 35578,
+          "title": "[clang-format] formatting of td files",
+          "url": "https://github.com/llvm/llvm-project/issues/35578",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2018-02-04",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "#34919",
+          "number": 34919,
+          "title": "Clang (front-end) wrong code for optimization the union assignment in a called function",
+          "url": "https://github.com/llvm/llvm-project/issues/34919",
+          "labels": [
+            "clang:frontend",
+            "miscompilation",
+            "bugzilla"
+          ],
+          "created": "2017-12-08",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 9 years"
+            ]
+          }
+        },
+        {
+          "ref": "#31259",
+          "number": 31259,
+          "title": "newline between comments and preprocessor directive doesn't stop clang-format from lining comment up with preprocessor directive",
+          "url": "https://github.com/llvm/llvm-project/issues/31259",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2017-02-09",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 9 years"
+            ]
+          }
+        },
+        {
+          "ref": "#30775",
+          "number": 30775,
+          "title": "clang-format confused by initializer lists with embedded preprocessor directives",
+          "url": "https://github.com/llvm/llvm-project/issues/30775",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2016-12-19",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 10 years"
+            ]
+          }
+        },
+        {
+          "ref": "#28952",
+          "number": 28952,
+          "title": "Unusual attribute behavior when specifying __declspec(noreturn) attribute",
+          "url": "https://github.com/llvm/llvm-project/issues/28952",
+          "labels": [
+            "clang:frontend",
+            "bugzilla"
+          ],
+          "created": "2016-07-16",
+          "updated": "2026-12-26",
+          "comments": 6,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 10 years"
+            ]
+          }
+        },
+        {
+          "ref": "#23599",
+          "number": 23599,
+          "title": "r232112 Regression: Undesired line-breaks before method return type",
+          "url": "https://github.com/llvm/llvm-project/issues/23599",
+          "labels": [
+            "clang-format",
+            "bugzilla",
+            "objective-c"
+          ],
+          "created": "2015-04-14",
+          "updated": "2026-12-26",
+          "comments": 3,
+          "score": 55,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
+              "open for 11 years"
+            ]
+          }
+        },
+        {
+          "ref": "#252184",
+          "number": 252184,
+          "title": "[InstSimplify] Fold `(fshl(A, B, K) >>u K) | (A & HighMask)` to `A`",
+          "url": "https://github.com/llvm/llvm-project/issues/252184",
+          "labels": [
+            "llvm:instcombine",
+            "missed-optimization"
+          ],
+          "created": "2026-12-14",
+          "updated": "2026-12-26",
+          "comments": 2,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#90227",
+          "number": 90227,
+          "title": "[clang-format] Macro `A=;` causes -> to be incorrectly inferred as trailing return type",
+          "url": "https://github.com/llvm/llvm-project/issues/90227",
+          "labels": [
+            "clang-format",
+            "regression"
+          ],
+          "created": "2024-04-26",
+          "updated": "2026-12-26",
+          "comments": 6,
+          "score": 50,
+          "reasons": [
+            "labelled regression",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#30637",
+          "number": 30637,
+          "title": "clang-format does not respect PointerAlignment for parameters in member function declarations.",
+          "url": "https://github.com/llvm/llvm-project/issues/30637",
+          "labels": [
+            "clang-format",
+            "bugzilla"
+          ],
+          "created": "2016-12-06",
+          "updated": "2026-12-26",
+          "comments": 5,
+          "score": 50,
+          "reasons": [
+            "issue type is Bug",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
+              "open for 10 years"
+            ]
+          }
         }
       ],
       "hidden": {
-        "not a fixable bug": 21,
-        "claimed": 6,
-        "has open PR": 6,
-        "assigned": 1
+        "not a fixable bug": 9,
+        "claimed": 1,
+        "assigned": 7,
+        "has open PR": 2
       },
       "via": [
         "joyeecheung"
@@ -3982,13 +4449,13 @@
       "url": "https://github.com/honojs/hono",
       "error": null,
       "description": "Web framework built on Web Standards",
-      "stars": 33629,
+      "stars": 33655,
       "language": "TypeScript",
       "archived": false,
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 181,
+        "merged_prs_90d": 190,
         "outside_prs_90d": 0,
         "outside_authors": 0,
         "sampled": 100
@@ -4025,7 +4492,7 @@
           "docs/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 317,
+      "open_issues": 313,
       "scanned_issues": 40,
       "issues": [
         {
@@ -4114,66 +4581,6 @@
             "explicit": false,
             "reasons": [
               "concurrency or race condition"
-            ]
-          }
-        },
-        {
-          "ref": "#5792",
-          "number": 5792,
-          "title": "toSSG fails with \"Path traversal detected\" when dir is / (joinPaths drops the root slash)",
-          "url": "https://github.com/honojs/hono/issues/5792",
-          "labels": [
-            "bug",
-            "needs decision"
-          ],
-          "created": "2026-12-21",
-          "updated": "2026-12-23",
-          "comments": 2,
-          "score": 55,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "#5763",
-          "number": 5763,
-          "title": "SSG: routes with a regexp param are skipped even with `ssgParams`",
-          "url": "https://github.com/honojs/hono/issues/5763",
-          "labels": [
-            "bug",
-            "needs decision"
-          ],
-          "created": "2026-12-15",
-          "updated": "2026-12-18",
-          "comments": 3,
-          "score": 55,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
             ]
           }
         },
@@ -4271,34 +4678,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#5802",
-          "number": 5802,
-          "title": "`trimTrailingSlash` redirects one slash at a time, so `/foo//` takes two 301 hops",
-          "url": "https://github.com/honojs/hono/issues/5802",
-          "labels": [],
-          "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 1,
-          "score": 50,
-          "reasons": [
-            "filed with a bug template",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "described as a small change"
             ]
           }
         },
@@ -4409,43 +4788,6 @@
           }
         },
         {
-          "ref": "#5805",
-          "number": 5805,
-          "title": "ALBProcessor joins repeated multi-value request headers with '; ' instead of ', ', corrupting Accept, X-Forwarded-For and any non-Cookie header",
-          "url": "https://github.com/honojs/hono/issues/5805",
-          "labels": [],
-          "created": "2026-12-23",
-          "updated": "2026-12-23",
-          "comments": 0,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 1,
-              "url": "https://github.com/mbogdanov/hono/pull/1",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": false,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
           "ref": "#5772",
           "number": 5772,
           "title": "`renderToString` leaves a rejecting async component unhandled after throwing",
@@ -4500,33 +4842,6 @@
           }
         },
         {
-          "ref": "#5719",
-          "number": 5719,
-          "title": "serveStatic precompressed ignores Accept-Encoding case and wildcard",
-          "url": "https://github.com/honojs/hono/issues/5719",
-          "labels": [],
-          "created": "2026-12-10",
-          "updated": "2026-12-10",
-          "comments": 1,
-          "score": 45,
-          "reasons": [
-            "filed with a bug template",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "#5718",
           "number": 5718,
           "title": "parseAccept drops empty quoted parameters and keeps unterminated quotes",
@@ -4554,6 +4869,33 @@
           }
         },
         {
+          "ref": "#5719",
+          "number": 5719,
+          "title": "serveStatic precompressed ignores Accept-Encoding case and wildcard",
+          "url": "https://github.com/honojs/hono/issues/5719",
+          "labels": [],
+          "created": "2026-12-10",
+          "updated": "2026-12-10",
+          "comments": 1,
+          "score": 41,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
           "ref": "#5717",
           "number": 5717,
           "title": "hono/jsx: server renderer serializes the reconciliation key as a key attribute",
@@ -4562,10 +4904,10 @@
           "created": "2026-12-10",
           "updated": "2026-12-10",
           "comments": 1,
-          "score": 45,
+          "score": 41,
           "reasons": [
             "filed with a bug template",
-            "active in the last 2 weeks",
+            "active in the last 2 months",
             "1 comment"
           ],
           "flags": [],
@@ -4587,6 +4929,87 @@
             "explicit": false,
             "reasons": [
               "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
+        {
+          "ref": "#5710",
+          "number": 5710,
+          "title": "An error thrown inside `onError` rejects `app.fetch()`, while one thrown in `notFound` becomes a 500",
+          "url": "https://github.com/honojs/hono/issues/5710",
+          "labels": [],
+          "created": "2026-12-08",
+          "updated": "2026-12-08",
+          "comments": 1,
+          "score": 41,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
+        {
+          "ref": "#5700",
+          "number": 5700,
+          "title": "basicAuth returns 401 for a password containing a line terminator",
+          "url": "https://github.com/honojs/hono/issues/5700",
+          "labels": [],
+          "created": "2026-12-06",
+          "updated": "2026-12-07",
+          "comments": 1,
+          "score": 41,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "described as a small change"
+            ]
+          }
+        },
+        {
+          "ref": "#5699",
+          "number": 5699,
+          "title": "PatternRouter treats `|` and `{n}` in static route segments as regex",
+          "url": "https://github.com/honojs/hono/issues/5699",
+          "labels": [],
+          "created": "2026-12-06",
+          "updated": "2026-12-06",
+          "comments": 3,
+          "score": 41,
+          "reasons": [
+            "filed with a bug template",
+            "active in the last 2 months",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
             ]
           }
         },
@@ -4619,8 +5042,8 @@
         }
       ],
       "hidden": {
-        "claimed": 9,
-        "not a fixable bug": 12
+        "not a fixable bug": 14,
+        "claimed": 8
       },
       "via": [
         "yusukebe"
@@ -4633,7 +5056,7 @@
       "url": "https://github.com/AtsushiSakai/PythonRobotics",
       "error": null,
       "description": "Python sample codes and textbook for robotics algorithms.",
-      "stars": 31190,
+      "stars": 31196,
       "language": "Python",
       "archived": false,
       "pushed": "2026-12-21",
@@ -4701,13 +5124,13 @@
       "url": "https://github.com/statelyai/xstate",
       "error": null,
       "description": "State machines, statecharts, and actors for complex logic",
-      "stars": 30696,
+      "stars": 30701,
       "language": "TypeScript",
       "archived": false,
       "pushed": "2026-12-24",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 251,
+        "merged_prs_90d": 248,
         "outside_prs_90d": 29,
         "outside_authors": 23,
         "sampled": 100
@@ -4839,7 +5262,7 @@
           ],
           "claim": {
             "by": "WonderPanda",
-            "days": 687,
+            "days": 688,
             "maintainer": false
           },
           "skip": null,
@@ -5164,14 +5587,14 @@
       "url": "https://github.com/eslint/eslint",
       "error": null,
       "description": "Find and fix problems in your JavaScript code.",
-      "stars": 27815,
+      "stars": 27816,
       "language": "JavaScript",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-26",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 168,
-        "outside_prs_90d": 67,
+        "merged_prs_90d": 171,
+        "outside_prs_90d": 68,
         "outside_authors": 18,
         "sampled": 100
       },
@@ -5263,9 +5686,9 @@
       "scanned_issues": 40,
       "issues": [],
       "hidden": {
-        "has open PR": 11,
-        "not a fixable bug": 22,
-        "assigned": 4,
+        "not a fixable bug": 21,
+        "assigned": 6,
+        "has open PR": 10,
         "claimed": 1,
         "closed off by labels": 2
       },
@@ -5276,15 +5699,15 @@
   ],
   "totals": {
     "repos": 20,
-    "candidates": 101,
+    "candidates": 115,
     "errors": 0,
     "difficulty": {
-      "easy": 3,
-      "normal": 89,
-      "hard": 9
+      "easy": 4,
+      "normal": 101,
+      "hard": 10
     },
     "sources": {
-      "github": 101
+      "github": 115
     }
   }
 }
