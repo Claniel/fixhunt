@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-28T14:20:15Z",
+  "generated": "2026-12-29T13:33:37Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -20,7 +20,7 @@
       "url": "https://github.com/EssentialsX/Essentials",
       "error": null,
       "description": "The modern Essentials suite for Spigot and Paper.",
-      "stars": 2323,
+      "stars": 2324,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-27",
@@ -43,7 +43,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 160,
+      "open_issues": 161,
       "scanned_issues": 40,
       "issues": [
         {
@@ -230,8 +230,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 9,
-        "not a fixable bug": 24,
+        "has open PR": 10,
+        "not a fixable bug": 23,
         "claimed": 1
       }
     },
@@ -458,11 +458,11 @@
           "created": "2026-10-24",
           "updated": "2026-10-29",
           "comments": 1,
-          "score": 49,
+          "score": 45,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "1 comment"
           ],
           "flags": [],
@@ -592,16 +592,16 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1673,
+      "stars": 1674,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 70,
-        "outside_prs_90d": 33,
+        "merged_prs_90d": 66,
+        "outside_prs_90d": 34,
         "outside_authors": 15,
-        "sampled": 70
+        "sampled": 66
       },
       "policy": {
         "label": "conditions",
@@ -705,11 +705,11 @@
           "created": "2026-10-27",
           "updated": "2026-10-29",
           "comments": 1,
-          "score": 49,
+          "score": 45,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "1 comment"
           ],
           "flags": [],
@@ -788,16 +788,16 @@
       "url": "https://github.com/ViaVersion/ViaBackwards",
       "error": null,
       "description": "Allows older clients to connect to newer server versions for Minecraft servers.",
-      "stars": 617,
+      "stars": 618,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 27,
-        "outside_prs_90d": 12,
+        "merged_prs_90d": 23,
+        "outside_prs_90d": 10,
         "outside_authors": 7,
-        "sampled": 27
+        "sampled": 23
       },
       "policy": {
         "label": "conditions",
@@ -858,9 +858,39 @@
           "AGENTS.md"
         ]
       },
-      "open_issues": 44,
-      "scanned_issues": 15,
+      "open_issues": 45,
+      "scanned_issues": 17,
       "issues": [
+        {
+          "ref": "#898",
+          "number": 898,
+          "title": "GSit's /sit command causes player to float in 1.20.1 and under",
+          "url": "https://github.com/ViaVersion/ViaBackwards/issues/898",
+          "labels": [
+            "bug"
+          ],
+          "created": "2024-10-25",
+          "updated": "2026-12-28",
+          "comments": 2,
+          "score": 63,
+          "reasons": [
+            "labelled bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#1401",
           "number": 1401,
@@ -954,6 +984,37 @@
           }
         },
         {
+          "ref": "#1407",
+          "number": 1407,
+          "title": "1.8 Creative players can't clear inventory",
+          "url": "https://github.com/ViaVersion/ViaBackwards/issues/1407",
+          "labels": [
+            "unconfirmed"
+          ],
+          "created": "2025-03-18",
+          "updated": "2026-12-28",
+          "comments": 7,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "not triaged yet (unconfirmed)",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#1404",
           "number": 1404,
           "title": "1.20.5 and below have ~50ms higher ping than 1.20.6 and above.",
@@ -963,14 +1024,14 @@
           ],
           "created": "2026-12-28",
           "updated": "2026-12-28",
-          "comments": 2,
+          "comments": 3,
           "score": 48,
           "reasons": [
             "filed with a bug template",
             "not triaged yet (unconfirmed)",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1234,13 +1295,13 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6030,
+      "stars": 6028,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 124,
+        "merged_prs_90d": 125,
         "outside_prs_90d": 49,
         "outside_authors": 21,
         "sampled": 100
@@ -1327,7 +1388,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 299,
+      "open_issues": 301,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1503,6 +1564,63 @@
           }
         },
         {
+          "ref": "#7092",
+          "number": 7092,
+          "title": "ReadTimeoutException after 30s",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7092",
+          "labels": [],
+          "created": "2026-12-28",
+          "updated": "2026-12-29",
+          "comments": 2,
+          "score": 68,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7093",
+          "number": 7093,
+          "title": "Connecting to server fails on iOS around 90% of the time.",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7093",
+          "labels": [],
+          "created": "2026-12-28",
+          "updated": "2026-12-28",
+          "comments": 4,
+          "score": 66,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#6923",
           "number": 6923,
           "title": "NetherNet Doesn't Work on FreeBSD",
@@ -1531,51 +1649,20 @@
           }
         },
         {
-          "ref": "#6485",
-          "number": 6485,
-          "title": "Minecart Visual Lag/desync",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6485",
-          "labels": [],
-          "created": "2026-06-27",
-          "updated": "2026-12-06",
-          "comments": 1,
-          "score": 64,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "protocol or networking internals",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7092",
-          "number": 7092,
-          "title": "ReadTimeoutException after 30s",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7092",
+          "ref": "#7098",
+          "number": 7098,
+          "title": "Pressing Shift+Right Click crafts all instead of stack in crafting table",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7098",
           "labels": [],
           "created": "2026-12-28",
           "updated": "2026-12-28",
-          "comments": 1,
+          "comments": 0,
           "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1596,14 +1683,14 @@
           "url": "https://github.com/GeyserMC/Geyser/issues/7089",
           "labels": [],
           "created": "2026-12-27",
-          "updated": "2026-12-27",
-          "comments": 0,
+          "updated": "2026-12-28",
+          "comments": 1,
           "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1702,13 +1789,13 @@
           }
         },
         {
-          "ref": "#7021",
-          "number": 7021,
-          "title": "when bedrock players join server some of items on inventory goes invisibility",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7021",
+          "ref": "#7043",
+          "number": 7043,
+          "title": "Chunks failing to load upon login",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7043",
           "labels": [],
-          "created": "2026-12-18",
-          "updated": "2026-12-18",
+          "created": "2026-12-20",
+          "updated": "2026-12-28",
           "comments": 0,
           "score": 63,
           "reasons": [
@@ -1730,13 +1817,13 @@
           }
         },
         {
-          "ref": "#7001",
-          "number": 7001,
-          "title": "Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7001",
+          "ref": "#7021",
+          "number": 7021,
+          "title": "when bedrock players join server some of items on inventory goes invisibility",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7021",
           "labels": [],
-          "created": "2026-12-13",
-          "updated": "2026-12-13",
+          "created": "2026-12-18",
+          "updated": "2026-12-18",
           "comments": 0,
           "score": 63,
           "reasons": [
@@ -1786,34 +1873,6 @@
           }
         },
         {
-          "ref": "#6980",
-          "number": 6980,
-          "title": "custom skull mappings display backwards in bedrock shelfs, and wearing skulls delayed",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6980",
-          "labels": [],
-          "created": "2026-12-09",
-          "updated": "2026-12-14",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6961",
           "number": 6961,
           "title": "Text displays with scale 1.0 are no longer visible to Bedrock players since build 1311 (Primitive Text)",
@@ -1831,46 +1890,6 @@
           ],
           "flags": [],
           "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6798",
-          "number": 6798,
-          "title": "Player takes fall damage when landing on a waterlogged chest while colliding with the side of an adjacent full block",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6798",
-          "labels": [
-            "Suspected Server Behavior"
-          ],
-          "created": "2026-10-18",
-          "updated": "2026-12-14",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 23,
-              "url": "https://github.com/onebeastchris/Geyser/pull/23",
-              "state": "OPEN",
-              "draft": false,
-              "same_repo": false,
-              "how": "linked",
-              "what": "PR"
-            }
-          ],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -1938,6 +1957,34 @@
           }
         },
         {
+          "ref": "#7001",
+          "number": 7001,
+          "title": "Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7001",
+          "labels": [],
+          "created": "2026-12-13",
+          "updated": "2026-12-13",
+          "comments": 0,
+          "score": 59,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#6992",
           "number": 6992,
           "title": "Nintendo Switch client crashes on join when gameplay.server-name contains MiniMessage tags",
@@ -1967,13 +2014,13 @@
           }
         },
         {
-          "ref": "#6985",
-          "number": 6985,
-          "title": "NetherNet join refused on Bedrock 1.26.66: 401 \"identity token is not trusted here\"",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6985",
+          "ref": "#6980",
+          "number": 6980,
+          "title": "custom skull mappings display backwards in bedrock shelfs, and wearing skulls delayed",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6980",
           "labels": [],
           "created": "2026-12-09",
-          "updated": "2026-12-09",
+          "updated": "2026-12-14",
           "comments": 0,
           "score": 59,
           "reasons": [
@@ -1984,6 +2031,46 @@
           ],
           "flags": [],
           "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6798",
+          "number": 6798,
+          "title": "Player takes fall damage when landing on a waterlogged chest while colliding with the side of an adjacent full block",
+          "url": "https://github.com/GeyserMC/Geyser/issues/6798",
+          "labels": [
+            "Suspected Server Behavior"
+          ],
+          "created": "2026-10-18",
+          "updated": "2026-12-14",
+          "comments": 1,
+          "score": 59,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 23,
+              "url": "https://github.com/onebeastchris/Geyser/pull/23",
+              "state": "OPEN",
+              "draft": false,
+              "same_repo": false,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
           "claim": null,
           "skip": null,
           "difficulty": {
@@ -2164,8 +2251,8 @@
             "Waiting On Response"
           ],
           "created": "2025-03-01",
-          "updated": "2026-12-15",
-          "comments": 13,
+          "updated": "2026-12-28",
+          "comments": 14,
           "score": 53,
           "reasons": [
             "issue type is Bug",
@@ -2385,7 +2472,7 @@
       "hidden": {
         "not a fixable bug": 2,
         "has open PR": 2,
-        "assigned": 2
+        "assigned": 1
       }
     },
     {
@@ -2651,8 +2738,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 10,
-        "has open PR": 3
+        "has open PR": 3,
+        "not a fixable bug": 10
       }
     },
     {
@@ -2665,13 +2752,13 @@
       "stars": 1017,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 22,
-        "outside_prs_90d": 22,
+        "merged_prs_90d": 23,
+        "outside_prs_90d": 23,
         "outside_authors": 10,
-        "sampled": 22
+        "sampled": 23
       },
       "policy": {
         "label": "none",
@@ -2684,8 +2771,8 @@
           "https://www.contributor-covenant.org/version/2/0/code_of_conduct.html"
         ]
       },
-      "open_issues": 112,
-      "scanned_issues": 27,
+      "open_issues": 110,
+      "scanned_issues": 26,
       "issues": [
         {
           "ref": "#1089",
@@ -2801,7 +2888,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 22,
+        "not a fixable bug": 21,
         "closed off by labels": 1
       }
     },
@@ -2815,13 +2902,13 @@
       "stars": 629,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 45,
-        "outside_prs_90d": 15,
+        "merged_prs_90d": 44,
+        "outside_prs_90d": 14,
         "outside_authors": 6,
-        "sampled": 45
+        "sampled": 44
       },
       "policy": {
         "label": "forbids",
@@ -3354,7 +3441,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 242,
+            "days": 243,
             "maintainer": true
           },
           "skip": null,
@@ -3400,9 +3487,37 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 13,
-      "scanned_issues": 3,
+      "open_issues": 14,
+      "scanned_issues": 4,
       "issues": [
+        {
+          "ref": "#3361",
+          "number": 3361,
+          "title": "woolcolor trait cancels dyeing for every sheep on the server, not just the NPC",
+          "url": "https://github.com/CitizensDev/Citizens2/issues/3361",
+          "labels": [],
+          "created": "2026-12-29",
+          "updated": "2026-12-29",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#2993",
           "number": 2993,
@@ -3426,7 +3541,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 417,
+            "days": 418,
             "maintainer": false
           },
           "skip": null,
@@ -3957,7 +4072,7 @@
       "url": "https://github.com/plan-player-analytics/Plan",
       "error": null,
       "description": "Player Analytics plugin for Minecraft Server platforms - View player activity of your server with ease. :calendar:",
-      "stars": 1044,
+      "stars": 1046,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-25",
@@ -3994,9 +4109,39 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 114,
-      "scanned_issues": 36,
+      "open_issues": 115,
+      "scanned_issues": 37,
       "issues": [
+        {
+          "ref": "#5099",
+          "number": 5099,
+          "title": "what does this mean",
+          "url": "https://github.com/plan-player-analytics/Plan/issues/5099",
+          "labels": [
+            "Bug"
+          ],
+          "created": "2026-12-28",
+          "updated": "2026-12-28",
+          "comments": 1,
+          "score": 63,
+          "reasons": [
+            "labelled Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a single bug with no special signs"
+            ]
+          }
+        },
         {
           "ref": "#3750",
           "number": 3750,
@@ -5165,16 +5310,16 @@
       "url": "https://github.com/SkinsRestorer/SkinsRestorer",
       "error": null,
       "description": "🎨 The most popular skin plugin for Minecraft",
-      "stars": 724,
+      "stars": 725,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-27",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 15,
-        "outside_prs_90d": 3,
-        "outside_authors": 3,
-        "sampled": 15
+        "merged_prs_90d": 14,
+        "outside_prs_90d": 2,
+        "outside_authors": 2,
+        "sampled": 14
       },
       "policy": {
         "label": "agents",
@@ -5799,10 +5944,10 @@
       "url": "https://github.com/NEZNAMY/TAB",
       "error": null,
       "description": "\"That\" TAB plugin.",
-      "stars": 1103,
+      "stars": 1104,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-28",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 5,
@@ -5819,23 +5964,54 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 3,
-      "scanned_issues": 3,
+      "open_issues": 5,
+      "scanned_issues": 5,
       "issues": [
         {
-          "ref": "#1751",
-          "number": 1751,
-          "title": "i just invented a new way to break the plugin by misconfiguring it",
-          "url": "https://github.com/NEZNAMY/TAB/issues/1751",
+          "ref": "#1752",
+          "number": 1752,
+          "title": "MiniMessage translation arguments and fallback values are not preserved",
+          "url": "https://github.com/NEZNAMY/TAB/issues/1752",
           "labels": [
             "Type: Bug"
           ],
           "created": "2026-12-28",
           "updated": "2026-12-28",
           "comments": 0,
-          "score": 71,
+          "score": 63,
           "reasons": [
             "labelled Type: Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#1753",
+          "number": 1753,
+          "title": "[Folia 26.4.1] \"Cannot retrieve attributes asynchronously\" in BelowName on player join",
+          "url": "https://github.com/NEZNAMY/TAB/issues/1753",
+          "labels": [
+            "Type: Error"
+          ],
+          "created": "2026-12-29",
+          "updated": "2026-12-29",
+          "comments": 0,
+          "score": 61,
+          "reasons": [
+            "filed with a bug template",
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 weeks",
@@ -5884,6 +6060,41 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#1751",
+          "number": 1751,
+          "title": "i just invented a new way to break the plugin by misconfiguring it",
+          "url": "https://github.com/NEZNAMY/TAB/issues/1751",
+          "labels": [
+            "Type: Bug",
+            "Resolution: Added / Fixed"
+          ],
+          "created": "2026-12-28",
+          "updated": "2026-12-28",
+          "comments": 1,
+          "score": 51,
+          "reasons": [
+            "labelled Type: Bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "commit 3d6096f mentions it, it may be fixed on a branch already",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
         }
       ],
       "hidden": {
@@ -5897,16 +6108,16 @@
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
       "error": null,
       "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-      "stars": 2895,
+      "stars": 2897,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 42,
+        "merged_prs_90d": 43,
         "outside_prs_90d": 5,
         "outside_authors": 3,
-        "sampled": 42
+        "sampled": 43
       },
       "policy": {
         "label": "conditions",
@@ -6042,13 +6253,13 @@
       "stars": 416,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 71,
+        "merged_prs_90d": 72,
         "outside_prs_90d": 3,
         "outside_authors": 3,
-        "sampled": 71
+        "sampled": 72
       },
       "policy": {
         "label": "conditions",
@@ -6147,7 +6358,7 @@
       "url": "https://github.com/PlaceholderAPI/PlaceholderAPI",
       "error": null,
       "description": "The best and simplest way to add placeholders to your server! - 2M+ Downloads - 3.5k+ Placeholders",
-      "stars": 979,
+      "stars": 981,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-23",
@@ -6251,7 +6462,7 @@
       "stars": 817,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 61,
@@ -6910,7 +7121,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 226,
+            "days": 227,
             "maintainer": false
           },
           "skip": null,
@@ -6924,8 +7135,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 9,
         "locked": 2,
+        "not a fixable bug": 9,
         "claimed": 2,
         "has open PR": 10
       }
@@ -6936,15 +7147,15 @@
       "repo": "IntellectualSites/PlotSquared",
       "url": "https://github.com/IntellectualSites/PlotSquared",
       "error": null,
-      "description": "PlotSquared - Reinventing the plotworld",
+      "description": "Land and world management plugin for Minecraft, with plot worlds, plot clusters and configurable world generators",
       "stars": 660,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 111,
-        "outside_prs_90d": 7,
+        "merged_prs_90d": 117,
+        "outside_prs_90d": 10,
         "outside_authors": 4,
         "sampled": 100
       },
@@ -7029,9 +7240,52 @@
           "IntellectualSites/.github/CONTRIBUTING.md"
         ]
       },
-      "open_issues": 57,
-      "scanned_issues": 25,
+      "open_issues": 52,
+      "scanned_issues": 22,
       "issues": [
+        {
+          "ref": "#4362",
+          "number": 4362,
+          "title": "Entity Counting is flawed on large plots",
+          "url": "https://github.com/IntellectualSites/PlotSquared/issues/4362",
+          "labels": [
+            "Bug",
+            "Low Priority",
+            "Approved"
+          ],
+          "created": "2024-02-25",
+          "updated": "2026-03-04",
+          "comments": 3,
+          "score": 68,
+          "reasons": [
+            "labelled Bug",
+            "maintainers marked it Low Priority",
+            "has steps to reproduce",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [
+            {
+              "number": 4356,
+              "url": "https://github.com/IntellectualSites/PlotSquared/pull/4356",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "mentioned",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
+            ]
+          }
+        },
         {
           "ref": "#4975",
           "number": 4975,
@@ -7166,8 +7420,8 @@
       ],
       "hidden": {
         "locked": 1,
-        "not a fixable bug": 12,
-        "has open PR": 7,
+        "not a fixable bug": 11,
+        "has open PR": 4,
         "claimed": 1
       }
     },
@@ -7178,7 +7432,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3562,
+      "stars": 3563,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-28",
@@ -7320,7 +7574,7 @@
       "url": "https://github.com/EngineHub/WorldGuard",
       "error": null,
       "description": "🛡️ Protect your Minecraft server and lets players claim areas",
-      "stars": 948,
+      "stars": 949,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7414,7 +7668,7 @@
         ]
       },
       "open_issues": 139,
-      "scanned_issues": 24,
+      "scanned_issues": 22,
       "issues": [
         {
           "ref": "#2337",
@@ -7626,7 +7880,7 @@
       ],
       "hidden": {
         "closed off by labels": 1,
-        "not a fixable bug": 15,
+        "not a fixable bug": 13,
         "has open PR": 2
       }
     },
@@ -7637,13 +7891,13 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12918,
+      "stars": 12921,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 172,
+        "merged_prs_90d": 167,
         "outside_prs_90d": 46,
         "outside_authors": 34,
         "sampled": 100
@@ -7730,7 +7984,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 468,
+      "open_issues": 469,
       "scanned_issues": 40,
       "issues": [
         {
@@ -7883,6 +8137,39 @@
               "clear steps to reproduce",
               "29 comments, long thread",
               "open for 6 years and 1 closed attempt(s)"
+            ]
+          }
+        },
+        {
+          "ref": "#14655",
+          "number": 14655,
+          "title": "Regression: Data packs using function macros are now broken by plugins that overwrite vanilla commands",
+          "url": "https://github.com/PaperMC/Paper/issues/14655",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4.1"
+          ],
+          "created": "2026-12-29",
+          "updated": "2026-12-29",
+          "comments": 1,
+          "score": 58,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
+              "clear steps to reproduce"
             ]
           }
         },
@@ -8100,37 +8387,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14492",
-          "number": 14492,
-          "title": "mobs doesn`t despawn in lazy chunks",
-          "url": "https://github.com/PaperMC/Paper/issues/14492",
-          "labels": [
-            "status: needs triage"
-          ],
-          "created": "2026-11-15",
-          "updated": "2026-11-17",
-          "comments": 2,
-          "score": 54,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8739,13 +8995,12 @@
           "labels": [],
           "created": "2026-12-28",
           "updated": "2026-12-28",
-          "comments": 0,
-          "score": 48,
+          "comments": 2,
+          "score": 40,
           "reasons": [
             "title describes a bug",
-            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "0 comments"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -8794,15 +9049,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 216,
+    "candidates": 224,
     "errors": 0,
     "difficulty": {
-      "easy": 5,
-      "normal": 204,
-      "hard": 7
+      "easy": 6,
+      "normal": 212,
+      "hard": 6
     },
     "sources": {
-      "github": 216
+      "github": 224
     }
   }
 }
