@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-29 by fixhunt 0.2.0 for the minecraft preset. 224 issues worth a look in 30 projects.
+Generated 2026-12-30 by fixhunt 0.2.0 for the minecraft preset. 222 issues worth a look in 30 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,13 +8,13 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 49 | 1 | 33 | 1 |
-| [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | Forbids AI | 25 | 1 | 16 | 0 |
+| [GeyserMC/Geyser](#geysermcgeyser) | AI disclosure required | 49 | 1 | 34 | 0 |
+| [IntellectualSites/FastAsyncWorldEdit](#intellectualsitesfastasyncworldedit) | Forbids AI | 24 | 1 | 16 | 0 |
 | [EngineHub/WorldEdit](#enginehubworldedit) | AI disclosure required | 7 | 0 | 1 | 0 |
-| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 10 | 2 |
+| [PaperMC/Paper](#papermcpaper) | AI disclosure required | 46 | 0 | 9 | 2 |
 | [SkinsRestorer/SkinsRestorer](#skinsrestorerskinsrestorer) | Has agent instructions | 2 | 2 | 17 | 1 |
 | [DiscordSRV/DiscordSRV](#discordsrvdiscordsrv) | No AI policy found | 11 | 0 | 11 | 0 |
-| [lucko/spark](#luckospark) | No AI policy found | 4 | 0 | 21 | 0 |
+| [lucko/spark](#luckospark) | No AI policy found | 5 | 0 | 21 | 0 |
 | [IntellectualSites/PlotSquared](#intellectualsitesplotsquared) | Forbids AI | 10 | 0 | 4 | 1 |
 | [AuthMe/AuthMeReloaded](#authmeauthmereloaded) | No AI policy found | 10 | 1 | 14 | 0 |
 | [EngineHub/WorldGuard](#enginehubworldguard) | AI disclosure required | 14 | 0 | 6 | 0 |
@@ -23,19 +23,19 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | [ViaVersion/ViaBackwards](#viaversionviabackwards) | AI allowed with rules | 10 | 0 | 10 | 0 |
 | [NEZNAMY/TAB](#neznamytab) | No AI policy found | 5 | 1 | 3 | 0 |
 | [PaperMC/Velocity](#papermcvelocity) | AI disclosure required | 8 | 0 | 9 | 1 |
-| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 7 | 0 | 10 | 0 |
+| [LuckPerms/LuckPerms](#luckpermsluckperms) | No AI policy found | 9 | 0 | 10 | 0 |
 | [EssentialsX/Essentials](#essentialsxessentials) | No AI policy found | 12 | 0 | 6 | 0 |
 | [GeyserMC/Floodgate](#geysermcfloodgate) | AI disclosure required | 1 | 0 | 6 | 0 |
-| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 34 | 0 | 3 | 0 |
-| [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 8 | 0 | 3 | 0 |
+| [ViaVersion/ViaVersion](#viaversionviaversion) | AI allowed with rules | 35 | 0 | 3 | 0 |
 | [PlayPro/CoreProtect](#playprocoreprotect) | No AI policy found | 23 | 0 | 4 | 0 |
-| [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 2 | 0 | 2 | 0 |
+| [PlaceholderAPI/PlaceholderAPI](#placeholderapiplaceholderapi) | No AI policy found | 3 | 0 | 2 | 0 |
 | [GriefPrevention/GriefPrevention](#griefpreventiongriefprevention) | AI allowed with rules | 8 | 0 | 9 | 0 |
-| [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 5 | 0 | 1 | 0 |
+| [BlueMap-Minecraft/BlueMap](#bluemap-minecraftbluemap) | AI allowed with rules | 7 | 0 | 1 | 0 |
 | [mcMMO-Dev/mcMMO](#mcmmo-devmcmmo) | Has agent instructions | 0 | 0 | 3 | 0 |
-| [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 0 | 0 | 1 | 0 |
-| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 29 | 0 | 2 | 0 |
-| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 3 | 0 | 0 | 0 |
+| [DecentSoftware-eu/DecentHolograms](#decentsoftware-eudecentholograms) | No AI policy found | 1 | 0 | 1 | 0 |
+| [dmulloy2/ProtocolLib](#dmulloy2protocollib) | Has agent instructions | 30 | 0 | 2 | 0 |
+| [CitizensDev/Citizens2](#citizensdevcitizens2) | No AI policy found | 8 | 0 | 2 | 0 |
+| [BentoBoxWorld/BentoBox](#bentoboxworldbentobox) | AI allowed with rules | 6 | 0 | 0 | 0 |
 | [Multiverse/Multiverse-Core](#multiversemultiverse-core) | No AI policy found | 1 | 0 | 0 | 0 |
 | [pop4959/Chunky](#pop4959chunky) | No AI policy found | 7 | 0 | 0 | 0 |
 
@@ -52,14 +52,14 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 | 78 | normal? (clear steps to reproduce) | [#7044 Java player skins appear as Kai on Bedrock 26.71 and fail to update](https://github.com/GeyserMC/Geyser/issues/7044) | labelled Confirmed Bug, maintainers marked it Confirmed Bug, has steps to reproduce, active in the last 2 weeks |
 | 78 | normal? (clear steps to reproduce) | [#6661 BetterView causes chunks to start flickering on bedrock](https://github.com/GeyserMC/Geyser/issues/6661) | issue type is Bug, maintainers marked it Priority: Low, has steps to reproduce, active in the last 2 weeks |
 | 73 | normal? (clear steps to reproduce) | [#7088 Recipe book crafting ignores the requested number of crafts since #6686](https://github.com/GeyserMC/Geyser/issues/7088) | issue type is Bug, has steps to reproduce, a maintainer said a PR is welcome, active in the last 2 weeks |
+| 71 | normal? (protocol or networking internals, clear steps to reproduce) | [#7103 Protocol error when connecting to Minecraft Java 26.4.1 using Geyser 2.13.0](https://github.com/GeyserMC/Geyser/issues/7103) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 71 | normal? (clear steps to reproduce) | [#7017 [LimboAPI 1.2.0] Geyser Bedrock clients get stuck on “Loading server” when entering Limbo](https://github.com/GeyserMC/Geyser/issues/7017) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 68 | normal? (clear steps to reproduce) | [#7092 ReadTimeoutException after 30s](https://github.com/GeyserMC/Geyser/issues/7092) | issue type is Bug, has steps to reproduce, other people hit it too, active in the last 2 weeks |
 | 66 | normal? (clear steps to reproduce) | [#7093 Connecting to server fails on iOS around 90% of the time.](https://github.com/GeyserMC/Geyser/issues/7093) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
 | 66 | normal? (clear steps to reproduce) | [#6923 NetherNet Doesn't Work on FreeBSD](https://github.com/GeyserMC/Geyser/issues/6923) | issue type is Bug, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 63 | normal? (clear steps to reproduce) | [#7098 Pressing Shift+Right Click crafts all instead of stack in crafting table](https://github.com/GeyserMC/Geyser/issues/7098) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce) | [#7089 NetherNet: severe rubberbanding and inventory stalls with large SCTP send queues on Geyser-Velocity](https://github.com/GeyserMC/Geyser/issues/7089) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce) | [#7104 Brigadrier support error](https://github.com/GeyserMC/Geyser/issues/7104) | issue type is Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 
-Hidden: 2 are not bug reports, 2 have an open PR, 1 is assigned.
+Hidden: 2 have an open PR, 2 are not bug reports, 1 is assigned.
 
 ## IntellectualSites/FastAsyncWorldEdit
 
@@ -108,7 +108,6 @@ Hidden: 21 are not bug reports, 2 are closed off by labels, 1 has an open PR.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 78 | normal? (clear steps to reproduce) | [#14603 Chunk/Entity Events skipped when calling Bukkit.unloadWorld()](https://github.com/PaperMC/Paper/issues/14603) | issue type is Bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 weeks |
 | 77 | hard? (concurrency or race condition, clear steps to reproduce) | [#10813 Chat chain breaks when chat thread pool max size = 1](https://github.com/PaperMC/Paper/issues/10813) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, has an error log or stack trace |
 | 73 | normal? (clear steps to reproduce) | [#12148 Cancelling the EntityDamageEvent and using setHealth(0) will call PlayerDeathEvent twice](https://github.com/PaperMC/Paper/issues/12148) | issue type is Bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 weeks |
 | 59 | hard? (clear steps to reproduce, 29 comments, long thread) | [#4241 Wither projectiles traveling through bedrock from the end to spawn](https://github.com/PaperMC/Paper/issues/4241) | labelled type: bug, maintainers marked it status: accepted, has steps to reproduce, active in the last 2 months |
@@ -118,8 +117,9 @@ Hidden: 21 are not bug reports, 2 are closed off by labels, 1 has an open PR.
 | 58 | normal? (clear steps to reproduce) | [#14644 Entity#setVelocity doesn't work on a boat with a player passenger in 26.4.1 (worked in 26.3 before updating)](https://github.com/PaperMC/Paper/issues/14644) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (concurrency or race condition, clear steps to reproduce) | [#14632 Watchdog thread busy-spins while the server is frozen (early-warning `continue` skips the 1 s sleep)](https://github.com/PaperMC/Paper/issues/14632) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [#14622 CustomArgumentType's source is not instanceof CommandSourceStack](https://github.com/PaperMC/Paper/issues/14622) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [#14465 Problems with villager zombification](https://github.com/PaperMC/Paper/issues/14465) | issue type is Bug, not triaged yet (status: needs triage), has steps to reproduce, active in the last 2 weeks |
 
-Hidden: 13 are not bug reports, 8 have an open PR, 7 are closed off by labels.
+Hidden: 13 are not bug reports, 9 have an open PR, 7 are closed off by labels.
 
 ## SkinsRestorer/SkinsRestorer
 
@@ -263,7 +263,7 @@ Hidden: 12 are not bug reports.
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 63 | normal? (a single bug with no special signs) | [#5099 what does this mean](https://github.com/plan-player-analytics/Plan/issues/5099) | labelled Bug, has an error log or stack trace, active in the last 2 weeks, 1 comment |
+| 63 | normal? (a single bug with no special signs) | [#5099 what does this mean](https://github.com/plan-player-analytics/Plan/issues/5099) | labelled Bug, has an error log or stack trace, active in the last 2 weeks, 2 comments |
 | 55 | normal? (a single bug with no special signs) | [#3750 Not displaying colours properly in console when running on Velocity](https://github.com/plan-player-analytics/Plan/issues/3750) | labelled Bug, active in the last 2 weeks, 1 comment |
 | 51 | normal? (a single bug with no special signs) | [#3728 Tebex Stores in Geyser/Offline mode return an offline UUID](https://github.com/plan-player-analytics/Plan/issues/3728) | labelled Bug, active in the last 2 months, 1 comment |
 
@@ -399,18 +399,6 @@ Hidden: 10 are not bug reports, 3 have an open PR.
 
 Hidden: 2 are not bug reports, 2 have an open PR, 1 is assigned.
 
-## CitizensDev/Citizens2
-
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 53 | normal? (clear steps to reproduce) | [#3361 woolcolor trait cancels dyeing for every sheep on the server, not just the NPC](https://github.com/CitizensDev/Citizens2/issues/3361) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 40 | normal? (open for 3 years) | [#2993 Pathfinding issues](https://github.com/CitizensDev/Citizens2/issues/2993) | old claim, labelled Bug Report, old claim by @bsommerfeld with no PR since, ask before starting |
-| 31 | normal? (a single bug with no special signs) | [#3302 Citizens fails to load when using NPC with offset vector applied](https://github.com/CitizensDev/Citizens2/issues/3302) | title describes a bug, active in the last 2 months |
-
-Hidden: 1 is not a bug report.
-
 ## PlayPro/CoreProtect
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -422,7 +410,7 @@ Hidden: 1 is not a bug report.
 | 48 | normal? (concurrency or race condition, clear steps to reproduce) | [#1090 [Bug] v25.2 auto-purge silently skips a night (race in BackgroundService.sleepUntilNextPurgeTime)](https://github.com/PlayPro/CoreProtect/issues/1090) | title describes a bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
 | 40 | normal? (a single bug with no special signs) | [#1087 Purge always fails when processing sign](https://github.com/PlayPro/CoreProtect/issues/1087) | title describes a bug, active in the last 2 weeks, 0 comments |
 
-Hidden: 21 are not bug reports, 1 is closed off by labels.
+Hidden: 21 are not bug reports, 1 has an open PR, 1 is closed off by labels.
 
 ## PlaceholderAPI/PlaceholderAPI
 
@@ -513,6 +501,17 @@ Hidden: 6 are not bug reports, 1 has an open PR.
 | 34 | normal? (clear steps to reproduce) | [#3590 Fake player NPC: skin overlays (hat/jacket/sleeves/pants) never render on 1.21.11 (ProtocolLib 5.4.1-SNAPSHOT-1257506)](https://github.com/dmulloy2/ProtocolLib/issues/3590) | filed with a bug template, waiting on the reporter (waiting), has steps to reproduce, active in the last 2 months |
 
 Hidden: 4 are not bug reports.
+
+## CitizensDev/Citizens2
+
+**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 40 | normal? (open for 3 years) | [#2993 Pathfinding issues](https://github.com/CitizensDev/Citizens2/issues/2993) | old claim, labelled Bug Report, old claim by @bsommerfeld with no PR since, ask before starting |
+| 27 | normal? (a single bug with no special signs) | [#3302 Citizens fails to load when using NPC with offset vector applied](https://github.com/CitizensDev/Citizens2/issues/3302) | title describes a bug, active in the last 6 months |
+
+Hidden: 1 is not a bug report.
 
 ## BentoBoxWorld/BentoBox
 

@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-29T13:33:37Z",
+  "generated": "2026-12-30T12:51:59Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -242,16 +242,16 @@
       "url": "https://github.com/LuckPerms/LuckPerms",
       "error": null,
       "description": "A permissions plugin for Minecraft servers.",
-      "stars": 2337,
+      "stars": 2339,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 8,
-        "outside_prs_90d": 7,
-        "outside_authors": 6,
-        "sampled": 8
+        "merged_prs_90d": 10,
+        "outside_prs_90d": 9,
+        "outside_authors": 8,
+        "sampled": 10
       },
       "policy": {
         "label": "none",
@@ -592,16 +592,16 @@
       "url": "https://github.com/ViaVersion/ViaVersion",
       "error": null,
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
-      "stars": 1674,
+      "stars": 1676,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 66,
-        "outside_prs_90d": 34,
-        "outside_authors": 15,
-        "sampled": 66
+        "merged_prs_90d": 65,
+        "outside_prs_90d": 35,
+        "outside_authors": 16,
+        "sampled": 65
       },
       "policy": {
         "label": "conditions",
@@ -1187,13 +1187,13 @@
       "stars": 1333,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 32,
-        "outside_prs_90d": 29,
-        "outside_authors": 12,
-        "sampled": 32
+        "merged_prs_90d": 33,
+        "outside_prs_90d": 30,
+        "outside_authors": 13,
+        "sampled": 33
       },
       "policy": {
         "label": "agents",
@@ -1295,7 +1295,7 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6028,
+      "stars": 6026,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-29",
@@ -1388,7 +1388,7 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 301,
+      "open_issues": 304,
       "scanned_issues": 40,
       "issues": [
         {
@@ -1525,6 +1525,36 @@
           }
         },
         {
+          "ref": "#7103",
+          "number": 7103,
+          "title": "Protocol error when connecting to Minecraft Java 26.4.1 using Geyser 2.13.0",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7103",
+          "labels": [],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 71,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "protocol or networking internals",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#7017",
           "number": 7017,
           "title": "[LimboAPI 1.2.0] Geyser Bedrock clients get stuck on “Loading server” when entering Limbo",
@@ -1627,8 +1657,8 @@
           "url": "https://github.com/GeyserMC/Geyser/issues/6923",
           "labels": [],
           "created": "2026-11-17",
-          "updated": "2026-12-26",
-          "comments": 4,
+          "updated": "2026-12-30",
+          "comments": 6,
           "score": 66,
           "reasons": [
             "issue type is Bug",
@@ -1644,6 +1674,63 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7104",
+          "number": 7104,
+          "title": "Brigadrier support error",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7104",
+          "labels": [],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#7100",
+          "number": 7100,
+          "title": "Downstream packet error!",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7100",
+          "labels": [],
+          "created": "2026-12-29",
+          "updated": "2026-12-29",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "protocol or networking internals",
               "clear steps to reproduce"
             ]
           }
@@ -1683,14 +1770,14 @@
           "url": "https://github.com/GeyserMC/Geyser/issues/7089",
           "labels": [],
           "created": "2026-12-27",
-          "updated": "2026-12-28",
-          "comments": 1,
+          "updated": "2026-12-29",
+          "comments": 3,
           "score": 63,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2284,102 +2371,6 @@
           }
         },
         {
-          "ref": "#6899",
-          "number": 6899,
-          "title": "Bedrock players are joining via ipv6 addresses",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6899",
-          "labels": [
-            "Confirmed Bug"
-          ],
-          "created": "2026-11-08",
-          "updated": "2026-12-10",
-          "comments": 17,
-          "score": 51,
-          "reasons": [
-            "labelled Confirmed Bug",
-            "maintainers marked it Confirmed Bug",
-            "active in the last 2 months",
-            "17 comments, long thread"
-          ],
-          "flags": [],
-          "pull_requests": [
-            {
-              "number": 109,
-              "url": "https://github.com/CloudburstMC/Network/pull/109",
-              "state": "CLOSED",
-              "draft": false,
-              "same_repo": false,
-              "how": "mentioned",
-              "what": "PR"
-            }
-          ],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "17 comments, long thread",
-              "1 earlier attempt(s) were closed"
-            ]
-          }
-        },
-        {
-          "ref": "#6224",
-          "number": 6224,
-          "title": "signing writable books if they have NBT does not work",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6224",
-          "labels": [],
-          "created": "2026-03-08",
-          "updated": "2026-12-10",
-          "comments": 0,
-          "score": 51,
-          "reasons": [
-            "issue type is Bug",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "#7006",
-          "number": 7006,
-          "title": "[26.70] NetherNet client joins (signaling 200, identity valid) but aborts right after ClientCacheStatusPacket (\"still has 1 bytes to read\") — on both Wi-Fi and mobile data",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7006",
-          "labels": [],
-          "created": "2026-12-15",
-          "updated": "2026-12-15",
-          "comments": 1,
-          "score": 50,
-          "reasons": [
-            "filed with a bug template",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
           "ref": "#6563",
           "number": 6563,
           "title": "Recipe book auto-craft reverts inventory / returns ingredients instead of crafted item",
@@ -2411,18 +2402,20 @@
           }
         },
         {
-          "ref": "#6639",
-          "number": 6639,
-          "title": "Sprites in quick actions components cause error",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6639",
+          "ref": "#7006",
+          "number": 7006,
+          "title": "[26.70] NetherNet client joins (signaling 200, identity valid) but aborts right after ClientCacheStatusPacket (\"still has 1 bytes to read\") — on both Wi-Fi and mobile data",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7006",
           "labels": [],
-          "created": "2026-08-14",
-          "updated": "2026-12-10",
-          "comments": 9,
+          "created": "2026-12-15",
+          "updated": "2026-12-15",
+          "comments": 1,
           "score": 46,
           "reasons": [
-            "issue type is Bug",
-            "active in the last 2 months"
+            "filed with a bug template",
+            "other people hit it too",
+            "active in the last 2 months",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -2470,8 +2463,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 2,
         "has open PR": 2,
+        "not a fixable bug": 2,
         "assigned": 1
       }
     },
@@ -2482,7 +2475,7 @@
       "url": "https://github.com/GeyserMC/Floodgate",
       "error": null,
       "description": "Hybrid mode plugin to allow for connections from Geyser to join online mode servers.",
-      "stars": 715,
+      "stars": 716,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-16",
@@ -2749,7 +2742,7 @@
       "url": "https://github.com/PlayPro/CoreProtect",
       "error": null,
       "description": "CoreProtect is a blazing fast data logging and anti-griefing tool for Minecraft servers.",
-      "stars": 1017,
+      "stars": 1018,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-29",
@@ -2771,8 +2764,8 @@
           "https://www.contributor-covenant.org/version/2/0/code_of_conduct.html"
         ]
       },
-      "open_issues": 110,
-      "scanned_issues": 26,
+      "open_issues": 111,
+      "scanned_issues": 27,
       "issues": [
         {
           "ref": "#1089",
@@ -2888,6 +2881,7 @@
         }
       ],
       "hidden": {
+        "has open PR": 1,
         "not a fixable bug": 21,
         "closed off by labels": 1
       }
@@ -3441,7 +3435,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 243,
+            "days": 244,
             "maintainer": true
           },
           "skip": null,
@@ -3470,7 +3464,7 @@
       "stars": 735,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 8,
@@ -3487,37 +3481,9 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 14,
-      "scanned_issues": 4,
+      "open_issues": 13,
+      "scanned_issues": 3,
       "issues": [
-        {
-          "ref": "#3361",
-          "number": 3361,
-          "title": "woolcolor trait cancels dyeing for every sheep on the server, not just the NPC",
-          "url": "https://github.com/CitizensDev/Citizens2/issues/3361",
-          "labels": [],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#2993",
           "number": 2993,
@@ -3541,7 +3507,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 418,
+            "days": 419,
             "maintainer": false
           },
           "skip": null,
@@ -3562,10 +3528,10 @@
           "created": "2026-04-10",
           "updated": "2026-10-30",
           "comments": 4,
-          "score": 31,
+          "score": 27,
           "reasons": [
             "title describes a bug",
-            "active in the last 2 months"
+            "active in the last 6 months"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3591,7 +3557,7 @@
       "url": "https://github.com/AuthMe/AuthMeReloaded",
       "error": null,
       "description": "The best authentication plugin for the Bukkit/Spigot API!",
-      "stars": 906,
+      "stars": 907,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-27",
@@ -4078,7 +4044,7 @@
       "pushed": "2026-12-25",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 157,
+        "merged_prs_90d": 147,
         "outside_prs_90d": 19,
         "outside_authors": 4,
         "sampled": 100
@@ -4121,14 +4087,14 @@
             "Bug"
           ],
           "created": "2026-12-28",
-          "updated": "2026-12-28",
-          "comments": 1,
+          "updated": "2026-12-30",
+          "comments": 2,
           "score": 63,
           "reasons": [
             "labelled Bug",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "1 comment"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4215,16 +4181,16 @@
       "url": "https://github.com/lucko/spark",
       "error": null,
       "description": "A performance profiler for Minecraft clients, servers, and proxies.",
-      "stars": 1358,
+      "stars": 1359,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 5,
-        "outside_prs_90d": 4,
-        "outside_authors": 4,
-        "sampled": 5
+        "merged_prs_90d": 6,
+        "outside_prs_90d": 5,
+        "outside_authors": 5,
+        "sampled": 6
       },
       "policy": {
         "label": "none",
@@ -5250,13 +5216,13 @@
       "stars": 274,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 7,
-        "outside_prs_90d": 0,
-        "outside_authors": 0,
-        "sampled": 7
+        "merged_prs_90d": 8,
+        "outside_prs_90d": 1,
+        "outside_authors": 1,
+        "sampled": 8
       },
       "policy": {
         "label": "none",
@@ -6007,15 +5973,15 @@
             "Type: Error"
           ],
           "created": "2026-12-29",
-          "updated": "2026-12-29",
-          "comments": 0,
+          "updated": "2026-12-30",
+          "comments": 1,
           "score": 61,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -6111,13 +6077,13 @@
       "stars": 2897,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 43,
-        "outside_prs_90d": 5,
-        "outside_authors": 3,
-        "sampled": 43
+        "merged_prs_90d": 45,
+        "outside_prs_90d": 7,
+        "outside_authors": 5,
+        "sampled": 45
       },
       "policy": {
         "label": "conditions",
@@ -6187,7 +6153,7 @@
       "url": "https://github.com/pop4959/Chunky",
       "error": null,
       "description": "Pre-generates chunks, quickly, efficiently, and safely.",
-      "stars": 766,
+      "stars": 767,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-26",
@@ -6250,16 +6216,16 @@
       "url": "https://github.com/BentoBoxWorld/BentoBox",
       "error": null,
       "description": "Expandable Minecraft server plugin for island-type games like SkyBlock or AcidIsland.",
-      "stars": 416,
+      "stars": 415,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 72,
-        "outside_prs_90d": 3,
-        "outside_authors": 3,
-        "sampled": 72
+        "merged_prs_90d": 77,
+        "outside_prs_90d": 6,
+        "outside_authors": 4,
+        "sampled": 77
       },
       "policy": {
         "label": "conditions",
@@ -6361,13 +6327,13 @@
       "stars": 981,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 3,
-        "outside_prs_90d": 2,
-        "outside_authors": 2,
-        "sampled": 3
+        "merged_prs_90d": 4,
+        "outside_prs_90d": 3,
+        "outside_authors": 3,
+        "sampled": 4
       },
       "policy": {
         "label": "none",
@@ -6465,10 +6431,10 @@
       "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 61,
-        "outside_prs_90d": 25,
+        "merged_prs_90d": 59,
+        "outside_prs_90d": 24,
         "outside_authors": 12,
-        "sampled": 61
+        "sampled": 59
       },
       "policy": {
         "label": "forbids",
@@ -7121,7 +7087,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 227,
+            "days": 228,
             "maintainer": false
           },
           "skip": null,
@@ -7151,10 +7117,10 @@
       "stars": 660,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 117,
+        "merged_prs_90d": 124,
         "outside_prs_90d": 10,
         "outside_authors": 4,
         "sampled": 100
@@ -7432,7 +7398,7 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3563,
+      "stars": 3560,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-28",
@@ -7574,7 +7540,7 @@
       "url": "https://github.com/EngineHub/WorldGuard",
       "error": null,
       "description": "🛡️ Protect your Minecraft server and lets players claim areas",
-      "stars": 949,
+      "stars": 950,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -7891,7 +7857,7 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12921,
+      "stars": 12920,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-29",
@@ -7987,38 +7953,6 @@
       "open_issues": 469,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#14603",
-          "number": 14603,
-          "title": "Chunk/Entity Events skipped when calling Bukkit.unloadWorld()",
-          "url": "https://github.com/PaperMC/Paper/issues/14603",
-          "labels": [
-            "status: accepted",
-            "version: 26.4"
-          ],
-          "created": "2026-12-14",
-          "updated": "2026-12-26",
-          "comments": 3,
-          "score": 78,
-          "reasons": [
-            "issue type is Bug",
-            "maintainers marked it status: accepted",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#10813",
           "number": 10813,
@@ -8336,39 +8270,6 @@
           }
         },
         {
-          "ref": "#14590",
-          "number": 14590,
-          "title": "Crashing when nearing the world border",
-          "url": "https://github.com/PaperMC/Paper/issues/14590",
-          "labels": [
-            "status: needs triage",
-            "version: 26.4"
-          ],
-          "created": "2026-12-12",
-          "updated": "2026-12-14",
-          "comments": 2,
-          "score": 58,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
           "ref": "#14465",
           "number": 14465,
           "title": "Problems with villager zombification",
@@ -8399,11 +8300,44 @@
               "clear steps to reproduce"
             ]
           }
+        },
+        {
+          "ref": "#14590",
+          "number": 14590,
+          "title": "Crashing when nearing the world border",
+          "url": "https://github.com/PaperMC/Paper/issues/14590",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4"
+          ],
+          "created": "2026-12-12",
+          "updated": "2026-12-14",
+          "comments": 2,
+          "score": 54,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
         }
       ],
       "hidden": {
+        "has open PR": 9,
         "not a fixable bug": 13,
-        "has open PR": 8,
         "closed off by labels": 7
       }
     },
@@ -8414,7 +8348,7 @@
       "url": "https://github.com/PaperMC/Velocity",
       "error": null,
       "description": "The modern, next-generation Minecraft server proxy.",
-      "stars": 2309,
+      "stars": 2311,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-24",
@@ -9049,15 +8983,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 224,
+    "candidates": 222,
     "errors": 0,
     "difficulty": {
       "easy": 6,
-      "normal": 212,
-      "hard": 6
+      "normal": 211,
+      "hard": 5
     },
     "sources": {
-      "github": 224
+      "github": 222
     }
   }
 }

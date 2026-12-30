@@ -1,6 +1,6 @@
 # fixhunt report
 
-Generated 2026-12-29 by fixhunt 0.2.0 for the newcomers preset. 168 issues worth a look in 13 projects.
+Generated 2026-12-30 by fixhunt 0.2.0 for the newcomers preset. 147 issues worth a look in 13 projects.
 
 Scores and AI policy labels are a starting point. Open the issue and the contribution guide before you start.
 
@@ -8,41 +8,19 @@ Difficulty with a ? is an estimate from the issue text. Without it, the project 
 
 | Project | AI policy | Merged from outside (90 days) | Easy | Normal | Hard |
 |---|---|---|---|---|---|
-| [forgejo/forgejo (codeberg.org)](#forgejoforgejo-codebergorg) | Forbids AI | 29 (all) | 18 | 0 | 0 |
 | [Core (bugzilla.mozilla.org)](#core-bugzillamozillaorg) | AI allowed with rules |  | 21 | 0 | 0 |
 | [okular (bugs.kde.org)](#okular-bugskdeorg) | No AI policy found |  | 1 | 22 | 1 |
-| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 1 | 31 | 0 |
+| [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 9 | 0 | 0 |
 | [Firefox (bugzilla.mozilla.org)](#firefox-bugzillamozillaorg) | AI allowed with rules |  | 2 | 0 | 0 |
 | [KDE junior jobs (bugs.kde.org)](#kde-junior-jobs-bugskdeorg) | No AI policy found |  | 7 | 0 | 0 |
 | [horizon (launchpad.net)](#horizon-launchpadnet) | AI disclosure required |  | 0 | 5 | 1 |
 | [neutron (launchpad.net)](#neutron-launchpadnet) | AI disclosure required |  | 6 | 0 | 0 |
-| [Apache newcomer bugs (issues.apache.org/jira)](#apache-newcomer-bugs-issuesapacheorgjira) | AI allowed with rules |  | 8 | 0 | 0 |
-| [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 48 (all) | 6 | 0 | 0 |
+| [GNOME/gnome-calendar (gitlab.gnome.org)](#gnomegnome-calendar-gitlabgnomeorg) | Forbids AI | 45 (all) | 6 | 0 | 0 |
+| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 9 | 1 |
+| [inkscape/inbox (gitlab.com)](#inkscapeinbox-gitlabcom) | No AI policy found | 0 (all) | 1 | 26 | 0 |
 | [GNOME/gnome-text-editor (gitlab.gnome.org)](#gnomegnome-text-editor-gitlabgnomeorg) | No AI policy found | 7 (all) | 4 | 11 | 1 |
-| [KAFKA (issues.apache.org/jira)](#kafka-issuesapacheorgjira) | AI allowed with rules |  | 0 | 7 | 2 |
 | [Codeberg/pages-server (codeberg.org)](#codebergpages-server-codebergorg) | No AI policy found | 0 (all) | 1 | 12 | 0 |
-
-## forgejo/forgejo (codeberg.org)
-
-**AI policy: forbids ai.** The project asks for contributions made without AI tools.
-
-> Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on large language models (LLM), diffusion models, or similar technology (often called "AI").  
-> from [CONTRIBUTING.md line 7](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L7)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 88 | easy (marked good first issue by the project) | [#15127 bug: API: DELETE /repos/{owner}/{repo}/issues/{index}/labels/{id} returns 422 for an organization label given by id](https://codeberg.org/forgejo/forgejo/issues/15127) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 84 | easy (marked good first issue by the project) | [#14742 bug: nil pointer panic in viewPullFiles when the client disconnects on a merged PR's commit page](https://codeberg.org/forgejo/forgejo/issues/14742) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 80 | easy (marked good first issue by the project) | [#14727 bug: ACCOUNT_LINKING auto not possible with 2FA on login](https://codeberg.org/forgejo/forgejo/issues/14727) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 weeks |
-| 80 | easy (marked good first issue by the project) | [#10215 bug: Rootless Docker image does not respect FORGEJO_WORK_DIR](https://codeberg.org/forgejo/forgejo/issues/10215) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, has steps to reproduce |
-| 76 | easy (marked good first issue by the project) | [#14242 bug: When deleting a repository, if the value entered in the confirmation string is incorrect, the name up at the top of the settings page is incorrectly highlighted as the problem](https://codeberg.org/forgejo/forgejo/issues/14242) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 months |
-| 72 | easy (marked good first issue by the project) | [#14402 bug: log_test.go tests complain about Colorize flag when go test is run from the terminal](https://codeberg.org/forgejo/forgejo/issues/14402) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 6 months |
-| 72 | easy (marked good first issue by the project) | [#12198 bug: "Search runners" filter is reset when runner is deleted](https://codeberg.org/forgejo/forgejo/issues/12198) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 6 months |
-| 71 | easy (marked good first issue by the project) | [#13969 bug: invalid user mapping in commit filter](https://codeberg.org/forgejo/forgejo/issues/13969) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, active in the last 2 months |
-| 70 | easy (marked good first issue by the project) | [#12017 bug: Checkbox gets over Arabic Text in Issues Description](https://codeberg.org/forgejo/forgejo/issues/12017) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, 2 comments |
-| 70 | easy (marked good first issue by the project) | [#11861 bug: Fatal crash in dump on new installation without repositories (11.0.11 LTS)](https://codeberg.org/forgejo/forgejo/issues/11861) | labelled bug/confirmed, maintainers marked it bug/confirmed, labelled good first issue, 0 comments |
-
-Hidden: 18 are not bug reports, 3 have an open PR, 1 is claimed.
+| [forgejo/forgejo](https://codeberg.org) | could not scan | | | | |
 
 ## Core (bugzilla.mozilla.org)
 
@@ -62,10 +40,10 @@ Hidden: 18 are not bug reports, 3 have an open PR, 1 is claimed.
 | 73 | easy (marked good-first-bug by the project, a mentor offered to help) | [bug 2106863 servo_arc: ArcUnion::drop writes the refcount through a pointer derived from &T (Miri, Tree Borrows)](https://bugzilla.mozilla.org/show_bug.cgi?id=2106863) | filed as a defect, status is Confirmed, has steps to reproduce, active in the last 2 weeks |
 | 68 | easy (marked good-first-bug by the project) | [bug 1901224 Videos pausing with bluetooth headphones (Bose 45)](https://bugzilla.mozilla.org/show_bug.cgi?id=1901224) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
 | 68 | easy (marked good-first-bug by the project, a mentor offered to help) | [bug 1399580 When aria-haspopup contains an unrecognized value, it should be exposed as false; not true](https://bugzilla.mozilla.org/show_bug.cgi?id=1399580) | old claim, filed as a defect, status is Confirmed, has steps to reproduce, old claim with no PR since, ask before starting |
-| 65 | easy (marked good-first-bug by the project) | [bug 2013678 Typo in custom_properties.rs](https://bugzilla.mozilla.org/show_bug.cgi?id=2013678) | filed as a defect, status is Confirmed, active in the last 2 weeks, 3 comments |
 | 65 | easy (marked good-first-bug by the project) | [bug 1979581 navigator.maxTouchPoints incorrectly returns 256 on a desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=1979581) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
 | 63 | easy (marked good-first-bug by the project) | [bug 1976403 YouTube videos intermittently looping (playing from the start on reaching end of video)](https://bugzilla.mozilla.org/show_bug.cgi?id=1976403) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
 | 63 | easy (marked good-first-bug by the project) | [bug 1509860 Webm clusters ignored with mediasource API](https://bugzilla.mozilla.org/show_bug.cgi?id=1509860) | filed as a defect, status is Confirmed, has steps to reproduce, other people hit it too |
+| 61 | easy (marked good-first-bug by the project) | [bug 2013678 Typo in custom_properties.rs](https://bugzilla.mozilla.org/show_bug.cgi?id=2013678) | filed as a defect, status is Confirmed, active in the last 2 months, 3 comments |
 
 Hidden: 57 are not bug reports, 15 have a patch or linked fix, 5 are claimed, 2 are closed off by labels.
 
@@ -76,38 +54,38 @@ Hidden: 57 are not bug reports, 15 have a patch or linked fix, 5 are claimed, 2 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
 | 78 | normal? (clear steps to reproduce) | [bug 525106 PDF file shows up as black with corrupted graphics](https://bugs.kde.org/show_bug.cgi?id=525106) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
+| 73 | normal? (clear steps to reproduce) | [bug 529292 Okular triggers systemd automount units if history file is located on an automount](https://bugs.kde.org/show_bug.cgi?id=529292) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
 | 73 | normal? (clear steps to reproduce, open for 8 years) | [bug 398113 Go to page links work erratically](https://bugs.kde.org/show_bug.cgi?id=398113) | filed as a bug, maintainers marked it triaged, has steps to reproduce, active in the last 2 weeks |
-| 69 | normal? (clear steps to reproduce) | [bug 529949 after saving document stamp cannot be moved](https://bugs.kde.org/show_bug.cgi?id=529949) | filed as a bug, status is Confirmed, has steps to reproduce, active in the last 2 months |
 | 63 | normal? (clear steps to reproduce) | [bug 516632 Okular does not open PDF files in mounted cifs file system.](https://bugs.kde.org/show_bug.cgi?id=516632) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
 | 63 | normal? (clear steps to reproduce, 18 comments, long thread) | [bug 443882 popup menu of highlighted text does not appear on right click in text selection mode](https://bugs.kde.org/show_bug.cgi?id=443882) | filed as a bug, status is Confirmed, has steps to reproduce, other people hit it too |
-| 59 | normal? (clear steps to reproduce) | [bug 529112 Okular repeatedly reloads unchanged PDF files on NFS4 home directory](https://bugs.kde.org/show_bug.cgi?id=529112) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, other people hit it too |
 | 58 | normal? (clear steps to reproduce) | [bug 531079 PDF signature issued by AC FNMT Usuarios reports "cryptographically invalid" and unverified in Okular despite valid AutoFirma check](https://bugs.kde.org/show_bug.cgi?id=531079) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [bug 531025 Highlight comment didn't show up with thumbnail view enable](https://bugs.kde.org/show_bug.cgi?id=531025) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [bug 530906 Okular PDF view freezes when pinch-zooming with a touchpad around 132% zoom](https://bugs.kde.org/show_bug.cgi?id=530906) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 | 58 | normal? (clear steps to reproduce) | [bug 530882 Arabic RTL Text Handling Is Broken in PDFs — Copying, Selection, Search, and Annotations Fail](https://bugs.kde.org/show_bug.cgi?id=530882) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
+| 58 | normal? (clear steps to reproduce) | [bug 530866 All Annotations Disappear After Using Yellow Highlighter on DJVU file](https://bugs.kde.org/show_bug.cgi?id=530866) | filed as a bug, not triaged yet (status is Unconfirmed), has steps to reproduce, active in the last 2 weeks |
 
 Hidden: 9 are not bug reports, 5 are assigned, 1 is claimed, 1 has a patch or linked fix.
 
-## inkscape/inbox (gitlab.com)
+## Apache newcomer bugs (issues.apache.org/jira)
 
-**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
+> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
 
 | Score | Difficulty | Issue | Why |
 |---|---|---|---|
-| 71 | normal? (clear steps to reproduce, crash with a stack trace to start from) | [#13315 values with inf/-inf crash optimized SVG export](https://gitlab.com/inkscape/inbox/-/work_items/13315) | labelled crash, has steps to reproduce, has an error log or stack trace, active in the last 2 weeks |
-| 63 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14196 Regression in 1.5 / PDF export: Images outside the media box are needlessly exported](https://gitlab.com/inkscape/inbox/-/work_items/14196) | labelled regression, has steps to reproduce, active in the last 2 weeks, 1 comment |
-| 63 | normal? (clear steps to reproduce) | [#14195 Corners LPE handles do not appear after reopening](https://gitlab.com/inkscape/inbox/-/work_items/14195) | labelled bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14186 Mirror line remains visible after path is undone and causes a crash](https://gitlab.com/inkscape/inbox/-/work_items/14186) | labelled crash, has steps to reproduce, active in the last 2 weeks, 0 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#14164 DVD Cover template silently crashes Inkscape on open.](https://gitlab.com/inkscape/inbox/-/work_items/14164) | labelled crash, has steps to reproduce, active in the last 2 weeks, 3 comments |
-| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12540 Program crashes when trying to work with copied text](https://gitlab.com/inkscape/inbox/-/work_items/12540) | labelled crash, has steps to reproduce, active in the last 2 weeks, 2 comments |
-| 58 | normal? (clear steps to reproduce) | [#14171 The Power Stroke path effect behaves like the Fill Between Many](https://gitlab.com/inkscape/inbox/-/work_items/14171) | labelled crash, has steps to reproduce, active in the last 2 weeks |
-| 58 | normal? (clear steps to reproduce, a crash in one known place) | [#12369 Inkscape crashes after duplicating a element in a window opened from a now closed window](https://gitlab.com/inkscape/inbox/-/work_items/12369) | labelled crash, has steps to reproduce, active in the last 2 weeks |
-| 55 | normal? (a crash in one known place) | [#14194 inkscape 1.5 crash](https://gitlab.com/inkscape/inbox/-/work_items/14194) | labelled crash, active in the last 2 weeks, 0 comments |
-| 53 | normal? (regression, may need bisecting, clear steps to reproduce) | [#14190 1.5 regression: EXIF orientation is ignored (as it was before 1.4)](https://gitlab.com/inkscape/inbox/-/work_items/14190) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 73 | easy (marked beginner by the project) | [FINERACT-3811 Loan collateral: value and description are lost on create, and type and value are ignored on update](https://issues.apache.org/jira/browse/FINERACT-3811) | filed as a Bug, labelled beginner, has steps to reproduce, active in the last 2 weeks |
+| 73 | easy (marked beginner by the project) | [FINERACT-3810 GET /centers/{centerId}/meetings/template fails with HTTP 500 on PostgreSQL](https://issues.apache.org/jira/browse/FINERACT-3810) | filed as a Bug, labelled beginner, has steps to reproduce, active in the last 2 weeks |
+| 65 | easy (marked beginner by the project) | [MINIFICPP-2853 ClassLoaderImpl::instantiateRaw: may leak obj if filter throws](https://issues.apache.org/jira/browse/MINIFICPP-2853) | filed as a Bug, labelled beginner, active in the last 2 weeks, 0 comments |
+| 54 | easy (marked newbie by the project) | [PHOENIX-1938 Like operator should throw proper exception when it is used with data type other then Varcahr and Char](https://issues.apache.org/jira/browse/PHOENIX-1938) | filed as a Bug, has an error log or stack trace, active in the last 2 months |
+| 51 | easy (marked newbie by the project) | [IMPALA-15812 statestored, catalogd and admissiond fail to start with --tcmalloc_aggressive_memory_decommit=false](https://issues.apache.org/jira/browse/IMPALA-15812) | filed as a Bug, active in the last 2 months, 0 comments |
+| 47 | easy (marked newbie by the project) | [IMPALA-15610 [tools] Devcontainer Aliases Hide Return Code](https://issues.apache.org/jira/browse/IMPALA-15610) | filed as a Bug, active in the last 6 months, 0 comments |
+| 42 | easy (marked newbie by the project) | [IGNITE-14179 The GridDhtTxFinishFuture  has the redundant interface declaration 'GridCacheFuture<IgniteInternalTx>'](https://issues.apache.org/jira/browse/IGNITE-14179) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
+| 42 | easy (marked newbie by the project) | [IGNITE-5046 TcpDiscoverySpi.toString() method miss some fields.](https://issues.apache.org/jira/browse/IGNITE-5046) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
+| 42 | easy (marked newbie by the project) | [KAFKA-4094 Fix importance labels for Kafka Server config](https://issues.apache.org/jira/browse/KAFKA-4094) | filed as a Bug, active in the last 6 months |
 
-Hidden: 7 are not bug reports, 1 is closed off by labels.
-
-Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
+Hidden: 10 have an open PR, 9 are claimed, 8 are assigned, 4 have a patch or linked fix.
 
 ## Firefox (bugzilla.mozilla.org)
 
@@ -178,26 +156,6 @@ Hidden: 33 are assigned, 1 is not a bug report.
 
 Hidden: 2 are not bug reports, 2 are assigned.
 
-## Apache newcomer bugs (issues.apache.org/jira)
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
-> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 65 | easy (marked beginner by the project) | [MINIFICPP-2853 ClassLoaderImpl::instantiateRaw: may leak obj if filter throws](https://issues.apache.org/jira/browse/MINIFICPP-2853) | filed as a Bug, labelled beginner, active in the last 2 weeks, 0 comments |
-| 54 | easy (marked newbie by the project) | [PHOENIX-1938 Like operator should throw proper exception when it is used with data type other then Varcahr and Char](https://issues.apache.org/jira/browse/PHOENIX-1938) | filed as a Bug, has an error log or stack trace, active in the last 2 months |
-| 51 | easy (marked starter by the project) | [FLINK-41477 Overload resolution for overlapping signatures changes between JVM runs](https://issues.apache.org/jira/browse/FLINK-41477) | filed as a Bug, active in the last 2 months, 0 comments |
-| 51 | easy (marked newbie by the project) | [IMPALA-15812 statestored, catalogd and admissiond fail to start with --tcmalloc_aggressive_memory_decommit=false](https://issues.apache.org/jira/browse/IMPALA-15812) | filed as a Bug, active in the last 2 months, 0 comments |
-| 47 | easy (marked newbie by the project) | [IMPALA-15610 [tools] Devcontainer Aliases Hide Return Code](https://issues.apache.org/jira/browse/IMPALA-15610) | filed as a Bug, active in the last 6 months, 0 comments |
-| 42 | easy (marked newbie by the project) | [IGNITE-14179 The GridDhtTxFinishFuture  has the redundant interface declaration 'GridCacheFuture<IgniteInternalTx>'](https://issues.apache.org/jira/browse/IGNITE-14179) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
-| 42 | easy (marked newbie by the project) | [IGNITE-5046 TcpDiscoverySpi.toString() method miss some fields.](https://issues.apache.org/jira/browse/IGNITE-5046) | old claim, filed as a Bug, old claim with no PR since, ask before starting, active in the last 6 months |
-| 42 | easy (marked newbie by the project) | [KAFKA-4094 Fix importance labels for Kafka Server config](https://issues.apache.org/jira/browse/KAFKA-4094) | filed as a Bug, active in the last 6 months |
-
-Hidden: 11 are claimed, 9 have an open PR, 8 are assigned, 4 have a patch or linked fix.
-
 ## GNOME/gnome-calendar (gitlab.gnome.org)
 
 **AI policy: forbids ai.** The project asks for contributions made without AI tools.
@@ -221,6 +179,49 @@ Hidden: 25 are not bug reports, 5 are assigned, 4 have an open PR.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
 
+## KAFKA (issues.apache.org/jira)
+
+**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
+
+> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
+> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (clear steps to reproduce, open for 4 years) | [KAFKA-13994 Incorrect quota calculation due to a bug](https://issues.apache.org/jira/browse/KAFKA-13994) | filed as a Bug, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21953 ResponseJoinProcessorSupplier hashes left value using incoming response headers instead of left stored headers](https://issues.apache.org/jira/browse/KAFKA-21953) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21951 DynamicBrokerConfig mutates dynamic config maps before reconfiguration validation succeeds](https://issues.apache.org/jira/browse/KAFKA-21951) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21944 RemoveRaftVoter returns VOTER_NOT_FOUND instead of INVALID_REQUEST when removing the only voter (KIP-853)](https://issues.apache.org/jira/browse/KAFKA-21944) | filed as a Bug, active in the last 2 weeks, 1 comment |
+| 55 | hard? (concurrency or race condition) | [KAFKA-21941 ListOffsets returns UNKNOWN_SERVER_ERROR when the task queue of the remote log reader thread pool is full](https://issues.apache.org/jira/browse/KAFKA-21941) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21931 kafka-topics create rejects valid empty config values and drops trailing equals signs](https://issues.apache.org/jira/browse/KAFKA-21931) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-21897 Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it](https://issues.apache.org/jira/browse/KAFKA-21897) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (a single bug with no special signs) | [KAFKA-17130 Connect workers do not properly ensure group membership before responding to health checks](https://issues.apache.org/jira/browse/KAFKA-17130) | filed as a Bug, active in the last 2 weeks, 0 comments |
+| 55 | normal? (open for 8 years) | [KAFKA-7491 Kafka streams and Kafka streams test utils have split packages](https://issues.apache.org/jira/browse/KAFKA-7491) | filed as a Bug, other people hit it too, active in the last 2 weeks |
+| 50 | normal? (a single bug with no special signs) | [KAFKA-21363 Streams EOS: member cut off from the group coordinator keeps committing punctuator writes unfenced, and its store diverges from the changelog after a clean restart](https://issues.apache.org/jira/browse/KAFKA-21363) | filed as a Bug, active in the last 2 weeks |
+
+Hidden: 16 are assigned, 12 are claimed, 2 have a patch or linked fix.
+
+## inkscape/inbox (gitlab.com)
+
+**AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
+
+| Score | Difficulty | Issue | Why |
+|---|---|---|---|
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12646 Inkscape crashes if I move an object with arrowkeys a lot at once then click ctrl + z](https://gitlab.com/inkscape/inbox/-/work_items/12646) | labelled crash, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12540 Program crashes when trying to work with copied text](https://gitlab.com/inkscape/inbox/-/work_items/12540) | labelled crash, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 63 | normal? (clear steps to reproduce, a crash in one known place) | [#12536 Crash when resizing fill and stroke dialog vertically](https://gitlab.com/inkscape/inbox/-/work_items/12536) | labelled crash, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#14204 Inkscape 1.4.4 ARM64: CLI launch aborts in macOS application registration / GTK Quartz display initialisation](https://gitlab.com/inkscape/inbox/-/work_items/14204) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#14202 [UTF-8 support] WINDOWS: Non-ASCII paths cause EMF/WMF import failures and incorrect PNG/JPEG scaling](https://gitlab.com/inkscape/inbox/-/work_items/14202) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | normal? (clear steps to reproduce) | [#14188 Trace Bitmap → Pixel art (Voronoi) — UI unresponsive for 50+ hours during path insertion](https://gitlab.com/inkscape/inbox/-/work_items/14188) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce) | [#13222 Previous selection's inkscape:export-filename can set the directory for exporting whole page](https://gitlab.com/inkscape/inbox/-/work_items/13222) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 2 comments |
+| 53 | normal? (clear steps to reproduce) | [#13052 Menus don't display shortcut hints - MacOS](https://gitlab.com/inkscape/inbox/-/work_items/13052) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+| 53 | normal? (clear steps to reproduce) | [#12832 Font Family Dropdown only shows if on left monitor](https://gitlab.com/inkscape/inbox/-/work_items/12832) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 1 comment |
+| 53 | easy? (small text, docs or message change, clear steps to reproduce) | [#12704 Opening raster files straight from Windows opens inkscape with the default grey background colour.](https://gitlab.com/inkscape/inbox/-/work_items/12704) | filed with a bug template, has steps to reproduce, active in the last 2 weeks, 0 comments |
+
+Hidden: 10 are not bug reports, 3 are closed off by labels.
+
+Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
+
 ## GNOME/gnome-text-editor (gitlab.gnome.org)
 
 **AI policy: no ai policy found.** Nothing about AI was found in the contribution docs. Read them anyway.
@@ -241,27 +242,6 @@ Note: comments were not read (this GitLab shows them only with a token), so clai
 Hidden: 15 are not bug reports, 4 have an open PR.
 
 Note: comments were not read (this GitLab shows them only with a token), so claims may be missed.
-
-## KAFKA (issues.apache.org/jira)
-
-**AI policy: ai allowed with rules.** AI help is allowed if you review, understand and test the work yourself.
-
-> Given the above, code generated in whole or in part using AI can be contributed if the contributor ensures that:  
-> from [Apache Software Foundation policy (curated)](https://www.apache.org/legal/generative-tooling.html)
-
-| Score | Difficulty | Issue | Why |
-|---|---|---|---|
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21953 ResponseJoinProcessorSupplier hashes left value using incoming response headers instead of left stored headers](https://issues.apache.org/jira/browse/KAFKA-21953) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21951 DynamicBrokerConfig mutates dynamic config maps before reconfiguration validation succeeds](https://issues.apache.org/jira/browse/KAFKA-21951) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21944 RemoveRaftVoter returns VOTER_NOT_FOUND instead of INVALID_REQUEST when removing the only voter (KIP-853)](https://issues.apache.org/jira/browse/KAFKA-21944) | filed as a Bug, active in the last 2 weeks, 1 comment |
-| 55 | hard? (concurrency or race condition) | [KAFKA-21941 ListOffsets returns UNKNOWN_SERVER_ERROR when the task queue of the remote log reader thread pool is full](https://issues.apache.org/jira/browse/KAFKA-21941) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21931 kafka-topics create rejects valid empty config values and drops trailing equals signs](https://issues.apache.org/jira/browse/KAFKA-21931) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | hard? (concurrency or race condition) | [KAFKA-21898 Streams group: the stream thread dies if the member is fenced while a restored task fetches its committed offsets](https://issues.apache.org/jira/browse/KAFKA-21898) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (a single bug with no special signs) | [KAFKA-21897 Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it](https://issues.apache.org/jira/browse/KAFKA-21897) | filed as a Bug, active in the last 2 weeks, 0 comments |
-| 55 | normal? (open for 8 years) | [KAFKA-7491 Kafka streams and Kafka streams test utils have split packages](https://issues.apache.org/jira/browse/KAFKA-7491) | filed as a Bug, other people hit it too, active in the last 2 weeks |
-| 50 | normal? (a single bug with no special signs) | [KAFKA-21363 Streams EOS: member cut off from the group coordinator keeps committing punctuator writes unfenced, and its store diverges from the changelog after a clean restart](https://issues.apache.org/jira/browse/KAFKA-21363) | filed as a Bug, active in the last 2 weeks |
-
-Hidden: 16 are assigned, 13 are claimed, 2 have a patch or linked fix.
 
 ## Codeberg/pages-server (codeberg.org)
 
