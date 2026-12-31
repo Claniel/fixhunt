@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-30T12:52:20Z",
+  "generated": "2026-12-31T13:09:03Z",
   "source": "the newcomers preset",
   "preset": "newcomers",
   "settings": {
@@ -25,10 +25,10 @@
       "pushed": "2026-12-29",
       "health": {
         "what": "MRs",
-        "merged_prs_90d": 45,
+        "merged_prs_90d": 44,
         "outside_prs_90d": null,
         "authors": 9,
-        "sampled": 45
+        "sampled": 44
       },
       "policy": {
         "label": "forbids",
@@ -830,7 +830,7 @@
       "stars": 47,
       "language": null,
       "archived": false,
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "health": {
         "what": "MRs",
         "merged_prs_90d": 0,
@@ -852,6 +852,73 @@
       "open_issues": 40,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "#14214",
+          "number": 14214,
+          "title": "Error on launch attempt ** INFO (recursed): found resource file 'dialog-crash.glade' in system directory",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14214",
+          "labels": [
+            "crash",
+            "needs triaging",
+            "preferences"
+          ],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled crash",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#14196",
+          "number": 14196,
+          "title": "Regression in 1.5 / PDF export: Images outside the media box are needlessly exported",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14196",
+          "labels": [
+            "PDF",
+            "needs triaging",
+            "regression",
+            "save+export"
+          ],
+          "created": "2026-12-28",
+          "updated": "2026-12-30",
+          "comments": 2,
+          "score": 63,
+          "reasons": [
+            "labelled regression",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#12646",
           "number": 12646,
@@ -889,82 +956,55 @@
           }
         },
         {
-          "ref": "#12540",
-          "number": 12540,
-          "title": "Program crashes when trying to work with copied text",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12540",
+          "ref": "#14211",
+          "number": 14211,
+          "title": "--export-latex and --export-text-to-path persist into later command-line exports (v1.5 alpha)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14211",
           "labels": [
-            "crash",
-            "needs testing",
-            "text"
+            "LaTeX",
+            "PDF",
+            "UX",
+            "command line interface (CLI)",
+            "needs triaging",
+            "preferences",
+            "save+export"
           ],
-          "created": "2025-08-04",
-          "updated": "2026-12-29",
-          "comments": 2,
-          "score": 63,
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 3,
+          "score": 53,
           "reasons": [
-            "labelled crash",
+            "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "2 comments"
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
           "claim": null,
           "skip": null,
           "difficulty": {
-            "level": "normal",
+            "level": "easy",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
+              "described as a small change",
+              "clear steps to reproduce"
             ]
           }
         },
         {
-          "ref": "#12536",
-          "number": 12536,
-          "title": "Crash when resizing fill and stroke dialog vertically",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12536",
+          "ref": "#14210",
+          "number": 14210,
+          "title": "PDF export ignores an empty clipPath (v1.5 alpha)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14210",
           "labels": [
-            "OS::Windows",
-            "crash",
-            "needs triaging"
+            "PDF",
+            "clipping",
+            "needs triaging",
+            "save+export"
           ],
-          "created": "2025-08-02",
-          "updated": "2026-12-29",
-          "comments": 1,
-          "score": 63,
-          "reasons": [
-            "labelled crash",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "#14204",
-          "number": 14204,
-          "title": "Inkscape 1.4.4 ARM64: CLI launch aborts in macOS application registration / GTK Quartz display initialisation",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14204",
-          "labels": [
-            "OS::macOS",
-            "needs triaging"
-          ],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -986,23 +1026,91 @@
           }
         },
         {
-          "ref": "#14202",
-          "number": 14202,
-          "title": "[UTF-8 support] WINDOWS: Non-ASCII paths cause EMF/WMF import failures and incorrect PNG/JPEG scaling",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14202",
+          "ref": "#14209",
+          "number": 14209,
+          "title": "PDF export ignores a clipPath whose content is inside a group (v1.5 alpha)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14209",
           "labels": [
+            "PDF",
+            "clipping",
             "needs triaging",
-            "open+import"
+            "save+export"
           ],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
-          "comments": 1,
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
           "score": 53,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "1 comment"
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14207",
+          "number": 14207,
+          "title": "PDF export uses the first face of a .ttc font collection (v1.5 alpha)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14207",
+          "labels": [
+            "PDF",
+            "needs triaging",
+            "save+export",
+            "text"
+          ],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14205",
+          "number": 14205,
+          "title": "Opening multiple SVGs in Windows through Explorer no longer opens in new tabs (v1.5 alpha)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14205",
+          "labels": [
+            "Document Tabs",
+            "OS::Windows",
+            "needs triaging",
+            "open+import"
+          ],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 3,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "3 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1050,6 +1158,39 @@
           }
         },
         {
+          "ref": "#14173",
+          "number": 14173,
+          "title": "Regression: Small (or colormapped?) embedded images not shown in PDF in 1.5",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14173",
+          "labels": [
+            "PDF",
+            "needs triaging",
+            "save+export"
+          ],
+          "created": "2026-12-21",
+          "updated": "2026-12-30",
+          "comments": 2,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#13222",
           "number": 13222,
           "title": "Previous selection's inkscape:export-filename can set the directory for exporting whole page",
@@ -1081,17 +1222,18 @@
           }
         },
         {
-          "ref": "#13052",
-          "number": 13052,
-          "title": "Menus don't display shortcut hints - MacOS",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/13052",
+          "ref": "#12955",
+          "number": 12955,
+          "title": "Drag and Drop to add new svg to file not working",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12955",
           "labels": [
-            "Menus",
-            "OS::macOS",
-            "needs triaging"
+            "Drag and Drop",
+            "OS::Windows",
+            "needs triaging",
+            "open+import"
           ],
-          "created": "2025-12-19",
-          "updated": "2026-12-29",
+          "created": "2025-11-28",
+          "updated": "2026-12-31",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1099,39 +1241,6 @@
             "has steps to reproduce",
             "active in the last 2 weeks",
             "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12832",
-          "number": 12832,
-          "title": "Font Family Dropdown only shows if on left monitor",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12832",
-          "labels": [
-            "HiDPI",
-            "OS::Linux",
-            "Tool::Text",
-            "needs triaging"
-          ],
-          "created": "2025-08-08",
-          "updated": "2026-12-29",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1305,82 +1414,16 @@
           }
         },
         {
-          "ref": "#12551",
-          "number": 12551,
-          "title": "Move action not added to Undo History if cursor leaves Canvas",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12551",
+          "ref": "#12548",
+          "number": 12548,
+          "title": "Unicode control characters in exported SVG",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12548",
           "labels": [
-            "Tool::Select",
-            "canvas",
-            "needs triaging",
-            "undo / redo"
-          ],
-          "created": "2025-08-09",
-          "updated": "2026-12-29",
-          "comments": 1,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12412",
-          "number": 12412,
-          "title": "Pattern-fill missing from CLI PNG export of SVG <use>-ing another SVG with pattern-fill.",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12412",
-          "labels": [
-            "Patterns",
-            "command line interface (CLI)",
             "needs triaging",
             "save+export"
           ],
-          "created": "2025-06-22",
-          "updated": "2026-12-29",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12328",
-          "number": 12328,
-          "title": "fontconfig gets misconfigured when using an account with special characters",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12328",
-          "labels": [
-            "needs triaging",
-            "preferences"
-          ],
-          "created": "2025-06-03",
-          "updated": "2026-12-29",
+          "created": "2025-08-07",
+          "updated": "2026-12-30",
           "comments": 0,
           "score": 53,
           "reasons": [
@@ -1432,38 +1475,6 @@
             "reasons": [
               "hard to reproduce",
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#12344",
-          "number": 12344,
-          "title": "Undo broken when editing Shapes using keyboard",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12344",
-          "labels": [
-            "Input::Keyboard",
-            "Tool::Rectangles",
-            "bug",
-            "needs testing",
-            "undo / redo"
-          ],
-          "created": "2025-06-07",
-          "updated": "2026-12-29",
-          "comments": 7,
-          "score": 50,
-          "reasons": [
-            "labelled bug",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
             ]
           }
         },
@@ -1531,6 +1542,38 @@
           }
         },
         {
+          "ref": "#14071",
+          "number": 14071,
+          "title": "1.5dev: Measure tool - (Shift)clicking on an angle does not work as advertised",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14071",
+          "labels": [
+            "Tool::Measurements",
+            "UX",
+            "canvas",
+            "needs testing"
+          ],
+          "created": "2026-11-28",
+          "updated": "2026-12-30",
+          "comments": 4,
+          "score": 48,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#13021",
           "number": 13021,
           "title": "Inkscape crashes on opening, trying to draw paths, anytime I try to work.",
@@ -1565,24 +1608,25 @@
           }
         },
         {
-          "ref": "#12534",
-          "number": 12534,
-          "title": "Document Properties window off screen",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12534",
+          "ref": "#12563",
+          "number": 12563,
+          "title": "inkscape crash when using path effect taper",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12563",
           "labels": [
-            "Dialog::Document Properties",
-            "Multi-Monitor",
-            "OS::Windows",
-            "needs testing"
+            "crash",
+            "live path effects (LPE)",
+            "needs info"
           ],
-          "created": "2025-08-02",
-          "updated": "2026-12-29",
-          "comments": 5,
+          "created": "2025-08-12",
+          "updated": "2026-12-30",
+          "comments": 1,
           "score": 48,
           "reasons": [
-            "filed with a bug template",
+            "labelled crash",
+            "waiting on the reporter (needs info)",
             "has steps to reproduce",
-            "active in the last 2 weeks"
+            "active in the last 2 weeks",
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1592,7 +1636,8 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
+              "clear steps to reproduce",
+              "a crash in one known place"
             ]
           }
         },
@@ -1631,23 +1676,54 @@
           }
         },
         {
-          "ref": "#12369",
-          "number": 12369,
-          "title": "Inkscape crashes after duplicating a element in a window opened from a now closed window",
-          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12369",
+          "ref": "#14160",
+          "number": 14160,
+          "title": "Crash when trying to save a PDF (with some non-printable Unicode glyph)",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14160",
           "labels": [
-            "Dialog::Layers",
+            "PDF",
             "crash",
-            "needs info",
-            "open+import"
+            "needs reproducibility"
           ],
-          "created": "2025-06-11",
+          "created": "2026-12-18",
           "updated": "2026-12-30",
-          "comments": 9,
+          "comments": 5,
           "score": 43,
           "reasons": [
             "labelled crash",
-            "waiting on the reporter (needs info)",
+            "waiting on the reporter (needs reproducibility)",
+            "has steps to reproduce",
+            "active in the last 2 weeks"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
+          "ref": "#12177",
+          "number": 12177,
+          "title": "Crash when opening a .emf file",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/12177",
+          "labels": [
+            "crash",
+            "needs reproducibility"
+          ],
+          "created": "2025-05-12",
+          "updated": "2026-12-31",
+          "comments": 4,
+          "score": 43,
+          "reasons": [
+            "labelled crash",
+            "waiting on the reporter (needs reproducibility)",
             "has steps to reproduce",
             "active in the last 2 weeks"
           ],
@@ -1699,6 +1775,37 @@
           }
         },
         {
+          "ref": "#14215",
+          "number": 14215,
+          "title": "crashing while opening",
+          "url": "https://gitlab.com/inkscape/inbox/-/work_items/14215",
+          "labels": [
+            "crash",
+            "needs info"
+          ],
+          "created": "2024-11-29",
+          "updated": "2026-12-31",
+          "comments": 3,
+          "score": 40,
+          "reasons": [
+            "labelled crash",
+            "waiting on the reporter (needs info)",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "a crash in one known place"
+            ]
+          }
+        },
+        {
           "ref": "#12717",
           "number": 12717,
           "title": "Symbol dialog not displaying symbol colors as defined in definition of symbol",
@@ -1709,7 +1816,7 @@
           ],
           "created": "2025-09-18",
           "updated": "2026-12-30",
-          "comments": 9,
+          "comments": 10,
           "score": 33,
           "reasons": [
             "filed with a bug template",
@@ -1731,18 +1838,705 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 10,
-        "closed off by labels": 3
+        "not a fixable bug": 9,
+        "closed off by labels": 1
       }
     },
     {
       "source": "gitea",
       "host": "codeberg.org",
       "repo": "forgejo/forgejo",
-      "url": "https://codeberg.org",
-      "error": "codeberg.org kept failing: HTTP 504",
-      "issues": [],
-      "hidden": {}
+      "url": "https://codeberg.org/forgejo/forgejo",
+      "description": "Beyond coding. We forge.",
+      "stars": 6001,
+      "language": "Go",
+      "archived": false,
+      "pushed": "2026-12-31",
+      "health": {
+        "what": "PRs",
+        "merged_prs_90d": 28,
+        "outside_prs_90d": null,
+        "authors": 10,
+        "sampled": 50
+      },
+      "policy": {
+        "label": "forbids",
+        "title": "Forbids AI",
+        "meaning": "The project asks for contributions made without AI tools.",
+        "evidence": [
+          {
+            "file": "CONTRIBUTING.md",
+            "line": 7,
+            "text": "Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on large language models (LLM), diffusion models, or similar technology (often called \"AI\").",
+            "signal": "forbids",
+            "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L7"
+          },
+          {
+            "file": ".forgejo/pull_request_template.md",
+            "line": 17,
+            "text": "I confirm that I make this contribution in accordance with [Forgejo's AI Agreement](https://codeberg.org/forgejo/governance/src/commit/9084720dc6a7fbf1d3f358919d46bd6adfb55287/AIAgreement.md).",
+            "signal": "mentions",
+            "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/.forgejo/pull_request_template.md#L17"
+          },
+          {
+            "file": "CONTRIBUTING.md",
+            "line": 5,
+            "text": "About the Use of Coding Agents",
+            "signal": "mentions",
+            "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L5"
+          },
+          {
+            "file": "CONTRIBUTING.md",
+            "line": 7,
+            "text": "See the [AI Agreement](https://codeberg.org/forgejo/governance/src/branch/main/AIAgreement.md) for details.",
+            "signal": "mentions",
+            "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L7"
+          },
+          {
+            "file": "CONTRIBUTING.md",
+            "line": 15,
+            "text": "Please first read the relevant sections of the [Forgejo Contributor Guide](https://forgejo.org/docs/next/contributor/) and the [AI Agreement](https://codeberg.org/forgejo/governance/src/branch/main/AIAgreement.md) before submitting a pull…",
+            "signal": "mentions",
+            "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md#L15"
+          }
+        ],
+        "files_checked": [
+          ".forgejo/pull_request_template.md",
+          "CONTRIBUTING.md",
+          "https://forgejo.org/docs/next/contributor/",
+          "https://forgejo.org/docs/next/contributor/localization/"
+        ]
+      },
+      "error": null,
+      "open_issues": 1744,
+      "scanned_issues": 40,
+      "issues": [
+        {
+          "ref": "#15127",
+          "number": 15127,
+          "title": "bug: API: DELETE /repos/{owner}/{repo}/issues/{index}/labels/{id} returns 422 for an organization label given by id",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/15127",
+          "labels": [
+            "bug/confirmed",
+            "code/api",
+            "good first issue"
+          ],
+          "created": "2026-11-04",
+          "updated": "2026-12-26",
+          "comments": 1,
+          "score": 88,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#14742",
+          "number": 14742,
+          "title": "bug: nil pointer panic in viewPullFiles when the client disconnects on a merged PR's commit page",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14742",
+          "labels": [
+            "bug/confirmed",
+            "good first issue"
+          ],
+          "created": "2026-10-07",
+          "updated": "2026-11-01",
+          "comments": 0,
+          "score": 84,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 2 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#14727",
+          "number": 14727,
+          "title": "bug: ACCOUNT_LINKING auto not possible with 2FA on login",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14727",
+          "labels": [
+            "bug/confirmed",
+            "code/auth/farp",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-10-06",
+          "updated": "2026-12-28",
+          "comments": 2,
+          "score": 80,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#10215",
+          "number": 10215,
+          "title": "bug: Rootless Docker image does not respect FORGEJO_WORK_DIR",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/10215",
+          "labels": [
+            "bug/confirmed",
+            "good first issue"
+          ],
+          "created": "2025-11-23",
+          "updated": "2026-10-07",
+          "comments": 0,
+          "score": 80,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 6 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#14242",
+          "number": 14242,
+          "title": "bug: When deleting a repository, if the value entered in the confirmation string is incorrect, the name up at the top of the settings page is incorrectly highlighted as the problem",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14242",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-09-04",
+          "updated": "2026-11-03",
+          "comments": 2,
+          "score": 76,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 2 months",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#14402",
+          "number": 14402,
+          "title": "bug: log_test.go tests complain about Colorize flag when go test is run from the terminal",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14402",
+          "labels": [
+            "bug/confirmed",
+            "good first issue"
+          ],
+          "created": "2026-09-18",
+          "updated": "2026-09-23",
+          "comments": 0,
+          "score": 72,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 6 months",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#13969",
+          "number": 13969,
+          "title": "bug: invalid user mapping in commit filter",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/13969",
+          "labels": [
+            "bug/confirmed",
+            "good first issue"
+          ],
+          "created": "2026-08-18",
+          "updated": "2026-12-01",
+          "comments": 4,
+          "score": 71,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 2 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#12198",
+          "number": 12198,
+          "title": "bug: \"Search runners\" filter is reset when runner is deleted",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/12198",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-04-20",
+          "updated": "2026-07-02",
+          "comments": 1,
+          "score": 70,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#12017",
+          "number": 12017,
+          "title": "bug: Checkbox gets over Arabic Text in Issues Description",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/12017",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-04-07",
+          "updated": "2026-04-14",
+          "comments": 2,
+          "score": 70,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#11861",
+          "number": 11861,
+          "title": "bug: Fatal crash in dump on new installation without repositories (11.0.11 LTS)",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/11861",
+          "labels": [
+            "bug/confirmed",
+            "Gain/Nice to have",
+            "good first issue"
+          ],
+          "created": "2026-03-28",
+          "updated": "2026-05-31",
+          "comments": 0,
+          "score": 70,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#10961",
+          "number": 10961,
+          "title": "bug: Issue template validation does not work on dropdowns",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/10961",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-01-21",
+          "updated": "2026-01-25",
+          "comments": 3,
+          "score": 70,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#12813",
+          "number": 12813,
+          "title": "public starred (and normal) repository count includes private repositories both with API and UI",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/12813",
+          "labels": [
+            "bug/confirmed",
+            "code/api",
+            "forgejo/ui",
+            "good first issue",
+            "impact/small",
+            "problem"
+          ],
+          "created": "2026-05-29",
+          "updated": "2026-10-22",
+          "comments": 11,
+          "score": 67,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 6 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#10117",
+          "number": 10117,
+          "title": "bug: topic name error (but it looks fine to me)",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/10117",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2025-11-14",
+          "updated": "2026-08-22",
+          "comments": 5,
+          "score": 67,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "active in the last 6 months"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#12840",
+          "number": 12840,
+          "title": "bug: RPM package registry needs special handling for source RPMs (*.src.rpm)",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/12840",
+          "labels": [
+            "bug/confirmed",
+            "code/packages",
+            "good first issue"
+          ],
+          "created": "2026-05-31",
+          "updated": "2026-06-30",
+          "comments": 4,
+          "score": 65,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#11930",
+          "number": 11930,
+          "title": "bug: New repository fork page heading has incorrect heading level",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/11930",
+          "labels": [
+            "bug/new-report",
+            "forgejo/accessibility",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-04-01",
+          "updated": "2026-12-26",
+          "comments": 0,
+          "score": 65,
+          "reasons": [
+            "labelled bug/new-report",
+            "labelled good first issue",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#11133",
+          "number": 11133,
+          "title": "bug(ui): wrong markup of commit ID within inline code in displayed commit message",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/11133",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue",
+            "impact/small"
+          ],
+          "created": "2026-02-02",
+          "updated": "2026-05-22",
+          "comments": 7,
+          "score": 65,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#10426",
+          "number": 10426,
+          "title": "bug: No scripts in NPM registry metadata",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/10426",
+          "labels": [
+            "bug/confirmed",
+            "code/packages",
+            "good first issue"
+          ],
+          "created": "2025-12-14",
+          "updated": "2025-12-29",
+          "comments": 2,
+          "score": 60,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "quiet for over a year",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#9481",
+          "number": 9481,
+          "title": "bug: Inline file preview shows wrong line span for non-existent lines",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/9481",
+          "labels": [
+            "bug/confirmed",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2025-09-30",
+          "updated": "2025-10-29",
+          "comments": 3,
+          "score": 60,
+          "reasons": [
+            "labelled bug/confirmed",
+            "maintainers marked it bug/confirmed",
+            "labelled good first issue",
+            "quiet for over a year",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        },
+        {
+          "ref": "#14200",
+          "number": 14200,
+          "title": "bug: Private member of a team can be revealed from issue assignee candidate",
+          "url": "https://codeberg.org/forgejo/forgejo/issues/14200",
+          "labels": [
+            "bug/new-report",
+            "forgejo/ui",
+            "good first issue"
+          ],
+          "created": "2026-09-01",
+          "updated": "2026-10-10",
+          "comments": 16,
+          "score": 50,
+          "reasons": [
+            "labelled bug/new-report",
+            "labelled good first issue",
+            "has steps to reproduce",
+            "active in the last 6 months",
+            "16 comments, long thread"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked good first issue by the project"
+            ]
+          }
+        }
+      ],
+      "hidden": {
+        "not a fixable bug": 18,
+        "claimed": 1,
+        "has open PR": 2
+      }
     },
     {
       "source": "gitea",
@@ -1773,6 +2567,34 @@
       "scanned_issues": 39,
       "issues": [
         {
+          "ref": "#559",
+          "number": 559,
+          "title": "Conditional requests are ignored: If-None-Match and If-Modified-Since always return 200 with the full body",
+          "url": "https://codeberg.org/Codeberg/pages-server/issues/559",
+          "labels": [],
+          "created": "2026-11-09",
+          "updated": "2026-12-31",
+          "comments": 1,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "1 comment"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
           "ref": "#272",
           "number": 272,
           "title": "HSTS preventing branch.repo.user.domain.tld subdomains from being accessed without custom domain",
@@ -1798,34 +2620,6 @@
             "explicit": false,
             "reasons": [
               "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "#559",
-          "number": 559,
-          "title": "Conditional requests are ignored: If-None-Match and If-Modified-Since always return 200 with the full body",
-          "url": "https://codeberg.org/Codeberg/pages-server/issues/559",
-          "labels": [],
-          "created": "2026-11-09",
-          "updated": "2026-11-14",
-          "comments": 1,
-          "score": 49,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
             ]
           }
         },
@@ -2172,8 +2966,8 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 26,
-      "scanned_issues": 26,
+      "open_issues": 25,
+      "scanned_issues": 25,
       "issues": [
         {
           "ref": "bug 2086098",
@@ -2235,7 +3029,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1385,
+            "days": 1386,
             "maintainer": false
           },
           "skip": null,
@@ -2250,7 +3044,7 @@
       ],
       "hidden": {
         "has patch": 6,
-        "not a fixable bug": 17,
+        "not a fixable bug": 16,
         "assigned": 1
       }
     },
@@ -2485,7 +3279,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 526,
+            "days": 527,
             "maintainer": false
           },
           "skip": null,
@@ -2828,7 +3622,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1817,
+            "days": 1818,
             "maintainer": false
           },
           "skip": null,
@@ -2896,7 +3690,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 1379,
+            "days": 1380,
             "maintainer": false
           },
           "skip": null,
@@ -2933,7 +3727,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 4003,
+            "days": 4004,
             "maintainer": false
           },
           "skip": null,
@@ -2971,7 +3765,7 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2768,
+            "days": 2769,
             "maintainer": false
           },
           "skip": null,
@@ -2995,981 +3789,19 @@
       "source": "bugzilla",
       "host": "bugs.kde.org",
       "repo": "KDE junior jobs",
-      "url": "https://bugs.kde.org/buglist.cgi?resolution=---&keywords=junior-jobs&keywords_type=anywords",
-      "description": "Bugzilla on bugs.kde.org, keywords: junior-jobs",
-      "stars": null,
-      "language": null,
-      "archived": false,
-      "pushed": "",
-      "health": null,
-      "policy": {
-        "label": "none",
-        "title": "No AI policy found",
-        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
-        "evidence": [],
-        "files_checked": [],
-        "note": "This tracker has no repository files to read, so only curated project policies are checked."
-      },
-      "error": null,
-      "open_issues": 40,
-      "scanned_issues": 40,
-      "issues": [
-        {
-          "ref": "bug 526784",
-          "number": 526784,
-          "title": "Dolphin doesn’t remember open tabs with multiple instances when the second instance is closed and reopened",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=526784",
-          "labels": [
-            "junior-jobs",
-            "regression",
-            "usability"
-          ],
-          "created": "2026-10-07",
-          "updated": "2026-11-24",
-          "comments": 5,
-          "score": 69,
-          "reasons": [
-            "labelled regression",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 522959",
-          "number": 522959,
-          "title": "Applets/widgets can unexpectedly be moved across displays using a global shortcut",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=522959",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2026-07-12",
-          "updated": "2026-11-10",
-          "comments": 4,
-          "score": 69,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 505714",
-          "number": 505714,
-          "title": "Way to delete an environment variable is unclear",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=505714",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2025-06-17",
-          "updated": "2026-11-07",
-          "comments": 8,
-          "score": 69,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 364598",
-          "number": 364598,
-          "title": "Environment variables are not expanded while debugging the same way as while running",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=364598",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2016-06-21",
-          "updated": "2026-12-08",
-          "comments": 1,
-          "score": 69,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 509066",
-          "number": 509066,
-          "title": "Flathub screenshot images show background color and a second shadow",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=509066",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2025-09-03",
-          "updated": "2026-10-04",
-          "comments": 12,
-          "score": 65,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 6 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 386103",
-          "number": 386103,
-          "title": "Frame stack depth hard coded to 20",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=386103",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2017-10-23",
-          "updated": "2026-12-08",
-          "comments": 2,
-          "score": 61,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "active in the last 2 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        },
-        {
-          "ref": "bug 482242",
-          "number": 482242,
-          "title": "Displayed checksum length should be limited",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=482242",
-          "labels": [
-            "junior-jobs"
-          ],
-          "created": "2024-03-02",
-          "updated": "2026-10-28",
-          "comments": 2,
-          "score": 57,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "active in the last 6 months",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked junior-jobs by the project"
-            ]
-          }
-        }
-      ],
-      "hidden": {
-        "assigned": 8,
-        "claimed": 2,
-        "not a fixable bug": 23
-      }
+      "url": "https://bugs.kde.org",
+      "error": "bugs.kde.org kept failing: [Errno 101] Network is unreachable",
+      "issues": [],
+      "hidden": {}
     },
     {
       "source": "bugzilla",
       "host": "bugs.kde.org",
       "repo": "okular",
-      "url": "https://bugs.kde.org/buglist.cgi?resolution=---&product=okular",
-      "description": "Bugzilla on bugs.kde.org",
-      "stars": null,
-      "language": null,
-      "archived": false,
-      "pushed": "",
-      "health": null,
-      "policy": {
-        "label": "none",
-        "title": "No AI policy found",
-        "meaning": "Nothing about AI was found in the contribution docs. Read them anyway.",
-        "evidence": [],
-        "files_checked": [],
-        "note": "This tracker has no repository files to read, so only curated project policies are checked."
-      },
-      "error": null,
-      "open_issues": 40,
-      "scanned_issues": 40,
-      "issues": [
-        {
-          "ref": "bug 525106",
-          "number": 525106,
-          "title": "PDF file shows up as black with corrupted graphics",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=525106",
-          "labels": [],
-          "created": "2026-09-01",
-          "updated": "2026-12-27",
-          "comments": 3,
-          "score": 78,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 529292",
-          "number": 529292,
-          "title": "Okular triggers systemd automount units if history file is located on an automount",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=529292",
-          "labels": [],
-          "created": "2026-11-23",
-          "updated": "2026-12-30",
-          "comments": 4,
-          "score": 73,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 398113",
-          "number": 398113,
-          "title": "Go to page links work erratically",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=398113",
-          "labels": [
-            "triaged"
-          ],
-          "created": "2018-08-31",
-          "updated": "2026-12-28",
-          "comments": 11,
-          "score": 73,
-          "reasons": [
-            "filed as a bug",
-            "maintainers marked it triaged",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "open for 8 years"
-            ]
-          }
-        },
-        {
-          "ref": "bug 516632",
-          "number": 516632,
-          "title": "Okular does not open PDF files in mounted cifs file system.",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=516632",
-          "labels": [],
-          "created": "2026-02-24",
-          "updated": "2026-12-29",
-          "comments": 2,
-          "score": 63,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 443882",
-          "number": 443882,
-          "title": "popup menu of highlighted text does not appear on right click in text selection mode",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=443882",
-          "labels": [],
-          "created": "2021-10-17",
-          "updated": "2026-12-28",
-          "comments": 18,
-          "score": 63,
-          "reasons": [
-            "filed as a bug",
-            "status is Confirmed",
-            "has steps to reproduce",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "18 comments, long thread"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "18 comments, long thread",
-              "open for 5 years"
-            ]
-          }
-        },
-        {
-          "ref": "bug 531079",
-          "number": 531079,
-          "title": "PDF signature issued by AC FNMT Usuarios reports \"cryptographically invalid\" and unverified in Okular despite valid AutoFirma check",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=531079",
-          "labels": [],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 531025",
-          "number": 531025,
-          "title": "Highlight comment didn't show up with thumbnail view enable",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=531025",
-          "labels": [],
-          "created": "2026-12-28",
-          "updated": "2026-12-29",
-          "comments": 1,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530906",
-          "number": 530906,
-          "title": "Okular PDF view freezes when pinch-zooming with a touchpad around 132% zoom",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530906",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530882",
-          "number": 530882,
-          "title": "Arabic RTL Text Handling Is Broken in PDFs — Copying, Selection, Search, and Annotations Fail",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530882",
-          "labels": [],
-          "created": "2026-12-25",
-          "updated": "2026-12-25",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530866",
-          "number": 530866,
-          "title": "All Annotations Disappear After Using Yellow Highlighter on DJVU file",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530866",
-          "labels": [],
-          "created": "2026-12-24",
-          "updated": "2026-12-24",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530415",
-          "number": 530415,
-          "title": "Annotation Toolbar scales badly when put on the sides.",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530415",
-          "labels": [],
-          "created": "2026-12-15",
-          "updated": "2026-12-15",
-          "comments": 0,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 529801",
-          "number": 529801,
-          "title": "Text markup automatically fills the highlighted text into the text box",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=529801",
-          "labels": [],
-          "created": "2026-12-03",
-          "updated": "2026-12-15",
-          "comments": 1,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 526389",
-          "number": 526389,
-          "title": "visual bug in pdf and epub rendering!",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=526389",
-          "labels": [],
-          "created": "2026-09-28",
-          "updated": "2026-12-28",
-          "comments": 1,
-          "score": 58,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530318",
-          "number": 530318,
-          "title": "Annotations are super tiny and modifying config font sizes has no effect",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530318",
-          "labels": [],
-          "created": "2026-12-13",
-          "updated": "2026-12-13",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530191",
-          "number": 530191,
-          "title": "PDF viewer - gif animation slow",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530191",
-          "labels": [],
-          "created": "2026-12-11",
-          "updated": "2026-12-11",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530148",
-          "number": 530148,
-          "title": "Crash in Okular::Document::openDocument() when the document is closed while a backend is still loading it (null m_generator)",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530148",
-          "labels": [
-            "crash"
-          ],
-          "created": "2026-12-10",
-          "updated": "2026-12-10",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "labelled crash",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
-            ]
-          }
-        },
-        {
-          "ref": "bug 520824",
-          "number": 520824,
-          "title": "Mouse edge warping broken on wayland",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=520824",
-          "labels": [],
-          "created": "2026-05-30",
-          "updated": "2026-12-09",
-          "comments": 0,
-          "score": 54,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530547",
-          "number": 530547,
-          "title": "when I tick the checkboxes, they do not appear when I exit the form view.",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530547",
-          "labels": [],
-          "created": "2026-12-18",
-          "updated": "2026-12-18",
-          "comments": 4,
-          "score": 53,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 525803",
-          "number": 525803,
-          "title": "Okular fails to remember Highlighter Color Pallette",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=525803",
-          "labels": [],
-          "created": "2026-09-15",
-          "updated": "2026-12-18",
-          "comments": 7,
-          "score": 53,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 466900",
-          "number": 466900,
-          "title": "Okular startup delay due to historically automounted filesystems that are currently inaccessble",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=466900",
-          "labels": [],
-          "created": "2023-03-05",
-          "updated": "2026-12-29",
-          "comments": 5,
-          "score": 53,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "open for 3 years"
-            ]
-          }
-        },
-        {
-          "ref": "bug 528458",
-          "number": 528458,
-          "title": "Japanese text is not rendered for PDFs that use non-embedded CID fonts with obfuscated font names (UniJIS-UCS2-HW-H) — macOS build",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=528458",
-          "labels": [],
-          "created": "2026-11-07",
-          "updated": "2026-12-14",
-          "comments": 6,
-          "score": 49,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "has steps to reproduce",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530344",
-          "number": 530344,
-          "title": "Performance is bad on scolling bigger markdown document",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530344",
-          "labels": [],
-          "created": "2026-12-14",
-          "updated": "2026-12-14",
-          "comments": 0,
-          "score": 46,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "performance work, needs profiling"
-            ]
-          }
-        },
-        {
-          "ref": "bug 530343",
-          "number": 530343,
-          "title": "Support more symbols on render",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=530343",
-          "labels": [],
-          "created": "2026-12-14",
-          "updated": "2026-12-14",
-          "comments": 1,
-          "score": 46,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "active in the last 2 months",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "bug 466293",
-          "number": 466293,
-          "title": "Cannot scroll beyond the border of the screen using Wayland",
-          "url": "https://bugs.kde.org/show_bug.cgi?id=466293",
-          "labels": [],
-          "created": "2023-02-23",
-          "updated": "2026-12-09",
-          "comments": 4,
-          "score": 46,
-          "reasons": [
-            "filed as a bug",
-            "not triaged yet (status is Unconfirmed)",
-            "other people hit it too",
-            "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "open for 3 years"
-            ]
-          }
-        }
-      ],
-      "hidden": {
-        "not a fixable bug": 9,
-        "claimed": 1,
-        "assigned": 5,
-        "has patch": 1
-      }
+      "url": "https://bugs.kde.org",
+      "error": "bugs.kde.org kept failing: [Errno 101] Network is unreachable",
+      "issues": [],
+      "hidden": {}
     },
     {
       "source": "jira",
@@ -4002,9 +3834,42 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 903,
+      "open_issues": 906,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "FINERACT-3820",
+          "number": 3820,
+          "title": "Group loan with a linked savings account fails with HTTP 500 because clientId is null",
+          "url": "https://issues.apache.org/jira/browse/FINERACT-3820",
+          "labels": [
+            "beginner",
+            "beginner-friendly"
+          ],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 81,
+          "reasons": [
+            "filed as a Bug",
+            "labelled beginner",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": true,
+            "reasons": [
+              "marked beginner by the project"
+            ]
+          }
+        },
         {
           "ref": "FINERACT-3811",
           "number": 3811,
@@ -4215,72 +4080,9 @@
           "pull_requests": [],
           "claim": {
             "by": null,
-            "days": 2113,
+            "days": 2114,
             "maintainer": false
           },
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked newbie by the project"
-            ]
-          }
-        },
-        {
-          "ref": "IGNITE-5046",
-          "number": 5046,
-          "title": "TcpDiscoverySpi.toString() method miss some fields.",
-          "url": "https://issues.apache.org/jira/browse/IGNITE-5046",
-          "labels": [
-            "newbie"
-          ],
-          "created": "2017-04-20",
-          "updated": "2026-10-24",
-          "comments": 11,
-          "score": 42,
-          "reasons": [
-            "filed as a Bug",
-            "old claim with no PR since, ask before starting",
-            "active in the last 6 months"
-          ],
-          "flags": [
-            "old claim"
-          ],
-          "pull_requests": [],
-          "claim": {
-            "by": null,
-            "days": 3540,
-            "maintainer": false
-          },
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": true,
-            "reasons": [
-              "marked newbie by the project"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-4094",
-          "number": 4094,
-          "title": "Fix importance labels for Kafka Server config",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-4094",
-          "labels": [
-            "newbie"
-          ],
-          "created": "2016-08-27",
-          "updated": "2026-10-20",
-          "comments": 5,
-          "score": 42,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 6 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
           "skip": null,
           "difficulty": {
             "level": "easy",
@@ -4292,9 +4094,9 @@
         }
       ],
       "hidden": {
-        "has open PR": 10,
-        "claimed": 9,
-        "assigned": 8,
+        "claimed": 11,
+        "has open PR": 11,
+        "assigned": 6,
         "has patch": 4
       }
     },
@@ -4329,9 +4131,37 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 672,
+      "open_issues": 690,
       "scanned_issues": 40,
       "issues": [
+        {
+          "ref": "KAFKA-21963",
+          "number": 21963,
+          "title": "Share group with read_committed stops consuming a partition after a large aborted transaction",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21963",
+          "labels": [],
+          "created": "2026-12-31",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "KAFKA-13994",
           "number": 13994,
@@ -4362,13 +4192,99 @@
           }
         },
         {
-          "ref": "KAFKA-21953",
-          "number": 21953,
-          "title": "ResponseJoinProcessorSupplier hashes left value using incoming response headers instead of left stored headers",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21953",
+          "ref": "KAFKA-13993",
+          "number": 13993,
+          "title": "Large log.cleaner.buffer.size config breaks Kafka Broker",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-13993",
           "labels": [],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
+          "created": "2022-06-15",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-9710",
+          "number": 9710,
+          "title": "Windows kafka-server-start.bat script fails when Kafka is located in path with whitespace ",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-9710",
+          "labels": [],
+          "created": "2020-03-12",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-7212",
+          "number": 7212,
+          "title": "Bad exception message on failed serialization",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-7212",
+          "labels": [],
+          "created": "2018-07-27",
+          "updated": "2026-12-30",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "filed as a Bug",
+            "has an error log or stack trace",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "crash with a stack trace to start from",
+              "open for 8 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-21962",
+          "number": 21962,
+          "title": " New records are locked for 30 seconds when a share consumer reconnects while its old ShareFetch is still waiting",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21962",
+          "labels": [],
+          "created": "2026-12-30",
+          "updated": "2026-12-30",
           "comments": 0,
           "score": 55,
           "reasons": [
@@ -4389,127 +4305,19 @@
           }
         },
         {
-          "ref": "KAFKA-21951",
-          "number": 21951,
-          "title": "DynamicBrokerConfig mutates dynamic config maps before reconfiguration validation succeeds",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21951",
-          "labels": [],
-          "created": "2026-12-29",
-          "updated": "2026-12-29",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21944",
-          "number": 21944,
-          "title": "RemoveRaftVoter returns VOTER_NOT_FOUND instead of INVALID_REQUEST when removing the only voter (KIP-853)",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21944",
+          "ref": "KAFKA-21943",
+          "number": 21943,
+          "title": "RemoteCopyLagBytes and RemoteCopyLagSegments go stale when the copy task is skipped or throttled (KIP-963)",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-21943",
           "labels": [],
           "created": "2026-12-28",
-          "updated": "2026-12-28",
-          "comments": 1,
+          "updated": "2026-12-30",
+          "comments": 2,
           "score": 55,
           "reasons": [
             "filed as a Bug",
             "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21941",
-          "number": 21941,
-          "title": "ListOffsets returns UNKNOWN_SERVER_ERROR when the task queue of the remote log reader thread pool is full",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21941",
-          "labels": [],
-          "created": "2026-12-28",
-          "updated": "2026-12-28",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "hard",
-            "explicit": false,
-            "reasons": [
-              "concurrency or race condition"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21931",
-          "number": 21931,
-          "title": "kafka-topics create rejects valid empty config values and drops trailing equals signs",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21931",
-          "labels": [],
-          "created": "2026-12-26",
-          "updated": "2026-12-26",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
-        {
-          "ref": "KAFKA-21897",
-          "number": 21897,
-          "title": "Streams group: a heartbeat that reports a task in its previous role confirms the release of the task while the member still runs it",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21897",
-          "labels": [],
-          "created": "2026-12-22",
-          "updated": "2026-12-26",
-          "comments": 0,
-          "score": 55,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks",
-            "0 comments"
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4551,19 +4359,265 @@
           }
         },
         {
-          "ref": "KAFKA-7491",
-          "number": 7491,
-          "title": "Kafka streams and Kafka streams test utils have split packages",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-7491",
+          "ref": "KAFKA-15590",
+          "number": 15590,
+          "title": "Replica.updateFetchStateOrThrow should also fence updates with stale leader epoch",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-15590",
           "labels": [],
-          "created": "2018-10-08",
-          "updated": "2026-12-27",
-          "comments": 9,
+          "created": "2023-10-11",
+          "updated": "2026-12-31",
+          "comments": 0,
           "score": 55,
           "reasons": [
             "filed as a Bug",
-            "other people hit it too",
-            "active in the last 2 weeks"
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 3 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-13843",
+          "number": 13843,
+          "title": "States tracked in TransactionManager should not be changed when receiving success response on an expired batch",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-13843",
+          "labels": [],
+          "created": "2022-04-21",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 4 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-13543",
+          "number": 13543,
+          "title": "Consumer may pass stale cluster metadata to the assignor following a subscription update",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-13543",
+          "labels": [
+            "new-rebalance-should-fix"
+          ],
+          "created": "2021-12-14",
+          "updated": "2026-12-30",
+          "comments": 3,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "3 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 5 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-13475",
+          "number": 13475,
+          "title": "max-compaction-delay-secs reported at one clean \"behind\" current state",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-13475",
+          "labels": [],
+          "created": "2021-11-24",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 5 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-10806",
+          "number": 10806,
+          "title": "throwable from user callback on completeFutureAndFireCallbacks can lead to unhandled exceptions",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-10806",
+          "labels": [],
+          "created": "2020-12-03",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-10389",
+          "number": 10389,
+          "title": "Fix tagged zero copy tagged byte arrays",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-10389",
+          "labels": [],
+          "created": "2020-08-11",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-10382",
+          "number": 10382,
+          "title": "MockProducer is not ThreadSafe, ideally it should be as the implementation it mocks is",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-10382",
+          "labels": [],
+          "created": "2020-08-10",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-9488",
+          "number": 9488,
+          "title": "Dangling CountDownLatch.await(timeout)",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-9488",
+          "labels": [],
+          "created": "2020-01-31",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "open for 6 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-8278",
+          "number": 8278,
+          "title": "MockConsumer.poll and MockConsumer.wakeup are both synchronized",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-8278",
+          "labels": [],
+          "created": "2019-04-23",
+          "updated": "2026-12-31",
+          "comments": 0,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "hard",
+            "explicit": false,
+            "reasons": [
+              "concurrency or race condition",
+              "open for 7 years"
+            ]
+          }
+        },
+        {
+          "ref": "KAFKA-6744",
+          "number": 6744,
+          "title": "MockProducer with transaction enabled doesn't fail on commit if a record was failed",
+          "url": "https://issues.apache.org/jira/browse/KAFKA-6744",
+          "labels": [],
+          "created": "2018-04-03",
+          "updated": "2026-12-30",
+          "comments": 2,
+          "score": 55,
+          "reasons": [
+            "filed as a Bug",
+            "active in the last 2 weeks",
+            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -4576,37 +4630,11 @@
               "open for 8 years"
             ]
           }
-        },
-        {
-          "ref": "KAFKA-21363",
-          "number": 21363,
-          "title": "Streams EOS: member cut off from the group coordinator keeps committing punctuator writes unfenced, and its store diverges from the changelog after a clean restart",
-          "url": "https://issues.apache.org/jira/browse/KAFKA-21363",
-          "labels": [],
-          "created": "2026-10-26",
-          "updated": "2026-12-28",
-          "comments": 7,
-          "score": 50,
-          "reasons": [
-            "filed as a Bug",
-            "active in the last 2 weeks"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
         }
       ],
       "hidden": {
-        "assigned": 16,
-        "claimed": 12,
+        "claimed": 5,
+        "assigned": 15,
         "has patch": 2
       }
     },
@@ -4641,8 +4669,8 @@
         "note": "This tracker has no repository files to read, so only curated project policies are checked."
       },
       "error": null,
-      "open_issues": 10,
-      "scanned_issues": 10,
+      "open_issues": 9,
+      "scanned_issues": 9,
       "issues": [
         {
           "ref": "bug 1863579",
@@ -4835,8 +4863,8 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 2,
-        "assigned": 2
+        "assigned": 2,
+        "not a fixable bug": 1
       }
     },
     {
@@ -5058,18 +5086,18 @@
   ],
   "totals": {
     "repos": 13,
-    "candidates": 147,
-    "errors": 1,
+    "candidates": 145,
+    "errors": 2,
     "difficulty": {
-      "easy": 58,
-      "normal": 85,
-      "hard": 4
+      "easy": 69,
+      "normal": 73,
+      "hard": 3
     },
     "sources": {
-      "gitlab": 49,
-      "gitea": 13,
-      "bugzilla": 54,
-      "jira": 19,
+      "gitlab": 52,
+      "gitea": 32,
+      "bugzilla": 23,
+      "jira": 26,
       "launchpad": 12
     }
   }

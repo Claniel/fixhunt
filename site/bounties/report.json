@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-30T12:56:58Z",
+  "generated": "2026-12-31T13:13:31Z",
   "source": "open bounties on GitHub issues",
   "preset": "bounties",
   "kind": "bounties",
@@ -92,9 +92,9 @@
     "old_days": 730
   },
   "totals": {
-    "found": 362,
+    "found": 359,
     "shown": 80,
-    "hidden": 282,
+    "hidden": 279,
     "amount": 9382.4,
     "by_platform": {
       "algora": 29,
@@ -107,20 +107,20 @@
     },
     "hidden_by_rule": {
       "few-stars": 155,
-      "no-platform": 144,
-      "bounty-farm": 72,
+      "no-platform": 142,
+      "bounty-farm": 57,
       "ai-only": 51,
       "young-owner": 50,
       "amount": 21,
       "ended": 20,
-      "crypto": 17,
-      "young-repo": 14,
       "paid-out": 12,
-      "wallet": 4,
+      "young-repo": 7,
+      "few-contributors": 3,
       "locked": 3,
-      "unpaid-platform": 3,
-      "few-contributors": 2,
-      "off-platform": 1
+      "unpaid-platform": 2,
+      "crypto": 1,
+      "off-platform": 1,
+      "wallet": 1
     }
   },
   "bounties": [
@@ -136,10 +136,10 @@
         "bounty"
       ],
       "created": "2025-03-31",
-      "updated": "2026-12-29",
-      "comments": 226,
+      "updated": "2026-12-31",
+      "comments": 227,
       "language": "Java",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "archived": false,
       "locked": false,
@@ -196,7 +196,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 16,056 stars and 315 contributors, and is 12 years old.",
+          "The repository has 16,067 stars and 315 contributors, and is 12 years old.",
           "The account that owns it is 14 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -210,7 +210,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "226 comments, much history to read",
+          "227 comments, much history to read",
           "6 earlier attempt(s) were closed"
         ]
       },
@@ -235,10 +235,10 @@
         "to refine"
       ],
       "created": "2024-06-18",
-      "updated": "2026-12-29",
-      "comments": 38,
+      "updated": "2026-12-30",
+      "comments": 39,
       "language": "TypeScript",
-      "stars": 2328,
+      "stars": 2327,
       "repo_created": "2024-05-31",
       "archived": false,
       "locked": false,
@@ -294,7 +294,7 @@
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
           "A maintainer of the project posted it.",
-          "The repository has 2,328 stars and 8 contributors, and is 2 years old.",
+          "The repository has 2,327 stars and 8 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -308,7 +308,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "38 comments, much history to read",
+          "39 comments, much history to read",
           "2 earlier attempt(s) were closed"
         ]
       },
@@ -431,8 +431,8 @@
         "💎 Bounty"
       ],
       "created": "2023-06-20",
-      "updated": "2026-12-28",
-      "comments": 52,
+      "updated": "2026-12-30",
+      "comments": 53,
       "language": "Rust",
       "stars": 1573,
       "repo_created": "2022-08-31",
@@ -450,14 +450,14 @@
       "posted_by": "snork-alt",
       "by_maintainer": false,
       "evidence": "an Algora bot comment",
-      "attempts": 32,
+      "attempts": 33,
       "attempts_capped": false,
       "claims": 2,
       "rewarded": false,
       "ended": "",
       "platform_name": "Algora",
       "amount_text": "$600",
-      "open_pr_count": 28,
+      "open_pr_count": 29,
       "open_prs": [
         {
           "number": 2497,
@@ -495,8 +495,8 @@
         ],
         "warnings": [
           "Someone outside the project posted it, and it only pays if the maintainers merge the fix.",
-          "32 people said they are working on it.",
-          "28 open pull requests are linked to it.",
+          "33 people said they are working on it.",
+          "29 open pull requests are linked to it.",
           "2 claims on it so far.",
           "Posted 3 years ago, so ask if it is still wanted."
         ],
@@ -506,7 +506,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "52 comments, much history to read",
+          "53 comments, much history to read",
           "open for 3 years and 5 closed attempt(s)"
         ]
       },
@@ -536,14 +536,14 @@
       "updated": "2026-11-11",
       "comments": 104,
       "language": "C#",
-      "stars": 18566,
+      "stars": 18569,
       "repo_created": "2019-09-24",
       "archived": false,
       "locked": false,
       "owner": "dotnet",
       "owner_kind": "organization",
       "owner_created": "2014-10-10",
-      "contributors": 3490,
+      "contributors": 3491,
       "platform": "gitpay",
       "also": [],
       "amount": 500,
@@ -565,7 +565,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 18,566 stars and 3,490 contributors, and is 7 years old.",
+          "The repository has 18,569 stars and 3,491 contributors, and is 7 years old.",
           "The account that owns it is 12 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -658,7 +658,7 @@
       "updated": "2026-10-05",
       "comments": 28,
       "language": "TypeScript",
-      "stars": 2328,
+      "stars": 2327,
       "repo_created": "2024-05-31",
       "archived": false,
       "locked": false,
@@ -714,7 +714,7 @@
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
           "A maintainer of the project posted it.",
-          "The repository has 2,328 stars and 8 contributors, and is 2 years old.",
+          "The repository has 2,327 stars and 8 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -894,10 +894,10 @@
         "enhancement"
       ],
       "created": "2020-11-17",
-      "updated": "2026-12-29",
-      "comments": 49,
+      "updated": "2026-12-31",
+      "comments": 50,
       "language": "Java",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "archived": false,
       "locked": false,
@@ -920,7 +920,7 @@
       "ended": "",
       "platform_name": "BountyHub",
       "amount_text": "$300",
-      "open_pr_count": 13,
+      "open_pr_count": 12,
       "open_prs": [
         {
           "number": 3933,
@@ -938,13 +938,13 @@
           "draft": false
         },
         {
-          "number": 4045,
-          "url": "https://github.com/microg/GmsCore/pull/4045",
+          "number": 4071,
+          "url": "https://github.com/microg/GmsCore/pull/4071",
           "draft": false
         },
         {
-          "number": 4071,
-          "url": "https://github.com/microg/GmsCore/pull/4071",
+          "number": 4073,
+          "url": "https://github.com/microg/GmsCore/pull/4073",
           "draft": false
         }
       ],
@@ -952,12 +952,12 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 16,056 stars and 315 contributors, and is 12 years old.",
+          "The repository has 16,067 stars and 315 contributors, and is 12 years old.",
           "The account that owns it is 14 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
-          "13 open pull requests are linked to it."
+          "12 open pull requests are linked to it."
         ],
         "rules": []
       },
@@ -965,7 +965,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "49 comments, much history to read",
+          "50 comments, much history to read",
           "open for 6 years and 2 closed attempt(s)"
         ]
       },
@@ -1091,10 +1091,10 @@
         "💎 Bounty"
       ],
       "created": "2024-08-30",
-      "updated": "2026-12-28",
-      "comments": 227,
+      "updated": "2026-12-30",
+      "comments": 229,
       "language": "Python",
-      "stars": 33968,
+      "stars": 33977,
       "repo_created": "2023-04-27",
       "archived": false,
       "locked": false,
@@ -1149,7 +1149,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 33,968 stars and 212 contributors, and is 3 years old.",
+          "The repository has 33,977 stars and 212 contributors, and is 3 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -1166,7 +1166,7 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "227 comments, much history to read",
+          "229 comments, much history to read",
           "6 earlier attempt(s) were closed"
         ]
       },
@@ -1393,7 +1393,7 @@
       "updated": "2026-12-29",
       "comments": 80,
       "language": "Java",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "archived": false,
       "locked": false,
@@ -1416,7 +1416,7 @@
       "ended": "",
       "platform_name": "BountyHub",
       "amount_text": "$150",
-      "open_pr_count": 13,
+      "open_pr_count": 14,
       "open_prs": [
         {
           "number": 3351,
@@ -1448,12 +1448,12 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 16,056 stars and 315 contributors, and is 12 years old.",
+          "The repository has 16,067 stars and 315 contributors, and is 12 years old.",
           "The account that owns it is 14 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
-          "13 open pull requests are linked to it."
+          "14 open pull requests are linked to it."
         ],
         "rules": []
       },
@@ -1670,7 +1670,7 @@
       "updated": "2026-12-19",
       "comments": 24,
       "language": "C#",
-      "stars": 6540,
+      "stars": 6542,
       "repo_created": "2017-09-20",
       "archived": false,
       "locked": false,
@@ -1705,7 +1705,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 6,540 stars and 66 contributors, and is 9 years old.",
+          "The repository has 6,542 stars and 66 contributors, and is 9 years old.",
           "The account that owns it is 13 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -1877,7 +1877,7 @@
       "ended": "",
       "platform_name": "IssueHunt",
       "amount_text": "$100",
-      "open_pr_count": 5,
+      "open_pr_count": 6,
       "open_prs": [
         {
           "number": 1320,
@@ -1890,6 +1890,11 @@
           "draft": false
         },
         {
+          "number": 1413,
+          "url": "https://github.com/effector/effector/pull/1413",
+          "draft": false
+        },
+        {
           "number": 1334,
           "url": "https://github.com/effector/effector/pull/1334",
           "draft": false
@@ -1897,11 +1902,6 @@
         {
           "number": 1353,
           "url": "https://github.com/effector/effector/pull/1353",
-          "draft": false
-        },
-        {
-          "number": 1355,
-          "url": "https://github.com/effector/effector/pull/1355",
           "draft": false
         }
       ],
@@ -1914,7 +1914,7 @@
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
-          "5 open pull requests are linked to it.",
+          "6 open pull requests are linked to it.",
           "1 claim on it so far.",
           "Posted 7 years ago, so ask if it is still wanted."
         ],
@@ -2078,7 +2078,7 @@
       "ended": "",
       "platform_name": "IssueHunt",
       "amount_text": "$100",
-      "open_pr_count": 7,
+      "open_pr_count": 8,
       "open_prs": [
         {
           "number": 3732,
@@ -2115,7 +2115,7 @@
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
-          "7 open pull requests are linked to it.",
+          "8 open pull requests are linked to it.",
           "Posted 5 years ago, so ask if it is still wanted."
         ],
         "rules": []
@@ -2153,7 +2153,7 @@
       "updated": "2026-12-16",
       "comments": 27,
       "language": "TypeScript",
-      "stars": 2582,
+      "stars": 2583,
       "repo_created": "2023-02-09",
       "archived": false,
       "locked": false,
@@ -2208,7 +2208,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 2,582 stars and 73 contributors, and is 3 years old.",
+          "The repository has 2,583 stars and 73 contributors, and is 3 years old.",
           "The account that owns it is 13 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -2460,7 +2460,7 @@
       "updated": "2026-08-14",
       "comments": 33,
       "language": "Ruby",
-      "stars": 50974,
+      "stars": 50980,
       "repo_created": "2016-02-22",
       "archived": false,
       "locked": false,
@@ -2489,7 +2489,7 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 50,974 stars and 1,138 contributors, and is 10 years old.",
+          "The repository has 50,980 stars and 1,138 contributors, and is 10 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -2602,7 +2602,7 @@
       "updated": "2026-12-13",
       "comments": 61,
       "language": "Java",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "archived": false,
       "locked": false,
@@ -2625,7 +2625,7 @@
       "ended": "",
       "platform_name": "BountyHub",
       "amount_text": "$85",
-      "open_pr_count": 11,
+      "open_pr_count": 10,
       "open_prs": [
         {
           "number": 3575,
@@ -2657,12 +2657,12 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 16,056 stars and 315 contributors, and is 12 years old.",
+          "The repository has 16,067 stars and 315 contributors, and is 12 years old.",
           "The account that owns it is 14 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
-          "11 open pull requests are linked to it.",
+          "10 open pull requests are linked to it.",
           "1 claim on it so far."
         ],
         "rules": []
@@ -2698,14 +2698,14 @@
       "updated": "2026-11-25",
       "comments": 22,
       "language": "PHP",
-      "stars": 14008,
+      "stars": 14013,
       "repo_created": "2016-12-09",
       "archived": false,
       "locked": false,
       "owner": "mailcow",
       "owner_kind": "organization",
       "owner_created": "2016-11-26",
-      "contributors": 408,
+      "contributors": 412,
       "platform": "bountyhub",
       "also": [],
       "amount": 80,
@@ -2733,7 +2733,7 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 14,008 stars and 408 contributors, and is 10 years old.",
+          "The repository has 14,013 stars and 412 contributors, and is 10 years old.",
           "The account that owns it is 10 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -3193,7 +3193,7 @@
       "updated": "2026-05-11",
       "comments": 6,
       "language": "TypeScript",
-      "stars": 28952,
+      "stars": 28955,
       "repo_created": "2019-06-19",
       "archived": false,
       "locked": false,
@@ -3233,7 +3233,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 28,952 stars and 168 contributors, and is 7 years old.",
+          "The repository has 28,955 stars and 168 contributors, and is 7 years old.",
           "The account that owns it is 7 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -3469,7 +3469,7 @@
       "updated": "2026-11-19",
       "comments": 42,
       "language": "TypeScript",
-      "stars": 9719,
+      "stars": 9726,
       "repo_created": "2015-12-06",
       "archived": false,
       "locked": false,
@@ -3509,7 +3509,7 @@
         "verdict": "pass",
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
-          "The repository has 9,719 stars and 215 contributors, and is 11 years old.",
+          "The repository has 9,726 stars and 215 contributors, and is 11 years old.",
           "The account that owns it is 11 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -3608,7 +3608,7 @@
       "updated": "2026-12-19",
       "comments": 66,
       "language": "TypeScript",
-      "stars": 36792,
+      "stars": 36807,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -3663,7 +3663,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,792 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,807 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4082,7 +4082,7 @@
       "updated": "2026-12-19",
       "comments": 26,
       "language": "TypeScript",
-      "stars": 36792,
+      "stars": 36807,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -4137,7 +4137,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,792 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,807 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4182,7 +4182,7 @@
       "updated": "2026-12-19",
       "comments": 35,
       "language": "TypeScript",
-      "stars": 36792,
+      "stars": 36807,
       "repo_created": "2021-06-24",
       "archived": false,
       "locked": false,
@@ -4237,7 +4237,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 36,792 stars and 137 contributors, and is 5 years old.",
+          "The repository has 36,807 stars and 137 contributors, and is 5 years old.",
           "The account that owns it is 4 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4476,7 +4476,7 @@
       "updated": "2026-08-28",
       "comments": 90,
       "language": "Go",
-      "stars": 40597,
+      "stars": 40606,
       "repo_created": "2018-01-27",
       "archived": false,
       "locked": false,
@@ -4505,7 +4505,7 @@
         "verdict": "pass",
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
-          "The repository has 40,597 stars and 202 contributors, and is 8 years old.",
+          "The repository has 40,606 stars and 202 contributors, and is 8 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4620,7 +4620,7 @@
       "updated": "2026-10-06",
       "comments": 6,
       "language": "JavaScript",
-      "stars": 2583,
+      "stars": 2584,
       "repo_created": "2020-03-05",
       "archived": false,
       "locked": false,
@@ -4660,7 +4660,7 @@
         "verdict": "pass",
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
-          "The repository has 2,583 stars and 48 contributors, and is 6 years old.",
+          "The repository has 2,584 stars and 48 contributors, and is 6 years old.",
           "The account that owns it is 10 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -4881,7 +4881,7 @@
       "updated": "2026-12-09",
       "comments": 15,
       "language": "Rust",
-      "stars": 17082,
+      "stars": 17085,
       "repo_created": "2015-02-25",
       "archived": false,
       "locked": false,
@@ -4922,7 +4922,7 @@
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
           "A maintainer of the project posted it.",
-          "The repository has 17,082 stars and 620 contributors, and is 11 years old.",
+          "The repository has 17,085 stars and 620 contributors, and is 11 years old.",
           "The account that owns it is 8 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -5287,7 +5287,7 @@
       "updated": "2026-12-27",
       "comments": 26,
       "language": "Go",
-      "stars": 8269,
+      "stars": 8277,
       "repo_created": "2024-06-17",
       "archived": false,
       "locked": false,
@@ -5316,7 +5316,7 @@
         "verdict": "pass",
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
-          "The repository has 8,269 stars and 167 contributors, and is 2 years old.",
+          "The repository has 8,277 stars and 167 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -5768,10 +5768,10 @@
         "💎 Bounty"
       ],
       "created": "2024-03-15",
-      "updated": "2026-12-28",
-      "comments": 120,
+      "updated": "2026-12-31",
+      "comments": 122,
       "language": "TypeScript",
-      "stars": 9406,
+      "stars": 9407,
       "repo_created": "2020-08-20",
       "archived": false,
       "locked": false,
@@ -5794,7 +5794,7 @@
       "ended": "",
       "platform_name": "Algora",
       "amount_text": "$20",
-      "open_pr_count": 30,
+      "open_pr_count": 31,
       "open_prs": [
         {
           "number": 10336,
@@ -5827,13 +5827,13 @@
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
           "A maintainer of the project posted it.",
-          "The repository has 9,406 stars and 86 contributors, and is 6 years old.",
+          "The repository has 9,407 stars and 86 contributors, and is 6 years old.",
           "The account that owns it is 6 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
         "warnings": [
           "67+ people said they are working on it.",
-          "30 open pull requests are linked to it.",
+          "31 open pull requests are linked to it.",
           "9 claims on it so far.",
           "Posted 2 years ago, so ask if it is still wanted."
         ],
@@ -5843,8 +5843,8 @@
         "level": "hard",
         "explicit": false,
         "reasons": [
-          "120 comments, much history to read",
-          "6 earlier attempt(s) were closed"
+          "122 comments, much history to read",
+          "5 earlier attempt(s) were closed"
         ]
       },
       "policy": {
@@ -5896,14 +5896,14 @@
       "updated": "2026-11-29",
       "comments": 21,
       "language": "Python",
-      "stars": 8290,
+      "stars": 8292,
       "repo_created": "2017-03-23",
       "archived": false,
       "locked": false,
       "owner": "inventree",
       "owner_kind": "organization",
       "owner_created": "2017-03-23",
-      "contributors": 204,
+      "contributors": 205,
       "platform": "bountyhub",
       "also": [],
       "amount": 15.0,
@@ -5932,7 +5932,7 @@
         "reasons": [
           "BountyHub recorded it (a BountyHub bot comment) and pays from money paid in up front.",
           "A maintainer of the project posted it.",
-          "The repository has 8,290 stars and 204 contributors, and is 9 years old.",
+          "The repository has 8,292 stars and 205 contributors, and is 9 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -6021,7 +6021,7 @@
       "updated": "2026-12-20",
       "comments": 17,
       "language": "Go",
-      "stars": 40597,
+      "stars": 40606,
       "repo_created": "2018-01-27",
       "archived": false,
       "locked": false,
@@ -6056,7 +6056,7 @@
         "verdict": "pass",
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
-          "The repository has 40,597 stars and 202 contributors, and is 8 years old.",
+          "The repository has 40,606 stars and 202 contributors, and is 8 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -6174,7 +6174,7 @@
       "updated": "2026-12-27",
       "comments": 13,
       "language": "Go",
-      "stars": 8269,
+      "stars": 8277,
       "repo_created": "2024-06-17",
       "archived": false,
       "locked": false,
@@ -6209,7 +6209,7 @@
         "verdict": "pass",
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
-          "The repository has 8,269 stars and 167 contributors, and is 2 years old.",
+          "The repository has 8,277 stars and 167 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -6477,14 +6477,14 @@
       "updated": "2026-11-03",
       "comments": 114,
       "language": "TypeScript",
-      "stars": 39772,
+      "stars": 39784,
       "repo_created": "2017-05-23",
       "archived": false,
       "locked": false,
       "owner": "TriliumNext",
       "owner_kind": "organization",
       "owner_created": "2024-02-14",
-      "contributors": 555,
+      "contributors": 556,
       "platform": "issuehunt",
       "also": [],
       "amount": 10.0,
@@ -6512,7 +6512,7 @@
         "verdict": "pass",
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
-          "The repository has 39,772 stars and 555 contributors, and is 9 years old.",
+          "The repository has 39,784 stars and 556 contributors, and is 9 years old.",
           "The account that owns it is 2 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -6627,7 +6627,7 @@
       "updated": "2026-05-11",
       "comments": 10,
       "language": "Go",
-      "stars": 8269,
+      "stars": 8277,
       "repo_created": "2024-06-17",
       "archived": false,
       "locked": false,
@@ -6662,7 +6662,7 @@
         "verdict": "pass",
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
-          "The repository has 8,269 stars and 167 contributors, and is 2 years old.",
+          "The repository has 8,277 stars and 167 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -6777,7 +6777,7 @@
       "updated": "2026-11-01",
       "comments": 8,
       "language": "Go",
-      "stars": 8269,
+      "stars": 8277,
       "repo_created": "2024-06-17",
       "archived": false,
       "locked": false,
@@ -6806,7 +6806,7 @@
         "verdict": "pass",
         "reasons": [
           "Boss recorded it (a Boss bot comment) and pays when the issue is closed.",
-          "The repository has 8,269 stars and 167 contributors, and is 2 years old.",
+          "The repository has 8,277 stars and 167 contributors, and is 2 years old.",
           "The account that owns it is 3 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -7356,7 +7356,7 @@
       "updated": "2026-11-28",
       "comments": 90,
       "language": "JavaScript",
-      "stars": 11249,
+      "stars": 11280,
       "repo_created": "2025-01-10",
       "archived": false,
       "locked": false,
@@ -7411,7 +7411,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (an Algora bot comment) and pays when the fix is merged.",
-          "The repository has 11,249 stars and 23 contributors, and is 23 months old.",
+          "The repository has 11,280 stars and 23 contributors, and is 24 months old.",
           "The account that owns it is 2 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -7765,7 +7765,7 @@
       "updated": "2026-09-02",
       "comments": 23,
       "language": "TypeScript",
-      "stars": 7423,
+      "stars": 7422,
       "repo_created": "2015-09-16",
       "archived": false,
       "locked": false,
@@ -7794,7 +7794,7 @@
         "verdict": "pass",
         "reasons": [
           "IssueHunt recorded it (an IssueHunt bot comment) and pays from money paid in up front.",
-          "The repository has 7,423 stars and 126 contributors, and is 11 years old.",
+          "The repository has 7,422 stars and 126 contributors, and is 11 years old.",
           "The account that owns it is 17 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -7835,7 +7835,7 @@
       "updated": "2026-06-15",
       "comments": 153,
       "language": "Java",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "archived": false,
       "locked": false,
@@ -7864,7 +7864,7 @@
         "verdict": "pass",
         "reasons": [
           "Gitpay recorded it (a Gitpay task linked in a comment) and pays from money paid in up front.",
-          "The repository has 16,056 stars and 315 contributors, and is 12 years old.",
+          "The repository has 16,067 stars and 315 contributors, and is 12 years old.",
           "The account that owns it is 14 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -7994,7 +7994,7 @@
       "updated": "2026-12-21",
       "comments": 22,
       "language": "C#",
-      "stars": 8036,
+      "stars": 8039,
       "repo_created": "2018-06-08",
       "archived": false,
       "locked": false,
@@ -8024,7 +8024,7 @@
         "reasons": [
           "Open Collective recorded it (an Open Collective page linked by a maintainer) and pays from the project's budget.",
           "A maintainer of the project posted it.",
-          "The repository has 8,036 stars and 194 contributors, and is 8 years old.",
+          "The repository has 8,039 stars and 194 contributors, and is 8 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -8124,7 +8124,7 @@
       "updated": "2026-10-24",
       "comments": 23,
       "language": "C#",
-      "stars": 8036,
+      "stars": 8039,
       "repo_created": "2018-06-08",
       "archived": false,
       "locked": false,
@@ -8154,7 +8154,7 @@
         "reasons": [
           "Open Collective recorded it (an Open Collective page linked by a maintainer) and pays from the project's budget.",
           "A maintainer of the project posted it.",
-          "The repository has 8,036 stars and 194 contributors, and is 8 years old.",
+          "The repository has 8,039 stars and 194 contributors, and is 8 years old.",
           "The account that owns it is 9 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -8336,7 +8336,7 @@
       "updated": "2026-11-07",
       "comments": 156,
       "language": "TypeScript",
-      "stars": 9406,
+      "stars": 9407,
       "repo_created": "2020-08-20",
       "archived": false,
       "locked": false,
@@ -8391,7 +8391,7 @@
         "verdict": "pass",
         "reasons": [
           "Algora recorded it (claims and reminders by the Algora bot) and pays when the fix is merged.",
-          "The repository has 9,406 stars and 86 contributors, and is 6 years old.",
+          "The repository has 9,407 stars and 86 contributors, and is 6 years old.",
           "The account that owns it is 6 years old.",
           "Nobody asks for fees, wallets, private chats or downloads."
         ],
@@ -8493,7 +8493,7 @@
       "currency": "USD",
       "amount_text": "$10,000",
       "posted": "2025-08-01",
-      "stars": 16056,
+      "stars": 16067,
       "repo_created": "2014-04-23",
       "owner_created": "2012-11-09",
       "labels": [
@@ -8972,6 +8972,280 @@
       }
     },
     {
+      "repo": "Spectral-Finance/lux",
+      "number": 68,
+      "title": "YouTube Core Integration and Live Streaming ($3,000)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/68",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 3000,
+      "currency": "USD",
+      "amount_text": "$3,000",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "12 open pull requests are linked to it.",
+          "1 claim on it so far."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 58,
+      "title": "Twitter API Core Integration ($2,500)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/58",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2500,
+      "currency": "USD",
+      "amount_text": "$2,500",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "13 open pull requests are linked to it.",
+          "1 claim on it so far."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 62,
+      "title": "Telegram Core API Integration ($2,500)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/62",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2500,
+      "currency": "USD",
+      "amount_text": "$2,500",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "15 open pull requests are linked to it.",
+          "1 claim on it so far."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 69,
+      "title": "YouTube Content Intelligence System $2,500",
+      "url": "https://github.com/Spectral-Finance/lux/issues/69",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2500,
+      "currency": "USD",
+      "amount_text": "$2,500",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "9 open pull requests are linked to it.",
+          "1 claim on it so far."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 71,
+      "title": "YouTube Content Creation Pipeline $2,500",
+      "url": "https://github.com/Spectral-Finance/lux/issues/71",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2500,
+      "currency": "USD",
+      "amount_text": "$2,500",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "6 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 63,
+      "title": "Telegram Message Processing ($2,000)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/63",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2000,
+      "currency": "USD",
+      "amount_text": "$2,000",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "11 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 70,
+      "title": "YouTube Community Management and Engagement $2,000",
+      "url": "https://github.com/Spectral-Finance/lux/issues/70",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2000,
+      "currency": "USD",
+      "amount_text": "$2,000",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "5 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 72,
+      "title": "YouTube Analytics and Growth Engine $2,000",
+      "url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 2000,
+      "currency": "USD",
+      "amount_text": "$2,000",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "7 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 65,
+      "title": "Telegram Group Management ($1,800)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/65",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 1800,
+      "currency": "USD",
+      "amount_text": "$1,800",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "9 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "SCIBASE-AI/SCIBASE.AI",
       "number": 16,
       "title": "AI-Powered Research Assistant Suite",
@@ -9027,6 +9301,36 @@
         ],
         "rules": [
           "few-stars"
+        ]
+      }
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 67,
+      "title": "Telegram Analytics and Monitoring ($1,200)",
+      "url": "https://github.com/Spectral-Finance/lux/issues/67",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 1200,
+      "currency": "USD",
+      "amount_text": "$1,200",
+      "posted": "2025-02-25",
+      "stars": 142,
+      "repo_created": "2025-01-02",
+      "owner_created": "2021-02-20",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "6 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
         ]
       }
     },
@@ -9434,48 +9738,6 @@
       "number": 5,
       "title": "[PAID BOUNTY - $660] Inline Image Editing",
       "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/5",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 660,
-      "currency": "USD",
-      "amount_text": "$660",
-      "posted": "2026-05-28",
-      "stars": 4,
-      "repo_created": "2026-05-28",
-      "owner_created": "2026-05-28",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "paid",
-        "open",
-        "typescript",
-        "ui",
-        "react-native",
-        "frontend"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 4 stars.",
-          "The repository exists to hand out bounties, it is not a project people use."
-        ],
-        "warnings": [
-          "6 open pull requests are linked to it.",
-          "1 claim on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "warpspeedopen-source/warpspeed-bounties",
-      "number": 6,
-      "title": "[PAID BOUNTY - $660] Enhanced Image Preview",
-      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6",
       "platform": "text",
       "platform_name": "no platform",
       "amount": 660,
@@ -10171,7 +10433,7 @@
       "currency": "USD",
       "amount_text": "$400",
       "posted": "2023-08-24",
-      "stars": 9406,
+      "stars": 9407,
       "repo_created": "2020-08-20",
       "owner_created": "2020-12-13",
       "labels": [
@@ -10207,7 +10469,7 @@
       "currency": "USD",
       "amount_text": "$400",
       "posted": "2023-08-25",
-      "stars": 9406,
+      "stars": 9407,
       "repo_created": "2020-08-20",
       "owner_created": "2020-12-13",
       "labels": [
@@ -10532,7 +10794,7 @@
       "currency": "USD",
       "amount_text": "$300",
       "posted": "2024-10-14",
-      "stars": 59926,
+      "stars": 59956,
       "repo_created": "2016-11-01",
       "owner_created": "2015-06-03",
       "labels": [
@@ -10552,6 +10814,39 @@
         ],
         "rules": [
           "locked"
+        ]
+      }
+    },
+    {
+      "repo": "illbnm/homelab-stack",
+      "number": 9,
+      "title": "[BOUNTY $300] SSO — Authentik 统一身份认证",
+      "url": "https://github.com/illbnm/homelab-stack/issues/9",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 300,
+      "currency": "USD",
+      "amount_text": "$300",
+      "posted": "2026-03-17",
+      "stars": 14,
+      "repo_created": "2026-03-17",
+      "owner_created": "2016-11-02",
+      "labels": [
+        "bounty",
+        "hard"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 14 stars."
+        ],
+        "warnings": [
+          "29 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
         ]
       }
     },
@@ -10632,6 +10927,39 @@
       }
     },
     {
+      "repo": "illbnm/homelab-stack",
+      "number": 8,
+      "title": "[BOUNTY $250] Robustness — 国内网络适配 + 环境鲁棒性",
+      "url": "https://github.com/illbnm/homelab-stack/issues/8",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 250,
+      "currency": "USD",
+      "amount_text": "$250",
+      "posted": "2026-03-17",
+      "stars": 14,
+      "repo_created": "2026-03-17",
+      "owner_created": "2016-11-02",
+      "labels": [
+        "bounty",
+        "hard"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 14 stars."
+        ],
+        "warnings": [
+          "32 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "outerbase/starbasedb",
       "number": 71,
       "title": "Improve test coverage with Vitest",
@@ -10642,7 +10970,7 @@
       "currency": "USD",
       "amount_text": "$250",
       "posted": "2025-01-24",
-      "stars": 1173,
+      "stars": 1174,
       "repo_created": "2024-09-29",
       "owner_created": "2022-07-04",
       "labels": [
@@ -10700,6 +11028,39 @@
         "rules": [
           "ai-only",
           "bounty-farm"
+        ]
+      }
+    },
+    {
+      "repo": "illbnm/homelab-stack",
+      "number": 14,
+      "title": "[BOUNTY $200] Testing — 自动化测试套件",
+      "url": "https://github.com/illbnm/homelab-stack/issues/14",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 200,
+      "currency": "USD",
+      "amount_text": "$200",
+      "posted": "2026-03-17",
+      "stars": 14,
+      "repo_created": "2026-03-17",
+      "owner_created": "2016-11-02",
+      "labels": [
+        "bounty",
+        "hard"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 14 stars."
+        ],
+        "warnings": [
+          "38 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
         ]
       }
     },
@@ -10848,40 +11209,6 @@
       }
     },
     {
-      "repo": "claude-builders-bounty/claude-builders-bounty",
-      "number": 4,
-      "title": "[BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
-      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 150,
-      "currency": "USD",
-      "amount_text": "$150",
-      "posted": "2026-03-27",
-      "stars": 20,
-      "repo_created": "2026-03-27",
-      "owner_created": "2026-03-27",
-      "labels": [
-        "bounty",
-        "agent"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use."
-        ],
-        "warnings": [
-          "37+ people said they are working on it.",
-          "44 open pull requests are linked to it."
-        ],
-        "rules": [
-          "bounty-farm",
-          "no-platform"
-        ]
-      }
-    },
-    {
       "repo": "UnsafeLabs/Bounty-Hunters",
       "number": 854,
       "title": "[ T3 Code ] Add branch protection status display and force-push prevention",
@@ -10919,6 +11246,39 @@
       }
     },
     {
+      "repo": "illbnm/homelab-stack",
+      "number": 11,
+      "title": "[BOUNTY $130] Database Layer — PostgreSQL + Redis + MariaDB 共享实例",
+      "url": "https://github.com/illbnm/homelab-stack/issues/11",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 130,
+      "currency": "USD",
+      "amount_text": "$130",
+      "posted": "2026-03-17",
+      "stars": 14,
+      "repo_created": "2026-03-17",
+      "owner_created": "2016-11-02",
+      "labels": [
+        "bounty",
+        "medium"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 14 stars."
+        ],
+        "warnings": [
+          "29 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "UnsafeLabs/Bounty-Hunters",
       "number": 860,
       "title": "[ T3 Code ] Implement global search across chat, files, and git history",
@@ -10952,6 +11312,36 @@
         "rules": [
           "ai-only",
           "bounty-farm"
+        ]
+      }
+    },
+    {
+      "repo": "commaai/flash",
+      "number": 128,
+      "title": "[$100 bounty] Make a high quality video walkthrough",
+      "url": "https://github.com/commaai/flash/issues/128",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 100,
+      "currency": "USD",
+      "amount_text": "$100",
+      "posted": "2025-04-03",
+      "stars": 23,
+      "repo_created": "2023-07-04",
+      "owner_created": "2015-12-03",
+      "labels": [
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "1 open pull request is linked to it."
+        ],
+        "rules": [
+          "no-platform"
         ]
       }
     },
@@ -11024,34 +11414,6 @@
         ],
         "rules": [
           "few-stars"
-        ]
-      }
-    },
-    {
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "number": 109,
-      "title": "[BOUNTY] Genital size completion/respriting $100+",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 100,
-      "currency": "USD",
-      "amount_text": "$100",
-      "posted": "2025-01-31",
-      "stars": 65,
-      "repo_created": "2024-06-03",
-      "owner_created": "2021-11-06",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
-        ],
-        "warnings": [],
-        "rules": [
-          "no-platform"
         ]
       }
     },
@@ -11201,6 +11563,39 @@
       }
     },
     {
+      "repo": "illbnm/homelab-stack",
+      "number": 13,
+      "title": "[BOUNTY $80] Notifications — 统一通知中心 (Gotify + Apprise)",
+      "url": "https://github.com/illbnm/homelab-stack/issues/13",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 80,
+      "currency": "USD",
+      "amount_text": "$80",
+      "posted": "2026-03-17",
+      "stars": 14,
+      "repo_created": "2026-03-17",
+      "owner_created": "2016-11-02",
+      "labels": [
+        "bounty",
+        "medium"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 14 stars."
+        ],
+        "warnings": [
+          "35 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "coollabsio/coolify",
       "number": 7655,
       "title": "[Improvement]: Do not share all environment variables across all containers in a Compose project",
@@ -11211,7 +11606,7 @@
       "currency": "USD",
       "amount_text": "$75",
       "posted": "2026-01-15",
-      "stars": 68841,
+      "stars": 68876,
       "repo_created": "2021-01-25",
       "owner_created": "2020-02-05",
       "labels": [
@@ -11548,6 +11943,41 @@
       }
     },
     {
+      "repo": "claude-builders-bounty/claude-builders-bounty",
+      "number": 1,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": 50,
+      "currency": "USD",
+      "amount_text": "$50",
+      "posted": "2026-03-27",
+      "stars": 20,
+      "repo_created": "2026-03-27",
+      "owner_created": "2026-03-27",
+      "labels": [
+        "bounty",
+        "skill",
+        "good first issue"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository exists to hand out bounties, it is not a project people use."
+        ],
+        "warnings": [
+          "29+ people said they are working on it.",
+          "46 open pull requests are linked to it."
+        ],
+        "rules": [
+          "bounty-farm",
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "copperheadhq/copperhead",
       "number": 66,
       "title": "Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
@@ -11558,7 +11988,7 @@
       "currency": "USD",
       "amount_text": "$50",
       "posted": "2026-07-24",
-      "stars": 809,
+      "stars": 820,
       "repo_created": "2026-07-18",
       "owner_created": "2026-08-07",
       "labels": [
@@ -11575,7 +12005,7 @@
           "The account that owns the repository is only 4 months old."
         ],
         "warnings": [
-          "17 open pull requests are linked to it.",
+          "16 open pull requests are linked to it.",
           "2 claims on it so far."
         ],
         "rules": [
@@ -11801,42 +12231,6 @@
         "rules": [
           "ai-only",
           "bounty-farm"
-        ]
-      }
-    },
-    {
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4594,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4594",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 25,
-      "currency": "USD",
-      "amount_text": "$25",
-      "posted": "2026-12-27",
-      "stars": 13,
-      "repo_created": "2026-07-08",
-      "owner_created": "2026-05-26",
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 13 stars.",
-          "The repository exists to hand out bounties, it is not a project people use."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it.",
-          "2 claims on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "few-stars",
-          "no-platform"
         ]
       }
     },
@@ -14354,76 +14748,6 @@
       }
     },
     {
-      "repo": "thaohuynh14zc/spf13-cobra",
-      "number": 5,
-      "title": "🎯 Fix: Preserve original request path via X-Forwarded-Uri during session refresh in reverse proxy mode",
-      "url": "https://github.com/thaohuynh14zc/spf13-cobra/issues/5",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 10,
-      "currency": "USD",
-      "amount_text": "$10",
-      "posted": "2026-06-16",
-      "stars": 0,
-      "repo_created": "2026-06-16",
-      "owner_created": "2026-06-15",
-      "labels": [
-        "bounty",
-        "opire",
-        "$10"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 0 stars."
-        ],
-        "warnings": [
-          "A small reward ($10).",
-          "3 open pull requests are linked to it."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "thaohuynh14zc/urfave-cli",
-      "number": 1,
-      "title": "🎯 Fix: Environment Variable Values Ignored for Slice Flags When Multiple Sources Are Present",
-      "url": "https://github.com/thaohuynh14zc/urfave-cli/issues/1",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": 10,
-      "currency": "USD",
-      "amount_text": "$10",
-      "posted": "2026-06-16",
-      "stars": 0,
-      "repo_created": "2026-06-16",
-      "owner_created": "2026-06-15",
-      "labels": [
-        "bounty",
-        "opire",
-        "$10"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 0 stars."
-        ],
-        "warnings": [
-          "A small reward ($10).",
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
       "repo": "TrudieMasenheimer3/prometheus",
       "number": 1,
       "title": "🎯 Fix false positive truncation warning in /api/v1/query when result count equals limit",
@@ -14561,7 +14885,7 @@
         ],
         "warnings": [
           "A small reward ($10).",
-          "1 open pull request is linked to it."
+          "2 open pull requests are linked to it."
         ],
         "rules": [
           "few-stars",
@@ -15020,6 +15344,43 @@
       }
     },
     {
+      "repo": "AbleeGod/soroban-defi-analytics",
+      "number": 4,
+      "title": "[FEAT] Implement CSV export functionality for historical pool TVL data",
+      "url": "https://github.com/AbleeGod/soroban-defi-analytics/issues/4",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-08-08",
+      "stars": 0,
+      "repo_created": "2026-08-08",
+      "owner_created": "2026-08-08",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "frontend",
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 0 stars.",
+          "The account that owns the repository is only 4 months old."
+        ],
+        "warnings": [
+          "2 open pull requests are linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform",
+          "young-owner"
+        ]
+      }
+    },
+    {
       "repo": "AI-Northstar-Tech/vector-io",
       "number": 74,
       "title": "Add Support for Weaviate",
@@ -15108,9 +15469,43 @@
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
         ],
         "warnings": [
-          "18 open pull requests are linked to it."
+          "19 open pull requests are linked to it."
         ],
         "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "better-feedback/better-commons",
+      "number": 3,
+      "title": "Content bounty: Conviction voting",
+      "url": "https://github.com/better-feedback/better-commons/issues/3",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2022-06-27",
+      "stars": 0,
+      "repo_created": "2022-06-27",
+      "owner_created": "2021-01-22",
+      "labels": [
+        "open",
+        "bounty",
+        "Giveth"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 0 stars."
+        ],
+        "warnings": [
+          "Posted 4 years ago, so ask if it is still wanted."
+        ],
+        "rules": [
+          "few-stars",
           "no-platform"
         ]
       }
@@ -15247,7 +15642,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2024-08-12",
-      "stars": 27306,
+      "stars": 27353,
       "repo_created": "2023-11-17",
       "owner_created": "2023-11-17",
       "labels": [],
@@ -15333,35 +15728,6 @@
       }
     },
     {
-      "repo": "darccio/mergo",
-      "number": 232,
-      "title": "Add support OSS-Fuzz",
-      "url": "https://github.com/darccio/mergo/issues/232",
-      "platform": "polar",
-      "platform_name": "Polar",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2023-04-02",
-      "stars": 3107,
-      "repo_created": "2013-03-11",
-      "owner_created": "2009-12-05",
-      "labels": [],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "Polar no longer funds issues: issue funding was removed, so its badges are unpaid."
-        ],
-        "warnings": [
-          "The amount is not on GitHub: check it on the platform.",
-          "Posted 3 years ago, so ask if it is still wanted."
-        ],
-        "rules": [
-          "unpaid-platform"
-        ]
-      }
-    },
-    {
       "repo": "dot-Justin/BonziAssist",
       "number": 7,
       "title": "I am confused (help) I did everthing ready but this feels like a flipped slide",
@@ -15435,7 +15801,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2023-02-04",
-      "stars": 32042,
+      "stars": 32053,
       "repo_created": "2017-05-10",
       "owner_created": "2018-03-01",
       "labels": [
@@ -15466,7 +15832,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2020-01-21",
-      "stars": 1902,
+      "stars": 1903,
       "repo_created": "2011-07-22",
       "owner_created": "2011-01-28",
       "labels": [
@@ -15489,10 +15855,47 @@
       }
     },
     {
+      "repo": "hanzoai/cloud",
+      "number": 16,
+      "title": "Permissionless x402 payments and provider settlement",
+      "url": "https://github.com/hanzoai/cloud/issues/16",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-11-16",
+      "stars": 37,
+      "repo_created": "2026-08-10",
+      "owner_created": "2015-12-11",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "decentralized",
+        "p0",
+        "payments",
+        "research",
+        "hip-1350",
+        "triaged"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "1 open pull request is linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
       "repo": "hanzoai/engine",
-      "number": 56,
-      "title": "Continuous batching, chunked prefill and latency-aware scheduling",
-      "url": "https://github.com/hanzoai/engine/issues/56",
+      "number": 52,
+      "title": "Long-context cache selection: retrieval heads vs streaming heads",
+      "url": "https://github.com/hanzoai/engine/issues/52",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
@@ -15524,9 +15927,43 @@
     },
     {
       "repo": "hanzoai/engine",
-      "number": 84,
-      "title": "Sparse KV offload to SSD for local Zen (SolidAttention)",
-      "url": "https://github.com/hanzoai/engine/issues/84",
+      "number": 63,
+      "title": "Inference optimization roadmap and scorecard",
+      "url": "https://github.com/hanzoai/engine/issues/63",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-11-15",
+      "stars": 35,
+      "repo_created": "2025-09-13",
+      "owner_created": "2015-12-11",
+      "labels": [
+        "bounty",
+        "p0",
+        "perf",
+        "research",
+        "triaged"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "2 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "hanzoai/engine",
+      "number": 66,
+      "title": "Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)",
+      "url": "https://github.com/hanzoai/engine/issues/66",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
@@ -15539,10 +15976,11 @@
       "labels": [
         "help wanted",
         "bounty",
-        "p2",
-        "perf",
+        "p0",
         "research",
-        "hip-1346",
+        "decentralized",
+        "proof-of-ai",
+        "hip-1350",
         "triaged"
       ],
       "trust": {
@@ -15628,9 +16066,9 @@
     },
     {
       "repo": "hanzoai/ml",
-      "number": 38,
-      "title": "Native packed-ternary Metal kernels for Apple Silicon",
-      "url": "https://github.com/hanzoai/ml/issues/38",
+      "number": 41,
+      "title": "Kernel laboratory: automatic shape-specialised tuning for CUDA, HIP and Metal",
+      "url": "https://github.com/hanzoai/ml/issues/41",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
@@ -15643,10 +16081,10 @@
       "labels": [
         "help wanted",
         "bounty",
-        "metal",
         "p0",
         "perf",
         "research",
+        "tooling",
         "hip-1346",
         "triaged"
       ],
@@ -15664,98 +16102,38 @@
       }
     },
     {
-      "repo": "hanzoai/research",
-      "number": 3,
-      "title": "Zen 7 Enterprise / Factory: learned memory paper, customer-zero case study and competitive TCO benchmark",
-      "url": "https://github.com/hanzoai/research/issues/3",
+      "repo": "hanzoai/ml",
+      "number": 42,
+      "title": "Fused Gated DeltaNet and recurrent-state kernels",
+      "url": "https://github.com/hanzoai/ml/issues/42",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
       "currency": "USD",
       "amount_text": "amount not stated",
-      "posted": "2026-12-08",
-      "stars": 4,
-      "repo_created": "2026-07-23",
+      "posted": "2026-11-15",
+      "stars": 13,
+      "repo_created": "2026-01-18",
       "owner_created": "2015-12-11",
       "labels": [
+        "help wanted",
         "bounty",
+        "cuda",
+        "metal",
+        "p1",
+        "perf",
+        "research",
+        "rocm",
+        "hip-1346",
         "triaged"
       ],
       "trust": {
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 4 stars."
+          "The repository has only 13 stars."
         ],
         "warnings": [],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "hanzoai/research",
-      "number": 6,
-      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
-      "url": "https://github.com/hanzoai/research/issues/6",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-08",
-      "stars": 4,
-      "repo_created": "2026-07-23",
-      "owner_created": "2015-12-11",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "triaged"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 4 stars."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "hanzoai/research",
-      "number": 7,
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "url": "https://github.com/hanzoai/research/issues/7",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-08",
-      "stars": 4,
-      "repo_created": "2026-07-23",
-      "owner_created": "2015-12-11",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "triaged"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 4 stars."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
         "rules": [
           "few-stars",
           "no-platform"
@@ -15796,9 +16174,9 @@
     },
     {
       "repo": "hanzoai/vfs",
-      "number": 13,
-      "title": "FUSE writeback cache and the write acknowledgement contract",
-      "url": "https://github.com/hanzoai/vfs/issues/13",
+      "number": 31,
+      "title": "visor: external FUSE server mount type and checkpoint/restore to object storage",
+      "url": "https://github.com/hanzoai/vfs/issues/31",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
@@ -15810,9 +16188,9 @@
       "owner_created": "2015-12-11",
       "labels": [
         "help wanted",
-        "p0",
-        "perf",
+        "p2",
         "research",
+        "visor",
         "bounty",
         "hip-1342",
         "triaged"
@@ -15823,9 +16201,7 @@
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
           "The repository has only 6 stars."
         ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
+        "warnings": [],
         "rules": [
           "few-stars",
           "no-platform"
@@ -15862,9 +16238,7 @@
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
           "The repository has only 6 stars."
         ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
+        "warnings": [],
         "rules": [
           "few-stars",
           "no-platform"
@@ -15873,9 +16247,9 @@
     },
     {
       "repo": "hanzoai/vfs",
-      "number": 61,
-      "title": "[Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS)",
-      "url": "https://github.com/hanzoai/vfs/issues/61",
+      "number": 65,
+      "title": "[Bounty #8] Transparent FUSE daemon recovery · visor (Ananke)",
+      "url": "https://github.com/hanzoai/vfs/issues/65",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
@@ -15887,7 +16261,6 @@
       "owner_created": "2015-12-11",
       "labels": [
         "help wanted",
-        "perf",
         "research",
         "visor",
         "bounty",
@@ -15899,11 +16272,43 @@
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
           "The repository has only 6 stars."
         ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
+        "warnings": [],
         "rules": [
           "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "Henry00IS/ShapeEditor",
+      "number": 17,
+      "title": "[50$ Bounty] PolyBool can cause an editor crash on T-Junctions",
+      "url": "https://github.com/Henry00IS/ShapeEditor/issues/17",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2022-09-14",
+      "stars": 117,
+      "repo_created": "2021-12-14",
+      "owner_created": "2014-06-16",
+      "labels": [
+        "bug",
+        "bounty"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "Only 2 people have ever contributed to the repository."
+        ],
+        "warnings": [
+          "7 open pull requests are linked to it.",
+          "Posted 4 years ago, so ask if it is still wanted."
+        ],
+        "rules": [
+          "few-contributors",
           "no-platform"
         ]
       }
@@ -15949,7 +16354,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2024-05-17",
-      "stars": 9406,
+      "stars": 9407,
       "repo_created": "2020-08-20",
       "owner_created": "2020-12-13",
       "labels": [
@@ -16370,34 +16775,97 @@
       }
     },
     {
-      "repo": "kryptokrona/desktop-node",
-      "number": 2,
-      "title": "Fix build settings for linux",
-      "url": "https://github.com/kryptokrona/desktop-node/issues/2",
+      "repo": "INDIGOAZUL/la-tanda-web",
+      "number": 450,
+      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
+      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
       "currency": "USD",
       "amount_text": "amount not stated",
-      "posted": "2022-08-20",
-      "stars": 1,
-      "repo_created": "2022-08-20",
-      "owner_created": "2019-04-12",
+      "posted": "2026-12-30",
+      "stars": 6,
+      "repo_created": "2025-07-28",
+      "owner_created": "2023-02-24",
       "labels": [
-        "Bounty"
+        "bug",
+        "bounty"
       ],
       "trust": {
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 1 star."
+          "The repository has only 6 stars."
         ],
-        "warnings": [
-          "1 open pull request is linked to it.",
-          "Posted 4 years ago, so ask if it is still wanted."
-        ],
+        "warnings": [],
         "rules": [
           "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "iv-org/invidious",
+      "number": 5722,
+      "title": "[Bug] Channel links for recommended videos that have multiple creators are broken",
+      "url": "https://github.com/iv-org/invidious/issues/5722",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-05-20",
+      "stars": 26483,
+      "repo_created": "2018-02-07",
+      "owner_created": "2020-07-17",
+      "labels": [
+        "bug",
+        "type:youtube-change",
+        "bounty",
+        "bounty:20$"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "2 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "iv-org/invidious",
+      "number": 5888,
+      "title": "[Bug] Custom emojis are broken",
+      "url": "https://github.com/iv-org/invidious/issues/5888",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-08-03",
+      "stars": 26483,
+      "repo_created": "2018-02-07",
+      "owner_created": "2020-07-17",
+      "labels": [
+        "bug",
+        "bounty",
+        "bounty:20$"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "3 open pull requests are linked to it."
+        ],
+        "rules": [
           "no-platform"
         ]
       }
@@ -16422,14 +16890,14 @@
       "trust": {
         "verdict": "hidden",
         "reasons": [
-          "The repository is only 36 days old.",
+          "The repository is only 37 days old.",
           "The repository has only 0 stars.",
-          "The account that owns the repository is only 36 days old.",
+          "The account that owns the repository is only 37 days old.",
           "The repository exists to hand out bounties, it is not a project people use."
         ],
         "warnings": [
           "The amount is not on GitHub: check it on the platform.",
-          "31 open pull requests are linked to it.",
+          "32 open pull requests are linked to it.",
           "7 claims on it so far."
         ],
         "rules": [
@@ -16437,6 +16905,39 @@
           "few-stars",
           "young-owner",
           "young-repo"
+        ]
+      }
+    },
+    {
+      "repo": "mergeos-bounties/mergeos",
+      "number": 64,
+      "title": "[300 MRG per PR] Test submitted PRs and verify bounty evidence",
+      "url": "https://github.com/mergeos-bounties/mergeos/issues/64",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-05-27",
+      "stars": 142,
+      "repo_created": "2026-05-26",
+      "owner_created": "2026-05-26",
+      "labels": [
+        "bounty",
+        "evidence: missing",
+        "qa",
+        "reward:300-mrg"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid."
+        ],
+        "warnings": [
+          "13 open pull requests are linked to it."
+        ],
+        "rules": [
+          "no-platform"
         ]
       }
     },
@@ -16451,7 +16952,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2024-12-29",
-      "stars": 1173,
+      "stars": 1174,
       "repo_created": "2024-09-29",
       "owner_created": "2022-07-04",
       "labels": [
@@ -16485,7 +16986,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2025-01-23",
-      "stars": 1173,
+      "stars": 1174,
       "repo_created": "2024-09-29",
       "owner_created": "2022-07-04",
       "labels": [
@@ -16499,7 +17000,7 @@
         "warnings": [
           "The amount is not on GitHub: check it on the platform.",
           "29 people said they are working on it.",
-          "33 open pull requests are linked to it.",
+          "32 open pull requests are linked to it.",
           "8 claims on it so far."
         ],
         "rules": [
@@ -16962,7 +17463,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2020-12-28",
-      "stars": 7891,
+      "stars": 7892,
       "repo_created": "2011-01-23",
       "owner_created": "2015-02-18",
       "labels": [
@@ -17020,15 +17521,15 @@
     },
     {
       "repo": "relayhop/sn-monetization-runtime",
-      "number": 1513,
-      "title": "[radar] SN open bounty 2026-12-29T02:19",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "number": 1511,
+      "title": "[radar] SN open bounty 2026-12-28T16:20",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1511",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
       "currency": "USD",
       "amount_text": "amount not stated",
-      "posted": "2026-12-29",
+      "posted": "2026-12-28",
       "stars": 5,
       "repo_created": "2026-05-02",
       "owner_created": "2026-04-26",
@@ -17052,15 +17553,15 @@
     },
     {
       "repo": "relayhop/sn-monetization-runtime",
-      "number": 1514,
-      "title": "[radar] SN open bounty 2026-12-29T10:45",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1514",
+      "number": 1512,
+      "title": "[radar] SN open bounty 2026-12-28T18:54",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
       "platform": "text",
       "platform_name": "no platform",
       "amount": null,
       "currency": "USD",
       "amount_text": "amount not stated",
-      "posted": "2026-12-29",
+      "posted": "2026-12-28",
       "stars": 5,
       "repo_created": "2026-05-02",
       "owner_created": "2026-04-26",
@@ -17145,480 +17646,6 @@
       }
     },
     {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 71,
-      "title": "[BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool)",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/71",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-02-06",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bug",
-        "bounty",
-        "open"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 100,
-      "title": "[BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/100",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-02-12",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "community"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 515,
-      "title": "[Bounty] Add RustChain to Your GitHub Profile README - 2 RTC",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/515",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-03-01",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "micro",
-        "propagation",
-        "community"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 517,
-      "title": "[Bounty] Block Explorer Bug Hunt - 1 RTC",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/517",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-03-01",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "micro",
-        "community"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it.",
-          "1 claim on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 520,
-      "title": "[Achievement] Bug Hunter - Find a Real Bug - 2 RTC",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/520",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-03-01",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "standard",
-        "community"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 753,
-      "title": "[BOUNTY: 5-10 RTC] BoTTube OEmbed Protocol — Rich Link Previews Everywhere",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/753",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-03-07",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "good first issue",
-        "bounty",
-        "bottube",
-        "development"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It asks for a wallet address, a seed phrase or a private key.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform",
-          "wallet"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 2127,
-      "title": "[BOUNTY: 25 RTC] Fix Beacon Atlas auto-registration + rustchain.org routing",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2127",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-03-16",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "beacon",
-        "infrastructure"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 2890,
-      "title": "[BOUNTY: 67 RTC] AgentFolio ↔ Beacon Integration Spec + Reference Implementation",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2890",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-04-09",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "major",
-        "ecosystem",
-        "integration"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It asks for a wallet address, a seed phrase or a private key.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 claim on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform",
-          "wallet"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 13224,
-      "title": "[BOUNTY: up to 17 RTC · 67 RTC pool] Tear apart RIP-0301 — paid design critique",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-06-06",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "4 claims on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 13477,
-      "title": "[BOUNTY] feverdream: terminal client to spend RTC and commission a video",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13477",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-06-08",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "standard",
-        "integration",
-        "bottube"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 16251,
-      "title": "[BOUNTY: 10 RTC] Fix rustchain.org install script — wrong paths + macOS crash (Rustchain#7975), shellcheck-clean",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16251",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-07-19",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bug",
-        "bounty",
-        "open",
-        "standard"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "6 claims on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 16471,
-      "title": "[BOUNTY: 35 RTC + 10/defect] Audit the payout pipeline for silent-success failures",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16471",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-08-10",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "9 open pull requests are linked to it.",
-          "12 claims on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 17181,
-      "title": "[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest)",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-11-07",
-      "stars": 279,
-      "repo_created": "2026-02-02",
-      "owner_created": "2022-12-23",
-      "labels": [
-        "bounty",
-        "open",
-        "standard",
-        "code",
-        "testing"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository exists to hand out bounties, it is not a project people use.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "15 claims on it so far."
-        ],
-        "rules": [
-          "bounty-farm",
-          "crypto",
-          "no-platform"
-        ]
-      }
-    },
-    {
       "repo": "siccfo/sic-escrow",
       "number": 111,
       "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
@@ -17639,9 +17666,9 @@
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 24 days old.",
+          "The repository is only 25 days old.",
           "The repository has only 1 star.",
-          "The account that owns the repository is only 24 days old.",
+          "The account that owns the repository is only 25 days old.",
           "It asks for a wallet address, a seed phrase or a private key.",
           "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
         ],
@@ -17669,7 +17696,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2021-05-12",
-      "stars": 32921,
+      "stars": 32926,
       "repo_created": "2021-01-03",
       "owner_created": "2021-01-03",
       "labels": [],
@@ -17691,132 +17718,6 @@
     },
     {
       "repo": "Solizardking/Crust",
-      "number": 812,
-      "title": "[Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/812",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-27",
-      "stars": 169,
-      "repo_created": "2026-12-20",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old."
-        ],
-        "warnings": [
-          "2 open pull requests are linked to it."
-        ],
-        "rules": [
-          "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 813,
-      "title": "[Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/813",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-27",
-      "stars": 169,
-      "repo_created": "2026-12-20",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old."
-        ],
-        "warnings": [],
-        "rules": [
-          "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 814,
-      "title": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/814",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-27",
-      "stars": 169,
-      "repo_created": "2026-12-20",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "crypto",
-          "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 815,
-      "title": "[Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/815",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-27",
-      "stars": 169,
-      "repo_created": "2026-12-20",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [],
-        "rules": [
-          "crypto",
-          "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/Crust",
       "number": 816,
       "title": "[Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance (0.25 SOL)",
       "url": "https://github.com/Solizardking/Crust/issues/816",
@@ -17826,7 +17727,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2026-12-27",
-      "stars": 169,
+      "stars": 174,
       "repo_created": "2026-12-20",
       "owner_created": "2022-06-23",
       "labels": [
@@ -17836,83 +17737,13 @@
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old."
+          "The repository is only 11 days old."
         ],
         "warnings": [
           "2 open pull requests are linked to it."
         ],
         "rules": [
           "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 820,
-      "title": "[Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/820",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-27",
-      "stars": 169,
-      "repo_created": "2026-12-20",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 10 days old."
-        ],
-        "warnings": [
-          "2 open pull requests are linked to it."
-        ],
-        "rules": [
-          "no-platform",
-          "young-repo"
-        ]
-      }
-    },
-    {
-      "repo": "Solizardking/crust-svm",
-      "number": 7,
-      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/7",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-12-24",
-      "stars": 17,
-      "repo_created": "2026-12-23",
-      "owner_created": "2022-06-23",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 7 days old.",
-          "The repository has only 17 stars.",
-          "It asks for a wallet address, a seed phrase or a private key.",
-          "It pays in crypto tokens or an airdrop, not in money held by a bounty platform."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "crypto",
-          "few-stars",
-          "no-platform",
-          "wallet",
           "young-repo"
         ]
       }
@@ -17946,42 +17777,6 @@
       }
     },
     {
-      "repo": "tradermarketcap/tradermarketcap-open",
-      "number": 159,
-      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-11-30",
-      "stars": 1,
-      "repo_created": "2026-11-21",
-      "owner_created": "2026-11-21",
-      "labels": [
-        "bounty"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 39 days old.",
-          "The repository has only 1 star.",
-          "The account that owns the repository is only 39 days old."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform",
-          "young-owner",
-          "young-repo"
-        ]
-      }
-    },
-    {
       "repo": "vedanshjainvj/Job-Hive",
       "number": 6,
       "title": "[FEATURE] : Adding Super Admin Dashboard & Its Functionalities",
@@ -18011,7 +17806,8 @@
           "The repository has only 10 stars."
         ],
         "warnings": [
-          "2 open pull requests are linked to it."
+          "2 open pull requests are linked to it.",
+          "Posted 2 years ago, so ask if it is still wanted."
         ],
         "rules": [
           "few-stars",
@@ -18096,7 +17892,7 @@
       "currency": "USD",
       "amount_text": "amount not stated",
       "posted": "2026-12-21",
-      "stars": 234,
+      "stars": 245,
       "repo_created": "2026-12-17",
       "owner_created": "2026-08-09",
       "labels": [
@@ -18115,12 +17911,10 @@
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 13 days old.",
+          "The repository is only 14 days old.",
           "The account that owns the repository is only 4 months old."
         ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
+        "warnings": [],
         "rules": [
           "no-platform",
           "young-owner",
@@ -18139,7 +17933,7 @@
       "currency": "USD",
       "amount_text": "$0",
       "posted": "2026-12-30",
-      "stars": 32,
+      "stars": 40,
       "repo_created": "2026-12-21",
       "owner_created": "2019-03-26",
       "labels": [
@@ -18152,11 +17946,11 @@
         "verdict": "hidden",
         "reasons": [
           "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository is only 9 days old.",
+          "The repository is only 10 days old.",
           "The amount is zero."
         ],
         "warnings": [
-          "1 open pull request is linked to it."
+          "2 open pull requests are linked to it."
         ],
         "rules": [
           "amount",
@@ -18234,44 +18028,6 @@
     },
     {
       "repo": "zoo-apps/papers",
-      "number": 7,
-      "title": "Thinking Chains: proof-carrying research execution (canonical receipt)",
-      "url": "https://github.com/zoo-apps/papers/issues/7",
-      "platform": "text",
-      "platform_name": "no platform",
-      "amount": null,
-      "currency": "USD",
-      "amount_text": "amount not stated",
-      "posted": "2026-11-16",
-      "stars": 0,
-      "repo_created": "2025-10-29",
-      "owner_created": "2025-11-02",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "flagship",
-        "p0",
-        "research",
-        "thinking-chains",
-        "hip-1352"
-      ],
-      "trust": {
-        "verdict": "hidden",
-        "reasons": [
-          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
-          "The repository has only 0 stars."
-        ],
-        "warnings": [
-          "1 open pull request is linked to it."
-        ],
-        "rules": [
-          "few-stars",
-          "no-platform"
-        ]
-      }
-    },
-    {
-      "repo": "zoo-apps/papers",
       "number": 8,
       "title": "Open evidence and reasoning verification",
       "url": "https://github.com/zoo-apps/papers/issues/8",
@@ -18291,6 +18047,78 @@
         "research",
         "thinking-chains",
         "hip-1352"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 0 stars."
+        ],
+        "warnings": [],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "zoo-apps/papers",
+      "number": 11,
+      "title": "Scientific contribution attribution and reputation",
+      "url": "https://github.com/zoo-apps/papers/issues/11",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-11-16",
+      "stars": 0,
+      "repo_created": "2025-10-29",
+      "owner_created": "2025-11-02",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "governance",
+        "p1",
+        "research",
+        "hip-1352"
+      ],
+      "trust": {
+        "verdict": "hidden",
+        "reasons": [
+          "The bounty is only promised in the issue text. No bounty platform holds or tracks the money, so nothing makes sure it is paid.",
+          "The repository has only 0 stars."
+        ],
+        "warnings": [
+          "1 open pull request is linked to it."
+        ],
+        "rules": [
+          "few-stars",
+          "no-platform"
+        ]
+      }
+    },
+    {
+      "repo": "zoo-apps/papers",
+      "number": 12,
+      "title": "Open decentralized inference network",
+      "url": "https://github.com/zoo-apps/papers/issues/12",
+      "platform": "text",
+      "platform_name": "no platform",
+      "amount": null,
+      "currency": "USD",
+      "amount_text": "amount not stated",
+      "posted": "2026-11-16",
+      "stars": 0,
+      "repo_created": "2025-10-29",
+      "owner_created": "2025-11-02",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "inference",
+        "p0",
+        "research",
+        "hip-1350"
       ],
       "trust": {
         "verdict": "hidden",
