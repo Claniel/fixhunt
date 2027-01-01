@@ -1,6 +1,6 @@
 {
   "tool": "fixhunt 0.2.0",
-  "generated": "2026-12-31T13:08:43Z",
+  "generated": "2027-01-01T13:41:31Z",
   "source": "the minecraft preset",
   "preset": "minecraft",
   "settings": {
@@ -43,7 +43,7 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 162,
+      "open_issues": 163,
       "scanned_issues": 40,
       "issues": [
         {
@@ -74,6 +74,53 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#6633",
+          "number": 6633,
+          "title": "EssentialsX does not load on Folia",
+          "url": "https://github.com/EssentialsX/Essentials/issues/6633",
+          "labels": [],
+          "created": "2026-10-01",
+          "updated": "2026-10-01",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "old claim with no PR since, ask before starting",
+            "active in the last 6 months",
+            "0 comments"
+          ],
+          "flags": [
+            "old claim"
+          ],
+          "pull_requests": [
+            {
+              "number": 6635,
+              "url": "https://github.com/EssentialsX/Essentials/pull/6635",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": {
+            "by": null,
+            "days": 91,
+            "maintainer": false
+          },
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "1 earlier attempt(s) were closed"
             ]
           }
         },
@@ -150,12 +197,11 @@
           "created": "2026-07-03",
           "updated": "2026-07-03",
           "comments": 1,
-          "score": 50,
+          "score": 48,
           "reasons": [
             "labelled bug: unconfirmed",
             "not triaged yet (bug: unconfirmed)",
             "has steps to reproduce",
-            "active in the last 6 months",
             "1 comment"
           ],
           "flags": [],
@@ -202,9 +248,9 @@
         }
       ],
       "hidden": {
-        "claimed": 2,
-        "has open PR": 11,
-        "not a fixable bug": 22
+        "has open PR": 12,
+        "claimed": 1,
+        "not a fixable bug": 21
       }
     },
     {
@@ -590,10 +636,10 @@
       "pushed": "2026-12-31",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 62,
+        "merged_prs_90d": 61,
         "outside_prs_90d": 34,
         "outside_authors": 16,
-        "sampled": 62
+        "sampled": 61
       },
       "policy": {
         "label": "conditions",
@@ -1256,7 +1302,7 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "error": null,
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-      "stars": 6025,
+      "stars": 6024,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-30",
@@ -1349,40 +1395,9 @@
           "GeyserMC/.github/AI_POLICY.md"
         ]
       },
-      "open_issues": 302,
+      "open_issues": 304,
       "scanned_issues": 40,
       "issues": [
-        {
-          "ref": "#7044",
-          "number": 7044,
-          "title": "Java player skins appear as Kai on Bedrock 26.71 and fail to update",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7044",
-          "labels": [
-            "Confirmed Bug"
-          ],
-          "created": "2026-12-20",
-          "updated": "2026-12-26",
-          "comments": 3,
-          "score": 78,
-          "reasons": [
-            "labelled Confirmed Bug",
-            "maintainers marked it Confirmed Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "3 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#6893",
           "number": 6893,
@@ -1401,37 +1416,6 @@
             "has steps to reproduce",
             "has an error log or stack trace",
             "active in the last 2 months"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "protocol or networking internals",
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#7103",
-          "number": 7103,
-          "title": "Protocol error when connecting to Minecraft Java 26.4.1 using Geyser 2.13.0",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7103",
-          "labels": [],
-          "created": "2026-12-30",
-          "updated": "2026-12-31",
-          "comments": 2,
-          "score": 76,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "has an error log or stack trace",
-            "other people hit it too",
-            "active in the last 2 weeks",
-            "2 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1488,21 +1472,51 @@
           }
         },
         {
-          "ref": "#7088",
-          "number": 7088,
-          "title": "Recipe book crafting ignores the requested number of crafts since #6686",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7088",
+          "ref": "#7110",
+          "number": 7110,
+          "title": "Bedrock players disconnected with “End of stream” on Paper 26.3 — childHandler injector failure + ClientCacheStatusPacket (no HAProxy)          Paper 26.3 上基岩版玩家连接后报“数据流终止 / End of stream”——childHandler 注入异常 + ClientCacheStatusPacket 解析警告（无 HAProxy）",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7110",
           "labels": [],
-          "created": "2026-12-27",
-          "updated": "2026-12-31",
-          "comments": 2,
-          "score": 73,
+          "created": "2027-01-01",
+          "updated": "2027-01-01",
+          "comments": 0,
+          "score": 71,
           "reasons": [
             "issue type is Bug",
             "has steps to reproduce",
-            "a maintainer said a PR is welcome",
+            "has an error log or stack trace",
             "active in the last 2 weeks",
-            "2 comments"
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce",
+              "stack trace points at one file"
+            ]
+          }
+        },
+        {
+          "ref": "#7103",
+          "number": 7103,
+          "title": "Protocol error when connecting to Minecraft Java 26.4.1 using Geyser 2.13.0",
+          "url": "https://github.com/GeyserMC/Geyser/issues/7103",
+          "labels": [],
+          "created": "2026-12-30",
+          "updated": "2026-12-31",
+          "comments": 5,
+          "score": 71,
+          "reasons": [
+            "issue type is Bug",
+            "has steps to reproduce",
+            "has an error log or stack trace",
+            "other people hit it too",
+            "active in the last 2 weeks"
           ],
           "flags": [],
           "pull_requests": [],
@@ -1512,6 +1526,7 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "protocol or networking internals",
               "clear steps to reproduce"
             ]
           }
@@ -2006,34 +2021,6 @@
           }
         },
         {
-          "ref": "#7001",
-          "number": 7001,
-          "title": "Custom armor attachable becomes invisible on Bedrock when Geyser forwards the Java trim",
-          "url": "https://github.com/GeyserMC/Geyser/issues/7001",
-          "labels": [],
-          "created": "2026-12-13",
-          "updated": "2026-12-13",
-          "comments": 0,
-          "score": 59,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#6995",
           "number": 6995,
           "title": "fishing_rod_cast predicate not re-evaluated when switching to another custom rod while a bobber is out",
@@ -2058,35 +2045,6 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#6992",
-          "number": 6992,
-          "title": "Nintendo Switch client crashes on join when gameplay.server-name contains MiniMessage tags",
-          "url": "https://github.com/GeyserMC/Geyser/issues/6992",
-          "labels": [],
-          "created": "2026-12-10",
-          "updated": "2026-12-10",
-          "comments": 0,
-          "score": 59,
-          "reasons": [
-            "issue type is Bug",
-            "has steps to reproduce",
-            "active in the last 2 months",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce",
-              "a crash in one known place"
             ]
           }
         },
@@ -2425,8 +2383,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 2,
-        "not a fixable bug": 2,
+        "not a fixable bug": 3,
+        "has open PR": 4,
         "assigned": 1
       }
     },
@@ -2515,7 +2473,7 @@
         ]
       },
       "open_issues": 43,
-      "scanned_issues": 20,
+      "scanned_issues": 19,
       "issues": [
         {
           "ref": "#699",
@@ -2723,7 +2681,7 @@
       ],
       "hidden": {
         "has open PR": 3,
-        "not a fixable bug": 10
+        "not a fixable bug": 9
       }
     },
     {
@@ -2739,10 +2697,10 @@
       "pushed": "2026-12-29",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 23,
-        "outside_prs_90d": 23,
-        "outside_authors": 10,
-        "sampled": 23
+        "merged_prs_90d": 12,
+        "outside_prs_90d": 12,
+        "outside_authors": 9,
+        "sampled": 12
       },
       "policy": {
         "label": "none",
@@ -2755,8 +2713,8 @@
           "https://www.contributor-covenant.org/version/2/0/code_of_conduct.html"
         ]
       },
-      "open_issues": 112,
-      "scanned_issues": 28,
+      "open_issues": 113,
+      "scanned_issues": 29,
       "issues": [
         {
           "ref": "#1097",
@@ -2802,34 +2760,6 @@
             "filed with a bug template",
             "has steps to reproduce",
             "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#1080",
-          "number": 1080,
-          "title": "Dispenser dirt-to-mud conversion is not logged",
-          "url": "https://github.com/PlayPro/CoreProtect/issues/1080",
-          "labels": [],
-          "created": "2026-12-11",
-          "updated": "2026-12-11",
-          "comments": 0,
-          "score": 49,
-          "reasons": [
-            "filed with a bug template",
-            "has steps to reproduce",
-            "active in the last 2 months",
             "0 comments"
           ],
           "flags": [],
@@ -2902,8 +2832,8 @@
         }
       ],
       "hidden": {
-        "has open PR": 1,
-        "not a fixable bug": 21,
+        "not a fixable bug": 22,
+        "has open PR": 2,
         "closed off by labels": 1
       }
     },
@@ -2920,10 +2850,10 @@
       "pushed": "2026-12-30",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 44,
-        "outside_prs_90d": 14,
+        "merged_prs_90d": 41,
+        "outside_prs_90d": 13,
         "outside_authors": 6,
-        "sampled": 44
+        "sampled": 41
       },
       "policy": {
         "label": "forbids",
@@ -3173,9 +3103,37 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 86,
-      "scanned_issues": 21,
+      "open_issues": 87,
+      "scanned_issues": 22,
       "issues": [
+        {
+          "ref": "#2688",
+          "number": 2688,
+          "title": "Players able to put water in claims",
+          "url": "https://github.com/GriefPrevention/GriefPrevention/issues/2688",
+          "labels": [],
+          "created": "2027-01-01",
+          "updated": "2027-01-01",
+          "comments": 0,
+          "score": 53,
+          "reasons": [
+            "filed with a bug template",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
         {
           "ref": "#2553",
           "number": 2553,
@@ -3456,7 +3414,7 @@
           "pull_requests": [],
           "claim": {
             "by": "Jikoo",
-            "days": 245,
+            "days": 246,
             "maintainer": true
           },
           "skip": null,
@@ -3513,12 +3471,12 @@
           "labels": [],
           "created": "2026-12-31",
           "updated": "2026-12-31",
-          "comments": 0,
+          "comments": 1,
           "score": 40,
           "reasons": [
             "title describes a bug",
             "active in the last 2 weeks",
-            "0 comments"
+            "1 comment"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3555,7 +3513,7 @@
           "pull_requests": [],
           "claim": {
             "by": "bsommerfeld",
-            "days": 420,
+            "days": 421,
             "maintainer": false
           },
           "skip": null,
@@ -3608,13 +3566,13 @@
       "stars": 908,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-27",
+      "pushed": "2027-01-01",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 11,
-        "outside_prs_90d": 10,
-        "outside_authors": 5,
-        "sampled": 11
+        "merged_prs_90d": 12,
+        "outside_prs_90d": 11,
+        "outside_authors": 6,
+        "sampled": 12
       },
       "policy": {
         "label": "none",
@@ -3623,8 +3581,8 @@
         "evidence": [],
         "files_checked": []
       },
-      "open_issues": 33,
-      "scanned_issues": 33,
+      "open_issues": 35,
+      "scanned_issues": 35,
       "issues": [
         {
           "ref": "#3217",
@@ -3676,6 +3634,36 @@
             "other people hit it too",
             "active in the last 2 months",
             "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#3220",
+          "number": 3220,
+          "title": "More ender pearl disappearing scenarios",
+          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3220",
+          "labels": [
+            "Type: bug"
+          ],
+          "created": "2027-01-01",
+          "updated": "2027-01-01",
+          "comments": 0,
+          "score": 63,
+          "reasons": [
+            "labelled Type: bug",
+            "has steps to reproduce",
+            "active in the last 2 weeks",
+            "0 comments"
           ],
           "flags": [],
           "pull_requests": [],
@@ -3899,35 +3887,6 @@
           }
         },
         {
-          "ref": "#3088",
-          "number": 3088,
-          "title": "\"captcha\" option does not apply to dialog registration",
-          "url": "https://github.com/AuthMe/AuthMeReloaded/issues/3088",
-          "labels": [
-            "Type: bug"
-          ],
-          "created": "2026-06-06",
-          "updated": "2026-06-06",
-          "comments": 0,
-          "score": 53,
-          "reasons": [
-            "labelled Type: bug",
-            "has steps to reproduce",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
           "ref": "#3087",
           "number": 3087,
           "title": "Plugin Thinks that all players in server is using same ip",
@@ -4074,9 +4033,9 @@
         }
       ],
       "hidden": {
+        "not a fixable bug": 13,
         "claimed": 1,
-        "not a fixable bug": 12,
-        "has open PR": 5
+        "has open PR": 6
       }
     },
     {
@@ -4089,12 +4048,12 @@
       "stars": 1046,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-25",
+      "pushed": "2027-01-01",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 147,
-        "outside_prs_90d": 19,
-        "outside_authors": 4,
+        "merged_prs_90d": 157,
+        "outside_prs_90d": 22,
+        "outside_authors": 6,
         "sampled": 100
       },
       "policy": {
@@ -4123,39 +4082,9 @@
           "CONTRIBUTING.md"
         ]
       },
-      "open_issues": 115,
-      "scanned_issues": 37,
+      "open_issues": 114,
+      "scanned_issues": 36,
       "issues": [
-        {
-          "ref": "#5099",
-          "number": 5099,
-          "title": "what does this mean",
-          "url": "https://github.com/plan-player-analytics/Plan/issues/5099",
-          "labels": [
-            "Bug"
-          ],
-          "created": "2026-12-28",
-          "updated": "2026-12-30",
-          "comments": 2,
-          "score": 63,
-          "reasons": [
-            "labelled Bug",
-            "has an error log or stack trace",
-            "active in the last 2 weeks",
-            "2 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "a single bug with no special signs"
-            ]
-          }
-        },
         {
           "ref": "#3750",
           "number": 3750,
@@ -4229,7 +4158,7 @@
       "url": "https://github.com/lucko/spark",
       "error": null,
       "description": "A performance profiler for Minecraft clients, servers, and proxies.",
-      "stars": 1360,
+      "stars": 1361,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-30",
@@ -4248,7 +4177,7 @@
         "files_checked": []
       },
       "open_issues": 132,
-      "scanned_issues": 36,
+      "scanned_issues": 35,
       "issues": [
         {
           "ref": "#600",
@@ -4878,7 +4807,7 @@
         }
       ],
       "hidden": {
-        "not a fixable bug": 15
+        "not a fixable bug": 14
       }
     },
     {
@@ -5931,13 +5860,13 @@
       "stars": 1104,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 5,
-        "outside_prs_90d": 5,
-        "outside_authors": 5,
-        "sampled": 5
+        "merged_prs_90d": 6,
+        "outside_prs_90d": 6,
+        "outside_authors": 6,
+        "sampled": 6
       },
       "policy": {
         "label": "none",
@@ -5951,37 +5880,6 @@
       "open_issues": 6,
       "scanned_issues": 6,
       "issues": [
-        {
-          "ref": "#1752",
-          "number": 1752,
-          "title": "MiniMessage translation arguments and fallback values are not preserved",
-          "url": "https://github.com/NEZNAMY/TAB/issues/1752",
-          "labels": [
-            "Type: Bug"
-          ],
-          "created": "2026-12-28",
-          "updated": "2026-12-28",
-          "comments": 0,
-          "score": 63,
-          "reasons": [
-            "labelled Type: Bug",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "0 comments"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "easy",
-            "explicit": false,
-            "reasons": [
-              "small text, docs or message change",
-              "clear steps to reproduce"
-            ]
-          }
-        },
         {
           "ref": "#1742",
           "number": 1742,
@@ -6045,6 +5943,50 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#1752",
+          "number": 1752,
+          "title": "MiniMessage translation arguments and fallback values are not preserved",
+          "url": "https://github.com/NEZNAMY/TAB/issues/1752",
+          "labels": [
+            "Type: Bug"
+          ],
+          "created": "2026-12-28",
+          "updated": "2026-12-28",
+          "comments": 0,
+          "score": 48,
+          "reasons": [
+            "labelled Type: Bug",
+            "has steps to reproduce",
+            "merged PR #1756 mentions it, it may be fixed already",
+            "active in the last 2 weeks",
+            "0 comments"
+          ],
+          "flags": [
+            "maybe fixed"
+          ],
+          "pull_requests": [
+            {
+              "number": 1756,
+              "url": "https://github.com/NEZNAMY/TAB/pull/1756",
+              "state": "MERGED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
+            }
+          ],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "easy",
+            "explicit": false,
+            "reasons": [
+              "small text, docs or message change",
               "clear steps to reproduce"
             ]
           }
@@ -6278,7 +6220,7 @@
       "stars": 415,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "health": {
         "what": "PRs",
         "merged_prs_90d": 77,
@@ -6383,16 +6325,16 @@
       "url": "https://github.com/PlaceholderAPI/PlaceholderAPI",
       "error": null,
       "description": "The best and simplest way to add placeholders to your server! - 2M+ Downloads - 3.5k+ Placeholders",
-      "stars": 981,
+      "stars": 982,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 4,
-        "outside_prs_90d": 3,
-        "outside_authors": 3,
-        "sampled": 4
+        "merged_prs_90d": 5,
+        "outside_prs_90d": 4,
+        "outside_authors": 4,
+        "sampled": 5
       },
       "policy": {
         "label": "none",
@@ -6490,10 +6432,10 @@
       "pushed": "2026-12-31",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 60,
-        "outside_prs_90d": 24,
+        "merged_prs_90d": 62,
+        "outside_prs_90d": 26,
         "outside_authors": 12,
-        "sampled": 60
+        "sampled": 62
       },
       "policy": {
         "label": "forbids",
@@ -6662,6 +6604,15 @@
               "same_repo": true,
               "how": "linked",
               "what": "PR"
+            },
+            {
+              "number": 3783,
+              "url": "https://github.com/IntellectualSites/FastAsyncWorldEdit/pull/3783",
+              "state": "CLOSED",
+              "draft": false,
+              "same_repo": true,
+              "how": "linked",
+              "what": "PR"
             }
           ],
           "claim": null,
@@ -6671,7 +6622,7 @@
             "explicit": false,
             "reasons": [
               "clear steps to reproduce",
-              "2 earlier attempt(s) were closed",
+              "3 earlier attempt(s) were closed",
               "a crash in one known place"
             ]
           }
@@ -7039,11 +6990,10 @@
           "created": "2026-05-25",
           "updated": "2026-07-04",
           "comments": 2,
-          "score": 45,
+          "score": 43,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 6 months",
             "2 comments"
           ],
           "flags": [],
@@ -7147,7 +7097,7 @@
           "pull_requests": [],
           "claim": {
             "by": "gmcl1",
-            "days": 229,
+            "days": 230,
             "maintainer": false
           },
           "skip": null,
@@ -7458,16 +7408,16 @@
       "url": "https://github.com/EngineHub/WorldEdit",
       "error": null,
       "description": "🗺️ Minecraft map editor and mod",
-      "stars": 3561,
+      "stars": 3562,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-28",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 25,
-        "outside_prs_90d": 7,
-        "outside_authors": 7,
-        "sampled": 25
+        "merged_prs_90d": 24,
+        "outside_prs_90d": 6,
+        "outside_authors": 6,
+        "sampled": 24
       },
       "policy": {
         "label": "disclosure",
@@ -7552,7 +7502,7 @@
         ]
       },
       "open_issues": 147,
-      "scanned_issues": 25,
+      "scanned_issues": 24,
       "issues": [
         {
           "ref": "#3065",
@@ -7589,7 +7539,7 @@
       ],
       "hidden": {
         "closed off by labels": 2,
-        "not a fixable bug": 21,
+        "not a fixable bug": 20,
         "has open PR": 1
       }
     },
@@ -7917,14 +7867,14 @@
       "url": "https://github.com/PaperMC/Paper",
       "error": null,
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
-      "stars": 12921,
+      "stars": 12923,
       "language": "Java",
       "archived": false,
-      "pushed": "2026-12-29",
+      "pushed": "2027-01-01",
       "health": {
         "what": "PRs",
-        "merged_prs_90d": 165,
-        "outside_prs_90d": 46,
+        "merged_prs_90d": 167,
+        "outside_prs_90d": 48,
         "outside_authors": 34,
         "sampled": 100
       },
@@ -8010,7 +7960,7 @@
           "https://github.com/PaperMC/docs/blob/main/CONTRIBUTING.md#paper-configuration-reference"
         ]
       },
-      "open_issues": 470,
+      "open_issues": 469,
       "scanned_issues": 40,
       "issues": [
         {
@@ -8084,6 +8034,40 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
+              "clear steps to reproduce"
+            ]
+          }
+        },
+        {
+          "ref": "#14645",
+          "number": 14645,
+          "title": "World Gen API regression",
+          "url": "https://github.com/PaperMC/Paper/issues/14645",
+          "labels": [
+            "status: needs triage",
+            "version: 26.4.1"
+          ],
+          "created": "2026-12-25",
+          "updated": "2027-01-01",
+          "comments": 2,
+          "score": 63,
+          "reasons": [
+            "issue type is Bug",
+            "not triaged yet (status: needs triage)",
+            "has steps to reproduce",
+            "other people hit it too",
+            "active in the last 2 weeks",
+            "2 comments"
+          ],
+          "flags": [],
+          "pull_requests": [],
+          "claim": null,
+          "skip": null,
+          "difficulty": {
+            "level": "normal",
+            "explicit": false,
+            "reasons": [
+              "regression, may need bisecting",
               "clear steps to reproduce"
             ]
           }
@@ -8226,39 +8210,6 @@
             "level": "normal",
             "explicit": false,
             "reasons": [
-              "clear steps to reproduce"
-            ]
-          }
-        },
-        {
-          "ref": "#14645",
-          "number": 14645,
-          "title": "World Gen API regression",
-          "url": "https://github.com/PaperMC/Paper/issues/14645",
-          "labels": [
-            "status: needs triage",
-            "version: 26.4.1"
-          ],
-          "created": "2026-12-25",
-          "updated": "2026-12-27",
-          "comments": 1,
-          "score": 58,
-          "reasons": [
-            "issue type is Bug",
-            "not triaged yet (status: needs triage)",
-            "has steps to reproduce",
-            "active in the last 2 weeks",
-            "1 comment"
-          ],
-          "flags": [],
-          "pull_requests": [],
-          "claim": null,
-          "skip": null,
-          "difficulty": {
-            "level": "normal",
-            "explicit": false,
-            "reasons": [
-              "regression, may need bisecting",
               "clear steps to reproduce"
             ]
           }
@@ -8439,7 +8390,7 @@
       "url": "https://github.com/PaperMC/Velocity",
       "error": null,
       "description": "The modern, next-generation Minecraft server proxy.",
-      "stars": 2312,
+      "stars": 2311,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-31",
@@ -8946,7 +8897,7 @@
       "url": "https://github.com/mcMMO-Dev/mcMMO",
       "error": null,
       "description": "The RPG Lover's Mod!",
-      "stars": 1123,
+      "stars": 1124,
       "language": "Java",
       "archived": false,
       "pushed": "2026-12-21",
@@ -8993,11 +8944,11 @@
           "created": "2026-11-01",
           "updated": "2026-11-01",
           "comments": 0,
-          "score": 49,
+          "score": 45,
           "reasons": [
             "filed with a bug template",
             "has steps to reproduce",
-            "active in the last 2 months",
+            "active in the last 6 months",
             "0 comments"
           ],
           "flags": [],
@@ -9074,15 +9025,15 @@
   ],
   "totals": {
     "repos": 30,
-    "candidates": 224,
+    "candidates": 221,
     "errors": 0,
     "difficulty": {
-      "easy": 7,
-      "normal": 212,
+      "easy": 8,
+      "normal": 208,
       "hard": 5
     },
     "sources": {
-      "github": 224
+      "github": 221
     }
   }
 }
